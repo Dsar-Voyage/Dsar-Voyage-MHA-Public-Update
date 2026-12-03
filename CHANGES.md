@@ -6,6 +6,26 @@ save or remix (see the [README](README.md) for how). The machine-generated list 
 
 ---
 
+## 12.03.1 — Fixes (draft 955, not yet published)
+
+Night clock: a same-date morning time line during the night is held once instead of turning the day (a second one in a
+row, a next-date line, a dawn in the story or sleep still turn it); Night Catch-up never adds a day the time line
+already turned. Class stage swaps: the classmates in the player's scene swap to their new stage record first, and a
+student's old record that the story puts back into the scene is replaced by the current record in the same spot (it
+used to be removed alone, so the story kept pulling it back). One For All mode: only Izuku's current stage record stays
+placed at the Midoriya home. Narrator: a question or invite the player's next action does not answer is skipped.
+Full per-entry list: [`releases/12.03.1.changes.md`](releases/12.03.1.changes.md).
+
+| Section | What changed | Copy |
+|---|---|---|
+| `triggerDefinitions` | 24 changed: `Clock: Time Line`, `Clock: Time Cue`, `Clock: Night Catch-up`, the 15 `Stage Swap: N lane N`, `Record Guard: students (before the story)` and `(after the story)`, `One For All: Izuku elsewhere`; `Pack: load 72-74` (same data, new key order). | whole entries |
+| `aiInstructions` | `generateStory`: the skipped-question rule. | whole entry |
+
+**Old save with two copies of a classmate:** copy the 15 `Stage Swap` lanes and both `Record Guard: students` entries
+from `entries/triggerDefinitions/` (in a save they live under `parties -> <party id> -> triggers`).
+
+---
+
 ## 12.03 — One For All Mode (published 2026-12-03, draft 954)
 
 One For All mode: the new character-creation step "One For All Successor" right after Path (trait "One For All
