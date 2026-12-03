@@ -6,7 +6,7 @@ save or remix (see the [README](README.md) for how). The machine-generated list 
 
 ---
 
-## 12.03 — One For All Mode (draft 953, prepared 2026-12-03; not yet published)
+## 12.03 — One For All Mode (draft 954, prepared 2026-12-03; not yet published)
 
 One For All mode: the new character-creation step "One For All Successor" right after Path (trait "One For All
 Quirk", Class 1-A, single player only; every Quirk Type, Family, Drawback, Strength and Inheritance option is excluded
@@ -18,7 +18,9 @@ narrator (`aiInstructions` and the five `gameModes`). A skipped or declined ques
 factions renamed, and the wardrobe: hero costumes only at authored hero-work places (agencies, USJ, training grounds,
 missions); malls, train stations and any place the story makes up are casual. Voyage v38 id fixes: Faculty quest
 offers and the three duplicate-name areas read their new ids correctly (`v38_alias` helpers in the triggers).
-Appearance Builder takes up to 19 picks (Voyage caps character creation at 40 picks in total).
+Appearance Builder takes up to 19 picks (Voyage caps character creation at 40 picks in total). Clock: "Fourteen days
+pass" and "spend the next week" move the calendar; a story that reaches the skip date no longer undoes the skip.
+Listing: new card description (260-character cap) and store page.
 Full per-entry list: [`releases/12.03.changes.md`](releases/12.03.changes.md).
 
 **Voyage v38:** the live world now runs on Voyage's new world format (v38.7, one `entities` table). This repository
