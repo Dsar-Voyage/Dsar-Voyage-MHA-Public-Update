@@ -6,7 +6,7 @@ save or remix (see the [README](README.md) for how). The machine-generated list 
 
 ---
 
-## 12.03.1 — Fixes (draft 955, not yet published)
+## 12.03.1 — Fixes (published 2026-12-03, draft 955)
 
 Night clock: a same-date morning time line during the night is held once instead of turning the day (a second one in a
 row, a next-date line, a dawn in the story or sleep still turn it); Night Catch-up never adds a day the time line
