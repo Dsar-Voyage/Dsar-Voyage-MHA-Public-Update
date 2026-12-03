@@ -9,6 +9,21 @@
     "region": "Deika",
     "complexityType": "complex",
     "detailType": "detailed",
+    "factions": [
+      "Meta Liberation Army"
+    ],
+    "images": {
+      "establishingShot": {
+        "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/bacf64d9-9c16-4bdb-926d-7d974e91fa17.png",
+        "crop": {
+          "focus": {
+            "x": 50,
+            "y": 50
+          },
+          "zoom": 100
+        }
+      }
+    },
     "areas": {
       "Villa Grounds": {
         "description": "A gravel drive, garages and a paved forecourt in front of the main house, whose long terrace looks down the valley toward the lights of Deika. Caretakers sweep, repair and cook through the week; on weekends the forecourt fills with cars and the terrace with guests in casual clothes who all seem to know one another, and meals in the dining hall run in shifts. Geten, white-haired and wrapped in a long light-blue parka, walks the terrace before the morning drills and sizes up every new guest's Quirk before he looks at their face. A guard room by the garages watches the gate cameras day and night. The grounds are so quiet that every car on the gravel is heard in the guard room before it reaches the house. A path from the edge of the forecourt drops down to the Mountain Slopes.",
@@ -63,21 +78,6 @@
               "zoom": 100
             }
           }
-        }
-      }
-    },
-    "factions": [
-      "Meta Liberation Army"
-    ],
-    "images": {
-      "establishingShot": {
-        "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/bacf64d9-9c16-4bdb-926d-7d974e91fa17.png",
-        "crop": {
-          "focus": {
-            "x": 50,
-            "y": 50
-          },
-          "zoom": 100
         }
       }
     },

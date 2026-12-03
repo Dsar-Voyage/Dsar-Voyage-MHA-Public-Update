@@ -1,0 +1,19 @@
+{
+  "One For All: Izuku's place": {
+    "name": "One For All: Izuku's place",
+    "recurring": true,
+    "conditions": [
+      {
+        "type": "player-traits",
+        "operator": "contains",
+        "value": "One For All Quirk"
+      }
+    ],
+    "effects": [
+      {
+        "type": "story",
+        "instruction": "Narrator only, One For All story: Izuku Midoriya is not at U.A. and never appears in class, tests, trials or events. Every moment a canon event gives Izuku (the Quirk Assessment ball throw, the Battle Trial with Bakugo, the USJ, the Sports Festival against Todoroki and the rest) is the player character's to take; nobody else uses One For All. He is a Quirkless civilian: never at hospitals, battlefields or patrols with the class, never touching or holding back the player character; if earlier narration put him in a scene, he has already gone. If the opening showed him in Class 1-A, he was only dropping something off: he leaves in one line this turn, out of U.A., and no seat, roster, partner or test is his."
+      }
+    ]
+  }
+}

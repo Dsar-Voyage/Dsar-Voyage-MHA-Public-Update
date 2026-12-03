@@ -1,4 +1,4 @@
-# storyStarts: 17 entries (11.28)
+# storyStarts: 18 entries (12.03)
 
 Each file holds one entry as `{"key": value}`. Copy the value into the entry with the same key.
 
@@ -11,6 +11,7 @@ Each file holds one entry as `{"key": value}`. Copy the value into the entry wit
 | Move-In Night at Heights Alliance | `Move-In Night at Heights Alliance` | [Move-In Night at Heights Alliance.json](<Move-In Night at Heights Alliance.json>) |
 | New on the Faculty | `New on the Faculty` | [New on the Faculty.json](<New on the Faculty.json>) |
 | Night Watch | `Night Watch` | [Night Watch.json](<Night Watch.json>) |
+| One For All: Successor | `One For All: Successor` | [One For All_ Successor.json](<One For All_ Successor.json>) |
 | One of the League | `One of the League` | [One of the League.json](<One of the League.json>) |
 | Party: Patrol Partners | `Party: Patrol Partners` | [Party_ Patrol Partners.json](<Party_ Patrol Partners.json>) |
 | Random | `Random` | [Random.json](<Random.json>) |

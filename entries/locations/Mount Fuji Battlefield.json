@@ -10,6 +10,18 @@
     "complexityType": "complex",
     "detailType": "detailed",
     "factions": [],
+    "images": {
+      "establishingShot": {
+        "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/15acd35c-dcaa-4bd6-95d3-730141b662bf.png",
+        "crop": {
+          "focus": {
+            "x": 50,
+            "y": 50
+          },
+          "zoom": 100
+        }
+      }
+    },
     "areas": {
       "Lava Plain": {
         "description": "A broad plain of old black lava and coarse grass under the mountain, open in every direction, with nowhere to hide and nothing to break apart but stone.",
@@ -66,18 +78,6 @@
               "zoom": 100
             }
           }
-        }
-      }
-    },
-    "images": {
-      "establishingShot": {
-        "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/15acd35c-dcaa-4bd6-95d3-730141b662bf.png",
-        "crop": {
-          "focus": {
-            "x": 50,
-            "y": 50
-          },
-          "zoom": 100
         }
       }
     },

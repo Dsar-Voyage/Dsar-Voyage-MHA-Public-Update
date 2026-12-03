@@ -9,6 +9,19 @@
     "region": "Greater Tokyo",
     "complexityType": "complex",
     "detailType": "detailed",
+    "factions": [],
+    "images": {
+      "establishingShot": {
+        "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/7198175a-6c02-4185-9b39-0c288a7c1092.png",
+        "crop": {
+          "focus": {
+            "x": 50,
+            "y": 50
+          },
+          "zoom": 100
+        }
+      }
+    },
     "areas": {
       "Marunouchi Concourse": {
         "description": "The Marunouchi side is the Tokyo Station of postcards: a long red-brick facade trimmed in white stone, with a great domed hall at each end where travelers stop to photograph the plaster eagles and zodiac reliefs high overhead. Between the domes run ticket gates and departure boards; outside, the brick faces a broad plaza, a taxi pool and the glass towers of the business district. From seven to nine in the morning office workers pour out of the gates toward the towers, and from five to eight they pour back; between the rushes come tour groups, couples posing for wedding photos on the plaza and pros on their way to joint operations, Ryukyu among the familiar faces, polite to every fan who stops her. Station police and patrolling heroes watch the gates all day. Departure melodies and announcements in four languages echo up into the domes, and after the last trains, a little after midnight, the brick glows gold under floodlights over an empty plaza. Through the gates, transfer escalators climb toward the Tokyo Shinkansen Platforms, and a long passage under the tracks runs east to the Yaesu Underground Mall.",
@@ -65,19 +78,6 @@
               "zoom": 100
             }
           }
-        }
-      }
-    },
-    "factions": [],
-    "images": {
-      "establishingShot": {
-        "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/7198175a-6c02-4185-9b39-0c288a7c1092.png",
-        "crop": {
-          "focus": {
-            "x": 50,
-            "y": 50
-          },
-          "zoom": 100
         }
       }
     },

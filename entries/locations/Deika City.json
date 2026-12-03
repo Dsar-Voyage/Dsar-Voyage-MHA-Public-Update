@@ -9,6 +9,21 @@
     "region": "Deika",
     "complexityType": "complex",
     "detailType": "detailed",
+    "factions": [
+      "Meta Liberation Army"
+    ],
+    "images": {
+      "establishingShot": {
+        "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/a813a8b9-ed7b-41af-bc85-ec359cb285d5.png",
+        "crop": {
+          "focus": {
+            "x": 50,
+            "y": 50
+          },
+          "zoom": 100
+        }
+      }
+    },
     "areas": {
       "Downtown Streets": {
         "description": "Wide, spotless avenues of offices, cafes and department stores run from Deika Station to the Detnerat campus, lined with young zelkova trees and identical company banners on every lamppost. At shift changes, seven in the morning and seven at night, the sidewalks fill with workers in company jackets; in the evening a street market sets up along the main avenue, with grilled food, secondhand books, Detnerat seconds sold cheap and local crafts. Shopkeepers greet strangers warmly and remember their faces. Residents talk about their Quirks openly, and heteromorph shoppers draw no second looks; doors are wide and benches built for every kind of body. A huge, scarred man in a red tank top has been loitering at the market stalls lately, and people step around him with practiced calm. The same city radio station plays from every shop doorway, and the avenue leads to City Hall Plaza.",
@@ -84,21 +99,6 @@
               "zoom": 100
             }
           }
-        }
-      }
-    },
-    "factions": [
-      "Meta Liberation Army"
-    ],
-    "images": {
-      "establishingShot": {
-        "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/a813a8b9-ed7b-41af-bc85-ec359cb285d5.png",
-        "crop": {
-          "focus": {
-            "x": 50,
-            "y": 50
-          },
-          "zoom": 100
         }
       }
     },

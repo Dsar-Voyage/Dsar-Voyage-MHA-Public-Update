@@ -1,0 +1,15 @@
+{
+  "One For All: multiplayer": {
+    "name": "One For All: multiplayer",
+    "recurring": true,
+    "conditions": [
+      {
+        "type": "player-traits",
+        "operator": "contains",
+        "value": "One For All Quirk"
+      }
+    ],
+    "effects": [],
+    "script": "(function(){const P=check({type:'player-level'});const n=P&&typeof P==='object'&&!Array.isArray(P)?Object.keys(P).length:1;if(n<2){skip=true;return;}storage.ofaMP=true;storage.ofaMode=false;storage.ofaEvy=null;storage.evyV1=0;storage.evyV2=0;storage.evyV3=0;const C=[\"One For All Quirk\", \"One For All: Full Cowl 5%\", \"One For All: Full Cowl 8%\", \"One For All: Shoot Style\", \"One For All: Full Cowl 20%\", \"One For All: Blackwhip\", \"One For All: Vestiges' Quirks\", \"One For All: Fa Jin and Gearshift\", \"One For All: Full Cowl 45%\"],L=JSON.stringify(check({type:'player-traits'})||{});for(const c of C)if(L.indexOf(JSON.stringify(c))>=0)effects.push({type:'player-traits',operator:'remove',value:c,target:'satisfyingPlayers'});effects.push({type:'player-traits',operator:'add',value:'Quirkless',target:'satisfyingPlayers'});effects.push({type:'story',instruction:'Narrator only: in a multiplayer game One For All does not exist: the player who chose it is Quirkless from now on, and Izuku Midoriya is at U.A. as in canon, with his own One For All and every part the canon story gives him.'});log('ofa multiplayer '+n+' players');})();"
+  }
+}

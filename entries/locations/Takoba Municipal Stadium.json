@@ -9,6 +9,21 @@
     "region": "Kamino and Yokohama",
     "complexityType": "complex",
     "detailType": "detailed",
+    "factions": [
+      "Hero Public Safety Commission"
+    ],
+    "images": {
+      "establishingShot": {
+        "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/66e4cac4-8960-4689-9ffb-f4962ab21cc4.png",
+        "crop": {
+          "focus": {
+            "x": 50,
+            "y": 50
+          },
+          "zoom": 100
+        }
+      }
+    },
     "areas": {
       "Exam Arena": {
         "description": "The stadium's vast main field, laid out as mixed terrain: a mock city grid, rocky slopes and ravines, a river course, and a block of industrial buildings with tanks and catwalks. On exam days the whole field becomes a free-for-all for more than a thousand examinees at once, and Commission staff watch from the upper levels behind glass, logging every pass and elimination. Between sessions it is empty except for engineers testing the hydraulics and crews hauling rubble, and movable slabs groan as they shift into new layouts. The stands are closed, and every crash or shout echoes back across the field. Dust settles on everything, and wind pours in over the open rim. At the center stands the Waiting Hall, whose walls fold outward onto the field; on the far side, a cordoned district opens into the Rescue Exercise Ruins. Crews wear hard hats and radios, and anyone walking the field without them is stopped within a minute.",
@@ -63,21 +78,6 @@
               "zoom": 100
             }
           }
-        }
-      }
-    },
-    "factions": [
-      "Hero Public Safety Commission"
-    ],
-    "images": {
-      "establishingShot": {
-        "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/66e4cac4-8960-4689-9ffb-f4962ab21cc4.png",
-        "crop": {
-          "focus": {
-            "x": 50,
-            "y": 50
-          },
-          "zoom": 100
         }
       }
     },

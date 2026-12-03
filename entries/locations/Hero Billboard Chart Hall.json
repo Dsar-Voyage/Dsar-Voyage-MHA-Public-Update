@@ -9,6 +9,21 @@
     "region": "Greater Tokyo",
     "complexityType": "complex",
     "detailType": "detailed",
+    "factions": [
+      "Hero Public Safety Commission"
+    ],
+    "images": {
+      "establishingShot": {
+        "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/4548515f-03c9-46bd-a5a5-12b42a8690d1.png",
+        "crop": {
+          "focus": {
+            "x": 50,
+            "y": 50
+          },
+          "zoom": 100
+        }
+      }
+    },
     "areas": {
       "Stage": {
         "description": "A wide stage under a lighting grid, backed by a screen three floors high that shows the rankings on chart night. Ten numbered marks are taped across the boards for the top ten, with Number One at the center. Most days the stage sits dark or is set for a weekday press event with a podium and a backdrop of sponsor logos, and stagehands test lights and sound in the mornings. By old superstition, no one stands on the Number One mark during rehearsals, and the crew walks around it. The wings hold cable runs, prop cases and a narrow green room where heroes wait to go on, watched by a Commission stage manager in a headset. On chart night each hero walks out as their number lights, and a hero who skips the ceremony leaves an empty mark the cameras linger on. The lights are hot enough to make costumes sweat, and steps at the front lead down into the Press Gallery.",
@@ -44,21 +59,6 @@
               "zoom": 100
             }
           }
-        }
-      }
-    },
-    "factions": [
-      "Hero Public Safety Commission"
-    ],
-    "images": {
-      "establishingShot": {
-        "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/4548515f-03c9-46bd-a5a5-12b42a8690d1.png",
-        "crop": {
-          "focus": {
-            "x": 50,
-            "y": 50
-          },
-          "zoom": 100
         }
       }
     },

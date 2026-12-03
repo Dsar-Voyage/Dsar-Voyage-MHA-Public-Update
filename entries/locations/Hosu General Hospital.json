@@ -9,6 +9,19 @@
     "region": "Greater Tokyo",
     "complexityType": "complex",
     "detailType": "detailed",
+    "factions": [],
+    "images": {
+      "establishingShot": {
+        "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/377bb3f1-422a-4f9a-8941-3cf3443b50a1.png",
+        "crop": {
+          "focus": {
+            "x": 50,
+            "y": 50
+          },
+          "zoom": 100
+        }
+      }
+    },
     "areas": {
       "Hospital Lobby": {
         "description": "A wide, bright lobby with a reception counter, rows of padded benches, a pharmacy window and a convenience store by the doors. A ticket machine hands out numbers, and a screen calls them with a soft chime. Outpatients wait here through the morning, elderly regulars greeting one another by name; in the evening the lobby fills with visitors and families carrying fruit and flowers, and police officers wait by the elevators to see a patient. After eight only the emergency entrance is open, and the benches hold people waiting on someone in surgery. Security guards stop reporters at the entrance and check every visitor against the ward list. A wall TV runs the news with the sound off, and when a hero appears on it the whole room looks up. Elevators and stairs lead up to the Hospital Ward.",
@@ -44,19 +57,6 @@
               "zoom": 100
             }
           }
-        }
-      }
-    },
-    "factions": [],
-    "images": {
-      "establishingShot": {
-        "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/377bb3f1-422a-4f9a-8941-3cf3443b50a1.png",
-        "crop": {
-          "focus": {
-            "x": 50,
-            "y": 50
-          },
-          "zoom": 100
         }
       }
     },

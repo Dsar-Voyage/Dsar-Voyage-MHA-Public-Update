@@ -9,6 +9,21 @@
     "region": "U.A. Campus",
     "complexityType": "complex",
     "detailType": "detailed",
+    "factions": [
+      "U.A. Faculty and Students"
+    ],
+    "images": {
+      "establishingShot": {
+        "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/268e2e5b-d4f7-4939-ae97-6b476b779f4b.png",
+        "crop": {
+          "focus": {
+            "x": 50,
+            "y": 50
+          },
+          "zoom": 100
+        }
+      }
+    },
     "areas": {
       "Gym Gamma Entrance": {
         "description": "The way into Gym Gamma from the main campus: a paved forecourt at the end of the path from the Courtyard, about 400 meters and five minutes on foot, in front of the gym's one wide door, a pair of reinforced steel doors under a concrete canopy. A bike rack, a bench and a drinking fountain stand along the wall, shoes and bags pile up beside the doors before a session, and a notice board holds the after-class booking times. The gym is on the main campus, so classes walk here instead of taking the bus. The doors stay locked unless Cementoss or another teacher is inside; students waiting for a booking sit on the bench or stretch on the forecourt, and every impact from the training floor comes through the doors as a dull boom. After a session they come out gray with cement dust and head back toward the main building or to Recovery Girl's Infirmary. Through the doors lies the Equipment Bay.",
@@ -82,21 +97,6 @@
               "zoom": 100
             }
           }
-        }
-      }
-    },
-    "factions": [
-      "U.A. Academy"
-    ],
-    "images": {
-      "establishingShot": {
-        "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/268e2e5b-d4f7-4939-ae97-6b476b779f4b.png",
-        "crop": {
-          "focus": {
-            "x": 50,
-            "y": 50
-          },
-          "zoom": 100
         }
       }
     },

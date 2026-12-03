@@ -9,6 +9,21 @@
     "region": "Greater Tokyo",
     "complexityType": "complex",
     "detailType": "detailed",
+    "factions": [
+      "Endeavor's Agency Team"
+    ],
+    "images": {
+      "establishingShot": {
+        "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/0067cc29-f662-4ed3-ac8f-d64e771882b1.png",
+        "crop": {
+          "focus": {
+            "x": 50,
+            "y": 50
+          },
+          "zoom": 100
+        }
+      }
+    },
     "areas": {
       "Lobby": {
         "description": "A double-height lobby of glass and black stone behind the tower's revolving doors, with a reception desk staffed around the clock and security gates behind it that open only to an agency ID or a visitor pass. A wall screen shows the agency's running count of incidents resolved this year, updated as reports come in, beside framed police commendations and the flame emblem cut into the stone. Clients, couriers and police liaisons come and go all day; at shift change, fans crowd the doors hoping to see Endeavor leave on patrol, and security moves them along with practiced politeness. Visitors sign in and wait on hard benches, a receptionist calls each name once, and a soft chime sounds each time the count climbs. Past the gates, an elevator bank and a stairwell lead up to the Operations Floor, where every visitor is escorted and nobody wanders. The air is cool and smells faintly of floor polish and the security desk's coffee.",
@@ -82,21 +97,6 @@
               "zoom": 100
             }
           }
-        }
-      }
-    },
-    "factions": [
-      "Endeavor Hero Agency"
-    ],
-    "images": {
-      "establishingShot": {
-        "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/0067cc29-f662-4ed3-ac8f-d64e771882b1.png",
-        "crop": {
-          "focus": {
-            "x": 50,
-            "y": 50
-          },
-          "zoom": 100
         }
       }
     },

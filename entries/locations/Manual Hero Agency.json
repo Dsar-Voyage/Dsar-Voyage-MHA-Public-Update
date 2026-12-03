@@ -9,6 +9,19 @@
     "region": "Greater Tokyo",
     "complexityType": "complex",
     "detailType": "detailed",
+    "factions": [],
+    "images": {
+      "establishingShot": {
+        "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/969c77e5-da36-4ad2-8650-5d4fcd70705e.png",
+        "crop": {
+          "focus": {
+            "x": 50,
+            "y": 50
+          },
+          "zoom": 100
+        }
+      }
+    },
     "areas": {
       "Manual Agency Front Office": {
         "description": "The second-floor office of Manual Hero Agency, up a narrow stairwell from a street door beside the dry cleaner: a front desk facing the door, a few staff desks behind it, a whiteboard of day and night shifts, a kitchen corner with an electric kettle and a jar of instant coffee, and a large wall map of downtown Hosu, about 3 km away, stuck with colored pins along the patrol routes. The front desk takes walk-in complaints and police requests from eight in the morning until ten at night, and after hours a buzzer by the street door reaches whoever is on the night shift. The police scanner on the desk is never switched off. Manual is usually at a desk behind a stack of case reports, or explaining a form step by step to a visitor; he greets everyone with an almost apologetic bow. Native drops by most evenings with canned coffee to compare notes. Nobody leaves on patrol without Manual or a licensed sidekick. A cluster of pins near the elevated rail line catches the eye of anyone who studies the map for long. The office smells of instant coffee and drying costumes, and the Manual Agency Locker Room is through a door at the back.",
@@ -44,19 +57,6 @@
               "zoom": 100
             }
           }
-        }
-      }
-    },
-    "factions": [],
-    "images": {
-      "establishingShot": {
-        "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/969c77e5-da36-4ad2-8650-5d4fcd70705e.png",
-        "crop": {
-          "focus": {
-            "x": 50,
-            "y": 50
-          },
-          "zoom": 100
         }
       }
     },

@@ -9,6 +9,21 @@
     "region": "U.A. Campus",
     "complexityType": "complex",
     "detailType": "detailed",
+    "factions": [
+      "U.A. Faculty and Students"
+    ],
+    "images": {
+      "establishingShot": {
+        "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/05a6aecc-f9db-4488-a466-772a2d7dc7df.png",
+        "crop": {
+          "focus": {
+            "x": 50,
+            "y": 50
+          },
+          "zoom": 100
+        }
+      }
+    },
     "areas": {
       "Stadium Gate Plaza": {
         "description": "The way into the stadium from the campus road: a broad paved plaza at the foot of the bowl's curved outer wall, with a bus turnaround and a covered campus bus stop on one side, a row of tall glass doors and steel turnstiles under the U.A. crest, and a separate competitors' entrance down a ramp to the tunnels under the stands. Campus buses from the Campus Bus Terminal drop classes here, and the fifteen-minute walk along the campus road from the main building ends here too. The doors open only for a class or session booked through the Faculty Office, and a staff member with a tablet checks names at the turnstiles. On festival days the plaza fills: extra buses unload crowds brought up from Musutafu Station, ticket holders queue through the turnstiles past hired pro heroes on security, broadcast vans park nose to tail along the curb, and the smell of the stalls drifts out through the doors. Out of season the plaza is wide, swept and nearly silent, the turnstiles chained, the bus shelter's bench the only place to wait. Through the turnstiles lies the Concourse; the ramp leads down to the Competitor Waiting Rooms.",
@@ -122,21 +137,6 @@
               "zoom": 100
             }
           }
-        }
-      }
-    },
-    "factions": [
-      "U.A. Academy"
-    ],
-    "images": {
-      "establishingShot": {
-        "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/05a6aecc-f9db-4488-a466-772a2d7dc7df.png",
-        "crop": {
-          "focus": {
-            "x": 50,
-            "y": 50
-          },
-          "zoom": 100
         }
       }
     },

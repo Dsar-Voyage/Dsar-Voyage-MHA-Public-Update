@@ -9,6 +9,21 @@
     "region": "U.A. Campus",
     "complexityType": "complex",
     "detailType": "detailed",
+    "factions": [
+      "Japanese Police"
+    ],
+    "images": {
+      "establishingShot": {
+        "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/2b44ecbb-4ed3-40f8-bd7c-85a111e5b8ba.png",
+        "crop": {
+          "focus": {
+            "x": 50,
+            "y": 50
+          },
+          "zoom": 100
+        }
+      }
+    },
     "areas": {
       "Front Desk": {
         "description": "The ground-floor lobby: a long counter behind scratched acrylic panels, rows of plastic chairs, wanted posters, Quirk-registration forms and a number-ticket machine. Desk officers take lost-and-found reports, traffic complaints, crime reports and walk-ins who just want to talk to someone, and Sansa Tamakawa takes statements here between cases, writing everything down. Heroes bring captured villains through the side door and sign them over here; the stairs up to the Detectives' Office and down to the Holding Cells are behind a locked door at the end of the counter. Mornings are busy with paperwork; nights bring drunks, worried parents and the occasional hero still in costume. A wide chair at one end is built for larger heteromorph visitors. Raised voices get exactly one warning.",
@@ -63,21 +78,6 @@
               "zoom": 100
             }
           }
-        }
-      }
-    },
-    "factions": [
-      "Japanese Police"
-    ],
-    "images": {
-      "establishingShot": {
-        "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/2b44ecbb-4ed3-40f8-bd7c-85a111e5b8ba.png",
-        "crop": {
-          "focus": {
-            "x": 50,
-            "y": 50
-          },
-          "zoom": 100
         }
       }
     },

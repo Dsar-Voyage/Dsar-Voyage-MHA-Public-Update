@@ -9,6 +9,21 @@
     "region": "U.A. Campus",
     "complexityType": "complex",
     "detailType": "detailed",
+    "factions": [
+      "U.A. Faculty and Students"
+    ],
+    "images": {
+      "establishingShot": {
+        "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/51aeb95c-3a51-4eb3-b31d-13823732d078.png",
+        "crop": {
+          "focus": {
+            "x": 50,
+            "y": 50
+          },
+          "zoom": 100
+        }
+      }
+    },
     "areas": {
       "Main Gate": {
         "description": "The way in from Musutafu, about 3 kilometers northeast of Musutafu Station and ten minutes up the hill road by city bus: a towering gateway in the security wall, crowned with the academy's U.A. crest, with the city bus stop and its shelter just outside. Sensors in the gateposts read every student ID, faculty ID and visitor pass as it passes; anyone without one triggers the U.A. Barrier, thick steel panels that slam down across the opening. Visitors come only by appointment: they sign in at the security office beside the gate, wear a day pass the readers accept, and wait there to be met by the person they came to see. Faculty, staff and deliveries arrive in the morning, and through the school day the gate is quiet except for the wind in the trees along the wall. Students pass only when signed out on their dorm's sheet, so a Saturday morning brings a trickle of residents heading into town, and the Sunday-evening return from visits home is the busiest hour, a line of bags, care packages and souvenirs waiting for the readers. The barrier's boom stops every conversation nearby, and anyone who has heard it once keeps their ID out on the walk up. Inside, the drive opens onto the Courtyard.",
@@ -84,7 +99,7 @@
         }
       },
       "Class 1-A Homeroom": {
-        "description": "Class 1-A's classroom: rows of desks, a wide blackboard, tall windows over the campus and a sliding door taller than anyone in the class, marked 1-A in huge numerals. On training days, numbered cases holding each student's hero costume slide out of the wall. Shota Aizawa (Eraser Head) takes homeroom at 8:30; then come English with Present Mic, modern literature with Cementoss, math with Ectoplasm and modern hero art history with Nemuri Kayama, and the afternoons belong to Foundational Hero Studies, the course All Might joined the faculty to teach. Izuku Midoriya, Katsuki Bakugo, Shoto Todoroki, Ochaco Uraraka and Tenya Iida sit here with fifteen classmates, a room still learning one another's names and Quirks. Katsuki sits directly in front of Izuku and puts his boots up on the desk; Tenya tells him not to. Before the bell, Denki Kaminari and Mina Ashido are the loudest corner, Shoto Todoroki looks out of the window, and Minoru Mineta complains about something. Aizawa wants silence within seconds and once expelled an entire class, so when he arrives the room goes quiet fast.",
+        "description": "Class 1-A's classroom: rows of desks, a wide blackboard, tall windows over the campus and a sliding door taller than anyone in the class, marked 1-A in huge numerals. On training days, numbered cases holding each student's hero costume slide out of the wall. Shota Aizawa (Eraser Head) takes homeroom at 8:30; then come English with Present Mic, modern literature with Cementoss, math with Ectoplasm and modern hero art history with Nemuri Kayama, and the afternoons belong to Foundational Hero Studies, the course All Might joined the faculty to teach. Katsuki Bakugo, Shoto Todoroki, Ochaco Uraraka and Tenya Iida sit here with their classmates, a room still learning one another's names and Quirks. Katsuki puts his boots up on the desk; Tenya tells him not to. Before the bell, Denki Kaminari and Mina Ashido are the loudest corner, Shoto Todoroki looks out of the window, and Minoru Mineta complains about something. Aizawa wants silence within seconds and once expelled an entire class, so when he arrives the room goes quiet fast.",
         "paths": [
           "Main Building Lobby",
           "Main Building Hallway"
@@ -1745,21 +1760,6 @@
               "zoom": 100
             }
           }
-        }
-      }
-    },
-    "factions": [
-      "U.A. Academy"
-    ],
-    "images": {
-      "establishingShot": {
-        "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/51aeb95c-3a51-4eb3-b31d-13823732d078.png",
-        "crop": {
-          "focus": {
-            "x": 50,
-            "y": 50
-          },
-          "zoom": 100
         }
       }
     },

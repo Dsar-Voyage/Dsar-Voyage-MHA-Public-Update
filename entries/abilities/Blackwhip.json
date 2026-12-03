@@ -1,0 +1,20 @@
+{
+  "Blackwhip": {
+    "name": "Blackwhip",
+    "description": "Black tendrils of energy from the hands or body grab a person or object within about twenty meters, pull it in or swing the user through the air. Strain: moderate.",
+    "requirements": [
+      {
+        "type": "trait",
+        "variable": "One For All: Blackwhip",
+        "amount": 1
+      },
+      {
+        "type": "skill",
+        "variable": "Quirk Control",
+        "amount": 25
+      }
+    ],
+    "bonus": 7,
+    "cooldown": 0
+  }
+}

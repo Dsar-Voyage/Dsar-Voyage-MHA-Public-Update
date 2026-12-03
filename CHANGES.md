@@ -6,6 +6,36 @@ save or remix (see the [README](README.md) for how). The machine-generated list 
 
 ---
 
+## 12.03 — One For All Mode (draft 947, prepared 2026-12-03; not yet published)
+
+One For All mode: the Quirk Family "One For All" (Class 1-A, Emitter only; Quirk Strength, Inheritance and Drawback
+steps are skipped) with the new story start "One For All: Successor" (All Might's power is the PC's, Izuku stays
+Quirkless and leaves the PC's year), its abilities, traits, lore and One For All copies of the Battle Trial triggers.
+NPC intents are now combat and danger only (real Quirks, limits and tactics); everyday social life is written by the
+narrator (`aiInstructions` and the five `gameModes`). A skipped or declined question or invite is dropped for the day
+(the `Clock: Show Time` per-turn note and `generateStory`). The Quirk Assessment, Media Break-In and skip fixes, three
+factions renamed, and the wardrobe: hero costumes only at authored hero-work places (agencies, USJ, training grounds,
+missions); malls, train stations and any place the story makes up are casual.
+Full per-entry list: [`releases/12.03.changes.md`](releases/12.03.changes.md).
+
+**Voyage v38:** the live world now runs on Voyage's new world format (v38.7, one `entities` table). This repository
+keeps the 2.52 layout (`triggerDefinitions`, `parties[""]`); each entry's content is the same record the v38 world
+holds under that name. Do not copy `heroesVersion` or `compatibilityRevision` into a save: Voyage sets them.
+One For All mode needs a new game (new story start and character creation).
+
+| Section | What changed | Copy |
+|---|---|---|
+| `storyStarts`, `traits`, `abilities`, `worldLore`, `traitCategories` | New: "One For All: Successor", the One For All traits and abilities, the One For All lore. Quirk Family category and six Quirk Strength traits reworded. | new game |
+| `aiInstructions`, `gameModes` | Combat-only NPC intents; social life, invites and questions in the narrator's rules. | whole sections |
+| `triggerDefinitions` | 37 new (One For All Battle Trial and test starts), 250 changed (Clock, Campus Schedule, Wardrobe, Quirk Assessment, v38 trait alias). | whole entries |
+| `npcs` | 192 changed (combat notes, emptied visual descriptions). | whole entries |
+| `factions`, `locations`, `regions`, `parties.*` | Three factions renamed; place and event text. | whole entries |
+
+**Outfits wrong in an old save:** copy the 12 `Wardrobe: group N` entries (with and without "(after the story)") from
+`entries/triggerDefinitions/`.
+
+---
+
 ## 11.28 — Outfits Fixed (published 2026-11-28, draft 901)
 
 The portrait wardrobe rebuilt: the six "Wardrobe: group N" triggers no longer skip people their own record says are

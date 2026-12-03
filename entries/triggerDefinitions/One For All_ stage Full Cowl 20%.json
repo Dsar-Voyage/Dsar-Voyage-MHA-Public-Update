@@ -1,0 +1,31 @@
+{
+  "One For All: stage Full Cowl 20%": {
+    "name": "One For All: stage Full Cowl 20%",
+    "recurring": false,
+    "conditions": [
+      {
+        "type": "player-traits",
+        "operator": "contains",
+        "value": "One For All Quirk"
+      },
+      {
+        "type": "read-boolean",
+        "key": "done_shie_hassaikai_raid",
+        "operator": "equals",
+        "value": true
+      }
+    ],
+    "effects": [
+      {
+        "type": "player-traits",
+        "operator": "add",
+        "value": "One For All: Full Cowl 20%",
+        "target": "satisfyingPlayers"
+      },
+      {
+        "type": "story",
+        "instruction": "Narrator only: after what just happened the PC has earned a new level of One For All (Full Cowl 20%); show it the next time they reach for the power, as a discovery, never as a menu."
+      }
+    ]
+  }
+}

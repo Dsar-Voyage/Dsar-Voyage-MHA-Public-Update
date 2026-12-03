@@ -1,4 +1,4 @@
-# traits: 1173 entries (11.28)
+# traits: 1182 entries (12.03)
 
 Each file holds one entry as `{"key": value}`. Copy the value into the entry with the same key.
 
@@ -760,6 +760,15 @@ Each file holds one entry as `{"key": value}`. Copy the value into the entry wit
 | Olive Green Hair | `Olive Green Hair` | [Olive Green Hair.json](<Olive Green Hair.json>) |
 | Olive Green Skin | `Olive Green Skin` | [Olive Green Skin.json](<Olive Green Skin.json>) |
 | Olive Skin | `Olive Skin` | [Olive Skin.json](<Olive Skin.json>) |
+| One For All Quirk | `One For All Quirk` | [One For All Quirk.json](<One For All Quirk.json>) |
+| One For All: Blackwhip | `One For All: Blackwhip` | [One For All_ Blackwhip.json](<One For All_ Blackwhip.json>) |
+| One For All: Fa Jin and Gearshift | `One For All: Fa Jin and Gearshift` | [One For All_ Fa Jin and Gearshift.json](<One For All_ Fa Jin and Gearshift.json>) |
+| One For All: Full Cowl 20% | `One For All: Full Cowl 20%` | [One For All_ Full Cowl 20%.json](<One For All_ Full Cowl 20%.json>) |
+| One For All: Full Cowl 45% | `One For All: Full Cowl 45%` | [One For All_ Full Cowl 45%.json](<One For All_ Full Cowl 45%.json>) |
+| One For All: Full Cowl 5% | `One For All: Full Cowl 5%` | [One For All_ Full Cowl 5%.json](<One For All_ Full Cowl 5%.json>) |
+| One For All: Full Cowl 8% | `One For All: Full Cowl 8%` | [One For All_ Full Cowl 8%.json](<One For All_ Full Cowl 8%.json>) |
+| One For All: Shoot Style | `One For All: Shoot Style` | [One For All_ Shoot Style.json](<One For All_ Shoot Style.json>) |
+| One For All: Vestiges' Quirks | `One For All: Vestiges' Quirks` | [One For All_ Vestiges' Quirks.json](<One For All_ Vestiges' Quirks.json>) |
 | Onyx Skin | `Onyx Skin` | [Onyx Skin.json](<Onyx Skin.json>) |
 | Opal Hair | `Opal Hair` | [Opal Hair.json](<Opal Hair.json>) |
 | Opalescent Eyes | `Opalescent Eyes` | [Opalescent Eyes.json](<Opalescent Eyes.json>) |

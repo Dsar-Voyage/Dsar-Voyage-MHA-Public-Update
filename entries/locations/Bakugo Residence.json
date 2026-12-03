@@ -9,6 +9,19 @@
     "region": "Musutafu",
     "complexityType": "complex",
     "detailType": "detailed",
+    "factions": [],
+    "images": {
+      "establishingShot": {
+        "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/3dbf7828-d13c-41ee-983b-27c331e347d6.png",
+        "crop": {
+          "focus": {
+            "x": 50,
+            "y": 50
+          },
+          "zoom": 100
+        }
+      }
+    },
     "areas": {
       "Bakugo Living Room": {
         "description": "The main room of the Bakugo house, open-plan and bright, and the best-looking room on the street: pale wood floors, a long low sofa in charcoal fabric, a glass coffee table with design magazines squared at the corners, a large TV and tall windows onto the small front garden. Mitsuki is a designer and Masaru works in fashion, and it shows in the lighting, the framed prints and a dining table where nothing is out of place. A cabinet holds a few photos: the family at the beach, Katsuki scowling in an Aldera uniform, Katsuki scowling over his U.A. acceptance letter. On weekday evenings, once both parents are home, Masaru makes tea and the news plays low; when Katsuki is home on a weekend, he crosses this room as fast as he can, and mother and son trade insults across it at full volume while Masaru asks them both to sit down. Guests see none of that. The moment the bell rings Mitsuki turns gracious, Masaru brings tea and a plate of rice crackers, and the visitor is seated on the good end of the sofa. The stairs to Katsuki's Old Bedroom rise from the back of the room, and the Bakugo Front Entry is through the door at the front.",
@@ -63,19 +76,6 @@
               "zoom": 100
             }
           }
-        }
-      }
-    },
-    "factions": [],
-    "images": {
-      "establishingShot": {
-        "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/3dbf7828-d13c-41ee-983b-27c331e347d6.png",
-        "crop": {
-          "focus": {
-            "x": 50,
-            "y": 50
-          },
-          "zoom": 100
         }
       }
     },

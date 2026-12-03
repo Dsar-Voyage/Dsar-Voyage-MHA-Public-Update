@@ -1,0 +1,35 @@
+{
+  "Canon Beat: The First-Day Quirk Assessment (One For All)": {
+    "name": "Canon Beat: The First-Day Quirk Assessment (One For All)",
+    "recurring": true,
+    "conditions": [
+      {
+        "type": "quest-status",
+        "questId": "The First-Day Quirk Assessment",
+        "operator": "equals",
+        "value": "accepted"
+      },
+      {
+        "type": "read-number",
+        "key": "currentDay",
+        "operator": "lessThanOrEqual",
+        "value": 2
+      },
+      {
+        "type": "player-traits",
+        "operator": "contains",
+        "value": "One For All Quirk"
+      }
+    ],
+    "effects": [
+      {
+        "type": "story",
+        "instruction": "Narrator only, canon beats of the Quirk test (pressure the player can change, never forced): before the first event Aizawa says aloud that whoever finishes last will be expelled. All twenty of Class 1-A take part by name with their own Quirks, and only they (Class 1-B is with Vlad King elsewhere: no 1-B student such as Shishida or Kendo is on the field or scored): Iida wins the sprint, Yaoyorozu tops the board, Uraraka's ball floats away for an infinite throw, Bakugo blasts his 705.2 m. Izuku Midoriya is not at U.A. this year and is never on the field. The player character holds One For All without control: any real use is 100% and breaks the limb that throws it; held back, it gives nothing. If they hold back, Aizawa may erase their Quirk mid-throw and tell them quietly that a Quirk which breaks its user's body makes them useless. Aizawa calls the expulsion a logical ruse at the end and sends anyone injured to Recovery Girl. Only the player character can be hurt by their own power."
+      },
+      {
+        "type": "story",
+        "instruction": "Narrator only: Aizawa notes each student's result once, as they finish an event; after the player's turn his eyes and his clipboard are on whoever is testing, not on the player. The softball throw is never skipped or summarized. The player does all eight events too; Aizawa calls the last event or the ranking only after all eight of the player's results are in. Uraraka's infinity is the top ball throw. Aizawa never lists the events ahead: he calls them one at a time, in the order the step note gives, and the player character attempts each one themselves, group events included. A finished event is never redone or retried unless the player asks."
+      }
+    ]
+  }
+}

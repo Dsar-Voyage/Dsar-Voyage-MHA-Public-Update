@@ -9,6 +9,21 @@
     "region": "Osaka South",
     "complexityType": "complex",
     "detailType": "detailed",
+    "factions": [
+      "Shie Hassaikai"
+    ],
+    "images": {
+      "establishingShot": {
+        "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/23b8997c-86a1-405c-906b-ed6c6613e806.png",
+        "crop": {
+          "focus": {
+            "x": 50,
+            "y": 50
+          },
+          "zoom": 100
+        }
+      }
+    },
     "areas": {
       "Dotonbori Canal": {
         "description": "A narrow canal lined on both banks with giant neon signs, mechanical shop mascots, takoyaki and okonomiyaki stands and a riverside walkway that is packed shoulder to shoulder from early evening. Tour boats pass under the bridges; crowds gather on the main bridge for photos; heroes on PR duty walk here at peak hours to be seen and filmed, signing autographs and posing with tourists while their sidekicks keep the walkway moving. By day the canal is quieter, office workers on lunch and tourists with maps; from dusk to the last train it is the loudest place in Kansai, and on Friday and Saturday nights the crowd spills across the bridges. Shiketsu students in peaked caps stop here for street food after training. Takoyaki griddles hiss, shop barkers call out in thick Kansai dialect, a giant mechanical crab waves its claws over a restaurant door, and the signs keep the walkway bright long after midnight. The local rule is simple: eat standing, keep walking, and never stop dead on the bridge. The walkway leads into the Covered Arcade.",
@@ -145,21 +160,6 @@
               "zoom": 100
             }
           }
-        }
-      }
-    },
-    "factions": [
-      "Shie Hassaikai"
-    ],
-    "images": {
-      "establishingShot": {
-        "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/23b8997c-86a1-405c-906b-ed6c6613e806.png",
-        "crop": {
-          "focus": {
-            "x": 50,
-            "y": 50
-          },
-          "zoom": 100
         }
       }
     },

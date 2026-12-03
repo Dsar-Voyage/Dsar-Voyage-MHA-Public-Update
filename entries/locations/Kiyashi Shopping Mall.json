@@ -9,6 +9,19 @@
     "region": "Musutafu",
     "complexityType": "complex",
     "detailType": "detailed",
+    "factions": [],
+    "images": {
+      "establishingShot": {
+        "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/5a2c7fe6-35cd-4c13-b80a-090f30a0a48e.png",
+        "crop": {
+          "focus": {
+            "x": 50,
+            "y": 50
+          },
+          "zoom": 100
+        }
+      }
+    },
     "areas": {
       "Main Atrium": {
         "description": "A four-story glass atrium in the middle of the mall, ringed by balconies and crossed by escalators, with a fountain and a giant screen at floor level and a skylight that lets the afternoon sun fall across the tiles. Weekend events happen here: product launches, school band shows, seasonal markets and now and then a rookie hero signing autographs at a folding table. It is the default meeting point, so friends wait by the fountain while mall security watches from the second-floor railing, and on Saturday afternoons the crowd around the fountain is so thick that people move shoulder to shoulder. Coins glitter on the fountain floor, and the screen alternates ads with hero news and the mall's own announcements. Sound carries upward, and anything said by the fountain can be heard on the balconies above. Escalators lead up to the Fashion Floors, and a wide passage on the ground floor opens into the Food Court.",
@@ -143,19 +156,6 @@
               "zoom": 100
             }
           }
-        }
-      }
-    },
-    "factions": [],
-    "images": {
-      "establishingShot": {
-        "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/5a2c7fe6-35cd-4c13-b80a-090f30a0a48e.png",
-        "crop": {
-          "focus": {
-            "x": 50,
-            "y": 50
-          },
-          "zoom": 100
         }
       }
     },

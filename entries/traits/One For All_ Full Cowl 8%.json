@@ -1,0 +1,22 @@
+{
+  "One For All: Full Cowl 8%": {
+    "name": "One For All: Full Cowl 8%",
+    "description": "⚡ Training camp pushed your safe limit to 8%.",
+    "traitNarrativeEffects": "Rules: the PC's safe Full Cowl limit is 8%. Above it, 100% and a broken limb.",
+    "attributes": [],
+    "skills": [
+      {
+        "skill": "Quirk Control",
+        "modifier": 5
+      }
+    ],
+    "resources": [],
+    "abilities": [
+      "Full Cowl 8%"
+    ],
+    "startingItems": [],
+    "unlockedBy": [],
+    "excludedBy": [],
+    "requirements": []
+  }
+}

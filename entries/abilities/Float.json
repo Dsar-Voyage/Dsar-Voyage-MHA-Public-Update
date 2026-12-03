@@ -1,0 +1,20 @@
+{
+  "Float": {
+    "name": "Float",
+    "description": "The user floats and drifts through the air for the scene, steering slowly, and can stay aloft while fighting. Strain: moderate.",
+    "requirements": [
+      {
+        "type": "trait",
+        "variable": "One For All: Vestiges' Quirks",
+        "amount": 1
+      },
+      {
+        "type": "skill",
+        "variable": "Quirk Control",
+        "amount": 30
+      }
+    ],
+    "bonus": 6,
+    "cooldown": 0
+  }
+}

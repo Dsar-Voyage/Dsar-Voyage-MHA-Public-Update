@@ -22590,6 +22590,266 @@
     "bonus": 13,
     "cooldown": 6
   },
+  "Detroit Smash": {
+    "name": "Detroit Smash",
+    "description": "The user puts all of One For All into one punch: a shock wave that topples a building-sized obstacle or a giant robot and clears a street of smoke. Without control the arm breaks (one major injury) and cannot throw another until healed. Strain: severe.",
+    "requirements": [
+      {
+        "type": "trait",
+        "variable": "One For All Quirk",
+        "amount": 1
+      }
+    ],
+    "bonus": 8,
+    "cooldown": 1
+  },
+  "Delaware Smash": {
+    "name": "Delaware Smash",
+    "description": "A flick of one finger at full power: a blast of air that knocks back a vehicle-sized target or a crowd at range. The finger breaks (minor injury); each flick costs another. Strain: heavy.",
+    "requirements": [
+      {
+        "type": "trait",
+        "variable": "One For All Quirk",
+        "amount": 1
+      }
+    ],
+    "bonus": 6,
+    "cooldown": 0
+  },
+  "Full Cowl 5%": {
+    "name": "Full Cowl 5%",
+    "description": "One For All runs through the whole body at 5% for the scene: faster, stronger and quicker to react, with no broken bones. Strain: moderate.",
+    "requirements": [
+      {
+        "type": "trait",
+        "variable": "One For All: Full Cowl 5%",
+        "amount": 1
+      },
+      {
+        "type": "skill",
+        "variable": "Quirk Control",
+        "amount": 10
+      }
+    ],
+    "bonus": 6,
+    "cooldown": 0
+  },
+  "St. Louis Smash": {
+    "name": "St. Louis Smash",
+    "description": "A spinning heel kick at Full Cowl power that knocks one foe off their feet or sweeps a small group back. Strain: moderate.",
+    "requirements": [
+      {
+        "type": "trait",
+        "variable": "One For All: Full Cowl 5%",
+        "amount": 1
+      },
+      {
+        "type": "skill",
+        "variable": "Quirk Control",
+        "amount": 12
+      }
+    ],
+    "bonus": 6,
+    "cooldown": 0
+  },
+  "Full Cowl 8%": {
+    "name": "Full Cowl 8%",
+    "description": "Full Cowl at 8%: bounding across rooftops, catching a falling person, matching a trained pro in speed. Strain: moderate.",
+    "requirements": [
+      {
+        "type": "trait",
+        "variable": "One For All: Full Cowl 8%",
+        "amount": 1
+      },
+      {
+        "type": "skill",
+        "variable": "Quirk Control",
+        "amount": 15
+      }
+    ],
+    "bonus": 7,
+    "cooldown": 0
+  },
+  "Shoot Style": {
+    "name": "Shoot Style",
+    "description": "Leg-based fighting at Full Cowl power: kicks that hit hard and fast while the arms stay free to block and grab. Strain: moderate.",
+    "requirements": [
+      {
+        "type": "trait",
+        "variable": "One For All: Shoot Style",
+        "amount": 1
+      },
+      {
+        "type": "skill",
+        "variable": "Quirk Control",
+        "amount": 18
+      }
+    ],
+    "bonus": 7,
+    "cooldown": 0
+  },
+  "Manchester Smash": {
+    "name": "Manchester Smash",
+    "description": "A leaping axe kick dropped from above onto one target, cracking the ground around them. Strain: heavy.",
+    "requirements": [
+      {
+        "type": "trait",
+        "variable": "One For All: Shoot Style",
+        "amount": 1
+      },
+      {
+        "type": "skill",
+        "variable": "Quirk Control",
+        "amount": 20
+      }
+    ],
+    "bonus": 7,
+    "cooldown": 0
+  },
+  "Full Cowl 20%": {
+    "name": "Full Cowl 20%",
+    "description": "Full Cowl at 20%: speed and power to trade blows with a top villain and outrun a vehicle. Strain: heavy.",
+    "requirements": [
+      {
+        "type": "trait",
+        "variable": "One For All: Full Cowl 20%",
+        "amount": 1
+      },
+      {
+        "type": "skill",
+        "variable": "Quirk Control",
+        "amount": 25
+      }
+    ],
+    "bonus": 8,
+    "cooldown": 0
+  },
+  "Blackwhip": {
+    "name": "Blackwhip",
+    "description": "Black tendrils of energy from the hands or body grab a person or object within about twenty meters, pull it in or swing the user through the air. Strain: moderate.",
+    "requirements": [
+      {
+        "type": "trait",
+        "variable": "One For All: Blackwhip",
+        "amount": 1
+      },
+      {
+        "type": "skill",
+        "variable": "Quirk Control",
+        "amount": 25
+      }
+    ],
+    "bonus": 7,
+    "cooldown": 0
+  },
+  "Float": {
+    "name": "Float",
+    "description": "The user floats and drifts through the air for the scene, steering slowly, and can stay aloft while fighting. Strain: moderate.",
+    "requirements": [
+      {
+        "type": "trait",
+        "variable": "One For All: Vestiges' Quirks",
+        "amount": 1
+      },
+      {
+        "type": "skill",
+        "variable": "Quirk Control",
+        "amount": 30
+      }
+    ],
+    "bonus": 6,
+    "cooldown": 0
+  },
+  "Danger Sense": {
+    "name": "Danger Sense",
+    "description": "A jolt warns the user of any nearby intent to harm them or someone close, giving a moment to react; it never reads thoughts. Strain: light.",
+    "requirements": [
+      {
+        "type": "trait",
+        "variable": "One For All: Vestiges' Quirks",
+        "amount": 1
+      },
+      {
+        "type": "skill",
+        "variable": "Quirk Control",
+        "amount": 30
+      }
+    ],
+    "bonus": 6,
+    "cooldown": 0
+  },
+  "Smokescreen": {
+    "name": "Smokescreen",
+    "description": "Thick smoke pours from the user and fills a room or a street corner, blocking sight for everyone but the user's sense of where things are. Strain: moderate.",
+    "requirements": [
+      {
+        "type": "trait",
+        "variable": "One For All: Vestiges' Quirks",
+        "amount": 1
+      },
+      {
+        "type": "skill",
+        "variable": "Quirk Control",
+        "amount": 30
+      }
+    ],
+    "bonus": 6,
+    "cooldown": 0
+  },
+  "Fa Jin": {
+    "name": "Fa Jin",
+    "description": "Repeated movements store kinetic energy, released in one burst of speed or force far past the user's Full Cowl limit for a single strike. Strain: heavy.",
+    "requirements": [
+      {
+        "type": "trait",
+        "variable": "One For All: Fa Jin and Gearshift",
+        "amount": 1
+      },
+      {
+        "type": "skill",
+        "variable": "Quirk Control",
+        "amount": 35
+      }
+    ],
+    "bonus": 8,
+    "cooldown": 0
+  },
+  "Gearshift": {
+    "name": "Gearshift",
+    "description": "The user shifts the speed of themselves or something they touch up or down, outpacing a foe or slowing a falling body. Strain: heavy.",
+    "requirements": [
+      {
+        "type": "trait",
+        "variable": "One For All: Fa Jin and Gearshift",
+        "amount": 1
+      },
+      {
+        "type": "skill",
+        "variable": "Quirk Control",
+        "amount": 35
+      }
+    ],
+    "bonus": 8,
+    "cooldown": 0
+  },
+  "Full Cowl 45%": {
+    "name": "Full Cowl 45%",
+    "description": "Full Cowl at 45%: strength and speed to stand against the strongest villains alive. Strain: severe.",
+    "requirements": [
+      {
+        "type": "trait",
+        "variable": "One For All: Full Cowl 45%",
+        "amount": 1
+      },
+      {
+        "type": "skill",
+        "variable": "Quirk Control",
+        "amount": 40
+      }
+    ],
+    "bonus": 9,
+    "cooldown": 0
+  },
   "Sunfall Expanse": {
     "name": "Sunfall Expanse",
     "description": "The user releases flame in every direction at once and floods a whole city block, from the street to the rooftops, with a sheet of fire that burns for the rest of the scene. Every enemy inside takes heavy fire damage at the end of each of their turns until they leave the block, and steel, glass and asphalt there soften in the heat; held back, the flame only scorches and drives enemies out. The user cannot shape this fire around people, so allies and bystanders must be cleared from the block first. Strain: severe.",

@@ -1,0 +1,20 @@
+{
+  "Full Cowl 20%": {
+    "name": "Full Cowl 20%",
+    "description": "Full Cowl at 20%: speed and power to trade blows with a top villain and outrun a vehicle. Strain: heavy.",
+    "requirements": [
+      {
+        "type": "trait",
+        "variable": "One For All: Full Cowl 20%",
+        "amount": 1
+      },
+      {
+        "type": "skill",
+        "variable": "Quirk Control",
+        "amount": 25
+      }
+    ],
+    "bonus": 8,
+    "cooldown": 0
+  }
+}

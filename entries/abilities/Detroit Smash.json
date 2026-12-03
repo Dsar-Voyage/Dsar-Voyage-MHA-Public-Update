@@ -1,0 +1,15 @@
+{
+  "Detroit Smash": {
+    "name": "Detroit Smash",
+    "description": "The user puts all of One For All into one punch: a shock wave that topples a building-sized obstacle or a giant robot and clears a street of smoke. Without control the arm breaks (one major injury) and cannot throw another until healed. Strain: severe.",
+    "requirements": [
+      {
+        "type": "trait",
+        "variable": "One For All Quirk",
+        "amount": 1
+      }
+    ],
+    "bonus": 8,
+    "cooldown": 1
+  }
+}

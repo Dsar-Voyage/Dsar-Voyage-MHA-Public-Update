@@ -9,6 +9,21 @@
     "region": "Kamino and Yokohama",
     "complexityType": "complex",
     "detailType": "detailed",
+    "factions": [
+      "League of Villains"
+    ],
+    "images": {
+      "establishingShot": {
+        "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/c5c3a4ef-edc3-4d5c-9a27-ada1da26fd86.png",
+        "crop": {
+          "focus": {
+            "x": 50,
+            "y": 50
+          },
+          "zoom": 100
+        }
+      }
+    },
     "areas": {
       "Warehouse Loading Dock": {
         "description": "A cracked concrete apron along the long side of the warehouse, where a raised loading bay meets three roll-up shutters welded shut along their bottom edges, the weld beads rusted to the color of the steel. Beside the bay, a single steel side door sits flush in the wall with no handle, keyhole or bell on the outside. Cameras on short brackets watch the apron, the door and the chained gate in the chain-link fence, and weeds push through every seam in the concrete except the strip in front of the door. By day the moving firms' trucks park along the fence and the scrap dealer's crane clanks next door, and nobody so much as glances at the building; by dusk the lot empties, and the only light is the streetlight at the corner and a faint red glow at the high vents. Up close a low hum comes through the steel day and night, steadier than any freezer, and the wall is faintly warm under a palm. The building is private property: forcing a shutter or the door is breaking and entering, and the nearest police box is a long way back toward the shopping street. A forced shutter or door would open onto the Warehouse Storage Floor.",
@@ -44,21 +59,6 @@
               "zoom": 100
             }
           }
-        }
-      }
-    },
-    "factions": [
-      "League of Villains"
-    ],
-    "images": {
-      "establishingShot": {
-        "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/c5c3a4ef-edc3-4d5c-9a27-ada1da26fd86.png",
-        "crop": {
-          "focus": {
-            "x": 50,
-            "y": 50
-          },
-          "zoom": 100
         }
       }
     },

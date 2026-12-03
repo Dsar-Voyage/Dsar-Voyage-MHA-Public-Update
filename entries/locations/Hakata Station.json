@@ -9,6 +9,19 @@
     "region": "Kyushu",
     "complexityType": "complex",
     "detailType": "detailed",
+    "factions": [],
+    "images": {
+      "establishingShot": {
+        "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/5c20afae-112d-4ab5-addf-f2dd5aa4a1f8.png",
+        "crop": {
+          "focus": {
+            "x": 50,
+            "y": 50
+          },
+          "zoom": 100
+        }
+      }
+    },
     "areas": {
       "Hakata Station Concourse": {
         "description": "The main concourse runs straight through the station building from the Hakata exit on the city side to the Chikushi exit on the shinkansen side: a broad, bright hall under a glass roof, with JR gates in the middle, shinkansen gates toward the east end and subway stairs going down toward Tenjin and the airport. Shops sell boxed mentaiko, Hakata dolls and sweets, and pork-bone broth drifts down from the restaurant floors. The police box by the Hakata exit handles lost umbrellas, wallets and travelers. At rush hour commuters cross shoulder to shoulder; on Friday evenings tired business travelers stream off the trains from Osaka and Tokyo, and the police box has taped up a hand-lettered warning about pickpockets at the shinkansen exits. Near midnight the shops close and the hall empties, and in the first hour of the morning it is so quiet that a lone traveler crossing from the bus terminal to the subway echoes. Now and then a shadow slides across the glass roof and everyone looks up; locals say it is a crow, usually. Escalators climb to the Station Rooftop Garden, and the Hakata exit opens toward the Hakata Exit Bus Terminal.",
@@ -63,19 +76,6 @@
               "zoom": 100
             }
           }
-        }
-      }
-    },
-    "factions": [],
-    "images": {
-      "establishingShot": {
-        "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/5c20afae-112d-4ab5-addf-f2dd5aa4a1f8.png",
-        "crop": {
-          "focus": {
-            "x": 50,
-            "y": 50
-          },
-          "zoom": 100
         }
       }
     },

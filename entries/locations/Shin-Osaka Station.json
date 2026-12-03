@@ -9,6 +9,19 @@
     "region": "Osaka North",
     "complexityType": "complex",
     "detailType": "detailed",
+    "factions": [],
+    "images": {
+      "establishingShot": {
+        "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/15cc7f6e-e929-4def-ba43-b796c5eda3fe.png",
+        "crop": {
+          "focus": {
+            "x": 50,
+            "y": 50
+          },
+          "zoom": 100
+        }
+      }
+    },
     "areas": {
       "Shin-Osaka Shinkansen Concourse": {
         "description": "The central concourse sits beneath the shinkansen tracks: a long hall of ticket gates, departure boards, bento and souvenir shops and standing noodle counters, with the bullet trains rumbling overhead. Rush hours fill it with business travelers; on holiday weekends the queues for reserved seats curl around the pillars and families sit on their suitcases eating takoyaki from paper boats. Hero Course students on Kansai internships come through with too much luggage and a printed map, and the officers at the police box by the central exit, who glance from a sheet of photographs to the faces at the gates, spend half their day redirecting interns who set out for the wrong agency. At the standing noodle counter by the gates, an old night-shift cook eats a bowl of udon after every shift, watches everyone and will chat with anybody who buys him another. The smell of dashi drifts from every counter. After the last shinkansen leaves before midnight, a few travelers stretch out on benches to wait for the first train. Escalators lead down to the Shin-Osaka Taxi and Bus Rotary, and a corridor of shops opens into the Station Food Hall.",
@@ -63,19 +76,6 @@
               "zoom": 100
             }
           }
-        }
-      }
-    },
-    "factions": [],
-    "images": {
-      "establishingShot": {
-        "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/15cc7f6e-e929-4def-ba43-b796c5eda3fe.png",
-        "crop": {
-          "focus": {
-            "x": 50,
-            "y": 50
-          },
-          "zoom": 100
         }
       }
     },

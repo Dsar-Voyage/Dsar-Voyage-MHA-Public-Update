@@ -9,6 +9,19 @@
     "region": "Greater Tokyo",
     "complexityType": "complex",
     "detailType": "detailed",
+    "factions": [],
+    "images": {
+      "establishingShot": {
+        "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/ee5b8418-880c-447a-9bad-caa246151218.png",
+        "crop": {
+          "focus": {
+            "x": 50,
+            "y": 50
+          },
+          "zoom": 100
+        }
+      }
+    },
     "areas": {
       "Broadcast Center Lobby": {
         "description": "The ground floor of the Tokyo Broadcasting Center: a tall glass atrium with a polished stone floor, the network's logo in brushed steel over a long security desk, and turnstiles that open only to staff badges. Giant screens on every wall run the network's own feed, hero news, ranking panels and commercials, Uwabami's among them. Guests and studio audiences sign in at the security desk, show ID, receive a numbered pass and wait on low benches until a runner comes down to escort them; nobody goes past the turnstiles alone. Mornings bring early guests and makeup crews before the 6 a.m. shows, afternoons bring audience lines and couriers with drives, and in the evening fans gather outside the guest entrance hoping for autographs as heroes leave. A small shop by the doors sells network goods, mugs with show logos and last year's Sports Festival highlights on disc for about 3,000 yen. The guards know every regular courier by face, and a lost pass means a fifteen-minute wait while they phone upstairs. Announcements for audience groups echo off the stone. Escorted guests go up to the Studio Floor, and badge holders to the Newsroom.",
@@ -65,19 +78,6 @@
               "zoom": 100
             }
           }
-        }
-      }
-    },
-    "factions": [],
-    "images": {
-      "establishingShot": {
-        "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/ee5b8418-880c-447a-9bad-caa246151218.png",
-        "crop": {
-          "focus": {
-            "x": 50,
-            "y": 50
-          },
-          "zoom": 100
         }
       }
     },

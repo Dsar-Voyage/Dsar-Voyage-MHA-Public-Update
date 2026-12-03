@@ -9,6 +9,19 @@
     "region": "Musutafu",
     "complexityType": "complex",
     "detailType": "detailed",
+    "factions": [],
+    "images": {
+      "establishingShot": {
+        "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/f1e2d60f-15e5-4455-81d6-d43fcd6c9a36.png",
+        "crop": {
+          "focus": {
+            "x": 50,
+            "y": 50
+          },
+          "zoom": 100
+        }
+      }
+    },
     "areas": {
       "Emergency Ward": {
         "description": "The ground-floor emergency department: an ambulance bay under a concrete canopy, a triage desk, curtained bays, a burn treatment room and two trauma rooms fitted with restraints for patients who lose control of their Quirks. It is busiest at night and after big incidents, when heroes and paramedics bring the injured in together and police officers wait by the doors for statements. Triage nurses sort patients by colored tags, and nobody skips the line for being famous; a pro in costume with a cut arm waits like everyone else. The waiting room has plastic chairs, a vending machine that eats coins and a TV that is always on, and families sit there for hours without news. The sliding doors open every few minutes to sirens and a blast of outside air. Elevators and a staff corridor lead up to the Patient Rooms.",
@@ -63,19 +76,6 @@
               "zoom": 100
             }
           }
-        }
-      }
-    },
-    "factions": [],
-    "images": {
-      "establishingShot": {
-        "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/f1e2d60f-15e5-4455-81d6-d43fcd6c9a36.png",
-        "crop": {
-          "focus": {
-            "x": 50,
-            "y": 50
-          },
-          "zoom": 100
         }
       }
     },

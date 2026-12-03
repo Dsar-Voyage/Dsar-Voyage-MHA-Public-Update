@@ -9,6 +9,21 @@
     "region": "Kamino and Yokohama",
     "complexityType": "complex",
     "detailType": "detailed",
+    "factions": [
+      "Villain Brokers"
+    ],
+    "images": {
+      "establishingShot": {
+        "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/828cff01-fc0a-4336-83bb-95ec681fb6c8.png",
+        "crop": {
+          "focus": {
+            "x": 50,
+            "y": 50
+          },
+          "zoom": 100
+        }
+      }
+    },
     "areas": {
       "Harbor Promenade": {
         "description": "A long seawall promenade and waterfront park with lawns, flower beds and benches facing the water, and passenger piers where ferries, harbor cruises and cruise ships tie up. Joggers and dog walkers use it at dawn, tourists and school groups by day, and couples at night when the cranes and bridges across the water are lit. Street musicians and performers set up near the piers on weekends, and heroes on patrol walk the seawall at regular hours; Crust is the one people stop to thank, and he thanks them back with feeling. The salt wind never stops, gulls work the benches for crumbs, and ships' horns sound across the harbor. Along the waterfront the path runs past fenced lots to the gate of the Container Docks; inland, a few blocks of streets lead to the painted gates of the Chinatown Streets. After midnight the lawns empty and the lamps light only the seawall.",
@@ -141,21 +156,6 @@
               "zoom": 100
             }
           }
-        }
-      }
-    },
-    "factions": [
-      "Villain Brokers"
-    ],
-    "images": {
-      "establishingShot": {
-        "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/828cff01-fc0a-4336-83bb-95ec681fb6c8.png",
-        "crop": {
-          "focus": {
-            "x": 50,
-            "y": 50
-          },
-          "zoom": 100
         }
       }
     },

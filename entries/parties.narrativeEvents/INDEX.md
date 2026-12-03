@@ -1,4 +1,4 @@
-# parties.narrativeEvents: 225 entries (11.28)
+# parties.narrativeEvents: 225 entries (12.03)
 
 Each file holds one entry as `{"key": value}`. Copy the value into the entry with the same key.
 
@@ -43,7 +43,6 @@ Each file holds one entry as `{"key": value}`. Copy the value into the entry wit
 | Costume Upgrade Rush | `sup_costume_rush` | [sup_costume_rush.json](<sup_costume_rush.json>) |
 | Crisis PR After Kamino | `man_crisis_pr` | [man_crisis_pr.json](<man_crisis_pr.json>) |
 | Curry Night | `side_curry_night` | [side_curry_night.json](<side_curry_night.json>) |
-| Deku vs. Kacchan, Part 2 | `deku_vs_kacchan_2` | [deku_vs_kacchan_2.json](<deku_vs_kacchan_2.json>) |
 | Destro's Book | `v_mla_pamphlets` | [v_mla_pamphlets.json](<v_mla_pamphlets.json>) |
 | Do-or-Die Survival Training | `side_survival_training` | [side_survival_training.json](<side_survival_training.json>) |
 | Eri Visits U.A. | `side_eri_tour` | [side_eri_tour.json](<side_eri_tour.json>) |
@@ -67,7 +66,7 @@ Each file holds one entry as `{"key": value}`. Copy the value into the entry wit
 | Hero PR 101 | `man_pr_101` | [man_pr_101.json](<man_pr_101.json>) |
 | Hired Muscle | `v_hired_muscle` | [v_hired_muscle.json](<v_hired_muscle.json>) |
 | His Story Was Real | `spinner_hears_the_message` | [spinner_hears_the_message.json](<spinner_hears_the_message.json>) |
-| Hold Without Deku | `sky_coffin_first_contact` | [sky_coffin_first_contact.json](<sky_coffin_first_contact.json>) |
+| Hold the Sky Fortress | `sky_coffin_first_contact` | [sky_coffin_first_contact.json](<sky_coffin_first_contact.json>) |
 | Holiday Rush | `civ_holiday_rush` | [civ_holiday_rush.json](<civ_holiday_rush.json>) |
 | Hosting an Intern | `pro_intern_host` | [pro_intern_host.json](<pro_intern_host.json>) |
 | I Am Here | `armored_all_might` | [armored_all_might.json](<armored_all_might.json>) |
@@ -95,6 +94,7 @@ Each file holds one entry as `{"key": value}`. Copy the value into the entry wit
 | Moving Day | `civ_moving_day` | [civ_moving_day.json](<civ_moving_day.json>) |
 | New Faces at the Bar | `v_new_recruits` | [v_new_recruits.json](<v_new_recruits.json>) |
 | New Year's Shrine Visit | `side_new_year_shrine` | [side_new_year_shrine.json](<side_new_year_shrine.json>) |
+| Night Fight at Ground Beta | `deku_vs_kacchan_2` | [deku_vs_kacchan_2.json](<deku_vs_kacchan_2.json>) |
 | Night Rounds | `fac_night_rounds` | [fac_night_rounds.json](<fac_night_rounds.json>) |
 | Nighteye's Stamp Test | `side_nighteye_stamp` | [side_nighteye_stamp.json](<side_nighteye_stamp.json>) |
 | Oboro | `kurogiri_is_oboro` | [kurogiri_is_oboro.json](<kurogiri_is_oboro.json>) |

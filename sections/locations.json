@@ -9,6 +9,21 @@
     "region": "U.A. Campus",
     "complexityType": "complex",
     "detailType": "detailed",
+    "factions": [
+      "U.A. Faculty and Students"
+    ],
+    "images": {
+      "establishingShot": {
+        "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/51aeb95c-3a51-4eb3-b31d-13823732d078.png",
+        "crop": {
+          "focus": {
+            "x": 50,
+            "y": 50
+          },
+          "zoom": 100
+        }
+      }
+    },
     "areas": {
       "Main Gate": {
         "description": "The way in from Musutafu, about 3 kilometers northeast of Musutafu Station and ten minutes up the hill road by city bus: a towering gateway in the security wall, crowned with the academy's U.A. crest, with the city bus stop and its shelter just outside. Sensors in the gateposts read every student ID, faculty ID and visitor pass as it passes; anyone without one triggers the U.A. Barrier, thick steel panels that slam down across the opening. Visitors come only by appointment: they sign in at the security office beside the gate, wear a day pass the readers accept, and wait there to be met by the person they came to see. Faculty, staff and deliveries arrive in the morning, and through the school day the gate is quiet except for the wind in the trees along the wall. Students pass only when signed out on their dorm's sheet, so a Saturday morning brings a trickle of residents heading into town, and the Sunday-evening return from visits home is the busiest hour, a line of bags, care packages and souvenirs waiting for the readers. The barrier's boom stops every conversation nearby, and anyone who has heard it once keeps their ID out on the walk up. Inside, the drive opens onto the Courtyard.",
@@ -84,7 +99,7 @@
         }
       },
       "Class 1-A Homeroom": {
-        "description": "Class 1-A's classroom: rows of desks, a wide blackboard, tall windows over the campus and a sliding door taller than anyone in the class, marked 1-A in huge numerals. On training days, numbered cases holding each student's hero costume slide out of the wall. Shota Aizawa (Eraser Head) takes homeroom at 8:30; then come English with Present Mic, modern literature with Cementoss, math with Ectoplasm and modern hero art history with Nemuri Kayama, and the afternoons belong to Foundational Hero Studies, the course All Might joined the faculty to teach. Izuku Midoriya, Katsuki Bakugo, Shoto Todoroki, Ochaco Uraraka and Tenya Iida sit here with fifteen classmates, a room still learning one another's names and Quirks. Katsuki sits directly in front of Izuku and puts his boots up on the desk; Tenya tells him not to. Before the bell, Denki Kaminari and Mina Ashido are the loudest corner, Shoto Todoroki looks out of the window, and Minoru Mineta complains about something. Aizawa wants silence within seconds and once expelled an entire class, so when he arrives the room goes quiet fast.",
+        "description": "Class 1-A's classroom: rows of desks, a wide blackboard, tall windows over the campus and a sliding door taller than anyone in the class, marked 1-A in huge numerals. On training days, numbered cases holding each student's hero costume slide out of the wall. Shota Aizawa (Eraser Head) takes homeroom at 8:30; then come English with Present Mic, modern literature with Cementoss, math with Ectoplasm and modern hero art history with Nemuri Kayama, and the afternoons belong to Foundational Hero Studies, the course All Might joined the faculty to teach. Katsuki Bakugo, Shoto Todoroki, Ochaco Uraraka and Tenya Iida sit here with their classmates, a room still learning one another's names and Quirks. Katsuki puts his boots up on the desk; Tenya tells him not to. Before the bell, Denki Kaminari and Mina Ashido are the loudest corner, Shoto Todoroki looks out of the window, and Minoru Mineta complains about something. Aizawa wants silence within seconds and once expelled an entire class, so when he arrives the room goes quiet fast.",
         "paths": [
           "Main Building Lobby",
           "Main Building Hallway"
@@ -1748,21 +1763,6 @@
         }
       }
     },
-    "factions": [
-      "U.A. Academy"
-    ],
-    "images": {
-      "establishingShot": {
-        "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/51aeb95c-3a51-4eb3-b31d-13823732d078.png",
-        "crop": {
-          "focus": {
-            "x": 50,
-            "y": 50
-          },
-          "zoom": 100
-        }
-      }
-    },
     "initialKnown": true
   },
   "U.A. Stadium": {
@@ -1775,6 +1775,21 @@
     "region": "U.A. Campus",
     "complexityType": "complex",
     "detailType": "detailed",
+    "factions": [
+      "U.A. Faculty and Students"
+    ],
+    "images": {
+      "establishingShot": {
+        "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/05a6aecc-f9db-4488-a466-772a2d7dc7df.png",
+        "crop": {
+          "focus": {
+            "x": 50,
+            "y": 50
+          },
+          "zoom": 100
+        }
+      }
+    },
     "areas": {
       "Stadium Gate Plaza": {
         "description": "The way into the stadium from the campus road: a broad paved plaza at the foot of the bowl's curved outer wall, with a bus turnaround and a covered campus bus stop on one side, a row of tall glass doors and steel turnstiles under the U.A. crest, and a separate competitors' entrance down a ramp to the tunnels under the stands. Campus buses from the Campus Bus Terminal drop classes here, and the fifteen-minute walk along the campus road from the main building ends here too. The doors open only for a class or session booked through the Faculty Office, and a staff member with a tablet checks names at the turnstiles. On festival days the plaza fills: extra buses unload crowds brought up from Musutafu Station, ticket holders queue through the turnstiles past hired pro heroes on security, broadcast vans park nose to tail along the curb, and the smell of the stalls drifts out through the doors. Out of season the plaza is wide, swept and nearly silent, the turnstiles chained, the bus shelter's bench the only place to wait. Through the turnstiles lies the Concourse; the ramp leads down to the Competitor Waiting Rooms.",
@@ -1891,21 +1906,6 @@
         }
       }
     },
-    "factions": [
-      "U.A. Academy"
-    ],
-    "images": {
-      "establishingShot": {
-        "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/05a6aecc-f9db-4488-a466-772a2d7dc7df.png",
-        "crop": {
-          "focus": {
-            "x": 50,
-            "y": 50
-          },
-          "zoom": 100
-        }
-      }
-    },
     "initialKnown": true
   },
   "Unforeseen Simulation Joint (USJ)": {
@@ -1918,6 +1918,21 @@
     "region": "U.A. Campus",
     "complexityType": "complex",
     "detailType": "detailed",
+    "factions": [
+      "U.A. Faculty and Students"
+    ],
+    "images": {
+      "establishingShot": {
+        "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/fc91c370-8432-49a1-ac83-9b91e866f121.png",
+        "crop": {
+          "focus": {
+            "x": 50,
+            "y": 50
+          },
+          "zoom": 100
+        }
+      }
+    },
     "areas": {
       "USJ Bus Drop-Off": {
         "description": "The way into the USJ from the hill road: a wide paved turnaround outside the dome's main doors, high in the forest at the top of the grounds, about ten minutes by campus bus up the winding road from the main building. Campus buses from the Campus Bus Terminal pull in under a long canopy to drop classes at the foot of a short flight of steps up to the doors, the only doors to the outside, which stay locked unless a class or session is booked. The dome fills the sky above the trees, its curved panels catching the light, and the rumble of pumps and rain machines comes faintly through the walls. Classes climb out in costume here, Thirteen or their homeroom teacher counting heads, and the bus waits at the turnaround or heads back down for the next group. A covered bench, a first-aid box and an emergency phone to the Faculty Office stand by the curb. On foot the climb from the main campus takes the better part of an hour. Through the main doors lies the Entrance Plaza.",
@@ -2089,21 +2104,6 @@
         }
       }
     },
-    "factions": [
-      "U.A. Academy"
-    ],
-    "images": {
-      "establishingShot": {
-        "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/fc91c370-8432-49a1-ac83-9b91e866f121.png",
-        "crop": {
-          "focus": {
-            "x": 50,
-            "y": 50
-          },
-          "zoom": 100
-        }
-      }
-    },
     "initialKnown": true
   },
   "Ground Beta": {
@@ -2116,6 +2116,21 @@
     "region": "U.A. Campus",
     "complexityType": "complex",
     "detailType": "detailed",
+    "factions": [
+      "U.A. Faculty and Students"
+    ],
+    "images": {
+      "establishingShot": {
+        "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/050c3223-107d-4a8d-baa6-38c8174c52bf.png",
+        "crop": {
+          "focus": {
+            "x": 50,
+            "y": 50
+          },
+          "zoom": 100
+        }
+      }
+    },
     "areas": {
       "Ground Beta Gate": {
         "description": "The way into Ground Beta: a locked perimeter gate in the mock city's security wall, at the end of the campus road where it comes out of the forest, with a bus turnaround, a concrete bus shelter and a small staff booth with a card reader and an intercom to the Faculty Office. Campus buses from the Campus Bus Terminal drop classes here in the early afternoon, about a kilometer and a half from the main building, and collect them again before evening; outside a booking the gate stays shut and the turnaround stays empty. Classes line up here in costume while the teacher unlocks the gate and runs through the exercise, and through the bars the first block of the mock city is already in view: a four-lane road, a working traffic light, blank shop windows. A hose reel and a stack of hazard cones sit by the booth for the repair crews, and robot tread marks run in under the gate. Through the gate lie the Mock City Streets.",
@@ -2234,21 +2249,6 @@
         }
       }
     },
-    "factions": [
-      "U.A. Academy"
-    ],
-    "images": {
-      "establishingShot": {
-        "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/050c3223-107d-4a8d-baa6-38c8174c52bf.png",
-        "crop": {
-          "focus": {
-            "x": 50,
-            "y": 50
-          },
-          "zoom": 100
-        }
-      }
-    },
     "initialKnown": true
   },
   "Training Ground Gamma": {
@@ -2261,6 +2261,21 @@
     "region": "U.A. Campus",
     "complexityType": "complex",
     "detailType": "detailed",
+    "factions": [
+      "U.A. Faculty and Students"
+    ],
+    "images": {
+      "establishingShot": {
+        "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/1af74361-1745-4700-b007-6b1f60efefe9.png",
+        "crop": {
+          "focus": {
+            "x": 50,
+            "y": 50
+          },
+          "zoom": 100
+        }
+      }
+    },
     "areas": {
       "Gamma Gate": {
         "description": "The way into Training Ground Gamma: a heavy sliding gate in a plain concrete wall at the foot of the slope, about a kilometer west of the main building by campus road, with a bus turnaround, a roofed bus stop and a steel stair up the outside of the wall to the Control Tower for instructors. Pipes and tank tops show over the wall, and steam drifts out of the vents above it. Campus buses from the Campus Bus Terminal drop classes here for afternoon exercises, and the walk back to the main campus takes about fifteen minutes. Teams are split here before the gate opens, one sent in at each end, and the instructor reads out the rules from a clipboard while the pipes knock behind the wall. Outside bookings the gate is locked and the turnaround empty. A first-aid box and a fire extinguisher hang beside the gate, and a whistle on a cord hangs from the reader post. Through the gate a narrow lane runs into the Pipe Maze, past the open hall of the Factory Floor.",
@@ -2339,21 +2354,6 @@
         }
       }
     },
-    "factions": [
-      "U.A. Academy"
-    ],
-    "images": {
-      "establishingShot": {
-        "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/1af74361-1745-4700-b007-6b1f60efefe9.png",
-        "crop": {
-          "focus": {
-            "x": 50,
-            "y": 50
-          },
-          "zoom": 100
-        }
-      }
-    },
     "initialKnown": true
   },
   "Gym Gamma": {
@@ -2366,6 +2366,21 @@
     "region": "U.A. Campus",
     "complexityType": "complex",
     "detailType": "detailed",
+    "factions": [
+      "U.A. Faculty and Students"
+    ],
+    "images": {
+      "establishingShot": {
+        "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/268e2e5b-d4f7-4939-ae97-6b476b779f4b.png",
+        "crop": {
+          "focus": {
+            "x": 50,
+            "y": 50
+          },
+          "zoom": 100
+        }
+      }
+    },
     "areas": {
       "Gym Gamma Entrance": {
         "description": "The way into Gym Gamma from the main campus: a paved forecourt at the end of the path from the Courtyard, about 400 meters and five minutes on foot, in front of the gym's one wide door, a pair of reinforced steel doors under a concrete canopy. A bike rack, a bench and a drinking fountain stand along the wall, shoes and bags pile up beside the doors before a session, and a notice board holds the after-class booking times. The gym is on the main campus, so classes walk here instead of taking the bus. The doors stay locked unless Cementoss or another teacher is inside; students waiting for a booking sit on the bench or stretch on the forecourt, and every impact from the training floor comes through the doors as a dull boom. After a session they come out gray with cement dust and head back toward the main building or to Recovery Girl's Infirmary. Through the doors lies the Equipment Bay.",
@@ -2442,21 +2457,6 @@
         }
       }
     },
-    "factions": [
-      "U.A. Academy"
-    ],
-    "images": {
-      "establishingShot": {
-        "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/268e2e5b-d4f7-4939-ae97-6b476b779f4b.png",
-        "crop": {
-          "focus": {
-            "x": 50,
-            "y": 50
-          },
-          "zoom": 100
-        }
-      }
-    },
     "initialKnown": true
   },
   "Musutafu Station District": {
@@ -2469,6 +2469,22 @@
     "region": "Musutafu",
     "complexityType": "complex",
     "detailType": "detailed",
+    "factions": [
+      "Japanese Police",
+      "Villain Brokers"
+    ],
+    "images": {
+      "establishingShot": {
+        "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/e775a20c-184e-4152-a50c-7cc4905ce360.png",
+        "crop": {
+          "focus": {
+            "x": 50,
+            "y": 50
+          },
+          "zoom": 100
+        }
+      }
+    },
     "areas": {
       "Station Concourse": {
         "description": "A long, bright hall of ticket gates, departure boards, kiosks and coin lockers under a curved glass roof, with the shinkansen platforms above and the local lines below. Exits lead north to the Convenience Store Corner and the bus terminal, and south to the Hero Merch Arcade. From seven to nine and five to eight the hall is packed with commuters in suits and local students in school uniforms; U.A. students come through on weekends, and on Sunday evenings they cross it in groups toward the buses back up the hill. Between rushes it holds shoppers, tourists with rolling cases and retirees waiting for friends under the big clock. Station staff watch the gates, make announcements and help lost travelers, and a cleaner with a wide mop works the floor all day. Everyone stands on the left of the escalators and walks on the right, and anyone who blocks the flow gets glared at. The departure chime for the Tokyo trains is a short rising melody that regulars can hum.",
@@ -2710,22 +2726,6 @@
         ]
       }
     },
-    "factions": [
-      "Japanese Police",
-      "Villain Brokers"
-    ],
-    "images": {
-      "establishingShot": {
-        "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/e775a20c-184e-4152-a50c-7cc4905ce360.png",
-        "crop": {
-          "focus": {
-            "x": 50,
-            "y": 50
-          },
-          "zoom": 100
-        }
-      }
-    },
     "initialKnown": true
   },
   "Kiyashi Shopping Mall": {
@@ -2738,6 +2738,19 @@
     "region": "Musutafu",
     "complexityType": "complex",
     "detailType": "detailed",
+    "factions": [],
+    "images": {
+      "establishingShot": {
+        "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/5a2c7fe6-35cd-4c13-b80a-090f30a0a48e.png",
+        "crop": {
+          "focus": {
+            "x": 50,
+            "y": 50
+          },
+          "zoom": 100
+        }
+      }
+    },
     "areas": {
       "Main Atrium": {
         "description": "A four-story glass atrium in the middle of the mall, ringed by balconies and crossed by escalators, with a fountain and a giant screen at floor level and a skylight that lets the afternoon sun fall across the tiles. Weekend events happen here: product launches, school band shows, seasonal markets and now and then a rookie hero signing autographs at a folding table. It is the default meeting point, so friends wait by the fountain while mall security watches from the second-floor railing, and on Saturday afternoons the crowd around the fountain is so thick that people move shoulder to shoulder. Coins glitter on the fountain floor, and the screen alternates ads with hero news and the mall's own announcements. Sound carries upward, and anything said by the fountain can be heard on the balconies above. Escalators lead up to the Fashion Floors, and a wide passage on the ground floor opens into the Food Court.",
@@ -2875,19 +2888,6 @@
         }
       }
     },
-    "factions": [],
-    "images": {
-      "establishingShot": {
-        "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/5a2c7fe6-35cd-4c13-b80a-090f30a0a48e.png",
-        "crop": {
-          "focus": {
-            "x": 50,
-            "y": 50
-          },
-          "zoom": 100
-        }
-      }
-    },
     "initialKnown": true
   },
   "Dagobah Municipal Beach Park": {
@@ -2900,6 +2900,19 @@
     "region": "Musutafu",
     "complexityType": "complex",
     "detailType": "detailed",
+    "factions": [],
+    "images": {
+      "establishingShot": {
+        "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/d41573a1-5a0c-4a7a-a586-7bbed72bbc01.png",
+        "crop": {
+          "focus": {
+            "x": 50,
+            "y": 50
+          },
+          "zoom": 100
+        }
+      }
+    },
     "areas": {
       "Shoreline": {
         "description": "A long curve of sand between the seawall and the water, clean now except for what the tide brings in each night: driftwood, plastic bottles, tangled fishing line and the odd sandal. At low tide the wet sand stretches far out and joggers run along its firm edge; at high tide the waves reach the concrete wave-breakers stacked at each end, where crabs scuttle into the gaps. In the early morning a few people still walk the line with trash bags out of habit, and on weekends families set up umbrellas while little ones dig and squeal at the cold water. Away from the water the sand is soft and deep, which makes running or carrying anything across it hard work, and the dents of old dragging marks still show near the west end. At dusk the light turns gold over the bay and the Izu hills go dark across the water. Steps in the seawall lead up to the Seawall Promenade.",
@@ -2959,19 +2972,6 @@
         }
       }
     },
-    "factions": [],
-    "images": {
-      "establishingShot": {
-        "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/d41573a1-5a0c-4a7a-a586-7bbed72bbc01.png",
-        "crop": {
-          "focus": {
-            "x": 50,
-            "y": 50
-          },
-          "zoom": 100
-        }
-      }
-    },
     "initialKnown": true
   },
   "Midoriya Residence": {
@@ -2984,6 +2984,19 @@
     "region": "Musutafu",
     "complexityType": "complex",
     "detailType": "detailed",
+    "factions": [],
+    "images": {
+      "establishingShot": {
+        "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/2bf14a32-6e4d-4142-83a2-8789d921bde0.png",
+        "crop": {
+          "focus": {
+            "x": 50,
+            "y": 50
+          },
+          "zoom": 100
+        }
+      }
+    },
     "areas": {
       "Midoriya Living Room": {
         "description": "The main room of the Midoriya apartment, reached through a narrow entry where shoes stand in a tidy row and a first-aid kit waits on the shoe cabinet by the door. It is small and warm: a low sofa with crocheted cushions, a low table with a bowl of mandarins, a TV that is usually on hero news, and a window onto the quiet residential block below. Family photos cover one wall, most of them of Izuku in All Might shirts at every size, from a toddler in a towel cape to a first-year in his U.A. uniform. Visitors ring the intercom at the building's entrance and come up only when Inko lets them in, and she rarely turns away anyone who knows her son. On weekday evenings she sits here with the phone after her errands and calls the dorms; on weekends, when Izuku is home, the table fills with his notebooks and the TV stays on the rankings. Inko's Quirk draws small objects to her hand, so the remote, a teacup or a tissue box slides across the table whenever she reaches for it, startling first-time guests. The air smells of whatever she is cooking. The Midoriya Kitchen opens off one side and Izuku's Old Bedroom is down the short hall.",
@@ -3041,19 +3054,6 @@
         }
       }
     },
-    "factions": [],
-    "images": {
-      "establishingShot": {
-        "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/2bf14a32-6e4d-4142-83a2-8789d921bde0.png",
-        "crop": {
-          "focus": {
-            "x": 50,
-            "y": 50
-          },
-          "zoom": 100
-        }
-      }
-    },
     "initialKnown": true
   },
   "Bakugo Residence": {
@@ -3066,6 +3066,19 @@
     "region": "Musutafu",
     "complexityType": "complex",
     "detailType": "detailed",
+    "factions": [],
+    "images": {
+      "establishingShot": {
+        "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/3dbf7828-d13c-41ee-983b-27c331e347d6.png",
+        "crop": {
+          "focus": {
+            "x": 50,
+            "y": 50
+          },
+          "zoom": 100
+        }
+      }
+    },
     "areas": {
       "Bakugo Living Room": {
         "description": "The main room of the Bakugo house, open-plan and bright, and the best-looking room on the street: pale wood floors, a long low sofa in charcoal fabric, a glass coffee table with design magazines squared at the corners, a large TV and tall windows onto the small front garden. Mitsuki is a designer and Masaru works in fashion, and it shows in the lighting, the framed prints and a dining table where nothing is out of place. A cabinet holds a few photos: the family at the beach, Katsuki scowling in an Aldera uniform, Katsuki scowling over his U.A. acceptance letter. On weekday evenings, once both parents are home, Masaru makes tea and the news plays low; when Katsuki is home on a weekend, he crosses this room as fast as he can, and mother and son trade insults across it at full volume while Masaru asks them both to sit down. Guests see none of that. The moment the bell rings Mitsuki turns gracious, Masaru brings tea and a plate of rice crackers, and the visitor is seated on the good end of the sofa. The stairs to Katsuki's Old Bedroom rise from the back of the room, and the Bakugo Front Entry is through the door at the front.",
@@ -3123,19 +3136,6 @@
         }
       }
     },
-    "factions": [],
-    "images": {
-      "establishingShot": {
-        "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/3dbf7828-d13c-41ee-983b-27c331e347d6.png",
-        "crop": {
-          "focus": {
-            "x": 50,
-            "y": 50
-          },
-          "zoom": 100
-        }
-      }
-    },
     "initialKnown": true
   },
   "Aldera High School": {
@@ -3148,6 +3148,19 @@
     "region": "Musutafu",
     "complexityType": "complex",
     "detailType": "detailed",
+    "factions": [],
+    "images": {
+      "establishingShot": {
+        "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/470778fa-5588-435a-a8a7-5adcbe29ade9.png",
+        "crop": {
+          "focus": {
+            "x": 50,
+            "y": 50
+          },
+          "zoom": 100
+        }
+      }
+    },
     "areas": {
       "Aldera School Gate": {
         "description": "The front of Aldera High School: a wide sliding gate of steel bars between concrete pillars carved with the school's name, a short drive to the entrance hall of the main classroom block, and a bicycle shed packed tight along the fence. During classes the gate is rolled shut, and visitors buzz the front office, sign in, wear a visitor badge on a lanyard and wait for a teacher to walk them in. Inside the entrance, rows of shoe lockers face a banner announcing that two graduates, Izuku Midoriya and Katsuki Bakugo, were admitted to U.A. Academy, the first in the school's history. At half past eight a teacher stands at the gate greeting late arrivals by name; after classes navy uniforms pour across the road to the convenience store, where rice balls go for about 150 yen and the hero magazines get read standing up. A few graduates still loiter by the gate after classes, telling current students they know a U.A. first-year. A sign on the pillar says in plain words that Quirk use is forbidden on school grounds. Brass band scales drift from an upper window. Inside, the stairs lead to the Aldera Classroom and on up to the Aldera Rooftop.",
@@ -3207,19 +3220,6 @@
         }
       }
     },
-    "factions": [],
-    "images": {
-      "establishingShot": {
-        "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/470778fa-5588-435a-a8a7-5adcbe29ade9.png",
-        "crop": {
-          "focus": {
-            "x": 50,
-            "y": 50
-          },
-          "zoom": 100
-        }
-      }
-    },
     "initialKnown": true
   },
   "Musutafu Police Headquarters": {
@@ -3232,6 +3232,21 @@
     "region": "U.A. Campus",
     "complexityType": "complex",
     "detailType": "detailed",
+    "factions": [
+      "Japanese Police"
+    ],
+    "images": {
+      "establishingShot": {
+        "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/2b44ecbb-4ed3-40f8-bd7c-85a111e5b8ba.png",
+        "crop": {
+          "focus": {
+            "x": 50,
+            "y": 50
+          },
+          "zoom": 100
+        }
+      }
+    },
     "areas": {
       "Front Desk": {
         "description": "The ground-floor lobby: a long counter behind scratched acrylic panels, rows of plastic chairs, wanted posters, Quirk-registration forms and a number-ticket machine. Desk officers take lost-and-found reports, traffic complaints, crime reports and walk-ins who just want to talk to someone, and Sansa Tamakawa takes statements here between cases, writing everything down. Heroes bring captured villains through the side door and sign them over here; the stairs up to the Detectives' Office and down to the Holding Cells are behind a locked door at the end of the counter. Mornings are busy with paperwork; nights bring drunks, worried parents and the occasional hero still in costume. A wide chair at one end is built for larger heteromorph visitors. Raised voices get exactly one warning.",
@@ -3289,21 +3304,6 @@
         }
       }
     },
-    "factions": [
-      "Japanese Police"
-    ],
-    "images": {
-      "establishingShot": {
-        "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/2b44ecbb-4ed3-40f8-bd7c-85a111e5b8ba.png",
-        "crop": {
-          "focus": {
-            "x": 50,
-            "y": 50
-          },
-          "zoom": 100
-        }
-      }
-    },
     "initialKnown": true
   },
   "Musutafu General Hospital": {
@@ -3316,6 +3316,19 @@
     "region": "Musutafu",
     "complexityType": "complex",
     "detailType": "detailed",
+    "factions": [],
+    "images": {
+      "establishingShot": {
+        "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/f1e2d60f-15e5-4455-81d6-d43fcd6c9a36.png",
+        "crop": {
+          "focus": {
+            "x": 50,
+            "y": 50
+          },
+          "zoom": 100
+        }
+      }
+    },
     "areas": {
       "Emergency Ward": {
         "description": "The ground-floor emergency department: an ambulance bay under a concrete canopy, a triage desk, curtained bays, a burn treatment room and two trauma rooms fitted with restraints for patients who lose control of their Quirks. It is busiest at night and after big incidents, when heroes and paramedics bring the injured in together and police officers wait by the doors for statements. Triage nurses sort patients by colored tags, and nobody skips the line for being famous; a pro in costume with a cut arm waits like everyone else. The waiting room has plastic chairs, a vending machine that eats coins and a TV that is always on, and families sit there for hours without news. The sliding doors open every few minutes to sirens and a blast of outside air. Elevators and a staff corridor lead up to the Patient Rooms.",
@@ -3373,19 +3386,6 @@
         }
       }
     },
-    "factions": [],
-    "images": {
-      "establishingShot": {
-        "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/f1e2d60f-15e5-4455-81d6-d43fcd6c9a36.png",
-        "crop": {
-          "focus": {
-            "x": 50,
-            "y": 50
-          },
-          "zoom": 100
-        }
-      }
-    },
     "initialKnown": true
   },
   "Hero Agency Row": {
@@ -3398,6 +3398,19 @@
     "region": "Musutafu",
     "complexityType": "complex",
     "detailType": "detailed",
+    "factions": [],
+    "images": {
+      "establishingShot": {
+        "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/41d46ee7-ed89-435a-9047-49741549bfa2.png",
+        "crop": {
+          "focus": {
+            "x": 50,
+            "y": 50
+          },
+          "zoom": 100
+        }
+      }
+    },
     "areas": {
       "Agency Offices": {
         "description": "The second and third floors of the block, split into small offices behind frosted-glass doors along a narrow hall with a squeaky floor. Each has an agency logo, a front desk, a few work desks, a dispatch radio and a wall map of Musutafu with pins for active calls. Office managers take calls from the public and the police, schedule patrols, and handle contracts and invoices; a pro back from patrol writes reports here with one hand on the radio volume. Visitors and job applicants wait on folding chairs in the hall under framed newspaper clippings of past captures, and each office makes sure its own clippings hang at eye level. Phones and radios run nonstop, and every office keeps its door shut to the others. Stairs lead down to the shared Ready Room at the back of the ground floor and to the Patrol Garage.",
@@ -3474,19 +3487,6 @@
         }
       }
     },
-    "factions": [],
-    "images": {
-      "establishingShot": {
-        "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/41d46ee7-ed89-435a-9047-49741549bfa2.png",
-        "crop": {
-          "focus": {
-            "x": 50,
-            "y": 50
-          },
-          "zoom": 100
-        }
-      }
-    },
     "initialKnown": true
   },
   "Endeavor Hero Agency": {
@@ -3499,6 +3499,21 @@
     "region": "Greater Tokyo",
     "complexityType": "complex",
     "detailType": "detailed",
+    "factions": [
+      "Endeavor's Agency Team"
+    ],
+    "images": {
+      "establishingShot": {
+        "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/0067cc29-f662-4ed3-ac8f-d64e771882b1.png",
+        "crop": {
+          "focus": {
+            "x": 50,
+            "y": 50
+          },
+          "zoom": 100
+        }
+      }
+    },
     "areas": {
       "Lobby": {
         "description": "A double-height lobby of glass and black stone behind the tower's revolving doors, with a reception desk staffed around the clock and security gates behind it that open only to an agency ID or a visitor pass. A wall screen shows the agency's running count of incidents resolved this year, updated as reports come in, beside framed police commendations and the flame emblem cut into the stone. Clients, couriers and police liaisons come and go all day; at shift change, fans crowd the doors hoping to see Endeavor leave on patrol, and security moves them along with practiced politeness. Visitors sign in and wait on hard benches, a receptionist calls each name once, and a soft chime sounds each time the count climbs. Past the gates, an elevator bank and a stairwell lead up to the Operations Floor, where every visitor is escorted and nobody wanders. The air is cool and smells faintly of floor polish and the security desk's coffee.",
@@ -3575,21 +3590,6 @@
         }
       }
     },
-    "factions": [
-      "Endeavor Hero Agency"
-    ],
-    "images": {
-      "establishingShot": {
-        "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/0067cc29-f662-4ed3-ac8f-d64e771882b1.png",
-        "crop": {
-          "focus": {
-            "x": 50,
-            "y": 50
-          },
-          "zoom": 100
-        }
-      }
-    },
     "initialKnown": true
   },
   "Todoroki Estate": {
@@ -3602,26 +3602,22 @@
     "region": "U.A. Campus",
     "complexityType": "complex",
     "detailType": "detailed",
-    "areas": {
-      "Main House": {
-        "description": "The main building: sliding paper doors, tatami rooms along a polished wooden corridor, a formal room for guests, a family dining room and a modern kitchen that Fuyumi runs. Shoto's room stays spare and neat between his weekend visits. Mornings and evenings are when the family crosses paths; when Endeavor is home, the house goes quieter still and meals are short. Fuyumi cooks for whoever comes, labels leftovers for her brothers and keeps the kitchen radio low. Endeavor's study at the end of the corridor stays shut when he is away, and nobody goes in. A covered walkway leads to the Dojo, and the veranda doors open onto the Garden. Shoes come off at the entrance, and Fuyumi expects guests to greet her before going anywhere else.",
-        "paths": [
-          "Dojo",
-          "Garden"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/a54a8bb6-1f77-42ab-b492-ef7633b6468f.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
+    "factions": [
+      "Endeavor's Agency Team"
+    ],
+    "images": {
+      "establishingShot": {
+        "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/3e074b1e-3122-4071-bc59-08846d1a53b3.png",
+        "crop": {
+          "focus": {
+            "x": 50,
+            "y": 50
+          },
+          "zoom": 100
         }
-      },
+      }
+    },
+    "areas": {
       "Dojo": {
         "description": "A separate wooden training hall across a covered walkway from the Main House, with a polished floor, a weapons rack, a fire extinguisher at each door and faint scorch marks on the walls. Endeavor trained Shoto here hard from early childhood, and Shoto still trains here alone on the weekends he comes home. When Endeavor is home, he uses it late at night, and the heat from his sessions lingers in the boards until morning. A row of worn practice mats is stacked by the wall, and the deepest scorch marks date from Shoto's childhood. The rest of the family does not come in, and Fuyumi sweeps the walkway but not the floor. Guests train here only with the family's permission. The air is colder than in the rest of the house, and a thin frost sometimes covers the floor after Shoto's sessions.",
         "paths": [
@@ -3657,20 +3653,24 @@
             }
           }
         }
-      }
-    },
-    "factions": [
-      "Endeavor Hero Agency"
-    ],
-    "images": {
-      "establishingShot": {
-        "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/3e074b1e-3122-4071-bc59-08846d1a53b3.png",
-        "crop": {
-          "focus": {
-            "x": 50,
-            "y": 50
-          },
-          "zoom": 100
+      },
+      "Main House": {
+        "description": "The main building: sliding paper doors, tatami rooms along a polished wooden corridor, a formal room for guests, a family dining room and a modern kitchen that Fuyumi runs. Shoto's room stays spare and neat between his weekend visits. Mornings and evenings are when the family crosses paths; when Endeavor is home, the house goes quieter still and meals are short. Fuyumi cooks for whoever comes, labels leftovers for her brothers and keeps the kitchen radio low. Endeavor's study at the end of the corridor stays shut when he is away, and nobody goes in. A covered walkway leads to the Dojo, and the veranda doors open onto the Garden. Shoes come off at the entrance, and Fuyumi expects guests to greet her before going anywhere else.",
+        "paths": [
+          "Dojo",
+          "Garden"
+        ],
+        "images": {
+          "establishingShot": {
+            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/a54a8bb6-1f77-42ab-b492-ef7633b6468f.png",
+            "crop": {
+              "focus": {
+                "x": 50,
+                "y": 50
+              },
+              "zoom": 100
+            }
+          }
         }
       }
     },
@@ -3686,26 +3686,22 @@
     "region": "Greater Tokyo",
     "complexityType": "complex",
     "detailType": "detailed",
-    "areas": {
-      "Lobby": {
-        "description": "A tall, plain atrium of gray stone and glass under the Commission's crest, with security gates, a bag scanner and a long reception counter. Visitors take a numbered ticket and wait in rows of chairs; licensed heroes skip the line through a separate gate by scanning their license. Weekday mornings bring agency managers, lawyers and school officials; after 5 p.m. it empties except for the guards and the duty officer. A recorded voice calls ticket numbers in the same even tone all day, and every door carries a sign banning Quirk use. Ticket holders are sent through to the counters of the Licensing Bureau; badge holders and invited guests take the guarded corridor to the Briefing Room, and nobody else gets past the desk. Credentialed press wait in a roped corner for statements that rarely come. The floor is polished enough to show reflections, and voices drop on their own the moment people step inside.",
-        "paths": [
-          "Licensing Bureau",
-          "Briefing Room"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/5f070a18-d2e9-446c-abfc-400fb63fe0d3.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
+    "factions": [
+      "Hero Public Safety Commission"
+    ],
+    "images": {
+      "establishingShot": {
+        "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/e31c9ee2-1dd9-4e7d-b3be-37f684334c3b.png",
+        "crop": {
+          "focus": {
+            "x": 50,
+            "y": 50
+          },
+          "zoom": 100
         }
-      },
+      }
+    },
+    "areas": {
       "Licensing Bureau": {
         "description": "A long floor of numbered counters behind glass, with filing rooms along the back wall. Clerks process hero license renewals, agency registrations, sidekick contracts, support-gear permits and the applications schools file for their students to take the Provisional Hero License Exam. Lines are longest on Monday mornings, and the forms change often enough that veterans bring a spare photo and their own pen. Yokumiru Mera, the official who runs the license exams, works at a cluttered desk in the back under stacks of venue plans and answers questions when he has to, usually after mentioning how little he has slept. Applicants who reach his desk get the hard rules stated plainly and a word of encouragement at the end. The noise is steady: printers, stamps, and clerks asking for one more form. The only way out is back to the Lobby, and a clerk checks every visitor's ticket at the glass door.",
         "paths": [
@@ -3760,20 +3756,24 @@
             }
           }
         }
-      }
-    },
-    "factions": [
-      "Hero Public Safety Commission"
-    ],
-    "images": {
-      "establishingShot": {
-        "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/e31c9ee2-1dd9-4e7d-b3be-37f684334c3b.png",
-        "crop": {
-          "focus": {
-            "x": 50,
-            "y": 50
-          },
-          "zoom": 100
+      },
+      "Lobby": {
+        "description": "A tall, plain atrium of gray stone and glass under the Commission's crest, with security gates, a bag scanner and a long reception counter. Visitors take a numbered ticket and wait in rows of chairs; licensed heroes skip the line through a separate gate by scanning their license. Weekday mornings bring agency managers, lawyers and school officials; after 5 p.m. it empties except for the guards and the duty officer. A recorded voice calls ticket numbers in the same even tone all day, and every door carries a sign banning Quirk use. Ticket holders are sent through to the counters of the Licensing Bureau; badge holders and invited guests take the guarded corridor to the Briefing Room, and nobody else gets past the desk. Credentialed press wait in a roped corner for statements that rarely come. The floor is polished enough to show reflections, and voices drop on their own the moment people step inside.",
+        "paths": [
+          "Licensing Bureau",
+          "Briefing Room"
+        ],
+        "images": {
+          "establishingShot": {
+            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/5f070a18-d2e9-446c-abfc-400fb63fe0d3.png",
+            "crop": {
+              "focus": {
+                "x": 50,
+                "y": 50
+              },
+              "zoom": 100
+            }
+          }
         }
       }
     },
@@ -3789,6 +3789,19 @@
     "region": "Greater Tokyo",
     "complexityType": "complex",
     "detailType": "detailed",
+    "factions": [],
+    "images": {
+      "establishingShot": {
+        "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/fef1ca0e-5f04-4203-8de9-42caa37ab77e.png",
+        "crop": {
+          "focus": {
+            "x": 50,
+            "y": 50
+          },
+          "zoom": 100
+        }
+      }
+    },
     "areas": {
       "Agency Lobby": {
         "description": "A bright street-level lobby fitted out as a boutique: pale wood, polished concrete, and glass cases of folded denim and past costumes on headless forms. A reception counter faces the door, with a pressing station behind it where staff steam uniforms before each shift. Sponsors, fashion editors and job applicants wait on a leather bench, and Best Jeanist greets important visitors himself, often with a remark about their posture. Tourists come in to photograph the costumes and buy the agency's licensed jeans at a small counter by the window. The air smells of new indigo cloth and hot steam, and nobody in a wrinkled shirt gets past the counter without a remark. A keycard elevator behind the counter rises to the Training Floor; staff ride it freely, visitors only with an escort. At closing a sidekick lowers the blinds, refolds the display pieces and checks every seam.",
@@ -3827,19 +3840,6 @@
         }
       }
     },
-    "factions": [],
-    "images": {
-      "establishingShot": {
-        "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/fef1ca0e-5f04-4203-8de9-42caa37ab77e.png",
-        "crop": {
-          "focus": {
-            "x": 50,
-            "y": 50
-          },
-          "zoom": 100
-        }
-      }
-    },
     "initialKnown": true
   },
   "Central Tokyo Streets": {
@@ -3852,6 +3852,19 @@
     "region": "Greater Tokyo",
     "complexityType": "complex",
     "detailType": "detailed",
+    "factions": [],
+    "images": {
+      "establishingShot": {
+        "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/8c3bc5d3-3d32-48eb-90d4-238b5a93405e.png",
+        "crop": {
+          "focus": {
+            "x": 50,
+            "y": 50
+          },
+          "zoom": 100
+        }
+      }
+    },
     "areas": {
       "Scramble Crossing": {
         "description": "A huge intersection where every crosswalk opens at once when the lights change, about every two minutes, and thousands cross in all directions. Giant screens on four buildings show news, hero clips and ads, and the subway exits pour more people onto every corner. Commuters own it at rush hour, tourists and fans at midday, and night crowds after dark; police watch from a corner box, and licensed heroes stand on the corners to be seen and photographed. When an incident starts, the crowd turns and raises its phones before anyone runs. A chime sounds each time the signal changes, and street performers and flyer handers fight for the same patch of sidewalk until the police move them on. People meet under the biggest screen, and the line on the stairs of the coffee shop overlooking the crossing never ends. One side opens onto Billboard Avenue, lit by hero faces ten floors high; the other leads to the row of Department Stores.",
@@ -4025,19 +4038,6 @@
         }
       }
     },
-    "factions": [],
-    "images": {
-      "establishingShot": {
-        "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/8c3bc5d3-3d32-48eb-90d4-238b5a93405e.png",
-        "crop": {
-          "focus": {
-            "x": 50,
-            "y": 50
-          },
-          "zoom": 100
-        }
-      }
-    },
     "initialKnown": true
   },
   "Hero Billboard Chart Hall": {
@@ -4050,6 +4050,21 @@
     "region": "Greater Tokyo",
     "complexityType": "complex",
     "detailType": "detailed",
+    "factions": [
+      "Hero Public Safety Commission"
+    ],
+    "images": {
+      "establishingShot": {
+        "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/4548515f-03c9-46bd-a5a5-12b42a8690d1.png",
+        "crop": {
+          "focus": {
+            "x": 50,
+            "y": 50
+          },
+          "zoom": 100
+        }
+      }
+    },
     "areas": {
       "Stage": {
         "description": "A wide stage under a lighting grid, backed by a screen three floors high that shows the rankings on chart night. Ten numbered marks are taped across the boards for the top ten, with Number One at the center. Most days the stage sits dark or is set for a weekday press event with a podium and a backdrop of sponsor logos, and stagehands test lights and sound in the mornings. By old superstition, no one stands on the Number One mark during rehearsals, and the crew walks around it. The wings hold cable runs, prop cases and a narrow green room where heroes wait to go on, watched by a Commission stage manager in a headset. On chart night each hero walks out as their number lights, and a hero who skips the ceremony leaves an empty mark the cameras linger on. The lights are hot enough to make costumes sweat, and steps at the front lead down into the Press Gallery.",
@@ -4088,21 +4103,6 @@
         }
       }
     },
-    "factions": [
-      "Hero Public Safety Commission"
-    ],
-    "images": {
-      "establishingShot": {
-        "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/4548515f-03c9-46bd-a5a5-12b42a8690d1.png",
-        "crop": {
-          "focus": {
-            "x": 50,
-            "y": 50
-          },
-          "zoom": 100
-        }
-      }
-    },
     "initialKnown": true
   },
   "Tokyo Broadcasting Center": {
@@ -4115,6 +4115,19 @@
     "region": "Greater Tokyo",
     "complexityType": "complex",
     "detailType": "detailed",
+    "factions": [],
+    "images": {
+      "establishingShot": {
+        "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/ee5b8418-880c-447a-9bad-caa246151218.png",
+        "crop": {
+          "focus": {
+            "x": 50,
+            "y": 50
+          },
+          "zoom": 100
+        }
+      }
+    },
     "areas": {
       "Broadcast Center Lobby": {
         "description": "The ground floor of the Tokyo Broadcasting Center: a tall glass atrium with a polished stone floor, the network's logo in brushed steel over a long security desk, and turnstiles that open only to staff badges. Giant screens on every wall run the network's own feed, hero news, ranking panels and commercials, Uwabami's among them. Guests and studio audiences sign in at the security desk, show ID, receive a numbered pass and wait on low benches until a runner comes down to escort them; nobody goes past the turnstiles alone. Mornings bring early guests and makeup crews before the 6 a.m. shows, afternoons bring audience lines and couriers with drives, and in the evening fans gather outside the guest entrance hoping for autographs as heroes leave. A small shop by the doors sells network goods, mugs with show logos and last year's Sports Festival highlights on disc for about 3,000 yen. The guards know every regular courier by face, and a lost pass means a fifteen-minute wait while they phone upstairs. Announcements for audience groups echo off the stone. Escorted guests go up to the Studio Floor, and badge holders to the Newsroom.",
@@ -4174,19 +4187,6 @@
         }
       }
     },
-    "factions": [],
-    "images": {
-      "establishingShot": {
-        "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/ee5b8418-880c-447a-9bad-caa246151218.png",
-        "crop": {
-          "focus": {
-            "x": 50,
-            "y": 50
-          },
-          "zoom": 100
-        }
-      }
-    },
     "initialKnown": true
   },
   "Tokyo Station": {
@@ -4199,6 +4199,19 @@
     "region": "Greater Tokyo",
     "complexityType": "complex",
     "detailType": "detailed",
+    "factions": [],
+    "images": {
+      "establishingShot": {
+        "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/7198175a-6c02-4185-9b39-0c288a7c1092.png",
+        "crop": {
+          "focus": {
+            "x": 50,
+            "y": 50
+          },
+          "zoom": 100
+        }
+      }
+    },
     "areas": {
       "Marunouchi Concourse": {
         "description": "The Marunouchi side is the Tokyo Station of postcards: a long red-brick facade trimmed in white stone, with a great domed hall at each end where travelers stop to photograph the plaster eagles and zodiac reliefs high overhead. Between the domes run ticket gates and departure boards; outside, the brick faces a broad plaza, a taxi pool and the glass towers of the business district. From seven to nine in the morning office workers pour out of the gates toward the towers, and from five to eight they pour back; between the rushes come tour groups, couples posing for wedding photos on the plaza and pros on their way to joint operations, Ryukyu among the familiar faces, polite to every fan who stops her. Station police and patrolling heroes watch the gates all day. Departure melodies and announcements in four languages echo up into the domes, and after the last trains, a little after midnight, the brick glows gold under floodlights over an empty plaza. Through the gates, transfer escalators climb toward the Tokyo Shinkansen Platforms, and a long passage under the tracks runs east to the Yaesu Underground Mall.",
@@ -4258,19 +4271,6 @@
         }
       }
     },
-    "factions": [],
-    "images": {
-      "establishingShot": {
-        "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/7198175a-6c02-4185-9b39-0c288a7c1092.png",
-        "crop": {
-          "focus": {
-            "x": 50,
-            "y": 50
-          },
-          "zoom": 100
-        }
-      }
-    },
     "initialKnown": true
   },
   "Hosu Downtown": {
@@ -4283,6 +4283,21 @@
     "region": "Greater Tokyo",
     "complexityType": "complex",
     "detailType": "detailed",
+    "factions": [
+      "Japanese Police"
+    ],
+    "images": {
+      "establishingShot": {
+        "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/97277003-7980-4f56-a1d8-28f57a11c86e.png",
+        "crop": {
+          "focus": {
+            "x": 50,
+            "y": 50
+          },
+          "zoom": 100
+        }
+      }
+    },
     "areas": {
       "Main Street": {
         "description": "A wide four-lane avenue running north from Hosu Station between glass office towers, with a department store, banks, chain restaurants, electronics shops and pachinko parlors at street level and office lobbies behind revolving doors. Office workers crowd the sidewalks at lunch and after six; delivery vans double-park all morning, and smokers cluster in the marked corners outside the convenience stores. Heroes on patrol pass several times a day, Native on foot most of all, and fans stop them for photos and autographs while shopkeepers corner them about the latest break-in. At night the towers go dark floor by floor until only the security desks and the pachinko signs are lit. Halfway up, the avenue runs under an elevated rail line, and every few minutes a passing train drowns out every conversation beneath it; regulars simply stop talking and wait. The Station Plaza opens at the avenue's south end, and service stairwells in the older buildings climb to the Downtown Rooftops.",
@@ -4420,21 +4435,6 @@
         }
       }
     },
-    "factions": [
-      "Japanese Police"
-    ],
-    "images": {
-      "establishingShot": {
-        "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/97277003-7980-4f56-a1d8-28f57a11c86e.png",
-        "crop": {
-          "focus": {
-            "x": 50,
-            "y": 50
-          },
-          "zoom": 100
-        }
-      }
-    },
     "initialKnown": true
   },
   "Hosu Back Alleys": {
@@ -4447,6 +4447,19 @@
     "region": "Greater Tokyo",
     "complexityType": "complex",
     "detailType": "detailed",
+    "factions": [],
+    "images": {
+      "establishingShot": {
+        "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/7d41d9e1-a455-4508-a7d0-79ec6f1c2d4f.png",
+        "crop": {
+          "focus": {
+            "x": 50,
+            "y": 50
+          },
+          "zoom": 100
+        }
+      }
+    },
     "areas": {
       "Narrow Alley": {
         "description": "A lane two arms' widths across, running between six-story buildings to a dead end at a chain-link fence, with a ramen shop's back door, a rusting fire escape and the stairwell to a row of weekly rooms opening onto it. Air-conditioner units drip from above, garbage bins line one wall, and a single caged bulb lights the middle stretch. Cooks step out for smoke breaks between lunch and dinner service and trade gossip about who has paid the weekly fee; delivery riders cut through on foot with their bags. After midnight the alley is empty except for cats and the odd drunk looking for a shortcut, and the bulb throws long shadows past the bins. The walls throw every footstep back, so anyone at the far end hears a visitor coming long before seeing them. The fire escape is the way up: it climbs past the weekly rooms to the Water Tank Rooftops.",
@@ -4504,19 +4517,6 @@
         }
       }
     },
-    "factions": [],
-    "images": {
-      "establishingShot": {
-        "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/7d41d9e1-a455-4508-a7d0-79ec6f1c2d4f.png",
-        "crop": {
-          "focus": {
-            "x": 50,
-            "y": 50
-          },
-          "zoom": 100
-        }
-      }
-    },
     "initialKnown": true
   },
   "Manual Hero Agency": {
@@ -4529,6 +4529,19 @@
     "region": "Greater Tokyo",
     "complexityType": "complex",
     "detailType": "detailed",
+    "factions": [],
+    "images": {
+      "establishingShot": {
+        "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/969c77e5-da36-4ad2-8650-5d4fcd70705e.png",
+        "crop": {
+          "focus": {
+            "x": 50,
+            "y": 50
+          },
+          "zoom": 100
+        }
+      }
+    },
     "areas": {
       "Manual Agency Front Office": {
         "description": "The second-floor office of Manual Hero Agency, up a narrow stairwell from a street door beside the dry cleaner: a front desk facing the door, a few staff desks behind it, a whiteboard of day and night shifts, a kitchen corner with an electric kettle and a jar of instant coffee, and a large wall map of downtown Hosu, about 3 km away, stuck with colored pins along the patrol routes. The front desk takes walk-in complaints and police requests from eight in the morning until ten at night, and after hours a buzzer by the street door reaches whoever is on the night shift. The police scanner on the desk is never switched off. Manual is usually at a desk behind a stack of case reports, or explaining a form step by step to a visitor; he greets everyone with an almost apologetic bow. Native drops by most evenings with canned coffee to compare notes. Nobody leaves on patrol without Manual or a licensed sidekick. A cluster of pins near the elevated rail line catches the eye of anyone who studies the map for long. The office smells of instant coffee and drying costumes, and the Manual Agency Locker Room is through a door at the back.",
@@ -4567,19 +4580,6 @@
         }
       }
     },
-    "factions": [],
-    "images": {
-      "establishingShot": {
-        "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/969c77e5-da36-4ad2-8650-5d4fcd70705e.png",
-        "crop": {
-          "focus": {
-            "x": 50,
-            "y": 50
-          },
-          "zoom": 100
-        }
-      }
-    },
     "initialKnown": true
   },
   "Hosu General Hospital": {
@@ -4592,6 +4592,19 @@
     "region": "Greater Tokyo",
     "complexityType": "complex",
     "detailType": "detailed",
+    "factions": [],
+    "images": {
+      "establishingShot": {
+        "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/377bb3f1-422a-4f9a-8941-3cf3443b50a1.png",
+        "crop": {
+          "focus": {
+            "x": 50,
+            "y": 50
+          },
+          "zoom": 100
+        }
+      }
+    },
     "areas": {
       "Hospital Lobby": {
         "description": "A wide, bright lobby with a reception counter, rows of padded benches, a pharmacy window and a convenience store by the doors. A ticket machine hands out numbers, and a screen calls them with a soft chime. Outpatients wait here through the morning, elderly regulars greeting one another by name; in the evening the lobby fills with visitors and families carrying fruit and flowers, and police officers wait by the elevators to see a patient. After eight only the emergency entrance is open, and the benches hold people waiting on someone in surgery. Security guards stop reporters at the entrance and check every visitor against the ward list. A wall TV runs the news with the sound off, and when a hero appears on it the whole room looks up. Elevators and stairs lead up to the Hospital Ward.",
@@ -4630,19 +4643,6 @@
         }
       }
     },
-    "factions": [],
-    "images": {
-      "establishingShot": {
-        "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/377bb3f1-422a-4f9a-8941-3cf3443b50a1.png",
-        "crop": {
-          "focus": {
-            "x": 50,
-            "y": 50
-          },
-          "zoom": 100
-        }
-      }
-    },
     "initialKnown": true
   },
   "Gran Torino's Apartment": {
@@ -4655,6 +4655,19 @@
     "region": "Greater Tokyo",
     "complexityType": "complex",
     "detailType": "detailed",
+    "factions": [],
+    "images": {
+      "establishingShot": {
+        "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/6b184398-8b7d-4c55-b9a6-2e4878c0093d.png",
+        "crop": {
+          "focus": {
+            "x": 50,
+            "y": 50
+          },
+          "zoom": 100
+        }
+      }
+    },
     "areas": {
       "Gran Torino's Main Room": {
         "description": "The one real room of Gran Torino's flat, behind a door at the top of a narrow concrete stairwell that often stands unlocked: worn tatami, a low table with a teapot and a cordless phone within reach, a television on a crate that is always on, usually to hero news, a folded futon in one corner, and a microwave and a freezer packed with taiyaki by the kitchenette doorway. The walls and ceiling are dented at odd heights, where something small and very fast has bounced off them many times. This is also where he trains whoever he decides to train, shoving the table aside and turning the cramped space into a test nobody passes on the first try. He answers the door when he feels like it, asks a newcomer who they are more than once, and has been known to forget his own name in front of strangers; visitors who stay long learn not to turn their backs. Mornings he watches the news shows; evenings he complains loudly to the screen about All Might's teaching. Taiyaki from the corner shop, about 150 yen apiece, is the surest way past the doorway. The room smells of sweet bean paste and old tatami. Gran Torino's Kitchenette opens off one side.",
@@ -4693,19 +4706,6 @@
         }
       }
     },
-    "factions": [],
-    "images": {
-      "establishingShot": {
-        "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/6b184398-8b7d-4c55-b9a6-2e4878c0093d.png",
-        "crop": {
-          "focus": {
-            "x": 50,
-            "y": 50
-          },
-          "zoom": 100
-        }
-      }
-    },
     "initialKnown": true
   },
   "Kamino Ward": {
@@ -4718,6 +4718,21 @@
     "region": "Kamino and Yokohama",
     "complexityType": "complex",
     "detailType": "detailed",
+    "factions": [
+      "Villain Brokers"
+    ],
+    "images": {
+      "establishingShot": {
+        "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/e5e23532-557e-48d6-996a-9a95a5601984.png",
+        "crop": {
+          "focus": {
+            "x": 50,
+            "y": 50
+          },
+          "zoom": 100
+        }
+      }
+    },
     "areas": {
       "Shopping Street": {
         "description": "A covered shopping arcade three blocks long, its glass roof yellowed and leaking in places, with buckets set out under the worst drips on rainy days. Half the shutters stay down, some sprayed with old graffiti; the open shops are a tofu maker, a pharmacy, a hundred-yen store, a tailor, a pachinko parlor at the far end and an electronics shop whose speakers loop the same jingle all day. Retirees shop here in the morning and sit on the benches to talk; schoolchildren cut through in the afternoon, and the tofu maker sells out of fried tofu by noon. The police box stands at the entrance, its two officers rarely outside it, and the pro hero Rock Lock walks the arcade on his rounds, greeting the shopkeepers by name. After the shutters come down at dusk, the arcade lights flicker over an empty walkway. Gaps between the shuttered shops lead out into the Backstreets. The arcade smells of soy, damp concrete and the tailor's steam iron.",
@@ -4853,21 +4868,6 @@
         }
       }
     },
-    "factions": [
-      "Villain Brokers"
-    ],
-    "images": {
-      "establishingShot": {
-        "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/e5e23532-557e-48d6-996a-9a95a5601984.png",
-        "crop": {
-          "focus": {
-            "x": 50,
-            "y": 50
-          },
-          "zoom": 100
-        }
-      }
-    },
     "initialKnown": true
   },
   "League Hideout Bar": {
@@ -4880,6 +4880,21 @@
     "region": "Kamino and Yokohama",
     "complexityType": "complex",
     "detailType": "detailed",
+    "factions": [
+      "League of Villains"
+    ],
+    "images": {
+      "establishingShot": {
+        "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/193d6d77-bb70-46e4-ac93-167a610eb872.png",
+        "crop": {
+          "focus": {
+            "x": 50,
+            "y": 50
+          },
+          "zoom": 100
+        }
+      }
+    },
     "areas": {
       "Bar Counter": {
         "description": "A short wooden counter with eight stools, shelves of bottles behind it under a few low lamps, and a dark monitor on the back wall. Kurogiri stands behind the counter polishing glasses at almost any hour, and Tomura Shigaraki sits on the end stool with a handheld game. The few hired villains Tomura wants to meet are brought here to be looked over and given orders, usually after Kurogiri has poured them a drink and asked their price. No music plays; the only sounds are cloth on glass, the click of game buttons and the hum of the refrigerator, and now and then a quiet voice from the monitor that makes Tomura put the game down. Visitors learn fast not to touch Tomura or sit beside him uninvited. A door behind the counter leads into the Back Room, and the steel front door opens on the Alley Entrance. The wood smells of polish and old whiskey.",
@@ -4956,21 +4971,6 @@
         }
       }
     },
-    "factions": [
-      "League of Villains"
-    ],
-    "images": {
-      "establishingShot": {
-        "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/193d6d77-bb70-46e4-ac93-167a610eb872.png",
-        "crop": {
-          "focus": {
-            "x": 50,
-            "y": 50
-          },
-          "zoom": 100
-        }
-      }
-    },
     "initialKnown": false
   },
   "Nomu Warehouse": {
@@ -4983,6 +4983,21 @@
     "region": "Kamino and Yokohama",
     "complexityType": "complex",
     "detailType": "detailed",
+    "factions": [
+      "League of Villains"
+    ],
+    "images": {
+      "establishingShot": {
+        "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/c5c3a4ef-edc3-4d5c-9a27-ada1da26fd86.png",
+        "crop": {
+          "focus": {
+            "x": 50,
+            "y": 50
+          },
+          "zoom": 100
+        }
+      }
+    },
     "areas": {
       "Warehouse Loading Dock": {
         "description": "A cracked concrete apron along the long side of the warehouse, where a raised loading bay meets three roll-up shutters welded shut along their bottom edges, the weld beads rusted to the color of the steel. Beside the bay, a single steel side door sits flush in the wall with no handle, keyhole or bell on the outside. Cameras on short brackets watch the apron, the door and the chained gate in the chain-link fence, and weeds push through every seam in the concrete except the strip in front of the door. By day the moving firms' trucks park along the fence and the scrap dealer's crane clanks next door, and nobody so much as glances at the building; by dusk the lot empties, and the only light is the streetlight at the corner and a faint red glow at the high vents. Up close a low hum comes through the steel day and night, steadier than any freezer, and the wall is faintly warm under a palm. The building is private property: forcing a shutter or the door is breaking and entering, and the nearest police box is a long way back toward the shopping street. A forced shutter or door would open onto the Warehouse Storage Floor.",
@@ -5021,21 +5036,6 @@
         }
       }
     },
-    "factions": [
-      "League of Villains"
-    ],
-    "images": {
-      "establishingShot": {
-        "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/c5c3a4ef-edc3-4d5c-9a27-ada1da26fd86.png",
-        "crop": {
-          "focus": {
-            "x": 50,
-            "y": 50
-          },
-          "zoom": 100
-        }
-      }
-    },
     "initialKnown": false
   },
   "Yokohama Harbor District": {
@@ -5048,6 +5048,21 @@
     "region": "Kamino and Yokohama",
     "complexityType": "complex",
     "detailType": "detailed",
+    "factions": [
+      "Villain Brokers"
+    ],
+    "images": {
+      "establishingShot": {
+        "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/828cff01-fc0a-4336-83bb-95ec681fb6c8.png",
+        "crop": {
+          "focus": {
+            "x": 50,
+            "y": 50
+          },
+          "zoom": 100
+        }
+      }
+    },
     "areas": {
       "Harbor Promenade": {
         "description": "A long seawall promenade and waterfront park with lawns, flower beds and benches facing the water, and passenger piers where ferries, harbor cruises and cruise ships tie up. Joggers and dog walkers use it at dawn, tourists and school groups by day, and couples at night when the cranes and bridges across the water are lit. Street musicians and performers set up near the piers on weekends, and heroes on patrol walk the seawall at regular hours; Crust is the one people stop to thank, and he thanks them back with feeling. The salt wind never stops, gulls work the benches for crumbs, and ships' horns sound across the harbor. Along the waterfront the path runs past fenced lots to the gate of the Container Docks; inland, a few blocks of streets lead to the painted gates of the Chinatown Streets. After midnight the lawns empty and the lamps light only the seawall.",
@@ -5183,21 +5198,6 @@
         }
       }
     },
-    "factions": [
-      "Villain Brokers"
-    ],
-    "images": {
-      "establishingShot": {
-        "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/828cff01-fc0a-4336-83bb-95ec681fb6c8.png",
-        "crop": {
-          "focus": {
-            "x": 50,
-            "y": 50
-          },
-          "zoom": 100
-        }
-      }
-    },
     "initialKnown": true
   },
   "Takoba Municipal Stadium": {
@@ -5210,6 +5210,21 @@
     "region": "Kamino and Yokohama",
     "complexityType": "complex",
     "detailType": "detailed",
+    "factions": [
+      "Hero Public Safety Commission"
+    ],
+    "images": {
+      "establishingShot": {
+        "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/66e4cac4-8960-4689-9ffb-f4962ab21cc4.png",
+        "crop": {
+          "focus": {
+            "x": 50,
+            "y": 50
+          },
+          "zoom": 100
+        }
+      }
+    },
     "areas": {
       "Exam Arena": {
         "description": "The stadium's vast main field, laid out as mixed terrain: a mock city grid, rocky slopes and ravines, a river course, and a block of industrial buildings with tanks and catwalks. On exam days the whole field becomes a free-for-all for more than a thousand examinees at once, and Commission staff watch from the upper levels behind glass, logging every pass and elimination. Between sessions it is empty except for engineers testing the hydraulics and crews hauling rubble, and movable slabs groan as they shift into new layouts. The stands are closed, and every crash or shout echoes back across the field. Dust settles on everything, and wind pours in over the open rim. At the center stands the Waiting Hall, whose walls fold outward onto the field; on the far side, a cordoned district opens into the Rescue Exercise Ruins. Crews wear hard hats and radios, and anyone walking the field without them is stopped within a minute.",
@@ -5267,21 +5282,6 @@
         }
       }
     },
-    "factions": [
-      "Hero Public Safety Commission"
-    ],
-    "images": {
-      "establishingShot": {
-        "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/66e4cac4-8960-4689-9ffb-f4962ab21cc4.png",
-        "crop": {
-          "focus": {
-            "x": 50,
-            "y": 50
-          },
-          "zoom": 100
-        }
-      }
-    },
     "initialKnown": true
   },
   "Deika City": {
@@ -5294,6 +5294,21 @@
     "region": "Deika",
     "complexityType": "complex",
     "detailType": "detailed",
+    "factions": [
+      "Meta Liberation Army"
+    ],
+    "images": {
+      "establishingShot": {
+        "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/a813a8b9-ed7b-41af-bc85-ec359cb285d5.png",
+        "crop": {
+          "focus": {
+            "x": 50,
+            "y": 50
+          },
+          "zoom": 100
+        }
+      }
+    },
     "areas": {
       "Downtown Streets": {
         "description": "Wide, spotless avenues of offices, cafes and department stores run from Deika Station to the Detnerat campus, lined with young zelkova trees and identical company banners on every lamppost. At shift changes, seven in the morning and seven at night, the sidewalks fill with workers in company jackets; in the evening a street market sets up along the main avenue, with grilled food, secondhand books, Detnerat seconds sold cheap and local crafts. Shopkeepers greet strangers warmly and remember their faces. Residents talk about their Quirks openly, and heteromorph shoppers draw no second looks; doors are wide and benches built for every kind of body. A huge, scarred man in a red tank top has been loitering at the market stalls lately, and people step around him with practiced calm. The same city radio station plays from every shop doorway, and the avenue leads to City Hall Plaza.",
@@ -5372,21 +5387,6 @@
         }
       }
     },
-    "factions": [
-      "Meta Liberation Army"
-    ],
-    "images": {
-      "establishingShot": {
-        "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/a813a8b9-ed7b-41af-bc85-ec359cb285d5.png",
-        "crop": {
-          "focus": {
-            "x": 50,
-            "y": 50
-          },
-          "zoom": 100
-        }
-      }
-    },
     "initialKnown": true
   },
   "Gunga Mountain Villa": {
@@ -5399,6 +5399,21 @@
     "region": "Deika",
     "complexityType": "complex",
     "detailType": "detailed",
+    "factions": [
+      "Meta Liberation Army"
+    ],
+    "images": {
+      "establishingShot": {
+        "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/bacf64d9-9c16-4bdb-926d-7d974e91fa17.png",
+        "crop": {
+          "focus": {
+            "x": 50,
+            "y": 50
+          },
+          "zoom": 100
+        }
+      }
+    },
     "areas": {
       "Villa Grounds": {
         "description": "A gravel drive, garages and a paved forecourt in front of the main house, whose long terrace looks down the valley toward the lights of Deika. Caretakers sweep, repair and cook through the week; on weekends the forecourt fills with cars and the terrace with guests in casual clothes who all seem to know one another, and meals in the dining hall run in shifts. Geten, white-haired and wrapped in a long light-blue parka, walks the terrace before the morning drills and sizes up every new guest's Quirk before he looks at their face. A guard room by the garages watches the gate cameras day and night. The grounds are so quiet that every car on the gravel is heard in the guard room before it reaches the house. A path from the edge of the forecourt drops down to the Mountain Slopes.",
@@ -5456,21 +5471,6 @@
         }
       }
     },
-    "factions": [
-      "Meta Liberation Army"
-    ],
-    "images": {
-      "establishingShot": {
-        "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/bacf64d9-9c16-4bdb-926d-7d974e91fa17.png",
-        "crop": {
-          "focus": {
-            "x": 50,
-            "y": 50
-          },
-          "zoom": 100
-        }
-      }
-    },
     "initialKnown": false
   },
   "Jaku City": {
@@ -5483,6 +5483,19 @@
     "region": "Jaku",
     "complexityType": "complex",
     "detailType": "detailed",
+    "factions": [],
+    "images": {
+      "establishingShot": {
+        "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/4d0adac7-f586-47bb-b9fc-3fc581a0b1f2.png",
+        "crop": {
+          "focus": {
+            "x": 50,
+            "y": 50
+          },
+          "zoom": 100
+        }
+      }
+    },
     "areas": {
       "Jaku Downtown": {
         "description": "A compact grid of department stores, chain restaurants, karaoke boxes, pachinko halls and business hotels around Jaku Station, with an old covered arcade of family shops on its south side, where a tofu maker, a tea merchant and a stationer have kept the same storefronts for generations; a petition against the arcade's sale hangs half-signed in the tea shop window. Weekday mornings are commuters and delivery vans; afternoons bring hospital visitors buying flowers and fruit baskets; after dark the side streets fill with office workers in izakaya. A local hero walks the station plaza at rush hour, and the shuttle bus to the hospital leaves from the stand by the north exit. The station's departure chime carries across the plaza, along with smoke from the yakitori stands outside the north exit. Streets and stairways climb from the downtown edge into the Residential Hills.",
@@ -5561,19 +5574,6 @@
         }
       }
     },
-    "factions": [],
-    "images": {
-      "establishingShot": {
-        "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/4d0adac7-f586-47bb-b9fc-3fc581a0b1f2.png",
-        "crop": {
-          "focus": {
-            "x": 50,
-            "y": 50
-          },
-          "zoom": 100
-        }
-      }
-    },
     "initialKnown": true
   },
   "Jaku General Hospital": {
@@ -5586,26 +5586,20 @@
     "region": "Deika",
     "complexityType": "complex",
     "detailType": "detailed",
-    "areas": {
-      "Hospital Lobby": {
-        "description": "A tall glass atrium with a reception counter, rows of blue seats, a pharmacy window, a convenience store and a small cafe that sells the best melon bread in Jaku. From 8 a.m. it fills with outpatients holding numbered tickets; afternoons bring visitors with flowers; at night only the emergency entrance is open and one guard watches the doors. Heteromorph patients are directed to a separate waiting room down a side corridor, and the sign pointing them there has been defaced twice this spring. Elderly patients sometimes linger after their appointments in the hope that the director will pass through on his way to the wards. A soft electronic chime and a recorded voice call out ticket numbers all day long. Elevators rise to the Patient Wards, and a staff-only door behind the pharmacy leads down to the Basement Service Levels.",
-        "paths": [
-          "Patient Wards",
-          "Basement Service Levels"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/584876e7-4d18-4124-8167-1f162982cc74.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
+    "factions": [],
+    "images": {
+      "establishingShot": {
+        "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/4362993f-395c-4875-ab59-62841b18a8fa.png",
+        "crop": {
+          "focus": {
+            "x": 50,
+            "y": 50
+          },
+          "zoom": 100
         }
-      },
+      }
+    },
+    "areas": {
       "Patient Wards": {
         "description": "Eight floors of wards above the lobby: general medicine, surgery, a pediatric floor with painted walls, and a Quirk injury ward with reinforced rooms for patients whose Quirks flare under fever or anesthesia. Nurses change shifts at 8 a.m., 4 p.m. and midnight; visitors come from 1 to 8 p.m.; nights are quiet but for rounds and monitors. The elderly director makes his own rounds most mornings, sitting an hour with a lonely patient and lingering longest at the Quirk ward. The Quirk ward's doors are heavy and slow to close, and a card beside each one lists the patient's Quirk for the staff. Day rooms on each floor have a television, a shelf of donated paperbacks and a view over the basin to the mountains. The elevators lead back down to the Hospital Lobby.",
         "paths": [
@@ -5641,18 +5635,24 @@
             }
           }
         }
-      }
-    },
-    "factions": [],
-    "images": {
-      "establishingShot": {
-        "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/4362993f-395c-4875-ab59-62841b18a8fa.png",
-        "crop": {
-          "focus": {
-            "x": 50,
-            "y": 50
-          },
-          "zoom": 100
+      },
+      "Hospital Lobby": {
+        "description": "A tall glass atrium with a reception counter, rows of blue seats, a pharmacy window, a convenience store and a small cafe that sells the best melon bread in Jaku. From 8 a.m. it fills with outpatients holding numbered tickets; afternoons bring visitors with flowers; at night only the emergency entrance is open and one guard watches the doors. Heteromorph patients are directed to a separate waiting room down a side corridor, and the sign pointing them there has been defaced twice this spring. Elderly patients sometimes linger after their appointments in the hope that the director will pass through on his way to the wards. A soft electronic chime and a recorded voice call out ticket numbers all day long. Elevators rise to the Patient Wards, and a staff-only door behind the pharmacy leads down to the Basement Service Levels.",
+        "paths": [
+          "Patient Wards",
+          "Basement Service Levels"
+        ],
+        "images": {
+          "establishingShot": {
+            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/584876e7-4d18-4124-8167-1f162982cc74.png",
+            "crop": {
+              "focus": {
+                "x": 50,
+                "y": 50
+              },
+              "zoom": 100
+            }
+          }
         }
       }
     },
@@ -5668,6 +5668,21 @@
     "region": "Mountain Training Lands",
     "complexityType": "complex",
     "detailType": "detailed",
+    "factions": [
+      "Wild Wild Pussycats"
+    ],
+    "images": {
+      "establishingShot": {
+        "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/567918da-805d-4d0a-831f-0d8a8ef8acaf.png",
+        "crop": {
+          "focus": {
+            "x": 50,
+            "y": 50
+          },
+          "zoom": 100
+        }
+      }
+    },
     "areas": {
       "Lodge Hall": {
         "description": "The main building: an entry hall racked with boots, ropes and rescue packs, a long dining hall with low tables for forty, a map and radio room the team uses as its office, and guest rooms upstairs. Breakfast is at seven and dinner at half past six; at night the team gathers around the map table to plan the next day's searches, and Pixie-Bob complains about her love life until Mandalay cuts her off. Framed team photos line the stairs, decades of the same pose in the same cat ears. Kota eats fast and leaves early. The radio scanner crackles all day, and at mealtimes Mandalay calls everyone in by speaking straight into their heads. Doors lead out to the Outdoor Kitchen behind the lodge, the Hot Spring Bath and the Training Clearing beside it.",
@@ -5782,21 +5797,6 @@
         }
       }
     },
-    "factions": [
-      "Wild Wild Pussycats"
-    ],
-    "images": {
-      "establishingShot": {
-        "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/567918da-805d-4d0a-831f-0d8a8ef8acaf.png",
-        "crop": {
-          "focus": {
-            "x": 50,
-            "y": 50
-          },
-          "zoom": 100
-        }
-      }
-    },
     "initialKnown": true
   },
   "Beast's Forest": {
@@ -5809,6 +5809,21 @@
     "region": "Mountain Training Lands",
     "complexityType": "complex",
     "detailType": "detailed",
+    "factions": [
+      "Wild Wild Pussycats"
+    ],
+    "images": {
+      "establishingShot": {
+        "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/f583cc4b-9add-4c10-9549-308959dc26fd.png",
+        "crop": {
+          "focus": {
+            "x": 50,
+            "y": 50
+          },
+          "zoom": 100
+        }
+      }
+    },
     "areas": {
       "Forest Trailhead": {
         "description": "The edge of the forest on the lodge's side, where a cut meadow of rough grass stops at a wall of cedar and beech. A weathered wooden board, painted with the team's cat-ear logo, states the rules in plain words: private training land, no entry without the Wild Wild Pussycats' permission, earth beasts active, carry a radio and a whistle, check out here and back in at the far side. Under a little roof beside it hang a clipboard log, spare whistles, a first-aid bag and a bear bell on a cord,. One muddy track leads in and narrows to nothing within a few hundred steps. Most mornings Pixie-Bob strides out from here at first light with a thermos and comes back filthy at lunch, loudly reporting which slopes the winter took; during camps, groups of U.A. students gather here in the morning chill for a team pose and a briefing before the beasts are let loose. In April the meadow is soggy with snowmelt, old snow lies gray in the shade, and the first gust from the trees carries the cold smell of wet earth and cedar. From here the track runs into the Deep Forest, and a side path drops toward the Forest Ravine.",
@@ -5868,21 +5883,6 @@
         }
       }
     },
-    "factions": [
-      "Wild Wild Pussycats"
-    ],
-    "images": {
-      "establishingShot": {
-        "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/f583cc4b-9add-4c10-9549-308959dc26fd.png",
-        "crop": {
-          "focus": {
-            "x": 50,
-            "y": 50
-          },
-          "zoom": 100
-        }
-      }
-    },
     "initialKnown": true
   },
   "Kota's Secret Hideout": {
@@ -5895,6 +5895,21 @@
     "region": "Mountain Training Lands",
     "complexityType": "complex",
     "detailType": "detailed",
+    "factions": [
+      "Wild Wild Pussycats"
+    ],
+    "images": {
+      "establishingShot": {
+        "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/85ea8928-6d08-4594-84c1-1e81921b0edc.png",
+        "crop": {
+          "focus": {
+            "x": 50,
+            "y": 50
+          },
+          "zoom": 100
+        }
+      }
+    },
     "areas": {
       "Hidden Cliff Path": {
         "description": "No real path at all: a dry streambed that starts in the trees behind the lodge's woodpile and climbs northeast through the forest for more than an hour, a staircase of boulders, gravel and tree roots between steep banks. In April a thin trickle of snowmelt runs down the middle and the stones are slick with moss. Near the top the trees thin out and the streambed ends at the foot of the cliff, where the last stretch is a hand-over-hand climb up cracks and ledges in bare gray rock; the holds are wet and cold to the touch until midafternoon, and a pale, fresh scar near the top shows where a slab broke away not long ago. There are no signs, markers or tape, only a few scuffs on the rock at the height of a small boy's reach and a snapped twig here and there where someone short pushes through the same branches every day. Most afternoons Kota Izumi comes up this way alone, fast and sure-footed, and goes back down before dark; anyone following him has to keep up without being heard. After sunset the wet rock begins to ice, and the climb is no place to be. The top of the climb comes out onto Kota's Rock Ledge.",
@@ -5933,21 +5948,6 @@
         }
       }
     },
-    "factions": [
-      "Wild Wild Pussycats"
-    ],
-    "images": {
-      "establishingShot": {
-        "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/85ea8928-6d08-4594-84c1-1e81921b0edc.png",
-        "crop": {
-          "focus": {
-            "x": 50,
-            "y": 50
-          },
-          "zoom": 100
-        }
-      }
-    },
     "initialKnown": true
   },
   "Osaka Downtown": {
@@ -5960,6 +5960,21 @@
     "region": "Osaka South",
     "complexityType": "complex",
     "detailType": "detailed",
+    "factions": [
+      "Shie Hassaikai"
+    ],
+    "images": {
+      "establishingShot": {
+        "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/23b8997c-86a1-405c-906b-ed6c6613e806.png",
+        "crop": {
+          "focus": {
+            "x": 50,
+            "y": 50
+          },
+          "zoom": 100
+        }
+      }
+    },
     "areas": {
       "Dotonbori Canal": {
         "description": "A narrow canal lined on both banks with giant neon signs, mechanical shop mascots, takoyaki and okonomiyaki stands and a riverside walkway that is packed shoulder to shoulder from early evening. Tour boats pass under the bridges; crowds gather on the main bridge for photos; heroes on PR duty walk here at peak hours to be seen and filmed, signing autographs and posing with tourists while their sidekicks keep the walkway moving. By day the canal is quieter, office workers on lunch and tourists with maps; from dusk to the last train it is the loudest place in Kansai, and on Friday and Saturday nights the crowd spills across the bridges. Shiketsu students in peaked caps stop here for street food after training. Takoyaki griddles hiss, shop barkers call out in thick Kansai dialect, a giant mechanical crab waves its claws over a restaurant door, and the signs keep the walkway bright long after midnight. The local rule is simple: eat standing, keep walking, and never stop dead on the bridge. The walkway leads into the Covered Arcade.",
@@ -6099,21 +6114,6 @@
         }
       }
     },
-    "factions": [
-      "Shie Hassaikai"
-    ],
-    "images": {
-      "establishingShot": {
-        "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/23b8997c-86a1-405c-906b-ed6c6613e806.png",
-        "crop": {
-          "focus": {
-            "x": 50,
-            "y": 50
-          },
-          "zoom": 100
-        }
-      }
-    },
     "initialKnown": true
   },
   "Fat Gum Hero Agency": {
@@ -6126,6 +6126,19 @@
     "region": "Osaka North",
     "complexityType": "complex",
     "detailType": "detailed",
+    "factions": [],
+    "images": {
+      "establishingShot": {
+        "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/05e46607-020f-4ba7-a696-d4eede7a92ed.png",
+        "crop": {
+          "focus": {
+            "x": 50,
+            "y": 50
+          },
+          "zoom": 100
+        }
+      }
+    },
     "areas": {
       "Fat Gum Agency Front Office": {
         "description": "The ground floor of the low building, open to the public from morning until evening: a long front desk where a sidekick takes reports, tips and requests, a row of mismatched chairs for people waiting, and behind the counter a cluster of staff desks buried in paperwork and snack bags. A whiteboard of patrol routes covers one wall, the nightlife districts marked in red and the margins spotted with sauce. A glass bowl of rice crackers on the counter is for anyone, and a hand-lettered card beside it says, in Kansai dialect, that tips are welcome and snacks even more so. Shopkeepers drop by all day with boxes of takoyaki or a bag of buns for the boss, and Fat Gum, when he is in, eats whatever arrives at the desk while he talks. The office empties in late afternoon when the patrols head out and fills again near midnight when they come back loud and hungry, and the police radio on the desk mutters through it all. Interns and visitors sign in here; the back office, the evidence cabinet and the patrol briefings are staff only. A hallway behind the desk leads to the Fat Gum Agency Break Room and down to the Fat Gum Agency Training Mat.",
@@ -6185,19 +6198,6 @@
         }
       }
     },
-    "factions": [],
-    "images": {
-      "establishingShot": {
-        "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/05e46607-020f-4ba7-a696-d4eede7a92ed.png",
-        "crop": {
-          "focus": {
-            "x": 50,
-            "y": 50
-          },
-          "zoom": 100
-        }
-      }
-    },
     "initialKnown": true
   },
   "Sir Nighteye Hero Agency": {
@@ -6210,6 +6210,19 @@
     "region": "Osaka North",
     "complexityType": "complex",
     "detailType": "detailed",
+    "factions": [],
+    "images": {
+      "establishingShot": {
+        "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/889c5eba-a99b-48da-a29f-60145f8de8ac.png",
+        "crop": {
+          "focus": {
+            "x": 50,
+            "y": 50
+          },
+          "zoom": 100
+        }
+      }
+    },
     "areas": {
       "Agency Office": {
         "description": "An open-plan office of neat desks, filing cabinets and case boards, under walls and shelves covered in All Might memorabilia: posters from every year of his career, figures in glass cases, signed photos and rare limited goods, all dusted and arranged with care. Bubble Girl and Centipeder work here between patrols, and Mirio comes in on work-study days, cheerful and loud enough to break the hush. Nighteye's desk faces the door, so he sees every visitor before they see him; the tickling machine stands in one corner, a padded chair with restraints and feather arms that every staff member has sat in at least once. The reception counter by the elevator is where visitors wait to be seen, and Centipeder's surveillance desk by the window holds a row of monitors and stacked logbooks. Mornings are for reports and filing; afternoons for patrol and fieldwork; evenings for the long cases. The room is silent but for keyboards and the occasional forced joke, and the house rule is that anyone who touches an All Might figure without asking will regret it. A door at the back leads to the Meeting Room.",
@@ -6248,19 +6261,6 @@
         }
       }
     },
-    "factions": [],
-    "images": {
-      "establishingShot": {
-        "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/889c5eba-a99b-48da-a29f-60145f8de8ac.png",
-        "crop": {
-          "focus": {
-            "x": 50,
-            "y": 50
-          },
-          "zoom": 100
-        }
-      }
-    },
     "initialKnown": true
   },
   "Shie Hassaikai Compound": {
@@ -6273,6 +6273,21 @@
     "region": "Osaka South",
     "complexityType": "complex",
     "detailType": "detailed",
+    "factions": [
+      "Shie Hassaikai"
+    ],
+    "images": {
+      "establishingShot": {
+        "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/44b3815f-aa2f-467a-b49b-a681c70f282d.png",
+        "crop": {
+          "focus": {
+            "x": 50,
+            "y": 50
+          },
+          "zoom": 100
+        }
+      }
+    },
     "areas": {
       "Main House": {
         "description": "A long tiled-roof house of dark wood and tatami: a formal reception room hung with the house crest, offices, a kitchen and members' quarters around an inner garden of raked gravel, moss and one old pine. Low-ranking members clean, cook and stand guard; visitors are seated in the reception room and served tea by men in suits and masks, and a guest who arrives with business waits in silence until Chisaki or Chronostasis decides to appear. The house wakes at dawn, eats in shifts and keeps the old ceremony: formal greetings, bows by rank and sake poured in strict order on the rare nights the house drinks together. The gate closes to visitors at sunset. Everything smells of disinfectant, the floors are wiped several times a day, the masked members change their gloves after every handshake they cannot avoid, and no one offers a hand to shake. Every corridor is lit and every door is watched. Members who know the house go down from here to the Underground Passages; visitors are never shown the way.",
@@ -6330,21 +6345,6 @@
         }
       }
     },
-    "factions": [
-      "Shie Hassaikai"
-    ],
-    "images": {
-      "establishingShot": {
-        "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/44b3815f-aa2f-467a-b49b-a681c70f282d.png",
-        "crop": {
-          "focus": {
-            "x": 50,
-            "y": 50
-          },
-          "zoom": 100
-        }
-      }
-    },
     "initialKnown": true
   },
   "Fukuoka Downtown": {
@@ -6357,6 +6357,21 @@
     "region": "Kyushu",
     "complexityType": "complex",
     "detailType": "detailed",
+    "factions": [
+      "Hawks' Agency Team"
+    ],
+    "images": {
+      "establishingShot": {
+        "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/cdfec059-f6c6-4d90-a7cc-d5eb33654b97.png",
+        "crop": {
+          "focus": {
+            "x": 50,
+            "y": 50
+          },
+          "zoom": 100
+        }
+      }
+    },
     "areas": {
       "Nakasu Riverside": {
         "description": "The riverbank facing the Nakasu entertainment island, where dozens of yatai food stalls set up every evening: wooden carts with plastic curtains and a handful of stools, serving pork-bone ramen, yakitori, oden and beer. The stall owners tow their carts in at dusk, light the lanterns and set out their stools in the same spots every night, and each stall has its regulars and its argument about whose broth is best. Office workers and tourists queue from dusk; after the clubs close, hosts, hostesses and taxi drivers eat here before going home, and the stalls vanish before dawn, leaving the bank swept. Across the water, Nakasu's bars and clubs glow until the small hours. Broth steam hangs over the water, neon reflects off the river, and the rule is to eat, drink and give up your stool when someone is waiting. Strangers end up talking shoulder to shoulder, and a stall owner hears more gossip in a night than a detective does in a week. The riverside walk leads up to the Tenjin Shopping District.",
@@ -6473,21 +6488,6 @@
         }
       }
     },
-    "factions": [
-      "Hawks Hero Agency"
-    ],
-    "images": {
-      "establishingShot": {
-        "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/cdfec059-f6c6-4d90-a7cc-d5eb33654b97.png",
-        "crop": {
-          "focus": {
-            "x": 50,
-            "y": 50
-          },
-          "zoom": 100
-        }
-      }
-    },
     "initialKnown": true
   },
   "Hawks Hero Agency": {
@@ -6500,6 +6500,21 @@
     "region": "Kyushu",
     "complexityType": "complex",
     "detailType": "detailed",
+    "factions": [
+      "Hawks' Agency Team"
+    ],
+    "images": {
+      "establishingShot": {
+        "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/ebe8d4e8-250f-481b-86d8-7f7e6c0eea44.png",
+        "crop": {
+          "focus": {
+            "x": 50,
+            "y": 50
+          },
+          "zoom": 100
+        }
+      }
+    },
     "areas": {
       "Hawks Agency Lobby": {
         "description": "A bright ground-floor lobby of glass, pale wood and red accents, open during office hours. A curved reception desk faces the door, staffed by a sidekick with a headset and a polite smile, and beside it stands a rack of fan mail sorted by date, some of it decorated with drawn wings. A glass case along one wall displays donated feather art, from framed paintings of red wings to a full-size model of a single feather made of glass beads. Visitors file requests, report incidents, apply to the agency or ask whether Hawks is in; the answer is almost always that he is out, and the staff have a script for saying it kindly. On weekends fans wait on the sidewalk outside hoping for a landing, and the receptionist hands out a printed card with the agency's address for letters. Everyone in the room, staff included, looks up when a shadow crosses the front windows. The lobby smells faintly of fried chicken whenever the boss has passed through, which is how the staff can tell he has been here without seeing him. A staff-only stairway leads up to the Hawks Agency Operations Room and on to the Hawks Agency Rooftop.",
@@ -6559,21 +6574,6 @@
         }
       }
     },
-    "factions": [
-      "Hawks Hero Agency"
-    ],
-    "images": {
-      "establishingShot": {
-        "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/ebe8d4e8-250f-481b-86d8-7f7e6c0eea44.png",
-        "crop": {
-          "focus": {
-            "x": 50,
-            "y": 50
-          },
-          "zoom": 100
-        }
-      }
-    },
     "initialKnown": true
   },
   "Hakata Station": {
@@ -6586,6 +6586,19 @@
     "region": "Kyushu",
     "complexityType": "complex",
     "detailType": "detailed",
+    "factions": [],
+    "images": {
+      "establishingShot": {
+        "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/5c20afae-112d-4ab5-addf-f2dd5aa4a1f8.png",
+        "crop": {
+          "focus": {
+            "x": 50,
+            "y": 50
+          },
+          "zoom": 100
+        }
+      }
+    },
     "areas": {
       "Hakata Station Concourse": {
         "description": "The main concourse runs straight through the station building from the Hakata exit on the city side to the Chikushi exit on the shinkansen side: a broad, bright hall under a glass roof, with JR gates in the middle, shinkansen gates toward the east end and subway stairs going down toward Tenjin and the airport. Shops sell boxed mentaiko, Hakata dolls and sweets, and pork-bone broth drifts down from the restaurant floors. The police box by the Hakata exit handles lost umbrellas, wallets and travelers. At rush hour commuters cross shoulder to shoulder; on Friday evenings tired business travelers stream off the trains from Osaka and Tokyo, and the police box has taped up a hand-lettered warning about pickpockets at the shinkansen exits. Near midnight the shops close and the hall empties, and in the first hour of the morning it is so quiet that a lone traveler crossing from the bus terminal to the subway echoes. Now and then a shadow slides across the glass roof and everyone looks up; locals say it is a crow, usually. Escalators climb to the Station Rooftop Garden, and the Hakata exit opens toward the Hakata Exit Bus Terminal.",
@@ -6643,19 +6656,6 @@
         }
       }
     },
-    "factions": [],
-    "images": {
-      "establishingShot": {
-        "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/5c20afae-112d-4ab5-addf-f2dd5aa4a1f8.png",
-        "crop": {
-          "focus": {
-            "x": 50,
-            "y": 50
-          },
-          "zoom": 100
-        }
-      }
-    },
     "initialKnown": true
   },
   "Tartarus": {
@@ -6668,6 +6668,22 @@
     "region": "Tartarus Waters",
     "complexityType": "complex",
     "detailType": "detailed",
+    "factions": [
+      "Japanese Police",
+      "Hero Public Safety Commission"
+    ],
+    "images": {
+      "establishingShot": {
+        "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/7009ce8a-7f53-4ee6-a818-67957e1248f1.png",
+        "crop": {
+          "focus": {
+            "x": 50,
+            "y": 50
+          },
+          "zoom": 100
+        }
+      }
+    },
     "areas": {
       "Guard Control Center": {
         "description": "The command room at the island's core: a wall of monitors showing every cell, corridor and checkpoint, lock and gun controls behind a second sealed door, an armory, and a duty desk where every arrival, transfer and visit is logged by hand and by computer. A shift supervisor and a full team are on duty around the clock, changing at six in the morning and six at night, and each handover is read aloud line by line. Nothing opens without two officers confirming it, and no one enters alone, not even the supervisor. Arrivals from the landing are brought here first, checked against the day's log and assigned an escort. The room is cold, equipment hums, the coffee is bad, and conversation stays short. Secured corridors lead to the Visitor Interview Room and, through the guarded elevator, down to the Maximum-Security Cell Block.",
@@ -6725,22 +6741,6 @@
         }
       }
     },
-    "factions": [
-      "Japanese Police",
-      "Hero Public Safety Commission"
-    ],
-    "images": {
-      "establishingShot": {
-        "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/7009ce8a-7f53-4ee6-a818-67957e1248f1.png",
-        "crop": {
-          "focus": {
-            "x": 50,
-            "y": 50
-          },
-          "zoom": 100
-        }
-      }
-    },
     "initialKnown": true
   },
   "Tartarus Transfer Port": {
@@ -6753,6 +6753,21 @@
     "region": "Tartarus Coast",
     "complexityType": "complex",
     "detailType": "detailed",
+    "factions": [
+      "Japanese Police"
+    ],
+    "images": {
+      "establishingShot": {
+        "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/819f40f6-7c7c-49c1-8961-9a6df093ac6b.png",
+        "crop": {
+          "focus": {
+            "x": 50,
+            "y": 50
+          },
+          "zoom": 100
+        }
+      }
+    },
     "areas": {
       "Port Security Gate": {
         "description": "The only way into the port: the single gated road ends here at an outer barrier of striped steel arms, concrete blocks and a tall fence topped with wire, with a guardhouse beside it and watchtowers on the headland behind. Prefectural police officers in body armor run the gate around the clock, checking every vehicle against the day's list; anyone not on it is turned back, and cleared visitors are searched, scanned and logged by name and time before they go any farther. A mirror on a pole is run under every car, and phones and bags go into numbered trays while the officers phone the operations building to confirm. Armored prisoner vans come down the coast road under escort, usually after dark, and the arms rise for them without a stop; on quiet days the gate sees supply trucks in the morning, staff cars at shift change and almost nothing else. A sign in plain letters warns that Quirk use anywhere inside the fence is grounds for immediate detention. The wind off the open sea never stops, and the floodlights hum above the barrier all night. Past the gate, the road leads to the Transfer Waiting Hall and down to the Transfer Pier.",
@@ -6812,21 +6827,6 @@
         }
       }
     },
-    "factions": [
-      "Japanese Police"
-    ],
-    "images": {
-      "establishingShot": {
-        "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/819f40f6-7c7c-49c1-8961-9a6df093ac6b.png",
-        "crop": {
-          "focus": {
-            "x": 50,
-            "y": 50
-          },
-          "zoom": 100
-        }
-      }
-    },
     "initialKnown": true
   },
   "Shin-Osaka Station": {
@@ -6839,6 +6839,19 @@
     "region": "Osaka North",
     "complexityType": "complex",
     "detailType": "detailed",
+    "factions": [],
+    "images": {
+      "establishingShot": {
+        "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/15cc7f6e-e929-4def-ba43-b796c5eda3fe.png",
+        "crop": {
+          "focus": {
+            "x": 50,
+            "y": 50
+          },
+          "zoom": 100
+        }
+      }
+    },
     "areas": {
       "Shin-Osaka Shinkansen Concourse": {
         "description": "The central concourse sits beneath the shinkansen tracks: a long hall of ticket gates, departure boards, bento and souvenir shops and standing noodle counters, with the bullet trains rumbling overhead. Rush hours fill it with business travelers; on holiday weekends the queues for reserved seats curl around the pillars and families sit on their suitcases eating takoyaki from paper boats. Hero Course students on Kansai internships come through with too much luggage and a printed map, and the officers at the police box by the central exit, who glance from a sheet of photographs to the faces at the gates, spend half their day redirecting interns who set out for the wrong agency. At the standing noodle counter by the gates, an old night-shift cook eats a bowl of udon after every shift, watches everyone and will chat with anybody who buys him another. The smell of dashi drifts from every counter. After the last shinkansen leaves before midnight, a few travelers stretch out on benches to wait for the first train. Escalators lead down to the Shin-Osaka Taxi and Bus Rotary, and a corridor of shops opens into the Station Food Hall.",
@@ -6893,19 +6906,6 @@
               "zoom": 100
             }
           }
-        }
-      }
-    },
-    "factions": [],
-    "images": {
-      "establishingShot": {
-        "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/15cc7f6e-e929-4def-ba43-b796c5eda3fe.png",
-        "crop": {
-          "focus": {
-            "x": 50,
-            "y": 50
-          },
-          "zoom": 100
         }
       }
     },
@@ -7873,6 +7873,18 @@
     "complexityType": "complex",
     "detailType": "detailed",
     "factions": [],
+    "images": {
+      "establishingShot": {
+        "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/88dc7213-e3f4-41c3-8434-54062f62c14d.png",
+        "crop": {
+          "focus": {
+            "x": 50,
+            "y": 50
+          },
+          "zoom": 100
+        }
+      }
+    },
     "areas": {
       "Harbor and Breakwater": {
         "description": "A small concrete harbor with a long breakwater, fishing boats tied two deep, net sheds, a fuel pump and a ferry ramp. Gulls, diesel, salt; the harbor office's radio is the island's only link when the cell tower fails.",
@@ -7932,18 +7944,6 @@
         }
       }
     },
-    "images": {
-      "establishingShot": {
-        "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/88dc7213-e3f4-41c3-8434-54062f62c14d.png",
-        "crop": {
-          "focus": {
-            "x": 50,
-            "y": 50
-          },
-          "zoom": 100
-        }
-      }
-    },
     "initialKnown": false
   },
   "Mount Fuji Battlefield": {
@@ -7957,6 +7957,18 @@
     "complexityType": "complex",
     "detailType": "detailed",
     "factions": [],
+    "images": {
+      "establishingShot": {
+        "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/15acd35c-dcaa-4bd6-95d3-730141b662bf.png",
+        "crop": {
+          "focus": {
+            "x": 50,
+            "y": 50
+          },
+          "zoom": 100
+        }
+      }
+    },
     "areas": {
       "Lava Plain": {
         "description": "A broad plain of old black lava and coarse grass under the mountain, open in every direction, with nowhere to hide and nothing to break apart but stone.",
@@ -8013,18 +8025,6 @@
               "zoom": 100
             }
           }
-        }
-      }
-    },
-    "images": {
-      "establishingShot": {
-        "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/15acd35c-dcaa-4bd6-95d3-730141b662bf.png",
-        "crop": {
-          "focus": {
-            "x": 50,
-            "y": 50
-          },
-          "zoom": 100
         }
       }
     },

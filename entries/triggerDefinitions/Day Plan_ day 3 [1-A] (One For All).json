@@ -1,0 +1,36 @@
+{
+  "Day Plan: day 3 [1-A] (One For All)": {
+    "name": "Day Plan: day 3 [1-A] (One For All)",
+    "recurring": true,
+    "conditions": [
+      {
+        "type": "read-number",
+        "key": "currentDay",
+        "operator": "equals",
+        "value": 3
+      },
+      {
+        "type": "player-traits",
+        "operator": "contains",
+        "value": "U.A. Hero Course (Class 1-A)"
+      },
+      {
+        "type": "action-text",
+        "operator": "notContains",
+        "value": "kip"
+      },
+      {
+        "type": "read-number",
+        "key": "btMode",
+        "operator": "equals",
+        "value": 3
+      }
+    ],
+    "effects": [
+      {
+        "type": "story",
+        "instruction": "Narrator only, today's plan (do not foreshadow anything beyond it): after the morning lessons, All Might teaches Class 1-A's first Foundational Hero Studies: a battle trial at Ground Beta's Training Building, the first time the class wears hero costumes. Before the trial each student, the player character included, takes their own Student hero costume, made by a support company from the design request sent in with their application, from the numbered cases that slide out of the classroom wall, and changes into it; until then nobody in the class has one. The lottery's teams are already set: the player's slip reads Team A, heroes, with Ochaco Uraraka; round 1 is Team A (the player character, Ochaco Uraraka) as heroes against Team D (Katsuki Bakugo, Tenya Iida). Izuku Midoriya is not at U.A."
+      }
+    ]
+  }
+}

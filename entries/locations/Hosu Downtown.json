@@ -9,6 +9,21 @@
     "region": "Greater Tokyo",
     "complexityType": "complex",
     "detailType": "detailed",
+    "factions": [
+      "Japanese Police"
+    ],
+    "images": {
+      "establishingShot": {
+        "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/97277003-7980-4f56-a1d8-28f57a11c86e.png",
+        "crop": {
+          "focus": {
+            "x": 50,
+            "y": 50
+          },
+          "zoom": 100
+        }
+      }
+    },
     "areas": {
       "Main Street": {
         "description": "A wide four-lane avenue running north from Hosu Station between glass office towers, with a department store, banks, chain restaurants, electronics shops and pachinko parlors at street level and office lobbies behind revolving doors. Office workers crowd the sidewalks at lunch and after six; delivery vans double-park all morning, and smokers cluster in the marked corners outside the convenience stores. Heroes on patrol pass several times a day, Native on foot most of all, and fans stop them for photos and autographs while shopkeepers corner them about the latest break-in. At night the towers go dark floor by floor until only the security desks and the pachinko signs are lit. Halfway up, the avenue runs under an elevated rail line, and every few minutes a passing train drowns out every conversation beneath it; regulars simply stop talking and wait. The Station Plaza opens at the avenue's south end, and service stairwells in the older buildings climb to the Downtown Rooftops.",
@@ -143,21 +158,6 @@
               "zoom": 100
             }
           }
-        }
-      }
-    },
-    "factions": [
-      "Japanese Police"
-    ],
-    "images": {
-      "establishingShot": {
-        "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/97277003-7980-4f56-a1d8-28f57a11c86e.png",
-        "crop": {
-          "focus": {
-            "x": 50,
-            "y": 50
-          },
-          "zoom": 100
         }
       }
     },

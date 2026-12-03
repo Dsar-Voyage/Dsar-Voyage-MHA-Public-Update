@@ -1,0 +1,24 @@
+{
+  "One For All: no control yet": {
+    "name": "One For All: no control yet",
+    "recurring": true,
+    "conditions": [
+      {
+        "type": "player-traits",
+        "operator": "contains",
+        "value": "One For All Quirk"
+      },
+      {
+        "type": "player-traits",
+        "operator": "notContains",
+        "value": "One For All: Full Cowl 5%"
+      }
+    ],
+    "effects": [
+      {
+        "type": "story",
+        "instruction": "Narrator only: the player character has NO control of One For All yet. Any real use, even 'just a little' or '5%', comes out at 100% and breaks the limb that throws it, or fizzles if they hold back; coaching or effort this turn cannot change that."
+      }
+    ]
+  }
+}

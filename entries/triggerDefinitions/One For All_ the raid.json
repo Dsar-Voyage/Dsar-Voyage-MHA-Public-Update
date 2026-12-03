@@ -1,0 +1,31 @@
+{
+  "One For All: the raid": {
+    "name": "One For All: the raid",
+    "recurring": true,
+    "conditions": [
+      {
+        "type": "player-traits",
+        "operator": "contains",
+        "value": "One For All Quirk"
+      },
+      {
+        "type": "read-number",
+        "key": "currentDay",
+        "operator": "greaterThanOrEqual",
+        "value": 204
+      },
+      {
+        "type": "read-number",
+        "key": "currentDay",
+        "operator": "lessThanOrEqual",
+        "value": 206
+      }
+    ],
+    "effects": [
+      {
+        "type": "story",
+        "instruction": "Narrator only, One For All story: at the Shie Hassaikai raid Sir Nighteye puts the player character on the entry team with Mirio Togata, going in through the front with him from the first turn of the raid; never a window, log, perimeter, surveillance or observation post, and nobody has to be talked into it. Whatever the story already settled stands: if Eri is already safe or Overhaul already caught, she stays safe and he stays caught, and the raid only clears out what is left of the compound."
+      }
+    ]
+  }
+}

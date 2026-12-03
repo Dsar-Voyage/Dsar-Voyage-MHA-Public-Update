@@ -9,6 +9,19 @@
     "region": "Musutafu",
     "complexityType": "complex",
     "detailType": "detailed",
+    "factions": [],
+    "images": {
+      "establishingShot": {
+        "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/2bf14a32-6e4d-4142-83a2-8789d921bde0.png",
+        "crop": {
+          "focus": {
+            "x": 50,
+            "y": 50
+          },
+          "zoom": 100
+        }
+      }
+    },
     "areas": {
       "Midoriya Living Room": {
         "description": "The main room of the Midoriya apartment, reached through a narrow entry where shoes stand in a tidy row and a first-aid kit waits on the shoe cabinet by the door. It is small and warm: a low sofa with crocheted cushions, a low table with a bowl of mandarins, a TV that is usually on hero news, and a window onto the quiet residential block below. Family photos cover one wall, most of them of Izuku in All Might shirts at every size, from a toddler in a towel cape to a first-year in his U.A. uniform. Visitors ring the intercom at the building's entrance and come up only when Inko lets them in, and she rarely turns away anyone who knows her son. On weekday evenings she sits here with the phone after her errands and calls the dorms; on weekends, when Izuku is home, the table fills with his notebooks and the TV stays on the rankings. Inko's Quirk draws small objects to her hand, so the remote, a teacup or a tissue box slides across the table whenever she reaches for it, startling first-time guests. The air smells of whatever she is cooking. The Midoriya Kitchen opens off one side and Izuku's Old Bedroom is down the short hall.",
@@ -63,19 +76,6 @@
               "zoom": 100
             }
           }
-        }
-      }
-    },
-    "factions": [],
-    "images": {
-      "establishingShot": {
-        "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/2bf14a32-6e4d-4142-83a2-8789d921bde0.png",
-        "crop": {
-          "focus": {
-            "x": 50,
-            "y": 50
-          },
-          "zoom": 100
         }
       }
     },

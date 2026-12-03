@@ -1,0 +1,16 @@
+{
+  "One For All: multiplayer cleanup": {
+    "name": "One For All: multiplayer cleanup",
+    "recurring": true,
+    "conditions": [
+      {
+        "type": "read-boolean",
+        "key": "ofaMP",
+        "operator": "equals",
+        "value": true
+      }
+    ],
+    "effects": [],
+    "script": "(function(){const C=[\"One For All Quirk\", \"One For All: Full Cowl 5%\", \"One For All: Full Cowl 8%\", \"One For All: Shoot Style\", \"One For All: Full Cowl 20%\", \"One For All: Blackwhip\", \"One For All: Vestiges' Quirks\", \"One For All: Fa Jin and Gearshift\", \"One For All: Full Cowl 45%\"],L=JSON.stringify(check({type:'player-traits'})||{});for(const c of C)if(L.indexOf(JSON.stringify(c))>=0)effects.push({type:'player-traits',operator:'remove',value:c,target:'allPlayers'});const H=storage.ofaIzHome||{};let m=0;for(const k of Object.keys(H)){if(check({type:'npc-location',npc:k})==='Midoriya Residence'&&H[k][0]){effects.push({type:'npc-placement',npc:k,operation:'moveTo',location:H[k][0],area:H[k][1]||undefined});m++;}delete H[k];}if(!effects.length){skip=true;return;}storage.ofaIzHome=H;log('ofa multiplayer cleanup '+(effects.length-m)+' cards, '+m+' izuku');})();"
+  }
+}

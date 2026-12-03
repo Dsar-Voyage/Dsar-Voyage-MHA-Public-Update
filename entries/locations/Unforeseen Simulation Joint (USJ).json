@@ -9,6 +9,21 @@
     "region": "U.A. Campus",
     "complexityType": "complex",
     "detailType": "detailed",
+    "factions": [
+      "U.A. Faculty and Students"
+    ],
+    "images": {
+      "establishingShot": {
+        "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/fc91c370-8432-49a1-ac83-9b91e866f121.png",
+        "crop": {
+          "focus": {
+            "x": 50,
+            "y": 50
+          },
+          "zoom": 100
+        }
+      }
+    },
     "areas": {
       "USJ Bus Drop-Off": {
         "description": "The way into the USJ from the hill road: a wide paved turnaround outside the dome's main doors, high in the forest at the top of the grounds, about ten minutes by campus bus up the winding road from the main building. Campus buses from the Campus Bus Terminal pull in under a long canopy to drop classes at the foot of a short flight of steps up to the doors, the only doors to the outside, which stay locked unless a class or session is booked. The dome fills the sky above the trees, its curved panels catching the light, and the rumble of pumps and rain machines comes faintly through the walls. Classes climb out in costume here, Thirteen or their homeroom teacher counting heads, and the bus waits at the turnaround or heads back down for the next group. A covered bench, a first-aid box and an emergency phone to the Faculty Office stand by the curb. On foot the climb from the main campus takes the better part of an hour. Through the main doors lies the Entrance Plaza.",
@@ -177,21 +192,6 @@
               "zoom": 100
             }
           }
-        }
-      }
-    },
-    "factions": [
-      "U.A. Academy"
-    ],
-    "images": {
-      "establishingShot": {
-        "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/fc91c370-8432-49a1-ac83-9b91e866f121.png",
-        "crop": {
-          "focus": {
-            "x": 50,
-            "y": 50
-          },
-          "zoom": 100
         }
       }
     },

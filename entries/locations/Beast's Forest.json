@@ -9,6 +9,21 @@
     "region": "Mountain Training Lands",
     "complexityType": "complex",
     "detailType": "detailed",
+    "factions": [
+      "Wild Wild Pussycats"
+    ],
+    "images": {
+      "establishingShot": {
+        "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/f583cc4b-9add-4c10-9549-308959dc26fd.png",
+        "crop": {
+          "focus": {
+            "x": 50,
+            "y": 50
+          },
+          "zoom": 100
+        }
+      }
+    },
     "areas": {
       "Forest Trailhead": {
         "description": "The edge of the forest on the lodge's side, where a cut meadow of rough grass stops at a wall of cedar and beech. A weathered wooden board, painted with the team's cat-ear logo, states the rules in plain words: private training land, no entry without the Wild Wild Pussycats' permission, earth beasts active, carry a radio and a whistle, check out here and back in at the far side. Under a little roof beside it hang a clipboard log, spare whistles, a first-aid bag and a bear bell on a cord,. One muddy track leads in and narrows to nothing within a few hundred steps. Most mornings Pixie-Bob strides out from here at first light with a thermos and comes back filthy at lunch, loudly reporting which slopes the winter took; during camps, groups of U.A. students gather here in the morning chill for a team pose and a briefing before the beasts are let loose. In April the meadow is soggy with snowmelt, old snow lies gray in the shade, and the first gust from the trees carries the cold smell of wet earth and cedar. From here the track runs into the Deep Forest, and a side path drops toward the Forest Ravine.",
@@ -65,21 +80,6 @@
               "zoom": 100
             }
           }
-        }
-      }
-    },
-    "factions": [
-      "Wild Wild Pussycats"
-    ],
-    "images": {
-      "establishingShot": {
-        "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/f583cc4b-9add-4c10-9549-308959dc26fd.png",
-        "crop": {
-          "focus": {
-            "x": 50,
-            "y": 50
-          },
-          "zoom": 100
         }
       }
     },

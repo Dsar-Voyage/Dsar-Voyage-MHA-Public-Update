@@ -9,6 +9,21 @@
     "region": "U.A. Campus",
     "complexityType": "complex",
     "detailType": "detailed",
+    "factions": [
+      "U.A. Faculty and Students"
+    ],
+    "images": {
+      "establishingShot": {
+        "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/1af74361-1745-4700-b007-6b1f60efefe9.png",
+        "crop": {
+          "focus": {
+            "x": 50,
+            "y": 50
+          },
+          "zoom": 100
+        }
+      }
+    },
     "areas": {
       "Gamma Gate": {
         "description": "The way into Training Ground Gamma: a heavy sliding gate in a plain concrete wall at the foot of the slope, about a kilometer west of the main building by campus road, with a bus turnaround, a roofed bus stop and a steel stair up the outside of the wall to the Control Tower for instructors. Pipes and tank tops show over the wall, and steam drifts out of the vents above it. Campus buses from the Campus Bus Terminal drop classes here for afternoon exercises, and the walk back to the main campus takes about fifteen minutes. Teams are split here before the gate opens, one sent in at each end, and the instructor reads out the rules from a clipboard while the pipes knock behind the wall. Outside bookings the gate is locked and the turnaround empty. A first-aid box and a fire extinguisher hang beside the gate, and a whistle on a cord hangs from the reader post. Through the gate a narrow lane runs into the Pipe Maze, past the open hall of the Factory Floor.",
@@ -84,21 +99,6 @@
               "zoom": 100
             }
           }
-        }
-      }
-    },
-    "factions": [
-      "U.A. Academy"
-    ],
-    "images": {
-      "establishingShot": {
-        "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/1af74361-1745-4700-b007-6b1f60efefe9.png",
-        "crop": {
-          "focus": {
-            "x": 50,
-            "y": 50
-          },
-          "zoom": 100
         }
       }
     },

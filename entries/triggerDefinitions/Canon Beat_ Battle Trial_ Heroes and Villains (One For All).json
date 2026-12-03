@@ -1,0 +1,36 @@
+{
+  "Canon Beat: Battle Trial: Heroes and Villains (One For All)": {
+    "name": "Canon Beat: Battle Trial: Heroes and Villains (One For All)",
+    "recurring": true,
+    "conditions": [
+      {
+        "type": "quest-status",
+        "questId": "Battle Trial: Heroes and Villains",
+        "operator": "equals",
+        "value": "accepted"
+      },
+      {
+        "type": "player-traits",
+        "operator": "contains",
+        "value": "U.A. Hero Course (Class 1-A)"
+      },
+      {
+        "type": "read-number",
+        "key": "currentDay",
+        "operator": "lessThanOrEqual",
+        "value": 3
+      },
+      {
+        "type": "player-traits",
+        "operator": "contains",
+        "value": "One For All Quirk"
+      }
+    ],
+    "effects": [
+      {
+        "type": "story",
+        "instruction": "Narrator only, canon beats of All Might's first battle trial while it runs (pressure the player can change, never forced): the class arrives in hero costumes for the first time. All Might draws teams by lot: two heroes must capture two villains or touch the paper bomb they guard inside the Training Building, with a time limit. First match: the player character and Ochaco Uraraka as heroes against Katsuki Bakugo and Tenya Iida as villains (Izuku Midoriya is not at U.A.). Bakugo, set on proving himself against the new rival, ignores the plan to hunt the player character; Iida plays the villain in earnest. How the match goes is the player's to decide. In review Momo explains why Iida did best. In a later match Shoto Todoroki freezes the whole building in one move. Only the four drawn students act in a round; the rest watch from the monitor room and never help either side. A student wrapped in capture tape is out of the round and stops acting."
+      }
+    ]
+  }
+}

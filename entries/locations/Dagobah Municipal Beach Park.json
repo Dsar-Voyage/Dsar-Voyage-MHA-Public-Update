@@ -9,6 +9,19 @@
     "region": "Musutafu",
     "complexityType": "complex",
     "detailType": "detailed",
+    "factions": [],
+    "images": {
+      "establishingShot": {
+        "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/d41573a1-5a0c-4a7a-a586-7bbed72bbc01.png",
+        "crop": {
+          "focus": {
+            "x": 50,
+            "y": 50
+          },
+          "zoom": 100
+        }
+      }
+    },
     "areas": {
       "Shoreline": {
         "description": "A long curve of sand between the seawall and the water, clean now except for what the tide brings in each night: driftwood, plastic bottles, tangled fishing line and the odd sandal. At low tide the wet sand stretches far out and joggers run along its firm edge; at high tide the waves reach the concrete wave-breakers stacked at each end, where crabs scuttle into the gaps. In the early morning a few people still walk the line with trash bags out of habit, and on weekends families set up umbrellas while little ones dig and squeal at the cold water. Away from the water the sand is soft and deep, which makes running or carrying anything across it hard work, and the dents of old dragging marks still show near the west end. At dusk the light turns gold over the bay and the Izu hills go dark across the water. Steps in the seawall lead up to the Seawall Promenade.",
@@ -65,19 +78,6 @@
               "zoom": 100
             }
           }
-        }
-      }
-    },
-    "factions": [],
-    "images": {
-      "establishingShot": {
-        "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/d41573a1-5a0c-4a7a-a586-7bbed72bbc01.png",
-        "crop": {
-          "focus": {
-            "x": 50,
-            "y": 50
-          },
-          "zoom": 100
         }
       }
     },

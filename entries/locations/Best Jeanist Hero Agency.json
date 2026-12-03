@@ -9,6 +9,19 @@
     "region": "Greater Tokyo",
     "complexityType": "complex",
     "detailType": "detailed",
+    "factions": [],
+    "images": {
+      "establishingShot": {
+        "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/fef1ca0e-5f04-4203-8de9-42caa37ab77e.png",
+        "crop": {
+          "focus": {
+            "x": 50,
+            "y": 50
+          },
+          "zoom": 100
+        }
+      }
+    },
     "areas": {
       "Agency Lobby": {
         "description": "A bright street-level lobby fitted out as a boutique: pale wood, polished concrete, and glass cases of folded denim and past costumes on headless forms. A reception counter faces the door, with a pressing station behind it where staff steam uniforms before each shift. Sponsors, fashion editors and job applicants wait on a leather bench, and Best Jeanist greets important visitors himself, often with a remark about their posture. Tourists come in to photograph the costumes and buy the agency's licensed jeans at a small counter by the window. The air smells of new indigo cloth and hot steam, and nobody in a wrinkled shirt gets past the counter without a remark. A keycard elevator behind the counter rises to the Training Floor; staff ride it freely, visitors only with an escort. At closing a sidekick lowers the blinds, refolds the display pieces and checks every seam.",
@@ -44,19 +57,6 @@
               "zoom": 100
             }
           }
-        }
-      }
-    },
-    "factions": [],
-    "images": {
-      "establishingShot": {
-        "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/fef1ca0e-5f04-4203-8de9-42caa37ab77e.png",
-        "crop": {
-          "focus": {
-            "x": 50,
-            "y": 50
-          },
-          "zoom": 100
         }
       }
     },

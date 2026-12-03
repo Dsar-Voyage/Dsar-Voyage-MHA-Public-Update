@@ -1,0 +1,20 @@
+{
+  "Shoot Style": {
+    "name": "Shoot Style",
+    "description": "Leg-based fighting at Full Cowl power: kicks that hit hard and fast while the arms stay free to block and grab. Strain: moderate.",
+    "requirements": [
+      {
+        "type": "trait",
+        "variable": "One For All: Shoot Style",
+        "amount": 1
+      },
+      {
+        "type": "skill",
+        "variable": "Quirk Control",
+        "amount": 18
+      }
+    ],
+    "bonus": 7,
+    "cooldown": 0
+  }
+}

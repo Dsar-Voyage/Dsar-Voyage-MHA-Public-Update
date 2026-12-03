@@ -1,0 +1,30 @@
+{
+  "One For All: on the road": {
+    "name": "One For All: on the road",
+    "recurring": true,
+    "conditions": [
+      {
+        "type": "player-traits",
+        "operator": "contains",
+        "value": "One For All Quirk"
+      },
+      {
+        "type": "read-number",
+        "key": "currentDay",
+        "operator": "greaterThanOrEqual",
+        "value": 372
+      },
+      {
+        "type": "player-traits",
+        "operator": "notContains",
+        "value": "One For All: Full Cowl 45%"
+      }
+    ],
+    "effects": [
+      {
+        "type": "story",
+        "instruction": "Narrator only: if the player character left U.A. to hunt alone, they remain away until Class 1-A comes to bring them home: no classes, attendance or curfew; nobody returns them to campus, the dorms or Musutafu unless the player chooses it. U.A. is a refugee shelter they keep away from: a patrol never ends at its gate or with a check-in there; a patrol \"away from U.A.\" goes to a district far from it (Musutafu Station District, the Highway Outlets, Hosu). A skip or time jump lands where they were, never in their dorm room. Whatever the story already settled stands: a villain the player character already caught stays caught, and a later event about them plays only what is left. Villains with a canon event still ahead (Muscular, Lady Nagant, the Mansion's escapees) never show up on a patrol before that event. Never spend the player character's money unless the player asks, and never make promises or plans in the player character's voice."
+      }
+    ]
+  }
+}

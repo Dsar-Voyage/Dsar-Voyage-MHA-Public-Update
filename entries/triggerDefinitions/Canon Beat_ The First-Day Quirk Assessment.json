@@ -14,6 +14,11 @@
         "key": "currentDay",
         "operator": "lessThanOrEqual",
         "value": 2
+      },
+      {
+        "type": "player-traits",
+        "operator": "notContains",
+        "value": "One For All Quirk"
       }
     ],
     "effects": [
@@ -23,7 +28,7 @@
       },
       {
         "type": "story",
-        "instruction": "Narrator only: Aizawa notes each student's result once, as they finish an event; after the player's turn his eyes and his clipboard are on whoever is testing, not on the player. The softball throw is never skipped or summarized: Izuku's second throw uses his Quirk through one fingertip for 705.3 m, the fingertip purple and broken. The player does all eight events too; Aizawa calls the last event or the ranking only after all eight of the player's results are in. Uraraka's infinity is the top ball throw; Izuku's 705.3 m is second. The eight: 50 m dash, grip strength, standing long jump, side steps, ball throw, endurance run, sit-ups, seated toe-touch. A finished event is never redone or retried unless the player asks."
+        "instruction": "Narrator only: Aizawa notes each student's result once, as they finish an event; after the player's turn his eyes and his clipboard are on whoever is testing, not on the player. The softball throw is never skipped or summarized: Izuku's second throw uses his Quirk through one fingertip for 705.3 m, the fingertip purple and broken. The player does all eight events too; Aizawa calls the last event or the ranking only after all eight of the player's results are in. Uraraka's infinity is the top ball throw; Izuku's 705.3 m is second. Aizawa never lists the events ahead: he calls them one at a time, in the order the step note gives, and the player character attempts each one themselves, group events included. A finished event is never redone or retried unless the player asks."
       }
     ]
   }

@@ -9,6 +9,19 @@
     "region": "Greater Tokyo",
     "complexityType": "complex",
     "detailType": "detailed",
+    "factions": [],
+    "images": {
+      "establishingShot": {
+        "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/7d41d9e1-a455-4508-a7d0-79ec6f1c2d4f.png",
+        "crop": {
+          "focus": {
+            "x": 50,
+            "y": 50
+          },
+          "zoom": 100
+        }
+      }
+    },
     "areas": {
       "Narrow Alley": {
         "description": "A lane two arms' widths across, running between six-story buildings to a dead end at a chain-link fence, with a ramen shop's back door, a rusting fire escape and the stairwell to a row of weekly rooms opening onto it. Air-conditioner units drip from above, garbage bins line one wall, and a single caged bulb lights the middle stretch. Cooks step out for smoke breaks between lunch and dinner service and trade gossip about who has paid the weekly fee; delivery riders cut through on foot with their bags. After midnight the alley is empty except for cats and the odd drunk looking for a shortcut, and the bulb throws long shadows past the bins. The walls throw every footstep back, so anyone at the far end hears a visitor coming long before seeing them. The fire escape is the way up: it climbs past the weekly rooms to the Water Tank Rooftops.",
@@ -63,19 +76,6 @@
               "zoom": 100
             }
           }
-        }
-      }
-    },
-    "factions": [],
-    "images": {
-      "establishingShot": {
-        "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/7d41d9e1-a455-4508-a7d0-79ec6f1c2d4f.png",
-        "crop": {
-          "focus": {
-            "x": 50,
-            "y": 50
-          },
-          "zoom": 100
         }
       }
     },

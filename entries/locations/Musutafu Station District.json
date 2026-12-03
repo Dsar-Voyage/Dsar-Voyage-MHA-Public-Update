@@ -9,6 +9,22 @@
     "region": "Musutafu",
     "complexityType": "complex",
     "detailType": "detailed",
+    "factions": [
+      "Japanese Police",
+      "Villain Brokers"
+    ],
+    "images": {
+      "establishingShot": {
+        "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/e775a20c-184e-4152-a50c-7cc4905ce360.png",
+        "crop": {
+          "focus": {
+            "x": 50,
+            "y": 50
+          },
+          "zoom": 100
+        }
+      }
+    },
     "areas": {
       "Station Concourse": {
         "description": "A long, bright hall of ticket gates, departure boards, kiosks and coin lockers under a curved glass roof, with the shinkansen platforms above and the local lines below. Exits lead north to the Convenience Store Corner and the bus terminal, and south to the Hero Merch Arcade. From seven to nine and five to eight the hall is packed with commuters in suits and local students in school uniforms; U.A. students come through on weekends, and on Sunday evenings they cross it in groups toward the buses back up the hill. Between rushes it holds shoppers, tourists with rolling cases and retirees waiting for friends under the big clock. Station staff watch the gates, make announcements and help lost travelers, and a cleaner with a wide mop works the floor all day. Everyone stands on the left of the escalators and walks on the right, and anyone who blocks the flow gets glared at. The departure chime for the Tokyo trains is a short rising melody that regulars can hum.",
@@ -248,22 +264,6 @@
           "Station Concourse",
           "Convenience Store Corner"
         ]
-      }
-    },
-    "factions": [
-      "Japanese Police",
-      "Villain Brokers"
-    ],
-    "images": {
-      "establishingShot": {
-        "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/e775a20c-184e-4152-a50c-7cc4905ce360.png",
-        "crop": {
-          "focus": {
-            "x": 50,
-            "y": 50
-          },
-          "zoom": 100
-        }
       }
     },
     "initialKnown": true

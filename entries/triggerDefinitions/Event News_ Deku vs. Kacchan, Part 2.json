@@ -1,0 +1,34 @@
+{
+  "Event News: Deku vs. Kacchan, Part 2": {
+    "name": "Event News: Deku vs. Kacchan, Part 2",
+    "conditions": [
+      {
+        "type": "read-number",
+        "key": "currentDay",
+        "operator": "greaterThanOrEqual",
+        "value": 171
+      },
+      {
+        "type": "read-boolean",
+        "key": "done_deku_vs_kacchan_2",
+        "operator": "equals",
+        "value": false
+      },
+      {
+        "type": "narrative-event-status",
+        "eventId": "deku_vs_kacchan_2",
+        "operator": "notEquals",
+        "value": "active"
+      },
+      {
+        "type": "read-boolean",
+        "key": "done_provisional_license_exam",
+        "operator": "equals",
+        "value": true
+      }
+    ],
+    "effects": [],
+    "recurring": false,
+    "script": "(function(){const K='due_deku_vs_kacchan_2',d=check({type:'read-number',key:'currentDay'})||1;if(storage[K]===undefined){storage[K]=Math.max(171,d+1);}if(d<storage[K]){skip=true;return;}/*eg*/const UA=check({type:'read-boolean',key:'offCampus'})!==true&&/\"U\\.A\\. /.test(JSON.stringify(check({type:'player-traits'})||''));const AUD=(UA);const tk=check({type:'game-tick'})||0,SA=(typeof storage.skipTick==='number'&&tk-storage.skipTick<=3)||(typeof storage.skipAsk==='number'&&tk-storage.skipAsk<=3);if(AUD&&!SA&&!(check({type:'read-boolean',key:'live_'})===true)&&d<storage[K]+2){skip=true;return;}effects.push(...[{\"type\": \"write-boolean\", \"key\": \"done_deku_vs_kacchan_2\", \"operator\": \"set\", \"value\": true}, {\"type\": \"story\", \"instruction\": \"Off-screen, dorm residents learn that Katsuki Bakugo and Izuku Midoriya broke curfew and fought at Ground Beta after the license exam. Shota Aizawa assigns four days of house arrest and dorm cleaning to Katsuki and three to Izuku, unless the story changed their conduct. Classmates notice their absence from lessons. Narrator only, background the player does not know: All Might settles Katsuki's guilt over his retirement and confirms the private truth of One For All to him. That explanation stays with the three participants and any genuinely established witnesses; no broadcast or dorm rumor supplies it.\"}]);})();"
+  }
+}

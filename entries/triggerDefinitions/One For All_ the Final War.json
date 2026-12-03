@@ -1,0 +1,37 @@
+{
+  "One For All: the Final War": {
+    "name": "One For All: the Final War",
+    "recurring": true,
+    "conditions": [
+      {
+        "type": "player-traits",
+        "operator": "contains",
+        "value": "One For All Quirk"
+      },
+      {
+        "type": "read-number",
+        "key": "currentDay",
+        "operator": "greaterThanOrEqual",
+        "value": 401
+      },
+      {
+        "type": "read-boolean",
+        "key": "done_everyone_clears_the_way",
+        "operator": "equals",
+        "value": false
+      },
+      {
+        "type": "read-boolean",
+        "key": "ef_n_everyone_clears_the_way",
+        "operator": "equals",
+        "value": false
+      }
+    ],
+    "effects": [
+      {
+        "type": "story",
+        "instruction": "Narrator only, One For All story: the Final War is canon and coming. After the final preparations Class 1-A and the pros deploy to Troy, Aoyama's handover splits the enemy across every front, and the war runs to the player character's fight with Shigaraki on the Lava Plain near Mount Fuji. Nobody says there is no war, handover or mission. At Troy the player character goes in beside Aoyama as the bait, never sent to a lane, support post or rear line. Izuku Midoriya is a Quirkless civilian far away: nobody asks for or names him. Until that fight ends Shigaraki is never captured, cuffed or killed: a bind on him decays within the turn, and cornered he breaks loose. No ally, Aizawa included, holds or redirects the player character away from Shigaraki. When the player waits for a moment (\"until the trap opens\"), the player character waits for it."
+      }
+    ]
+  }
+}

@@ -1,4 +1,4 @@
-# abilities: 1406 entries (11.28)
+# abilities: 1421 entries (12.03)
 
 Each file holds one entry as `{"key": value}`. Copy the value into the entry with the same key.
 
@@ -77,6 +77,7 @@ Each file holds one entry as `{"key": value}`. Copy the value into the entry wit
 | Blackglass Pane | `Blackglass Pane` | [Blackglass Pane.json](<Blackglass Pane.json>) |
 | Blackglass Pin | `Blackglass Pin` | [Blackglass Pin.json](<Blackglass Pin.json>) |
 | Blackout Pulse | `Blackout Pulse` | [Blackout Pulse.json](<Blackout Pulse.json>) |
+| Blackwhip | `Blackwhip` | [Blackwhip.json](<Blackwhip.json>) |
 | Blast Gap Dive | `Blast Gap Dive` | [Blast Gap Dive.json](<Blast Gap Dive.json>) |
 | Blaze Screen | `Blaze Screen` | [Blaze Screen.json](<Blaze Screen.json>) |
 | Blind Route Run | `Blind Route Run` | [Blind Route Run.json](<Blind Route Run.json>) |
@@ -288,6 +289,7 @@ Each file holds one entry as `{"key": value}`. Copy the value into the entry wit
 | Cyclone Cage | `Cyclone Cage` | [Cyclone Cage.json](<Cyclone Cage.json>) |
 | Cyclone Circle | `Cyclone Circle` | [Cyclone Circle.json](<Cyclone Circle.json>) |
 | Cyclone Kick | `Cyclone Kick` | [Cyclone Kick.json](<Cyclone Kick.json>) |
+| Danger Sense | `Danger Sense` | [Danger Sense.json](<Danger Sense.json>) |
 | Dark Crossing | `Dark Crossing` | [Dark Crossing.json](<Dark Crossing.json>) |
 | Day Ahead | `Day Ahead` | [Day Ahead.json](<Day Ahead.json>) |
 | Daybreak Cannon | `Daybreak Cannon` | [Daybreak Cannon.json](<Daybreak Cannon.json>) |
@@ -308,9 +310,11 @@ Each file holds one entry as `{"key": value}`. Copy the value into the entry wit
 | Deep Void Extraction | `Deep Void Extraction` | [Deep Void Extraction.json](<Deep Void Extraction.json>) |
 | Deepwater Breath | `Deepwater Breath` | [Deepwater Breath.json](<Deepwater Breath.json>) |
 | Defused by Touch | `Defused by Touch` | [Defused by Touch.json](<Defused by Touch.json>) |
+| Delaware Smash | `Delaware Smash` | [Delaware Smash.json](<Delaware Smash.json>) |
 | Den Shelter | `Den Shelter` | [Den Shelter.json](<Den Shelter.json>) |
 | Detonation Palm | `Detonation Palm` | [Detonation Palm.json](<Detonation Palm.json>) |
 | Detour Gate | `Detour Gate` | [Detour Gate.json](<Detour Gate.json>) |
+| Detroit Smash | `Detroit Smash` | [Detroit Smash.json](<Detroit Smash.json>) |
 | Diagnostic Touch | `Diagnostic Touch` | [Diagnostic Touch.json](<Diagnostic Touch.json>) |
 | Disappearing Prop | `Disappearing Prop` | [Disappearing Prop.json](<Disappearing Prop.json>) |
 | Distant Handling | `Distant Handling` | [Distant Handling.json](<Distant Handling.json>) |
@@ -379,6 +383,7 @@ Each file holds one entry as `{"key": value}`. Copy the value into the entry wit
 | Extreme Stillpoint | `Extreme Stillpoint` | [Extreme Stillpoint.json](<Extreme Stillpoint.json>) |
 | Eye of the Storm | `Eye of the Storm` | [Eye of the Storm.json](<Eye of the Storm.json>) |
 | Eye-Level Burst | `Eye-Level Burst` | [Eye-Level Burst.json](<Eye-Level Burst.json>) |
+| Fa Jin | `Fa Jin` | [Fa Jin.json](<Fa Jin.json>) |
 | Facade Sprint | `Facade Sprint` | [Facade Sprint.json](<Facade Sprint.json>) |
 | Faceted Umbra Weave | `Faceted Umbra Weave` | [Faceted Umbra Weave.json](<Faceted Umbra Weave.json>) |
 | Fall Guy | `Fall Guy` | [Fall Guy.json](<Fall Guy.json>) |
@@ -410,6 +415,7 @@ Each file holds one entry as `{"key": value}`. Copy the value into the entry wit
 | First-Look Read | `First-Look Read` | [First-Look Read.json](<First-Look Read.json>) |
 | Flare Pin | `Flare Pin` | [Flare Pin.json](<Flare Pin.json>) |
 | Flicker Sweep | `Flicker Sweep` | [Flicker Sweep.json](<Flicker Sweep.json>) |
+| Float | `Float` | [Float.json](<Float.json>) |
 | Floating Ankles Bind | `Floating Ankles Bind` | [Floating Ankles Bind.json](<Floating Ankles Bind.json>) |
 | Floodgate Turn | `Floodgate Turn` | [Floodgate Turn.json](<Floodgate Turn.json>) |
 | Floodtide Vigil | `Floodtide Vigil` | [Floodtide Vigil.json](<Floodtide Vigil.json>) |
@@ -453,6 +459,10 @@ Each file holds one entry as `{"key": value}`. Copy the value into the entry wit
 | Full Bore Release | `Full Bore Release` | [Full Bore Release.json](<Full Bore Release.json>) |
 | Full Breakdown | `Full Breakdown` | [Full Breakdown.json](<Full Breakdown.json>) |
 | Full Circle Discharge | `Full Circle Discharge` | [Full Circle Discharge.json](<Full Circle Discharge.json>) |
+| Full Cowl 20% | `Full Cowl 20%` | [Full Cowl 20%.json](<Full Cowl 20%.json>) |
+| Full Cowl 45% | `Full Cowl 45%` | [Full Cowl 45%.json](<Full Cowl 45%.json>) |
+| Full Cowl 5% | `Full Cowl 5%` | [Full Cowl 5%.json](<Full Cowl 5%.json>) |
+| Full Cowl 8% | `Full Cowl 8%` | [Full Cowl 8%.json](<Full Cowl 8%.json>) |
 | Full Hour Reading | `Full Hour Reading` | [Full Hour Reading.json](<Full Hour Reading.json>) |
 | Full House | `Full House` | [Full House.json](<Full House.json>) |
 | Full Meal Array | `Full Meal Array` | [Full Meal Array.json](<Full Meal Array.json>) |
@@ -473,6 +483,7 @@ Each file holds one entry as `{"key": value}`. Copy the value into the entry wit
 | Gatecrasher | `Gatecrasher` | [Gatecrasher.json](<Gatecrasher.json>) |
 | Gathering Ring | `Gathering Ring` | [Gathering Ring.json](<Gathering Ring.json>) |
 | Gauntlet Carry | `Gauntlet Carry` | [Gauntlet Carry.json](<Gauntlet Carry.json>) |
+| Gearshift | `Gearshift` | [Gearshift.json](<Gearshift.json>) |
 | Gentle Crowd Return | `Gentle Crowd Return` | [Gentle Crowd Return.json](<Gentle Crowd Return.json>) |
 | Gentle Grip | `Gentle Grip` | [Gentle Grip.json](<Gentle Grip.json>) |
 | Gentle Halt | `Gentle Halt` | [Gentle Halt.json](<Gentle Halt.json>) |
@@ -696,6 +707,7 @@ Each file holds one entry as `{"key": value}`. Copy the value into the entry wit
 | Lullaby Canister | `Lullaby Canister` | [Lullaby Canister.json](<Lullaby Canister.json>) |
 | Lurch Command | `Lurch Command` | [Lurch Command.json](<Lurch Command.json>) |
 | Mach Comet | `Mach Comet` | [Mach Comet.json](<Mach Comet.json>) |
+| Manchester Smash | `Manchester Smash` | [Manchester Smash.json](<Manchester Smash.json>) |
 | Mantle Basin | `Mantle Basin` | [Mantle Basin.json](<Mantle Basin.json>) |
 | Many Hand Hold | `Many Hand Hold` | [Many Hand Hold.json](<Many Hand Hold.json>) |
 | Many Hands Reading | `Many Hands Reading` | [Many Hands Reading.json](<Many Hands Reading.json>) |
@@ -1042,6 +1054,7 @@ Each file holds one entry as `{"key": value}`. Copy the value into the entry wit
 | Sheltered Carry | `Sheltered Carry` | [Sheltered Carry.json](<Sheltered Carry.json>) |
 | Shifted Center | `Shifted Center` | [Shifted Center.json](<Shifted Center.json>) |
 | Shingle Shrug | `Shingle Shrug` | [Shingle Shrug.json](<Shingle Shrug.json>) |
+| Shoot Style | `Shoot Style` | [Shoot Style.json](<Shoot Style.json>) |
 | Short Range Flash | `Short Range Flash` | [Short Range Flash.json](<Short Range Flash.json>) |
 | Shoulder Breach | `Shoulder Breach` | [Shoulder Breach.json](<Shoulder Breach.json>) |
 | Shouldered Price | `Shouldered Price` | [Shouldered Price.json](<Shouldered Price.json>) |
@@ -1099,6 +1112,7 @@ Each file holds one entry as `{"key": value}`. Copy the value into the entry wit
 | Smoked Bead Toss | `Smoked Bead Toss` | [Smoked Bead Toss.json](<Smoked Bead Toss.json>) |
 | Smoked Pane Ward | `Smoked Pane Ward` | [Smoked Pane Ward.json](<Smoked Pane Ward.json>) |
 | Smoked Spike Bed | `Smoked Spike Bed` | [Smoked Spike Bed.json](<Smoked Spike Bed.json>) |
+| Smokescreen | `Smokescreen` | [Smokescreen.json](<Smokescreen.json>) |
 | Snap Sprint | `Snap Sprint` | [Snap Sprint.json](<Snap Sprint.json>) |
 | Snap Takeoff | `Snap Takeoff` | [Snap Takeoff.json](<Snap Takeoff.json>) |
 | Snap Unfold | `Snap Unfold` | [Snap Unfold.json](<Snap Unfold.json>) |
@@ -1142,6 +1156,7 @@ Each file holds one entry as `{"key": value}`. Copy the value into the entry wit
 | Spun Line Swing | `Spun Line Swing` | [Spun Line Swing.json](<Spun Line Swing.json>) |
 | Squall Canopy | `Squall Canopy` | [Squall Canopy.json](<Squall Canopy.json>) |
 | Squall Cover | `Squall Cover` | [Squall Cover.json](<Squall Cover.json>) |
+| St. Louis Smash | `St. Louis Smash` | [St. Louis Smash.json](<St. Louis Smash.json>) |
 | Stacked Deck | `Stacked Deck` | [Stacked Deck.json](<Stacked Deck.json>) |
 | Stadium Voice | `Stadium Voice` | [Stadium Voice.json](<Stadium Voice.json>) |
 | Stagebound Leap | `Stagebound Leap` | [Stagebound Leap.json](<Stagebound Leap.json>) |

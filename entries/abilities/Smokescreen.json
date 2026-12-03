@@ -1,0 +1,20 @@
+{
+  "Smokescreen": {
+    "name": "Smokescreen",
+    "description": "Thick smoke pours from the user and fills a room or a street corner, blocking sight for everyone but the user's sense of where things are. Strain: moderate.",
+    "requirements": [
+      {
+        "type": "trait",
+        "variable": "One For All: Vestiges' Quirks",
+        "amount": 1
+      },
+      {
+        "type": "skill",
+        "variable": "Quirk Control",
+        "amount": 30
+      }
+    ],
+    "bonus": 6,
+    "cooldown": 0
+  }
+}

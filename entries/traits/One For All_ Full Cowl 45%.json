@@ -1,0 +1,22 @@
+{
+  "One For All: Full Cowl 45%": {
+    "name": "One For All: Full Cowl 45%",
+    "description": "💥 For the last fight your body holds 45%.",
+    "traitNarrativeEffects": "Rules: the PC's safe Full Cowl limit is 45%.",
+    "attributes": [],
+    "skills": [
+      {
+        "skill": "Quirk Control",
+        "modifier": 5
+      }
+    ],
+    "resources": [],
+    "abilities": [
+      "Full Cowl 45%"
+    ],
+    "startingItems": [],
+    "unlockedBy": [],
+    "excludedBy": [],
+    "requirements": []
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "Danger Sense": {
+    "name": "Danger Sense",
+    "description": "A jolt warns the user of any nearby intent to harm them or someone close, giving a moment to react; it never reads thoughts. Strain: light.",
+    "requirements": [
+      {
+        "type": "trait",
+        "variable": "One For All: Vestiges' Quirks",
+        "amount": 1
+      },
+      {
+        "type": "skill",
+        "variable": "Quirk Control",
+        "amount": 30
+      }
+    ],
+    "bonus": 6,
+    "cooldown": 0
+  }
+}

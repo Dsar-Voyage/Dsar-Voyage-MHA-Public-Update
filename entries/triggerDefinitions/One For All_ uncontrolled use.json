@@ -1,0 +1,29 @@
+{
+  "One For All: uncontrolled use": {
+    "name": "One For All: uncontrolled use",
+    "recurring": true,
+    "conditions": [
+      {
+        "type": "player-traits",
+        "operator": "contains",
+        "value": "One For All Quirk"
+      },
+      {
+        "type": "player-traits",
+        "operator": "notContains",
+        "value": "One For All: Full Cowl 5%"
+      },
+      {
+        "type": "action-text",
+        "operator": "regex",
+        "value": "^(?!.*(%|tiny|little|fraction|ercent))(?=.*(One For All|[Ff]ull (power|force)|[Ss]mash|SMASH))"
+      }
+    ],
+    "effects": [
+      {
+        "type": "story",
+        "instruction": "Narrator only: if the player character uses One For All this turn, it is uncontrolled 100%: it hits with full force AND breaks the bones of the arm or leg that threw it, this turn, on the page (a major injury: the limb hangs useless and cannot grip, punch or hold capture tape until Recovery Girl mends it). Never let the limb hold or merely ache. As with Izuku in canon, the break never benches them: they may finish a test or exercise with it, and Recovery Girl mends it the same day (it costs stamina); she scolds, but never bars them from class, tests or training. A turn without a real use changes nothing."
+      }
+    ]
+  }
+}

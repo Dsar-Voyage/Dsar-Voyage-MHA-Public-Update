@@ -1,0 +1,31 @@
+{
+  "One For All: stage Shoot Style": {
+    "name": "One For All: stage Shoot Style",
+    "recurring": false,
+    "conditions": [
+      {
+        "type": "player-traits",
+        "operator": "contains",
+        "value": "One For All Quirk"
+      },
+      {
+        "type": "read-boolean",
+        "key": "done_provisional_license_exam",
+        "operator": "equals",
+        "value": true
+      }
+    ],
+    "effects": [
+      {
+        "type": "player-traits",
+        "operator": "add",
+        "value": "One For All: Shoot Style",
+        "target": "satisfyingPlayers"
+      },
+      {
+        "type": "story",
+        "instruction": "Narrator only: after what just happened the PC has earned a new level of One For All (Shoot Style); show it the next time they reach for the power, as a discovery, never as a menu."
+      }
+    ]
+  }
+}

@@ -9,6 +9,21 @@
     "region": "Kamino and Yokohama",
     "complexityType": "complex",
     "detailType": "detailed",
+    "factions": [
+      "Villain Brokers"
+    ],
+    "images": {
+      "establishingShot": {
+        "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/e5e23532-557e-48d6-996a-9a95a5601984.png",
+        "crop": {
+          "focus": {
+            "x": 50,
+            "y": 50
+          },
+          "zoom": 100
+        }
+      }
+    },
     "areas": {
       "Shopping Street": {
         "description": "A covered shopping arcade three blocks long, its glass roof yellowed and leaking in places, with buckets set out under the worst drips on rainy days. Half the shutters stay down, some sprayed with old graffiti; the open shops are a tofu maker, a pharmacy, a hundred-yen store, a tailor, a pachinko parlor at the far end and an electronics shop whose speakers loop the same jingle all day. Retirees shop here in the morning and sit on the benches to talk; schoolchildren cut through in the afternoon, and the tofu maker sells out of fried tofu by noon. The police box stands at the entrance, its two officers rarely outside it, and the pro hero Rock Lock walks the arcade on his rounds, greeting the shopkeepers by name. After the shutters come down at dusk, the arcade lights flicker over an empty walkway. Gaps between the shuttered shops lead out into the Backstreets. The arcade smells of soy, damp concrete and the tailor's steam iron.",
@@ -141,21 +156,6 @@
               "zoom": 100
             }
           }
-        }
-      }
-    },
-    "factions": [
-      "Villain Brokers"
-    ],
-    "images": {
-      "establishingShot": {
-        "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/e5e23532-557e-48d6-996a-9a95a5601984.png",
-        "crop": {
-          "focus": {
-            "x": 50,
-            "y": 50
-          },
-          "zoom": 100
         }
       }
     },

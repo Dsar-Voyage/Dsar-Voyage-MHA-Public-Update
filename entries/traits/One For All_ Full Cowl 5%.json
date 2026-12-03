@@ -1,0 +1,23 @@
+{
+  "One For All: Full Cowl 5%": {
+    "name": "One For All: Full Cowl 5%",
+    "description": "🌀 Gran Torino taught you to stop thinking of One For All as a punch: let it run through your whole body. Up to 5% everywhere at once, no broken bones.",
+    "traitNarrativeEffects": "Rules: One For All runs through the PC's whole body at up to 5% without injury: faster, stronger, quicker to react. Above 5% the old rule applies (100% and a broken limb).",
+    "attributes": [],
+    "skills": [
+      {
+        "skill": "Quirk Control",
+        "modifier": 10
+      }
+    ],
+    "resources": [],
+    "abilities": [
+      "Full Cowl 5%",
+      "St. Louis Smash"
+    ],
+    "startingItems": [],
+    "unlockedBy": [],
+    "excludedBy": [],
+    "requirements": []
+  }
+}

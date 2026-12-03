@@ -1,4 +1,4 @@
-# triggerDefinitions: 1028 entries (11.28)
+# triggerDefinitions: 1065 entries (12.03)
 
 Each file holds one entry as `{"key": value}`. Copy the value into the entry with the same key.
 
@@ -10,6 +10,7 @@ Each file holds one entry as `{"key": value}`. Copy the value into the entry wit
 | Battle Trial: missed (Class 1-A) | `Battle Trial: missed (Class 1-A)` | [Battle Trial_ missed (Class 1-A).json](<Battle Trial_ missed (Class 1-A).json>) |
 | Battle Trial: missed (Class 1-B) | `Battle Trial: missed (Class 1-B)` | [Battle Trial_ missed (Class 1-B).json](<Battle Trial_ missed (Class 1-B).json>) |
 | Battle Trial: one round each (Class 1-A) | `Battle Trial: one round each (Class 1-A)` | [Battle Trial_ one round each (Class 1-A).json](<Battle Trial_ one round each (Class 1-A).json>) |
+| Battle Trial: one round each (Class 1-A) (One For All) | `Battle Trial: one round each (Class 1-A) (One For All)` | [Battle Trial_ one round each (Class 1-A) (One For All).json](<Battle Trial_ one round each (Class 1-A) (One For All).json>) |
 | Battle Trial: one round each (Class 1-A) [2v2 Kirishima] | `Battle Trial: one round each (Class 1-A) [2v2 Kirishima]` | [Battle Trial_ one round each (Class 1-A) [2v2 Kirishima].json](<Battle Trial_ one round each (Class 1-A) [2v2 Kirishima].json>) |
 | Battle Trial: one round each (Class 1-A) [2v2 Sero] | `Battle Trial: one round each (Class 1-A) [2v2 Sero]` | [Battle Trial_ one round each (Class 1-A) [2v2 Sero].json](<Battle Trial_ one round each (Class 1-A) [2v2 Sero].json>) |
 | Battle Trial: one round each (Class 1-B) | `Battle Trial: one round each (Class 1-B)` | [Battle Trial_ one round each (Class 1-B).json](<Battle Trial_ one round each (Class 1-B).json>) |
@@ -18,6 +19,7 @@ Each file holds one entry as `{"key": value}`. Copy the value into the entry wit
 | Battle Trial: over (Class 1-A) | `Battle Trial: over (Class 1-A)` | [Battle Trial_ over (Class 1-A).json](<Battle Trial_ over (Class 1-A).json>) |
 | Battle Trial: over (Class 1-B) | `Battle Trial: over (Class 1-B)` | [Battle Trial_ over (Class 1-B).json](<Battle Trial_ over (Class 1-B).json>) |
 | Battle Trial: round 1 (Class 1-A) | `Battle Trial: round 1 (Class 1-A)` | [Battle Trial_ round 1 (Class 1-A).json](<Battle Trial_ round 1 (Class 1-A).json>) |
+| Battle Trial: round 1 (Class 1-A) (One For All) | `Battle Trial: round 1 (Class 1-A) (One For All)` | [Battle Trial_ round 1 (Class 1-A) (One For All).json](<Battle Trial_ round 1 (Class 1-A) (One For All).json>) |
 | Battle Trial: round 1 (Class 1-A) [2v2 Kirishima] | `Battle Trial: round 1 (Class 1-A) [2v2 Kirishima]` | [Battle Trial_ round 1 (Class 1-A) [2v2 Kirishima].json](<Battle Trial_ round 1 (Class 1-A) [2v2 Kirishima].json>) |
 | Battle Trial: round 1 (Class 1-A) [2v2 Sero] | `Battle Trial: round 1 (Class 1-A) [2v2 Sero]` | [Battle Trial_ round 1 (Class 1-A) [2v2 Sero].json](<Battle Trial_ round 1 (Class 1-A) [2v2 Sero].json>) |
 | Battle Trial: round 1 (Class 1-B) | `Battle Trial: round 1 (Class 1-B)` | [Battle Trial_ round 1 (Class 1-B).json](<Battle Trial_ round 1 (Class 1-B).json>) |
@@ -26,6 +28,7 @@ Each file holds one entry as `{"key": value}`. Copy the value into the entry wit
 | Battle Trial: round 1 ends (Class 1-A) | `Battle Trial: round 1 ends (Class 1-A)` | [Battle Trial_ round 1 ends (Class 1-A).json](<Battle Trial_ round 1 ends (Class 1-A).json>) |
 | Battle Trial: round 1 ends (Class 1-B) | `Battle Trial: round 1 ends (Class 1-B)` | [Battle Trial_ round 1 ends (Class 1-B).json](<Battle Trial_ round 1 ends (Class 1-B).json>) |
 | Battle Trial: round 2 (Class 1-A) | `Battle Trial: round 2 (Class 1-A)` | [Battle Trial_ round 2 (Class 1-A).json](<Battle Trial_ round 2 (Class 1-A).json>) |
+| Battle Trial: round 2 (Class 1-A) (One For All) | `Battle Trial: round 2 (Class 1-A) (One For All)` | [Battle Trial_ round 2 (Class 1-A) (One For All).json](<Battle Trial_ round 2 (Class 1-A) (One For All).json>) |
 | Battle Trial: round 2 (Class 1-A) [2v2 Kirishima] | `Battle Trial: round 2 (Class 1-A) [2v2 Kirishima]` | [Battle Trial_ round 2 (Class 1-A) [2v2 Kirishima].json](<Battle Trial_ round 2 (Class 1-A) [2v2 Kirishima].json>) |
 | Battle Trial: round 2 (Class 1-A) [2v2 Sero] | `Battle Trial: round 2 (Class 1-A) [2v2 Sero]` | [Battle Trial_ round 2 (Class 1-A) [2v2 Sero].json](<Battle Trial_ round 2 (Class 1-A) [2v2 Sero].json>) |
 | Battle Trial: round 2 (Class 1-B) | `Battle Trial: round 2 (Class 1-B)` | [Battle Trial_ round 2 (Class 1-B).json](<Battle Trial_ round 2 (Class 1-B).json>) |
@@ -34,6 +37,7 @@ Each file holds one entry as `{"key": value}`. Copy the value into the entry wit
 | Battle Trial: round 2 ends (Class 1-A) | `Battle Trial: round 2 ends (Class 1-A)` | [Battle Trial_ round 2 ends (Class 1-A).json](<Battle Trial_ round 2 ends (Class 1-A).json>) |
 | Battle Trial: round 2 ends (Class 1-B) | `Battle Trial: round 2 ends (Class 1-B)` | [Battle Trial_ round 2 ends (Class 1-B).json](<Battle Trial_ round 2 ends (Class 1-B).json>) |
 | Battle Trial: round 3 (Class 1-A) | `Battle Trial: round 3 (Class 1-A)` | [Battle Trial_ round 3 (Class 1-A).json](<Battle Trial_ round 3 (Class 1-A).json>) |
+| Battle Trial: round 3 (Class 1-A) (One For All) | `Battle Trial: round 3 (Class 1-A) (One For All)` | [Battle Trial_ round 3 (Class 1-A) (One For All).json](<Battle Trial_ round 3 (Class 1-A) (One For All).json>) |
 | Battle Trial: round 3 (Class 1-A) [2v2 Kirishima] | `Battle Trial: round 3 (Class 1-A) [2v2 Kirishima]` | [Battle Trial_ round 3 (Class 1-A) [2v2 Kirishima].json](<Battle Trial_ round 3 (Class 1-A) [2v2 Kirishima].json>) |
 | Battle Trial: round 3 (Class 1-A) [2v2 Sero] | `Battle Trial: round 3 (Class 1-A) [2v2 Sero]` | [Battle Trial_ round 3 (Class 1-A) [2v2 Sero].json](<Battle Trial_ round 3 (Class 1-A) [2v2 Sero].json>) |
 | Battle Trial: round 3 (Class 1-B) | `Battle Trial: round 3 (Class 1-B)` | [Battle Trial_ round 3 (Class 1-B).json](<Battle Trial_ round 3 (Class 1-B).json>) |
@@ -42,6 +46,7 @@ Each file holds one entry as `{"key": value}`. Copy the value into the entry wit
 | Battle Trial: round 3 ends (Class 1-A) | `Battle Trial: round 3 ends (Class 1-A)` | [Battle Trial_ round 3 ends (Class 1-A).json](<Battle Trial_ round 3 ends (Class 1-A).json>) |
 | Battle Trial: round 3 ends (Class 1-B) | `Battle Trial: round 3 ends (Class 1-B)` | [Battle Trial_ round 3 ends (Class 1-B).json](<Battle Trial_ round 3 ends (Class 1-B).json>) |
 | Battle Trial: round 4 (Class 1-A) | `Battle Trial: round 4 (Class 1-A)` | [Battle Trial_ round 4 (Class 1-A).json](<Battle Trial_ round 4 (Class 1-A).json>) |
+| Battle Trial: round 4 (Class 1-A) (One For All) | `Battle Trial: round 4 (Class 1-A) (One For All)` | [Battle Trial_ round 4 (Class 1-A) (One For All).json](<Battle Trial_ round 4 (Class 1-A) (One For All).json>) |
 | Battle Trial: round 4 (Class 1-A) [2v2 Kirishima] | `Battle Trial: round 4 (Class 1-A) [2v2 Kirishima]` | [Battle Trial_ round 4 (Class 1-A) [2v2 Kirishima].json](<Battle Trial_ round 4 (Class 1-A) [2v2 Kirishima].json>) |
 | Battle Trial: round 4 (Class 1-A) [2v2 Sero] | `Battle Trial: round 4 (Class 1-A) [2v2 Sero]` | [Battle Trial_ round 4 (Class 1-A) [2v2 Sero].json](<Battle Trial_ round 4 (Class 1-A) [2v2 Sero].json>) |
 | Battle Trial: round 4 (Class 1-B) | `Battle Trial: round 4 (Class 1-B)` | [Battle Trial_ round 4 (Class 1-B).json](<Battle Trial_ round 4 (Class 1-B).json>) |
@@ -50,6 +55,7 @@ Each file holds one entry as `{"key": value}`. Copy the value into the entry wit
 | Battle Trial: round 4 ends (Class 1-A) | `Battle Trial: round 4 ends (Class 1-A)` | [Battle Trial_ round 4 ends (Class 1-A).json](<Battle Trial_ round 4 ends (Class 1-A).json>) |
 | Battle Trial: round 4 ends (Class 1-B) | `Battle Trial: round 4 ends (Class 1-B)` | [Battle Trial_ round 4 ends (Class 1-B).json](<Battle Trial_ round 4 ends (Class 1-B).json>) |
 | Battle Trial: round 5 (Class 1-A) | `Battle Trial: round 5 (Class 1-A)` | [Battle Trial_ round 5 (Class 1-A).json](<Battle Trial_ round 5 (Class 1-A).json>) |
+| Battle Trial: round 5 (Class 1-A) (One For All) | `Battle Trial: round 5 (Class 1-A) (One For All)` | [Battle Trial_ round 5 (Class 1-A) (One For All).json](<Battle Trial_ round 5 (Class 1-A) (One For All).json>) |
 | Battle Trial: round 5 (Class 1-A) [2v2 Kirishima] | `Battle Trial: round 5 (Class 1-A) [2v2 Kirishima]` | [Battle Trial_ round 5 (Class 1-A) [2v2 Kirishima].json](<Battle Trial_ round 5 (Class 1-A) [2v2 Kirishima].json>) |
 | Battle Trial: round 5 (Class 1-A) [2v2 Sero] | `Battle Trial: round 5 (Class 1-A) [2v2 Sero]` | [Battle Trial_ round 5 (Class 1-A) [2v2 Sero].json](<Battle Trial_ round 5 (Class 1-A) [2v2 Sero].json>) |
 | Battle Trial: round 5 (Class 1-B) | `Battle Trial: round 5 (Class 1-B)` | [Battle Trial_ round 5 (Class 1-B).json](<Battle Trial_ round 5 (Class 1-B).json>) |
@@ -83,7 +89,9 @@ Each file holds one entry as `{"key": value}`. Copy the value into the entry wit
 | Campus: off after graduation | `Campus: off after graduation` | [Campus_ off after graduation.json](<Campus_ off after graduation.json>) |
 | Campus: off for the war | `Campus: off for the war` | [Campus_ off for the war.json](<Campus_ off for the war.json>) |
 | Canon Beat: Battle Trial: Heroes and Villains | `Canon Beat: Battle Trial: Heroes and Villains` | [Canon Beat_ Battle Trial_ Heroes and Villains.json](<Canon Beat_ Battle Trial_ Heroes and Villains.json>) |
+| Canon Beat: Battle Trial: Heroes and Villains (One For All) | `Canon Beat: Battle Trial: Heroes and Villains (One For All)` | [Canon Beat_ Battle Trial_ Heroes and Villains (One For All).json](<Canon Beat_ Battle Trial_ Heroes and Villains (One For All).json>) |
 | Canon Beat: The First-Day Quirk Assessment | `Canon Beat: The First-Day Quirk Assessment` | [Canon Beat_ The First-Day Quirk Assessment.json](<Canon Beat_ The First-Day Quirk Assessment.json>) |
+| Canon Beat: The First-Day Quirk Assessment (One For All) | `Canon Beat: The First-Day Quirk Assessment (One For All)` | [Canon Beat_ The First-Day Quirk Assessment (One For All).json](<Canon Beat_ The First-Day Quirk Assessment (One For All).json>) |
 | Canon Beat: USJ climax clock | `Canon Beat: USJ climax clock` | [Canon Beat_ USJ climax clock.json](<Canon Beat_ USJ climax clock.json>) |
 | Care Note: Hosu General Hospital | `Care Note: Hosu General Hospital` | [Care Note_ Hosu General Hospital.json](<Care Note_ Hosu General Hospital.json>) |
 | Care Note: Jaku General Hospital | `Care Note: Jaku General Hospital` | [Care Note_ Jaku General Hospital.json](<Care Note_ Jaku General Hospital.json>) |
@@ -191,6 +199,7 @@ Each file holds one entry as `{"key": value}`. Copy the value into the entry wit
 | Day Plan: day 27 [1-B] | `Day Plan: day 27 [1-B]` | [Day Plan_ day 27 [1-B].json](<Day Plan_ day 27 [1-B].json>) |
 | Day Plan: day 27 [Faculty] | `Day Plan: day 27 [Faculty]` | [Day Plan_ day 27 [Faculty].json](<Day Plan_ day 27 [Faculty].json>) |
 | Day Plan: day 3 [1-A] | `Day Plan: day 3 [1-A]` | [Day Plan_ day 3 [1-A].json](<Day Plan_ day 3 [1-A].json>) |
+| Day Plan: day 3 [1-A] (One For All) | `Day Plan: day 3 [1-A] (One For All)` | [Day Plan_ day 3 [1-A] (One For All).json](<Day Plan_ day 3 [1-A] (One For All).json>) |
 | Day Plan: day 3 [1-A] [2v2 Kirishima] | `Day Plan: day 3 [1-A] [2v2 Kirishima]` | [Day Plan_ day 3 [1-A] [2v2 Kirishima].json](<Day Plan_ day 3 [1-A] [2v2 Kirishima].json>) |
 | Day Plan: day 3 [1-A] [2v2 Sero] | `Day Plan: day 3 [1-A] [2v2 Sero]` | [Day Plan_ day 3 [1-A] [2v2 Sero].json](<Day Plan_ day 3 [1-A] [2v2 Sero].json>) |
 | Day Plan: day 3 [1-B] | `Day Plan: day 3 [1-B]` | [Day Plan_ day 3 [1-B].json](<Day Plan_ day 3 [1-B].json>) |
@@ -257,6 +266,7 @@ Each file holds one entry as `{"key": value}`. Copy the value into the entry wit
 | Event Fold: dispatcher 19 | `Event Fold: dispatcher 19` | [Event Fold_ dispatcher 19.json](<Event Fold_ dispatcher 19.json>) |
 | Event Fold: dispatcher 2 | `Event Fold: dispatcher 2` | [Event Fold_ dispatcher 2.json](<Event Fold_ dispatcher 2.json>) |
 | Event Fold: dispatcher 20 | `Event Fold: dispatcher 20` | [Event Fold_ dispatcher 20.json](<Event Fold_ dispatcher 20.json>) |
+| Event Fold: dispatcher 21 | `Event Fold: dispatcher 21` | [Event Fold_ dispatcher 21.json](<Event Fold_ dispatcher 21.json>) |
 | Event Fold: dispatcher 3 | `Event Fold: dispatcher 3` | [Event Fold_ dispatcher 3.json](<Event Fold_ dispatcher 3.json>) |
 | Event Fold: dispatcher 4 | `Event Fold: dispatcher 4` | [Event Fold_ dispatcher 4.json](<Event Fold_ dispatcher 4.json>) |
 | Event Fold: dispatcher 5 | `Event Fold: dispatcher 5` | [Event Fold_ dispatcher 5.json](<Event Fold_ dispatcher 5.json>) |
@@ -296,6 +306,8 @@ Each file holds one entry as `{"key": value}`. Copy the value into the entry wit
 | Event Lazy: load 8 | `Event Lazy: load 8` | [Event Lazy_ load 8.json](<Event Lazy_ load 8.json>) |
 | Event Lazy: load 9 | `Event Lazy: load 9` | [Event Lazy_ load 9.json](<Event Lazy_ load 9.json>) |
 | Event Lazy: materialize | `Event Lazy: materialize` | [Event Lazy_ materialize.json](<Event Lazy_ materialize.json>) |
+| Event News: Deku vs. Kacchan, Part 2 | `Event News: Deku vs. Kacchan, Part 2` | [Event News_ Deku vs. Kacchan, Part 2.json](<Event News_ Deku vs. Kacchan, Part 2.json>) |
+| Event News: Hold Without Deku | `Event News: Hold Without Deku` | [Event News_ Hold Without Deku.json](<Event News_ Hold Without Deku.json>) |
 | Event Outfit: all_might_usj_shirt | `Event Outfit: all_might_usj_shirt` | [Event Outfit_ all_might_usj_shirt.json](<Event Outfit_ all_might_usj_shirt.json>) |
 | Event Outfit: all_might_usj_shirt ends | `Event Outfit: all_might_usj_shirt ends` | [Event Outfit_ all_might_usj_shirt ends.json](<Event Outfit_ all_might_usj_shirt ends.json>) |
 | Event Return: dispatcher 1 | `Event Return: dispatcher 1` | [Event Return_ dispatcher 1.json](<Event Return_ dispatcher 1.json>) |
@@ -487,6 +499,30 @@ Each file holds one entry as `{"key": value}`. Copy the value into the entry wit
 | Note Dispatch: 1 | `Note Dispatch: 1` | [Note Dispatch_ 1.json](<Note Dispatch_ 1.json>) |
 | Note Dispatch: 2 | `Note Dispatch: 2` | [Note Dispatch_ 2.json](<Note Dispatch_ 2.json>) |
 | Note Dispatch: 3 | `Note Dispatch: 3` | [Note Dispatch_ 3.json](<Note Dispatch_ 3.json>) |
+| One For All: calendar text | `One For All: calendar text` | [One For All_ calendar text.json](<One For All_ calendar text.json>) |
+| One For All: events written for Izuku 1 | `One For All: events written for Izuku 1` | [One For All_ events written for Izuku 1.json](<One For All_ events written for Izuku 1.json>) |
+| One For All: events written for Izuku 2 | `One For All: events written for Izuku 2` | [One For All_ events written for Izuku 2.json](<One For All_ events written for Izuku 2.json>) |
+| One For All: Izuku elsewhere | `One For All: Izuku elsewhere` | [One For All_ Izuku elsewhere.json](<One For All_ Izuku elsewhere.json>) |
+| One For All: Izuku's place | `One For All: Izuku's place` | [One For All_ Izuku's place.json](<One For All_ Izuku's place.json>) |
+| One For All: Jaku | `One For All: Jaku` | [One For All_ Jaku.json](<One For All_ Jaku.json>) |
+| One For All: left the hospital | `One For All: left the hospital` | [One For All_ left the hospital.json](<One For All_ left the hospital.json>) |
+| One For All: multiplayer | `One For All: multiplayer` | [One For All_ multiplayer.json](<One For All_ multiplayer.json>) |
+| One For All: multiplayer cleanup | `One For All: multiplayer cleanup` | [One For All_ multiplayer cleanup.json](<One For All_ multiplayer cleanup.json>) |
+| One For All: no control yet | `One For All: no control yet` | [One For All_ no control yet.json](<One For All_ no control yet.json>) |
+| One For All: on the road | `One For All: on the road` | [One For All_ on the road.json](<One For All_ on the road.json>) |
+| One For All: stage Blackwhip | `One For All: stage Blackwhip` | [One For All_ stage Blackwhip.json](<One For All_ stage Blackwhip.json>) |
+| One For All: stage Fa Jin and Gearshift | `One For All: stage Fa Jin and Gearshift` | [One For All_ stage Fa Jin and Gearshift.json](<One For All_ stage Fa Jin and Gearshift.json>) |
+| One For All: stage Full Cowl 20% | `One For All: stage Full Cowl 20%` | [One For All_ stage Full Cowl 20%.json](<One For All_ stage Full Cowl 20%.json>) |
+| One For All: stage Full Cowl 45% | `One For All: stage Full Cowl 45%` | [One For All_ stage Full Cowl 45%.json](<One For All_ stage Full Cowl 45%.json>) |
+| One For All: stage Full Cowl 5% | `One For All: stage Full Cowl 5%` | [One For All_ stage Full Cowl 5%.json](<One For All_ stage Full Cowl 5%.json>) |
+| One For All: stage Full Cowl 8% | `One For All: stage Full Cowl 8%` | [One For All_ stage Full Cowl 8%.json](<One For All_ stage Full Cowl 8%.json>) |
+| One For All: stage Shoot Style | `One For All: stage Shoot Style` | [One For All_ stage Shoot Style.json](<One For All_ stage Shoot Style.json>) |
+| One For All: stage sync | `One For All: stage sync` | [One For All_ stage sync.json](<One For All_ stage sync.json>) |
+| One For All: stage Vestiges' Quirks | `One For All: stage Vestiges' Quirks` | [One For All_ stage Vestiges' Quirks.json](<One For All_ stage Vestiges' Quirks.json>) |
+| One For All: the Final War | `One For All: the Final War` | [One For All_ the Final War.json](<One For All_ the Final War.json>) |
+| One For All: the hospital | `One For All: the hospital` | [One For All_ the hospital.json](<One For All_ the hospital.json>) |
+| One For All: the raid | `One For All: the raid` | [One For All_ the raid.json](<One For All_ the raid.json>) |
+| One For All: uncontrolled use | `One For All: uncontrolled use` | [One For All_ uncontrolled use.json](<One For All_ uncontrolled use.json>) |
 | Opening: place from narration | `Opening: place from narration` | [Opening_ place from narration.json](<Opening_ place from narration.json>) |
 | Outcome Apply: dispatcher 1 | `Outcome Apply: dispatcher 1` | [Outcome Apply_ dispatcher 1.json](<Outcome Apply_ dispatcher 1.json>) |
 | Outcome Apply: dispatcher 2 | `Outcome Apply: dispatcher 2` | [Outcome Apply_ dispatcher 2.json](<Outcome Apply_ dispatcher 2.json>) |
@@ -790,6 +826,7 @@ Each file holds one entry as `{"key": value}`. Copy the value into the entry wit
 | Reveal: Nomu Warehouse (after Kamino) | `Reveal: Nomu Warehouse (after Kamino)` | [Reveal_ Nomu Warehouse (after Kamino).json](<Reveal_ Nomu Warehouse (after Kamino).json>) |
 | Reveal: Nomu Warehouse (Kamino) | `Reveal: Nomu Warehouse (Kamino)` | [Reveal_ Nomu Warehouse (Kamino).json](<Reveal_ Nomu Warehouse (Kamino).json>) |
 | Roll Call: Quirk test (action) part 1 | `Roll Call: Quirk test (action) part 1` | [Roll Call_ Quirk test (action) part 1.json](<Roll Call_ Quirk test (action) part 1.json>) |
+| Roll Call: Quirk test (action) part 1 (One For All) | `Roll Call: Quirk test (action) part 1 (One For All)` | [Roll Call_ Quirk test (action) part 1 (One For All).json](<Roll Call_ Quirk test (action) part 1 (One For All).json>) |
 | Roll Call: Quirk test (action) part 2 | `Roll Call: Quirk test (action) part 2` | [Roll Call_ Quirk test (action) part 2.json](<Roll Call_ Quirk test (action) part 2.json>) |
 | Roll Call: Quirk test (action) part 3 | `Roll Call: Quirk test (action) part 3` | [Roll Call_ Quirk test (action) part 3.json](<Roll Call_ Quirk test (action) part 3.json>) |
 | Roll Call: Quirk test part 1 | `Roll Call: Quirk test part 1` | [Roll Call_ Quirk test part 1.json](<Roll Call_ Quirk test part 1.json>) |

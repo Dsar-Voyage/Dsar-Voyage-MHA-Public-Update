@@ -1,0 +1,20 @@
+{
+  "Gearshift": {
+    "name": "Gearshift",
+    "description": "The user shifts the speed of themselves or something they touch up or down, outpacing a foe or slowing a falling body. Strain: heavy.",
+    "requirements": [
+      {
+        "type": "trait",
+        "variable": "One For All: Fa Jin and Gearshift",
+        "amount": 1
+      },
+      {
+        "type": "skill",
+        "variable": "Quirk Control",
+        "amount": 35
+      }
+    ],
+    "bonus": 8,
+    "cooldown": 0
+  }
+}

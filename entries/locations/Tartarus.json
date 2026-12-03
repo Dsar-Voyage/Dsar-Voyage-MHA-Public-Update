@@ -9,6 +9,22 @@
     "region": "Tartarus Waters",
     "complexityType": "complex",
     "detailType": "detailed",
+    "factions": [
+      "Japanese Police",
+      "Hero Public Safety Commission"
+    ],
+    "images": {
+      "establishingShot": {
+        "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/7009ce8a-7f53-4ee6-a818-67957e1248f1.png",
+        "crop": {
+          "focus": {
+            "x": 50,
+            "y": 50
+          },
+          "zoom": 100
+        }
+      }
+    },
     "areas": {
       "Guard Control Center": {
         "description": "The command room at the island's core: a wall of monitors showing every cell, corridor and checkpoint, lock and gun controls behind a second sealed door, an armory, and a duty desk where every arrival, transfer and visit is logged by hand and by computer. A shift supervisor and a full team are on duty around the clock, changing at six in the morning and six at night, and each handover is read aloud line by line. Nothing opens without two officers confirming it, and no one enters alone, not even the supervisor. Arrivals from the landing are brought here first, checked against the day's log and assigned an escort. The room is cold, equipment hums, the coffee is bad, and conversation stays short. Secured corridors lead to the Visitor Interview Room and, through the guarded elevator, down to the Maximum-Security Cell Block.",
@@ -63,22 +79,6 @@
               "zoom": 100
             }
           }
-        }
-      }
-    },
-    "factions": [
-      "Japanese Police",
-      "Hero Public Safety Commission"
-    ],
-    "images": {
-      "establishingShot": {
-        "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/7009ce8a-7f53-4ee6-a818-67957e1248f1.png",
-        "crop": {
-          "focus": {
-            "x": 50,
-            "y": 50
-          },
-          "zoom": 100
         }
       }
     },

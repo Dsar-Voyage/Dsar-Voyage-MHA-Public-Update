@@ -9,6 +9,19 @@
     "region": "Musutafu",
     "complexityType": "complex",
     "detailType": "detailed",
+    "factions": [],
+    "images": {
+      "establishingShot": {
+        "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/41d46ee7-ed89-435a-9047-49741549bfa2.png",
+        "crop": {
+          "focus": {
+            "x": 50,
+            "y": 50
+          },
+          "zoom": 100
+        }
+      }
+    },
     "areas": {
       "Agency Offices": {
         "description": "The second and third floors of the block, split into small offices behind frosted-glass doors along a narrow hall with a squeaky floor. Each has an agency logo, a front desk, a few work desks, a dispatch radio and a wall map of Musutafu with pins for active calls. Office managers take calls from the public and the police, schedule patrols, and handle contracts and invoices; a pro back from patrol writes reports here with one hand on the radio volume. Visitors and job applicants wait on folding chairs in the hall under framed newspaper clippings of past captures, and each office makes sure its own clippings hang at eye level. Phones and radios run nonstop, and every office keeps its door shut to the others. Stairs lead down to the shared Ready Room at the back of the ground floor and to the Patrol Garage.",
@@ -82,19 +95,6 @@
               "zoom": 100
             }
           }
-        }
-      }
-    },
-    "factions": [],
-    "images": {
-      "establishingShot": {
-        "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/41d46ee7-ed89-435a-9047-49741549bfa2.png",
-        "crop": {
-          "focus": {
-            "x": 50,
-            "y": 50
-          },
-          "zoom": 100
         }
       }
     },

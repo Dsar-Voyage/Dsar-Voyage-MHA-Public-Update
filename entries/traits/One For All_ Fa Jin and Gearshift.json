@@ -1,0 +1,23 @@
+{
+  "One For All: Fa Jin and Gearshift": {
+    "name": "One For All: Fa Jin and Gearshift",
+    "description": "⚙️ Alone on the streets you learned the last two: store kinetic energy, shift your speed.",
+    "traitNarrativeEffects": "Rules: the PC can use Fa Jin (the third holder's stored kinetic energy) and Gearshift (the second holder's speed shifting).",
+    "attributes": [],
+    "skills": [
+      {
+        "skill": "Quirk Control",
+        "modifier": 5
+      }
+    ],
+    "resources": [],
+    "abilities": [
+      "Fa Jin",
+      "Gearshift"
+    ],
+    "startingItems": [],
+    "unlockedBy": [],
+    "excludedBy": [],
+    "requirements": []
+  }
+}

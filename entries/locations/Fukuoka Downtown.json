@@ -9,6 +9,21 @@
     "region": "Kyushu",
     "complexityType": "complex",
     "detailType": "detailed",
+    "factions": [
+      "Hawks' Agency Team"
+    ],
+    "images": {
+      "establishingShot": {
+        "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/cdfec059-f6c6-4d90-a7cc-d5eb33654b97.png",
+        "crop": {
+          "focus": {
+            "x": 50,
+            "y": 50
+          },
+          "zoom": 100
+        }
+      }
+    },
     "areas": {
       "Nakasu Riverside": {
         "description": "The riverbank facing the Nakasu entertainment island, where dozens of yatai food stalls set up every evening: wooden carts with plastic curtains and a handful of stools, serving pork-bone ramen, yakitori, oden and beer. The stall owners tow their carts in at dusk, light the lanterns and set out their stools in the same spots every night, and each stall has its regulars and its argument about whose broth is best. Office workers and tourists queue from dusk; after the clubs close, hosts, hostesses and taxi drivers eat here before going home, and the stalls vanish before dawn, leaving the bank swept. Across the water, Nakasu's bars and clubs glow until the small hours. Broth steam hangs over the water, neon reflects off the river, and the rule is to eat, drink and give up your stool when someone is waiting. Strangers end up talking shoulder to shoulder, and a stall owner hears more gossip in a night than a detective does in a week. The riverside walk leads up to the Tenjin Shopping District.",
@@ -122,21 +137,6 @@
               "zoom": 100
             }
           }
-        }
-      }
-    },
-    "factions": [
-      "Hawks Hero Agency"
-    ],
-    "images": {
-      "establishingShot": {
-        "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/cdfec059-f6c6-4d90-a7cc-d5eb33654b97.png",
-        "crop": {
-          "focus": {
-            "x": 50,
-            "y": 50
-          },
-          "zoom": 100
         }
       }
     },

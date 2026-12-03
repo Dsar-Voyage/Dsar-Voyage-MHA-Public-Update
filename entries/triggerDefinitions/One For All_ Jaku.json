@@ -1,0 +1,31 @@
+{
+  "One For All: Jaku": {
+    "name": "One For All: Jaku",
+    "recurring": true,
+    "conditions": [
+      {
+        "type": "player-traits",
+        "operator": "contains",
+        "value": "One For All Quirk"
+      },
+      {
+        "type": "read-number",
+        "key": "currentDay",
+        "operator": "greaterThanOrEqual",
+        "value": 362
+      },
+      {
+        "type": "read-number",
+        "key": "currentDay",
+        "operator": "lessThanOrEqual",
+        "value": 364
+      }
+    ],
+    "effects": [
+      {
+        "type": "story",
+        "instruction": "Narrator only, One For All story: at Jaku, Katsuki Bakugo and Shoto Todoroki are with the player character on Endeavor's team at Jaku General Hospital from the first turn, never at the Gunga villa or its perimeter. Shigaraki is never taken into custody at Jaku: nobody bands, cuffs or loads him, even while he is down. Gigantomachia is never restrained at Jaku: heroes only slow him; he reaches Shigaraki, the League pulls Shigaraki onto his back and they break away together, as in canon."
+      }
+    ]
+  }
+}

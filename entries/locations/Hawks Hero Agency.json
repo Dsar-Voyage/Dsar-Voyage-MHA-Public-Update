@@ -9,6 +9,21 @@
     "region": "Kyushu",
     "complexityType": "complex",
     "detailType": "detailed",
+    "factions": [
+      "Hawks' Agency Team"
+    ],
+    "images": {
+      "establishingShot": {
+        "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/ebe8d4e8-250f-481b-86d8-7f7e6c0eea44.png",
+        "crop": {
+          "focus": {
+            "x": 50,
+            "y": 50
+          },
+          "zoom": 100
+        }
+      }
+    },
     "areas": {
       "Hawks Agency Lobby": {
         "description": "A bright ground-floor lobby of glass, pale wood and red accents, open during office hours. A curved reception desk faces the door, staffed by a sidekick with a headset and a polite smile, and beside it stands a rack of fan mail sorted by date, some of it decorated with drawn wings. A glass case along one wall displays donated feather art, from framed paintings of red wings to a full-size model of a single feather made of glass beads. Visitors file requests, report incidents, apply to the agency or ask whether Hawks is in; the answer is almost always that he is out, and the staff have a script for saying it kindly. On weekends fans wait on the sidewalk outside hoping for a landing, and the receptionist hands out a printed card with the agency's address for letters. Everyone in the room, staff included, looks up when a shadow crosses the front windows. The lobby smells faintly of fried chicken whenever the boss has passed through, which is how the staff can tell he has been here without seeing him. A staff-only stairway leads up to the Hawks Agency Operations Room and on to the Hawks Agency Rooftop.",
@@ -65,21 +80,6 @@
               "zoom": 100
             }
           }
-        }
-      }
-    },
-    "factions": [
-      "Hawks Hero Agency"
-    ],
-    "images": {
-      "establishingShot": {
-        "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/ebe8d4e8-250f-481b-86d8-7f7e6c0eea44.png",
-        "crop": {
-          "focus": {
-            "x": 50,
-            "y": 50
-          },
-          "zoom": 100
         }
       }
     },

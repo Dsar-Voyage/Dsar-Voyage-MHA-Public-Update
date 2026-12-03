@@ -9,6 +9,19 @@
     "region": "Jaku",
     "complexityType": "complex",
     "detailType": "detailed",
+    "factions": [],
+    "images": {
+      "establishingShot": {
+        "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/4d0adac7-f586-47bb-b9fc-3fc581a0b1f2.png",
+        "crop": {
+          "focus": {
+            "x": 50,
+            "y": 50
+          },
+          "zoom": 100
+        }
+      }
+    },
     "areas": {
       "Jaku Downtown": {
         "description": "A compact grid of department stores, chain restaurants, karaoke boxes, pachinko halls and business hotels around Jaku Station, with an old covered arcade of family shops on its south side, where a tofu maker, a tea merchant and a stationer have kept the same storefronts for generations; a petition against the arcade's sale hangs half-signed in the tea shop window. Weekday mornings are commuters and delivery vans; afternoons bring hospital visitors buying flowers and fruit baskets; after dark the side streets fill with office workers in izakaya. A local hero walks the station plaza at rush hour, and the shuttle bus to the hospital leaves from the stand by the north exit. The station's departure chime carries across the plaza, along with smoke from the yakitori stands outside the north exit. Streets and stairways climb from the downtown edge into the Residential Hills.",
@@ -84,19 +97,6 @@
               "zoom": 100
             }
           }
-        }
-      }
-    },
-    "factions": [],
-    "images": {
-      "establishingShot": {
-        "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/4d0adac7-f586-47bb-b9fc-3fc581a0b1f2.png",
-        "crop": {
-          "focus": {
-            "x": 50,
-            "y": 50
-          },
-          "zoom": 100
         }
       }
     },

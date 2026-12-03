@@ -1,4 +1,4 @@
-# worldLore: 94 entries (11.28)
+# worldLore: 95 entries (12.03)
 
 Each file holds one entry as `{"key": value}`. Copy the value into the entry with the same key.
 
@@ -40,6 +40,7 @@ Each file holds one entry as `{"key": value}`. Copy the value into the entry wit
 | Money, Work and Pay | `Money, Work and Pay` | [Money, Work and Pay.json](<Money, Work and Pay.json>) |
 | Musutafu City Life | `Musutafu City Life` | [Musutafu City Life.json](<Musutafu City Life.json>) |
 | Names and Forms of Address | `Names and Forms of Address` | [Names and Forms of Address.json](<Names and Forms of Address.json>) |
+| One For All | `One For All` | [One For All.json](<One For All.json>) |
 | Organized Villain Crime | `Organized Villain Crime` | [Organized Villain Crime.json](<Organized Villain Crime.json>) |
 | Police and Heroes | `Police and Heroes` | [Police and Heroes.json](<Police and Heroes.json>) |
 | Provisional License Exam | `Provisional License Exam` | [Provisional License Exam.json](<Provisional License Exam.json>) |

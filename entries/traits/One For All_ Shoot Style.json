@@ -1,0 +1,23 @@
+{
+  "One For All: Shoot Style": {
+    "name": "One For All: Shoot Style",
+    "description": "🦵 You moved your fighting to your legs to spare your arms: kicks at Full Cowl power.",
+    "traitNarrativeEffects": "Rules: the PC fights mainly with kicks at their Full Cowl limit; arms stay for support.",
+    "attributes": [],
+    "skills": [
+      {
+        "skill": "Quirk Control",
+        "modifier": 5
+      }
+    ],
+    "resources": [],
+    "abilities": [
+      "Shoot Style",
+      "Manchester Smash"
+    ],
+    "startingItems": [],
+    "unlockedBy": [],
+    "excludedBy": [],
+    "requirements": []
+  }
+}

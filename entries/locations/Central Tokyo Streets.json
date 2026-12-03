@@ -9,6 +9,19 @@
     "region": "Greater Tokyo",
     "complexityType": "complex",
     "detailType": "detailed",
+    "factions": [],
+    "images": {
+      "establishingShot": {
+        "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/8c3bc5d3-3d32-48eb-90d4-238b5a93405e.png",
+        "crop": {
+          "focus": {
+            "x": 50,
+            "y": 50
+          },
+          "zoom": 100
+        }
+      }
+    },
     "areas": {
       "Scramble Crossing": {
         "description": "A huge intersection where every crosswalk opens at once when the lights change, about every two minutes, and thousands cross in all directions. Giant screens on four buildings show news, hero clips and ads, and the subway exits pour more people onto every corner. Commuters own it at rush hour, tourists and fans at midday, and night crowds after dark; police watch from a corner box, and licensed heroes stand on the corners to be seen and photographed. When an incident starts, the crowd turns and raises its phones before anyone runs. A chime sounds each time the signal changes, and street performers and flyer handers fight for the same patch of sidewalk until the police move them on. People meet under the biggest screen, and the line on the stairs of the coffee shop overlooking the crossing never ends. One side opens onto Billboard Avenue, lit by hero faces ten floors high; the other leads to the row of Department Stores.",
@@ -179,19 +192,6 @@
               "zoom": 100
             }
           }
-        }
-      }
-    },
-    "factions": [],
-    "images": {
-      "establishingShot": {
-        "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/8c3bc5d3-3d32-48eb-90d4-238b5a93405e.png",
-        "crop": {
-          "focus": {
-            "x": 50,
-            "y": 50
-          },
-          "zoom": 100
         }
       }
     },

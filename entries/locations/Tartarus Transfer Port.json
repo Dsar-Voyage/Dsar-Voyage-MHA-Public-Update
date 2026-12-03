@@ -9,6 +9,21 @@
     "region": "Tartarus Coast",
     "complexityType": "complex",
     "detailType": "detailed",
+    "factions": [
+      "Japanese Police"
+    ],
+    "images": {
+      "establishingShot": {
+        "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/819f40f6-7c7c-49c1-8961-9a6df093ac6b.png",
+        "crop": {
+          "focus": {
+            "x": 50,
+            "y": 50
+          },
+          "zoom": 100
+        }
+      }
+    },
     "areas": {
       "Port Security Gate": {
         "description": "The only way into the port: the single gated road ends here at an outer barrier of striped steel arms, concrete blocks and a tall fence topped with wire, with a guardhouse beside it and watchtowers on the headland behind. Prefectural police officers in body armor run the gate around the clock, checking every vehicle against the day's list; anyone not on it is turned back, and cleared visitors are searched, scanned and logged by name and time before they go any farther. A mirror on a pole is run under every car, and phones and bags go into numbered trays while the officers phone the operations building to confirm. Armored prisoner vans come down the coast road under escort, usually after dark, and the arms rise for them without a stop; on quiet days the gate sees supply trucks in the morning, staff cars at shift change and almost nothing else. A sign in plain letters warns that Quirk use anywhere inside the fence is grounds for immediate detention. The wind off the open sea never stops, and the floodlights hum above the barrier all night. Past the gate, the road leads to the Transfer Waiting Hall and down to the Transfer Pier.",
@@ -65,21 +80,6 @@
               "zoom": 100
             }
           }
-        }
-      }
-    },
-    "factions": [
-      "Japanese Police"
-    ],
-    "images": {
-      "establishingShot": {
-        "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/819f40f6-7c7c-49c1-8961-9a6df093ac6b.png",
-        "crop": {
-          "focus": {
-            "x": 50,
-            "y": 50
-          },
-          "zoom": 100
         }
       }
     },

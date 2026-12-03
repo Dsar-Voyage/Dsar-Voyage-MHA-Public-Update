@@ -1,0 +1,30 @@
+{
+  "One For All: left the hospital": {
+    "name": "One For All: left the hospital",
+    "recurring": true,
+    "conditions": [
+      {
+        "type": "player-traits",
+        "operator": "contains",
+        "value": "One For All Quirk"
+      },
+      {
+        "type": "narrative-event-status",
+        "eventId": "last_bearer_leaves_home",
+        "operator": "equals",
+        "value": "active"
+      },
+      {
+        "type": "party-location",
+        "operator": "notEquals",
+        "value": "Musutafu General Hospital"
+      }
+    ],
+    "effects": [
+      {
+        "type": "story",
+        "instruction": "Narrator only: the player character has left the hospital, so \"The Empty Dorm Room\" is over: it is complete now, and the story plays on from where they are."
+      }
+    ]
+  }
+}

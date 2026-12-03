@@ -9,26 +9,22 @@
     "region": "Greater Tokyo",
     "complexityType": "complex",
     "detailType": "detailed",
-    "areas": {
-      "Lobby": {
-        "description": "A tall, plain atrium of gray stone and glass under the Commission's crest, with security gates, a bag scanner and a long reception counter. Visitors take a numbered ticket and wait in rows of chairs; licensed heroes skip the line through a separate gate by scanning their license. Weekday mornings bring agency managers, lawyers and school officials; after 5 p.m. it empties except for the guards and the duty officer. A recorded voice calls ticket numbers in the same even tone all day, and every door carries a sign banning Quirk use. Ticket holders are sent through to the counters of the Licensing Bureau; badge holders and invited guests take the guarded corridor to the Briefing Room, and nobody else gets past the desk. Credentialed press wait in a roped corner for statements that rarely come. The floor is polished enough to show reflections, and voices drop on their own the moment people step inside.",
-        "paths": [
-          "Licensing Bureau",
-          "Briefing Room"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/5f070a18-d2e9-446c-abfc-400fb63fe0d3.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
+    "factions": [
+      "Hero Public Safety Commission"
+    ],
+    "images": {
+      "establishingShot": {
+        "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/e31c9ee2-1dd9-4e7d-b3be-37f684334c3b.png",
+        "crop": {
+          "focus": {
+            "x": 50,
+            "y": 50
+          },
+          "zoom": 100
         }
-      },
+      }
+    },
+    "areas": {
       "Licensing Bureau": {
         "description": "A long floor of numbered counters behind glass, with filing rooms along the back wall. Clerks process hero license renewals, agency registrations, sidekick contracts, support-gear permits and the applications schools file for their students to take the Provisional Hero License Exam. Lines are longest on Monday mornings, and the forms change often enough that veterans bring a spare photo and their own pen. Yokumiru Mera, the official who runs the license exams, works at a cluttered desk in the back under stacks of venue plans and answers questions when he has to, usually after mentioning how little he has slept. Applicants who reach his desk get the hard rules stated plainly and a word of encouragement at the end. The noise is steady: printers, stamps, and clerks asking for one more form. The only way out is back to the Lobby, and a clerk checks every visitor's ticket at the glass door.",
         "paths": [
@@ -83,20 +79,24 @@
             }
           }
         }
-      }
-    },
-    "factions": [
-      "Hero Public Safety Commission"
-    ],
-    "images": {
-      "establishingShot": {
-        "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/e31c9ee2-1dd9-4e7d-b3be-37f684334c3b.png",
-        "crop": {
-          "focus": {
-            "x": 50,
-            "y": 50
-          },
-          "zoom": 100
+      },
+      "Lobby": {
+        "description": "A tall, plain atrium of gray stone and glass under the Commission's crest, with security gates, a bag scanner and a long reception counter. Visitors take a numbered ticket and wait in rows of chairs; licensed heroes skip the line through a separate gate by scanning their license. Weekday mornings bring agency managers, lawyers and school officials; after 5 p.m. it empties except for the guards and the duty officer. A recorded voice calls ticket numbers in the same even tone all day, and every door carries a sign banning Quirk use. Ticket holders are sent through to the counters of the Licensing Bureau; badge holders and invited guests take the guarded corridor to the Briefing Room, and nobody else gets past the desk. Credentialed press wait in a roped corner for statements that rarely come. The floor is polished enough to show reflections, and voices drop on their own the moment people step inside.",
+        "paths": [
+          "Licensing Bureau",
+          "Briefing Room"
+        ],
+        "images": {
+          "establishingShot": {
+            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/5f070a18-d2e9-446c-abfc-400fb63fe0d3.png",
+            "crop": {
+              "focus": {
+                "x": 50,
+                "y": 50
+              },
+              "zoom": 100
+            }
+          }
         }
       }
     },

@@ -1,0 +1,15 @@
+{
+  "One For All: Izuku elsewhere": {
+    "name": "One For All: Izuku elsewhere",
+    "recurring": true,
+    "conditions": [
+      {
+        "type": "player-traits",
+        "operator": "contains",
+        "value": "One For All Quirk"
+      }
+    ],
+    "effects": [],
+    "script": "(function(){if(storage.ofaMP===true){skip=true;return;}const N=[\"Izuku Midoriya\", \"Izuku Midoriya (Sports Festival)\", \"Izuku Midoriya (Summer Training)\", \"Izuku Midoriya (Provisional License)\"],out=[];for(const n of N){const l=check({type:'npc-location',npc:n});if(l==='U.A. Academy'){const H=storage.ofaIzHome||(storage.ofaIzHome={});H[n]=[l,check({type:'npc-area',npc:n})||''];effects.push({type:'npc-placement',npc:n,operation:'moveTo',location:'Midoriya Residence',area:'Midoriya Living Room'});out.push(n);}}if(!out.length){skip=true;return;}log('ofa izuku home '+out.join(', '));})();"
+  }
+}

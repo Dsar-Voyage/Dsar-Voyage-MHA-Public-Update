@@ -9,6 +9,21 @@
     "region": "Mountain Training Lands",
     "complexityType": "complex",
     "detailType": "detailed",
+    "factions": [
+      "Wild Wild Pussycats"
+    ],
+    "images": {
+      "establishingShot": {
+        "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/567918da-805d-4d0a-831f-0d8a8ef8acaf.png",
+        "crop": {
+          "focus": {
+            "x": 50,
+            "y": 50
+          },
+          "zoom": 100
+        }
+      }
+    },
     "areas": {
       "Lodge Hall": {
         "description": "The main building: an entry hall racked with boots, ropes and rescue packs, a long dining hall with low tables for forty, a map and radio room the team uses as its office, and guest rooms upstairs. Breakfast is at seven and dinner at half past six; at night the team gathers around the map table to plan the next day's searches, and Pixie-Bob complains about her love life until Mandalay cuts her off. Framed team photos line the stairs, decades of the same pose in the same cat ears. Kota eats fast and leaves early. The radio scanner crackles all day, and at mealtimes Mandalay calls everyone in by speaking straight into their heads. Doors lead out to the Outdoor Kitchen behind the lodge, the Hot Spring Bath and the Training Clearing beside it.",
@@ -120,21 +135,6 @@
               "zoom": 100
             }
           }
-        }
-      }
-    },
-    "factions": [
-      "Wild Wild Pussycats"
-    ],
-    "images": {
-      "establishingShot": {
-        "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/567918da-805d-4d0a-831f-0d8a8ef8acaf.png",
-        "crop": {
-          "focus": {
-            "x": 50,
-            "y": 50
-          },
-          "zoom": 100
         }
       }
     },

@@ -10,6 +10,18 @@
     "complexityType": "complex",
     "detailType": "detailed",
     "factions": [],
+    "images": {
+      "establishingShot": {
+        "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/88dc7213-e3f4-41c3-8434-54062f62c14d.png",
+        "crop": {
+          "focus": {
+            "x": 50,
+            "y": 50
+          },
+          "zoom": 100
+        }
+      }
+    },
     "areas": {
       "Harbor and Breakwater": {
         "description": "A small concrete harbor with a long breakwater, fishing boats tied two deep, net sheds, a fuel pump and a ferry ramp. Gulls, diesel, salt; the harbor office's radio is the island's only link when the cell tower fails.",
@@ -66,18 +78,6 @@
               "zoom": 100
             }
           }
-        }
-      }
-    },
-    "images": {
-      "establishingShot": {
-        "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/88dc7213-e3f4-41c3-8434-54062f62c14d.png",
-        "crop": {
-          "focus": {
-            "x": 50,
-            "y": 50
-          },
-          "zoom": 100
         }
       }
     },

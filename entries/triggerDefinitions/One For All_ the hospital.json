@@ -1,0 +1,31 @@
+{
+  "One For All: the hospital": {
+    "name": "One For All: the hospital",
+    "recurring": true,
+    "conditions": [
+      {
+        "type": "player-traits",
+        "operator": "contains",
+        "value": "One For All Quirk"
+      },
+      {
+        "type": "read-number",
+        "key": "currentDay",
+        "operator": "greaterThanOrEqual",
+        "value": 372
+      },
+      {
+        "type": "read-number",
+        "key": "currentDay",
+        "operator": "lessThanOrEqual",
+        "value": 373
+      }
+    ],
+    "effects": [
+      {
+        "type": "story",
+        "instruction": "Narrator only, One For All story: the player character, not Izuku, is the patient who wakes here. Izuku Midoriya is not at the hospital and does not visit, speak or appear: he is a Quirkless civilian at home."
+      }
+    ]
+  }
+}

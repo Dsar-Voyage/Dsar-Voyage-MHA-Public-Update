@@ -1,0 +1,15 @@
+{
+  "Delaware Smash": {
+    "name": "Delaware Smash",
+    "description": "A flick of one finger at full power: a blast of air that knocks back a vehicle-sized target or a crowd at range. The finger breaks (minor injury); each flick costs another. Strain: heavy.",
+    "requirements": [
+      {
+        "type": "trait",
+        "variable": "One For All Quirk",
+        "amount": 1
+      }
+    ],
+    "bonus": 6,
+    "cooldown": 0
+  }
+}

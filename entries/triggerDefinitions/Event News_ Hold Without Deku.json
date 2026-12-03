@@ -1,0 +1,34 @@
+{
+  "Event News: Hold Without Deku": {
+    "name": "Event News: Hold Without Deku",
+    "conditions": [
+      {
+        "type": "read-number",
+        "key": "currentDay",
+        "operator": "greaterThanOrEqual",
+        "value": 407
+      },
+      {
+        "type": "read-boolean",
+        "key": "done_sky_coffin_first_contact",
+        "operator": "equals",
+        "value": false
+      },
+      {
+        "type": "narrative-event-status",
+        "eventId": "sky_coffin_first_contact",
+        "operator": "notEquals",
+        "value": "active"
+      },
+      {
+        "type": "read-boolean",
+        "key": "done_operation_troy_division",
+        "operator": "equals",
+        "value": true
+      }
+    ],
+    "effects": [],
+    "recurring": false,
+    "script": "(function(){const K='due_sky_coffin_first_contact',d=check({type:'read-number',key:'currentDay'})||1;if(storage[K]===undefined){storage[K]=Math.max(407,d+2);}if(d<storage[K]){skip=true;return;}/*eg*/const UA=check({type:'read-boolean',key:'offCampus'})!==true&&/\"U\\.A\\. /.test(JSON.stringify(check({type:'player-traits'})||''));const AUD=(UA);const tk=check({type:'game-tick'})||0,SA=(typeof storage.skipTick==='number'&&tk-storage.skipTick<=3)||(typeof storage.skipAsk==='number'&&tk-storage.skipAsk<=3);if(AUD&&!SA&&!(check({type:'read-boolean',key:'live_'})===true)&&d<storage[K]+2){skip=true;return;}effects.push(...[{\"type\": \"write-boolean\", \"key\": \"done_sky_coffin_first_contact\", \"operator\": \"set\", \"value\": true}, {\"type\": \"story\", \"instruction\": \"Off-screen, operational messages report that the floating Academy is holding Shigaraki without its expected reinforcement. Maintenance teams request replacement material and power support while ground authorities warn against approaching falling debris. Public broadcasts do not explain every defensive mechanism. Narrator only, background the player does not know: Monoma is maintaining copied Erasure with Manual and Aizawa's assistance, but Shigaraki's bodily growth remains dangerous. Carry forward the actual damage and supplies rather than restoring the arena between reports.\"}]);})();"
+  }
+}

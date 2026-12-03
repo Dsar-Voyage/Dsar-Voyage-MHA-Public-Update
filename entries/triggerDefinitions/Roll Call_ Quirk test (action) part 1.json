@@ -24,6 +24,11 @@
         "type": "action-text",
         "operator": "regex",
         "value": "[Aa]thletic|[Ff]ield|[Tt]rack|[Qq]uirk [Aa]ssessment|[Qq]uirk [Tt]est"
+      },
+      {
+        "type": "player-traits",
+        "operator": "notContains",
+        "value": "One For All Quirk"
       }
     ],
     "effects": [

@@ -19,6 +19,11 @@
         "key": "currentDay",
         "operator": "lessThanOrEqual",
         "value": 3
+      },
+      {
+        "type": "player-traits",
+        "operator": "notContains",
+        "value": "One For All Quirk"
       }
     ],
     "effects": [

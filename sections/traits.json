@@ -5869,68 +5869,6 @@
     "excludedBy": [],
     "requirements": []
   },
-  "U.A. Faculty": {
-    "name": "U.A. Faculty",
-    "description": "🍎 You are a licensed pro hero on Principal Nezu's teaching staff, shaping the next generation in the year All Might joins U.A.\n\n⚖️ Fully licensed from the first scene. You may use your Quirk in hero work, in emergencies and to stop dangerous fights between students.\n🏫 Lesson plans, grading, supervised exercises and exams, staff meetings and school-event duty. The story start sets what you teach.\n🤝 Colleagues include Aizawa, Vlad King, Present Mic, Nemuri Kayama, Recovery Girl and All Might. Students, parents, the press and villains watch too.\n🔓 Learnable later: Live Correction, Security Lockdown.\n\n📈 Grants: Cooperativeness +1, Teaching +10, Leadership +10, Capture +5\n⚡ Starting technique: Halt Order\n🎒 Starts with: Business suit, Agency hero costume, U.A. faculty ID, ¥50,000, Shoulder bag, Casual clothes",
-    "traitNarrativeEffects": "Legal status: licensed pro hero teaching for Principal Nezu from scene one (story start adds Hero License). Quirk use: hero work, emergencies, stopping dangerous student fights, under Commission and U.A. rules. Story start sets the post (Hero Course, training, academics or homeroom assistant).\nAccess: whole campus: staff room, offices, security office/lockdown controls, training-ground control rooms, student records; Nezu by appointment.\nObligations: teaching, grading, drills, staff meetings, Commission reports, student safety; running the Sports Festival, work placements, exams, summer camp; hero work as time allows.\nWho notices: students, Nezu, colleagues (Aizawa/Eraser Head, Vlad King, Present Mic, Nemuri Kayama, Cementoss, Ectoplasm, Snipe, Thirteen, Hound Dog, Power Loader, Lunch Rush, Recovery Girl, All Might (new)), parents, press, Commission, villains.\nStanding pressures: press trail All Might; Nezu's high bar; every injury and security lapse is blamed on them.",
-    "attributes": [
-      {
-        "attribute": "cooperativeness",
-        "modifier": 1
-      }
-    ],
-    "skills": [
-      {
-        "skill": "Teaching",
-        "modifier": 10
-      },
-      {
-        "skill": "Leadership",
-        "modifier": 10
-      },
-      {
-        "skill": "Capture",
-        "modifier": 5
-      }
-    ],
-    "resources": [],
-    "abilities": [
-      "Halt Order"
-    ],
-    "startingItems": [
-      {
-        "item": "Business suit",
-        "quantity": 1
-      },
-      {
-        "item": "Agency hero costume",
-        "quantity": 1
-      },
-      {
-        "item": "U.A. faculty ID",
-        "quantity": 1
-      },
-      {
-        "item": "Yen",
-        "quantity": 50000
-      },
-      {
-        "item": "Shoulder bag",
-        "quantity": 1
-      },
-      {
-        "item": "Casual clothes",
-        "quantity": 1
-      },
-      {
-        "item": "Hero license",
-        "quantity": 1
-      }
-    ],
-    "unlockedBy": [],
-    "excludedBy": [],
-    "requirements": []
-  },
   "Licensed Sidekick": {
     "name": "Licensed Sidekick",
     "description": "🦺 You are a licensed pro hero working as a sidekick: patrols, arrests, reports and backing up the hero whose name is on the door.\n\n⚖️ Fully licensed from the first scene. You use your Quirk in hero work and emergencies, under the Commission's rules and your agency's orders.\n🏫 Set patrol shifts, call-outs, an incident report after every capture, court appearances, gym time and a rare day off.\n🤝 Your lead hero, fellow sidekicks, the local police (Detective Tsukauchi once a case touches the League) and pros such as Kamui Woods and Mount Lady.\n🔓 Learnable later: By-the-Book Arrest, Cordon Call.\n\n📈 Grants: Endurance +1, Hero Law +10, Team Coordination +10, Capture +5\n⚡ Starting technique: On-Scene Authority\n🎒 Starts with: Agency hero costume, Agency radio, Capture tape, ¥30,000, Duffel bag, Casual clothes",
@@ -7775,7 +7713,8 @@
       "Mutant"
     ],
     "excludedBy": [
-      "Quirkless"
+      "Quirkless",
+      "One For All Quirk"
     ],
     "requirements": []
   },
@@ -7803,7 +7742,8 @@
       "Mutant"
     ],
     "excludedBy": [
-      "Quirkless"
+      "Quirkless",
+      "One For All Quirk"
     ],
     "requirements": []
   },
@@ -7836,7 +7776,8 @@
       "Mutant"
     ],
     "excludedBy": [
-      "Quirkless"
+      "Quirkless",
+      "One For All Quirk"
     ],
     "requirements": []
   },
@@ -21026,7 +20967,8 @@
       "Mutant"
     ],
     "excludedBy": [
-      "Quirkless"
+      "Quirkless",
+      "One For All Quirk"
     ],
     "requirements": []
   },
@@ -21045,6 +20987,207 @@
     "excludedBy": [
       "Quirkless"
     ],
+    "requirements": []
+  },
+  "One For All Quirk": {
+    "name": "One For All Quirk",
+    "description": "💪 All Might's stockpiled power, passed to you ten months ago on Dagobah Beach. 🎮 Single player only: in multiplayer it is lost and you play Quirkless.\n\n🌱 At the start you cannot control it: any real use is 100%, breaks the arm, leg or finger that throws it, and sends you to Recovery Girl.\n📈 Control comes in stages as your story follows Izuku's: Full Cowl 5%, 8% and Shoot Style, 20%, Blackwhip, the vestiges' Quirks, and beyond.\n🤫 A secret: only All Might, Principal Nezu and Recovery Girl know, and Gran Torino once you meet him.\n⚠️ You take Izuku's place: Izuku Midoriya is not at U.A. in this story.\n🎓 Class 1-A, Emitter only. It is your only Quirk: no strength, drawback or second Quirk to pick; your body is the cost.\n🎬 Story start: pick \"One For All: Successor\".",
+    "traitNarrativeEffects": "Rules: the PC holds One For All, All Might's stockpiled Quirk, inherited ten months ago; the PC is its ninth holder and stands in Izuku Midoriya's place in every canon beat (offer them his role by default; the player decides). Izuku Midoriya is not at U.A.: Quirkless, at home in Musutafu. Control follows the One For All stage cards the PC holds; with none, any use beyond a held-back twitch is 100%: overwhelming force and a broken limb (one major injury, Recovery Girl). Never grant a percentage, technique or vestige the PC's cards do not list. The secret: only All Might, Nezu, Recovery Girl and Gran Torino know unless the PC tells someone. All Might is the PC's mentor. The hero name is the PC's own; Deku is Izuku's. In multiplayer this trait does not apply.",
+    "attributes": [
+      {
+        "attribute": "power",
+        "modifier": 1
+      }
+    ],
+    "skills": [
+      {
+        "skill": "Quirk Output",
+        "modifier": 20
+      },
+      {
+        "skill": "Striking",
+        "modifier": 5
+      }
+    ],
+    "resources": [],
+    "abilities": [
+      "Detroit Smash",
+      "Delaware Smash"
+    ],
+    "startingItems": [],
+    "unlockedBy": [
+      "U.A. Hero Course (Class 1-A)"
+    ],
+    "excludedBy": [
+      "Quirkless",
+      "Transformation",
+      "Mutant"
+    ],
+    "requirements": []
+  },
+  "One For All: Full Cowl 5%": {
+    "name": "One For All: Full Cowl 5%",
+    "description": "🌀 Gran Torino taught you to stop thinking of One For All as a punch: let it run through your whole body. Up to 5% everywhere at once, no broken bones.",
+    "traitNarrativeEffects": "Rules: One For All runs through the PC's whole body at up to 5% without injury: faster, stronger, quicker to react. Above 5% the old rule applies (100% and a broken limb).",
+    "attributes": [],
+    "skills": [
+      {
+        "skill": "Quirk Control",
+        "modifier": 10
+      }
+    ],
+    "resources": [],
+    "abilities": [
+      "Full Cowl 5%",
+      "St. Louis Smash"
+    ],
+    "startingItems": [],
+    "unlockedBy": [],
+    "excludedBy": [],
+    "requirements": []
+  },
+  "One For All: Full Cowl 8%": {
+    "name": "One For All: Full Cowl 8%",
+    "description": "⚡ Training camp pushed your safe limit to 8%.",
+    "traitNarrativeEffects": "Rules: the PC's safe Full Cowl limit is 8%. Above it, 100% and a broken limb.",
+    "attributes": [],
+    "skills": [
+      {
+        "skill": "Quirk Control",
+        "modifier": 5
+      }
+    ],
+    "resources": [],
+    "abilities": [
+      "Full Cowl 8%"
+    ],
+    "startingItems": [],
+    "unlockedBy": [],
+    "excludedBy": [],
+    "requirements": []
+  },
+  "One For All: Shoot Style": {
+    "name": "One For All: Shoot Style",
+    "description": "🦵 You moved your fighting to your legs to spare your arms: kicks at Full Cowl power.",
+    "traitNarrativeEffects": "Rules: the PC fights mainly with kicks at their Full Cowl limit; arms stay for support.",
+    "attributes": [],
+    "skills": [
+      {
+        "skill": "Quirk Control",
+        "modifier": 5
+      }
+    ],
+    "resources": [],
+    "abilities": [
+      "Shoot Style",
+      "Manchester Smash"
+    ],
+    "startingItems": [],
+    "unlockedBy": [],
+    "excludedBy": [],
+    "requirements": []
+  },
+  "One For All: Full Cowl 20%": {
+    "name": "One For All: Full Cowl 20%",
+    "description": "🔥 After the Overhaul raid your body holds 20%.",
+    "traitNarrativeEffects": "Rules: the PC's safe Full Cowl limit is 20%. A single 100% burst still breaks the limb that throws it.",
+    "attributes": [],
+    "skills": [
+      {
+        "skill": "Quirk Control",
+        "modifier": 5
+      }
+    ],
+    "resources": [],
+    "abilities": [
+      "Full Cowl 20%"
+    ],
+    "startingItems": [],
+    "unlockedBy": [],
+    "excludedBy": [],
+    "requirements": []
+  },
+  "One For All: Blackwhip": {
+    "name": "One For All: Blackwhip",
+    "description": "🖤 The fifth holder's Quirk woke inside One For All: black tendrils of energy that grab and pull.",
+    "traitNarrativeEffects": "Rules: the PC can use Blackwhip, the fifth holder's Quirk; it surged out of control once when it woke and is now steady.",
+    "attributes": [],
+    "skills": [
+      {
+        "skill": "Quirk Control",
+        "modifier": 5
+      }
+    ],
+    "resources": [],
+    "abilities": [
+      "Blackwhip"
+    ],
+    "startingItems": [],
+    "unlockedBy": [],
+    "excludedBy": [],
+    "requirements": []
+  },
+  "One For All: Vestiges' Quirks": {
+    "name": "One For All: Vestiges' Quirks",
+    "description": "👻 More holders answered: Float, Danger Sense and Smokescreen are yours to use.",
+    "traitNarrativeEffects": "Rules: the PC can use Float (the seventh holder's), Danger Sense (the fourth's) and Smokescreen (the sixth's). Danger Sense warns of intent to harm, never reads minds.",
+    "attributes": [],
+    "skills": [
+      {
+        "skill": "Quirk Control",
+        "modifier": 5
+      }
+    ],
+    "resources": [],
+    "abilities": [
+      "Float",
+      "Danger Sense",
+      "Smokescreen"
+    ],
+    "startingItems": [],
+    "unlockedBy": [],
+    "excludedBy": [],
+    "requirements": []
+  },
+  "One For All: Fa Jin and Gearshift": {
+    "name": "One For All: Fa Jin and Gearshift",
+    "description": "⚙️ Alone on the streets you learned the last two: store kinetic energy, shift your speed.",
+    "traitNarrativeEffects": "Rules: the PC can use Fa Jin (the third holder's stored kinetic energy) and Gearshift (the second holder's speed shifting).",
+    "attributes": [],
+    "skills": [
+      {
+        "skill": "Quirk Control",
+        "modifier": 5
+      }
+    ],
+    "resources": [],
+    "abilities": [
+      "Fa Jin",
+      "Gearshift"
+    ],
+    "startingItems": [],
+    "unlockedBy": [],
+    "excludedBy": [],
+    "requirements": []
+  },
+  "One For All: Full Cowl 45%": {
+    "name": "One For All: Full Cowl 45%",
+    "description": "💥 For the last fight your body holds 45%.",
+    "traitNarrativeEffects": "Rules: the PC's safe Full Cowl limit is 45%.",
+    "attributes": [],
+    "skills": [
+      {
+        "skill": "Quirk Control",
+        "modifier": 5
+      }
+    ],
+    "resources": [],
+    "abilities": [
+      "Full Cowl 45%"
+    ],
+    "startingItems": [],
+    "unlockedBy": [],
+    "excludedBy": [],
     "requirements": []
   },
   "Gifted: Fire": {
@@ -23238,7 +23381,9 @@
       "Vigilante",
       "Civilian Life"
     ],
-    "excludedBy": [],
+    "excludedBy": [
+      "One For All Quirk"
+    ],
     "requirements": []
   },
   "All For One's Gift": {
@@ -23256,7 +23401,8 @@
       "Vigilante"
     ],
     "excludedBy": [
-      "Quirkless"
+      "Quirkless",
+      "One For All Quirk"
     ],
     "requirements": []
   },
@@ -23329,6 +23475,68 @@
     "unlockedBy": [
       "Vigilante"
     ],
+    "excludedBy": [],
+    "requirements": []
+  },
+  "U.A. Faculty": {
+    "name": "U.A. Faculty",
+    "description": "🍎 You are a licensed pro hero on Principal Nezu's teaching staff, shaping the next generation in the year All Might joins U.A.\n\n⚖️ Fully licensed from the first scene. You may use your Quirk in hero work, in emergencies and to stop dangerous fights between students.\n🏫 Lesson plans, grading, supervised exercises and exams, staff meetings and school-event duty. The story start sets what you teach.\n🤝 Colleagues include Aizawa, Vlad King, Present Mic, Nemuri Kayama, Recovery Girl and All Might. Students, parents, the press and villains watch too.\n🔓 Learnable later: Live Correction, Security Lockdown.\n\n📈 Grants: Cooperativeness +1, Teaching +10, Leadership +10, Capture +5\n⚡ Starting technique: Halt Order\n🎒 Starts with: Business suit, Agency hero costume, U.A. faculty ID, ¥50,000, Shoulder bag, Casual clothes",
+    "traitNarrativeEffects": "Legal status: licensed pro hero teaching for Principal Nezu from scene one (story start adds Hero License). Quirk use: hero work, emergencies, stopping dangerous student fights, under Commission and U.A. rules. Story start sets the post (Hero Course, training, academics or homeroom assistant).\nAccess: whole campus: staff room, offices, security office/lockdown controls, training-ground control rooms, student records; Nezu by appointment.\nObligations: teaching, grading, drills, staff meetings, Commission reports, student safety; running the Sports Festival, work placements, exams, summer camp; hero work as time allows.\nWho notices: students, Nezu, colleagues (Aizawa/Eraser Head, Vlad King, Present Mic, Nemuri Kayama, Cementoss, Ectoplasm, Snipe, Thirteen, Hound Dog, Power Loader, Lunch Rush, Recovery Girl, All Might (new)), parents, press, Commission, villains.\nStanding pressures: press trail All Might; Nezu's high bar; every injury and security lapse is blamed on them.",
+    "attributes": [
+      {
+        "attribute": "cooperativeness",
+        "modifier": 1
+      }
+    ],
+    "skills": [
+      {
+        "skill": "Teaching",
+        "modifier": 10
+      },
+      {
+        "skill": "Leadership",
+        "modifier": 10
+      },
+      {
+        "skill": "Capture",
+        "modifier": 5
+      }
+    ],
+    "resources": [],
+    "abilities": [
+      "Halt Order"
+    ],
+    "startingItems": [
+      {
+        "item": "Business suit",
+        "quantity": 1
+      },
+      {
+        "item": "Agency hero costume",
+        "quantity": 1
+      },
+      {
+        "item": "U.A. faculty ID",
+        "quantity": 1
+      },
+      {
+        "item": "Yen",
+        "quantity": 50000
+      },
+      {
+        "item": "Shoulder bag",
+        "quantity": 1
+      },
+      {
+        "item": "Casual clothes",
+        "quantity": 1
+      },
+      {
+        "item": "Hero license",
+        "quantity": 1
+      }
+    ],
+    "unlockedBy": [],
     "excludedBy": [],
     "requirements": []
   }

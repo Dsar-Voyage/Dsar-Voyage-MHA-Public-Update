@@ -9,6 +9,21 @@
     "region": "Osaka South",
     "complexityType": "complex",
     "detailType": "detailed",
+    "factions": [
+      "Shie Hassaikai"
+    ],
+    "images": {
+      "establishingShot": {
+        "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/44b3815f-aa2f-467a-b49b-a681c70f282d.png",
+        "crop": {
+          "focus": {
+            "x": 50,
+            "y": 50
+          },
+          "zoom": 100
+        }
+      }
+    },
     "areas": {
       "Main House": {
         "description": "A long tiled-roof house of dark wood and tatami: a formal reception room hung with the house crest, offices, a kitchen and members' quarters around an inner garden of raked gravel, moss and one old pine. Low-ranking members clean, cook and stand guard; visitors are seated in the reception room and served tea by men in suits and masks, and a guest who arrives with business waits in silence until Chisaki or Chronostasis decides to appear. The house wakes at dawn, eats in shifts and keeps the old ceremony: formal greetings, bows by rank and sake poured in strict order on the rare nights the house drinks together. The gate closes to visitors at sunset. Everything smells of disinfectant, the floors are wiped several times a day, the masked members change their gloves after every handshake they cannot avoid, and no one offers a hand to shake. Every corridor is lit and every door is watched. Members who know the house go down from here to the Underground Passages; visitors are never shown the way.",
@@ -63,21 +78,6 @@
               "zoom": 100
             }
           }
-        }
-      }
-    },
-    "factions": [
-      "Shie Hassaikai"
-    ],
-    "images": {
-      "establishingShot": {
-        "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/44b3815f-aa2f-467a-b49b-a681c70f282d.png",
-        "crop": {
-          "focus": {
-            "x": 50,
-            "y": 50
-          },
-          "zoom": 100
         }
       }
     },

@@ -1,0 +1,24 @@
+{
+  "One For All: Vestiges' Quirks": {
+    "name": "One For All: Vestiges' Quirks",
+    "description": "👻 More holders answered: Float, Danger Sense and Smokescreen are yours to use.",
+    "traitNarrativeEffects": "Rules: the PC can use Float (the seventh holder's), Danger Sense (the fourth's) and Smokescreen (the sixth's). Danger Sense warns of intent to harm, never reads minds.",
+    "attributes": [],
+    "skills": [
+      {
+        "skill": "Quirk Control",
+        "modifier": 5
+      }
+    ],
+    "resources": [],
+    "abilities": [
+      "Float",
+      "Danger Sense",
+      "Smokescreen"
+    ],
+    "startingItems": [],
+    "unlockedBy": [],
+    "excludedBy": [],
+    "requirements": []
+  }
+}

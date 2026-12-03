@@ -1,0 +1,20 @@
+{
+  "Full Cowl 8%": {
+    "name": "Full Cowl 8%",
+    "description": "Full Cowl at 8%: bounding across rooftops, catching a falling person, matching a trained pro in speed. Strain: moderate.",
+    "requirements": [
+      {
+        "type": "trait",
+        "variable": "One For All: Full Cowl 8%",
+        "amount": 1
+      },
+      {
+        "type": "skill",
+        "variable": "Quirk Control",
+        "amount": 15
+      }
+    ],
+    "bonus": 7,
+    "cooldown": 0
+  }
+}

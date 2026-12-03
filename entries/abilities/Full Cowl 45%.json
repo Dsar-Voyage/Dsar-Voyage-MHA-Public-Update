@@ -1,0 +1,20 @@
+{
+  "Full Cowl 45%": {
+    "name": "Full Cowl 45%",
+    "description": "Full Cowl at 45%: strength and speed to stand against the strongest villains alive. Strain: severe.",
+    "requirements": [
+      {
+        "type": "trait",
+        "variable": "One For All: Full Cowl 45%",
+        "amount": 1
+      },
+      {
+        "type": "skill",
+        "variable": "Quirk Control",
+        "amount": 40
+      }
+    ],
+    "bonus": 9,
+    "cooldown": 0
+  }
+}

@@ -9,6 +9,19 @@
     "region": "Osaka North",
     "complexityType": "complex",
     "detailType": "detailed",
+    "factions": [],
+    "images": {
+      "establishingShot": {
+        "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/889c5eba-a99b-48da-a29f-60145f8de8ac.png",
+        "crop": {
+          "focus": {
+            "x": 50,
+            "y": 50
+          },
+          "zoom": 100
+        }
+      }
+    },
     "areas": {
       "Agency Office": {
         "description": "An open-plan office of neat desks, filing cabinets and case boards, under walls and shelves covered in All Might memorabilia: posters from every year of his career, figures in glass cases, signed photos and rare limited goods, all dusted and arranged with care. Bubble Girl and Centipeder work here between patrols, and Mirio comes in on work-study days, cheerful and loud enough to break the hush. Nighteye's desk faces the door, so he sees every visitor before they see him; the tickling machine stands in one corner, a padded chair with restraints and feather arms that every staff member has sat in at least once. The reception counter by the elevator is where visitors wait to be seen, and Centipeder's surveillance desk by the window holds a row of monitors and stacked logbooks. Mornings are for reports and filing; afternoons for patrol and fieldwork; evenings for the long cases. The room is silent but for keyboards and the occasional forced joke, and the house rule is that anyone who touches an All Might figure without asking will regret it. A door at the back leads to the Meeting Room.",
@@ -44,19 +57,6 @@
               "zoom": 100
             }
           }
-        }
-      }
-    },
-    "factions": [],
-    "images": {
-      "establishingShot": {
-        "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/889c5eba-a99b-48da-a29f-60145f8de8ac.png",
-        "crop": {
-          "focus": {
-            "x": 50,
-            "y": 50
-          },
-          "zoom": 100
         }
       }
     },

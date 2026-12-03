@@ -9,6 +9,19 @@
     "region": "Osaka North",
     "complexityType": "complex",
     "detailType": "detailed",
+    "factions": [],
+    "images": {
+      "establishingShot": {
+        "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/05e46607-020f-4ba7-a696-d4eede7a92ed.png",
+        "crop": {
+          "focus": {
+            "x": 50,
+            "y": 50
+          },
+          "zoom": 100
+        }
+      }
+    },
     "areas": {
       "Fat Gum Agency Front Office": {
         "description": "The ground floor of the low building, open to the public from morning until evening: a long front desk where a sidekick takes reports, tips and requests, a row of mismatched chairs for people waiting, and behind the counter a cluster of staff desks buried in paperwork and snack bags. A whiteboard of patrol routes covers one wall, the nightlife districts marked in red and the margins spotted with sauce. A glass bowl of rice crackers on the counter is for anyone, and a hand-lettered card beside it says, in Kansai dialect, that tips are welcome and snacks even more so. Shopkeepers drop by all day with boxes of takoyaki or a bag of buns for the boss, and Fat Gum, when he is in, eats whatever arrives at the desk while he talks. The office empties in late afternoon when the patrols head out and fills again near midnight when they come back loud and hungry, and the police radio on the desk mutters through it all. Interns and visitors sign in here; the back office, the evidence cabinet and the patrol briefings are staff only. A hallway behind the desk leads to the Fat Gum Agency Break Room and down to the Fat Gum Agency Training Mat.",
@@ -65,19 +78,6 @@
               "zoom": 100
             }
           }
-        }
-      }
-    },
-    "factions": [],
-    "images": {
-      "establishingShot": {
-        "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/05e46607-020f-4ba7-a696-d4eede7a92ed.png",
-        "crop": {
-          "focus": {
-            "x": 50,
-            "y": 50
-          },
-          "zoom": 100
         }
       }
     },

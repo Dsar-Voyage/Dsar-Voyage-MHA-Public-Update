@@ -1,0 +1,20 @@
+{
+  "Fa Jin": {
+    "name": "Fa Jin",
+    "description": "Repeated movements store kinetic energy, released in one burst of speed or force far past the user's Full Cowl limit for a single strike. Strain: heavy.",
+    "requirements": [
+      {
+        "type": "trait",
+        "variable": "One For All: Fa Jin and Gearshift",
+        "amount": 1
+      },
+      {
+        "type": "skill",
+        "variable": "Quirk Control",
+        "amount": 35
+      }
+    ],
+    "bonus": 8,
+    "cooldown": 0
+  }
+}

@@ -9,6 +9,21 @@
     "region": "U.A. Campus",
     "complexityType": "complex",
     "detailType": "detailed",
+    "factions": [
+      "U.A. Faculty and Students"
+    ],
+    "images": {
+      "establishingShot": {
+        "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/050c3223-107d-4a8d-baa6-38c8174c52bf.png",
+        "crop": {
+          "focus": {
+            "x": 50,
+            "y": 50
+          },
+          "zoom": 100
+        }
+      }
+    },
     "areas": {
       "Ground Beta Gate": {
         "description": "The way into Ground Beta: a locked perimeter gate in the mock city's security wall, at the end of the campus road where it comes out of the forest, with a bus turnaround, a concrete bus shelter and a small staff booth with a card reader and an intercom to the Faculty Office. Campus buses from the Campus Bus Terminal drop classes here in the early afternoon, about a kilometer and a half from the main building, and collect them again before evening; outside a booking the gate stays shut and the turnaround stays empty. Classes line up here in costume while the teacher unlocks the gate and runs through the exercise, and through the bars the first block of the mock city is already in view: a four-lane road, a working traffic light, blank shop windows. A hose reel and a stack of hazard cones sit by the booth for the repair crews, and robot tread marks run in under the gate. Through the gate lie the Mock City Streets.",
@@ -124,21 +139,6 @@
               "zoom": 100
             }
           }
-        }
-      }
-    },
-    "factions": [
-      "U.A. Academy"
-    ],
-    "images": {
-      "establishingShot": {
-        "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/050c3223-107d-4a8d-baa6-38c8174c52bf.png",
-        "crop": {
-          "focus": {
-            "x": 50,
-            "y": 50
-          },
-          "zoom": 100
         }
       }
     },

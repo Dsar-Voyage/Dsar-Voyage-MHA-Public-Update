@@ -9,26 +9,20 @@
     "region": "Deika",
     "complexityType": "complex",
     "detailType": "detailed",
-    "areas": {
-      "Hospital Lobby": {
-        "description": "A tall glass atrium with a reception counter, rows of blue seats, a pharmacy window, a convenience store and a small cafe that sells the best melon bread in Jaku. From 8 a.m. it fills with outpatients holding numbered tickets; afternoons bring visitors with flowers; at night only the emergency entrance is open and one guard watches the doors. Heteromorph patients are directed to a separate waiting room down a side corridor, and the sign pointing them there has been defaced twice this spring. Elderly patients sometimes linger after their appointments in the hope that the director will pass through on his way to the wards. A soft electronic chime and a recorded voice call out ticket numbers all day long. Elevators rise to the Patient Wards, and a staff-only door behind the pharmacy leads down to the Basement Service Levels.",
-        "paths": [
-          "Patient Wards",
-          "Basement Service Levels"
-        ],
-        "images": {
-          "establishingShot": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/584876e7-4d18-4124-8167-1f162982cc74.png",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
+    "factions": [],
+    "images": {
+      "establishingShot": {
+        "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/4362993f-395c-4875-ab59-62841b18a8fa.png",
+        "crop": {
+          "focus": {
+            "x": 50,
+            "y": 50
+          },
+          "zoom": 100
         }
-      },
+      }
+    },
+    "areas": {
       "Patient Wards": {
         "description": "Eight floors of wards above the lobby: general medicine, surgery, a pediatric floor with painted walls, and a Quirk injury ward with reinforced rooms for patients whose Quirks flare under fever or anesthesia. Nurses change shifts at 8 a.m., 4 p.m. and midnight; visitors come from 1 to 8 p.m.; nights are quiet but for rounds and monitors. The elderly director makes his own rounds most mornings, sitting an hour with a lonely patient and lingering longest at the Quirk ward. The Quirk ward's doors are heavy and slow to close, and a card beside each one lists the patient's Quirk for the staff. Day rooms on each floor have a television, a shelf of donated paperbacks and a view over the basin to the mountains. The elevators lead back down to the Hospital Lobby.",
         "paths": [
@@ -64,18 +58,24 @@
             }
           }
         }
-      }
-    },
-    "factions": [],
-    "images": {
-      "establishingShot": {
-        "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/4362993f-395c-4875-ab59-62841b18a8fa.png",
-        "crop": {
-          "focus": {
-            "x": 50,
-            "y": 50
-          },
-          "zoom": 100
+      },
+      "Hospital Lobby": {
+        "description": "A tall glass atrium with a reception counter, rows of blue seats, a pharmacy window, a convenience store and a small cafe that sells the best melon bread in Jaku. From 8 a.m. it fills with outpatients holding numbered tickets; afternoons bring visitors with flowers; at night only the emergency entrance is open and one guard watches the doors. Heteromorph patients are directed to a separate waiting room down a side corridor, and the sign pointing them there has been defaced twice this spring. Elderly patients sometimes linger after their appointments in the hope that the director will pass through on his way to the wards. A soft electronic chime and a recorded voice call out ticket numbers all day long. Elevators rise to the Patient Wards, and a staff-only door behind the pharmacy leads down to the Basement Service Levels.",
+        "paths": [
+          "Patient Wards",
+          "Basement Service Levels"
+        ],
+        "images": {
+          "establishingShot": {
+            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/584876e7-4d18-4124-8167-1f162982cc74.png",
+            "crop": {
+              "focus": {
+                "x": 50,
+                "y": 50
+              },
+              "zoom": 100
+            }
+          }
         }
       }
     },
