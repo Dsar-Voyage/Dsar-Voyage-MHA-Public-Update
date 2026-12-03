@@ -56,6 +56,14 @@
       }
     ]
   },
+  "One For All Successor": {
+    "name": "One For All Successor",
+    "maxSelections": 1,
+    "description": "⚠️ SINGLE PLAYER ONLY: in a multiplayer game One For All is removed and you play Quirkless, with no other Quirk.\n\n💪 One For All mode (Class 1-A): pick this to be All Might's successor instead of Izuku, then pick the story start \"One For All: Successor\". Leave it empty for a normal game.\n\n🔒 One For All is your only Quirk and all of it is built in: its type, its power, its stages and its cost (your body). That is why the Quirk Type, Quirk Family, Drawback, Strength and Inheritance steps disappear once you pick it.",
+    "traits": [
+      "One For All Quirk"
+    ]
+  },
   "Quirk Type": {
     "name": "Quirk Type",
     "maxSelections": 1,
@@ -184,7 +192,6 @@
       "Blackflame Quirk",
       "Sandstorm Quirk",
       "Ironwood Quirk",
-      "One For All Quirk",
       "No Quirk"
     ],
     "description": "🔥 What your Quirk does. Each family gives Quirk skills, two starting techniques and a path of nine techniques to learn.\n\nPick a family that fits your Quirk Type; if they disagree, the family's own type wins.",
@@ -309,8 +316,7 @@
           "Fierce Wings Quirk",
           "Hellflame Quirk",
           "Jet Quirk",
-          "Cement Quirk",
-          "One For All Quirk"
+          "Cement Quirk"
         ]
       },
       {
@@ -733,7 +739,7 @@
   },
   "Appearance Builder": {
     "name": "Appearance Builder",
-    "maxSelections": 20,
+    "maxSelections": 19,
     "traits": [
       "Portrait Style - Hero Academy Anime",
       "Portrait Style - Dsar's Original Modern Anime",
@@ -1494,7 +1500,7 @@
       "Expression - Irritated",
       "Expression - Blank Stare"
     ],
-    "description": "🎨 Your portrait. Pick up to 20 details across style, body, hair, eyes, outfit, scene, pose and expression; leave any group empty. Visual only: these never change your Quirk or your stats.\n\nSkipping it gives a Hero Academy Anime waist-up portrait.",
+    "description": "🎨 Your portrait. Pick up to 19 details across style, body, hair, eyes, outfit, scene, pose and expression; leave any group empty. Visual only: these never change your Quirk or your stats.\n\nSkipping it gives a Hero Academy Anime waist-up portrait.",
     "subcategories": [
       {
         "name": "Image Style — recommended: 1",

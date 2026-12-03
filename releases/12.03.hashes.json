@@ -48,9 +48,9 @@
   "storyStarts": "7eb87c94b41d8f3836b17405e4d6ba0a309f0973bf4493e5cabf59670160f959",
   "successLevelSettings": "543de3cdbc353e719293abe17b45924a38a6729659e384779e1626b12e18b608",
   "tipSettings": "7db7e00eb20c5a61c37a03c51c2e57f404f255058753c71fbf572c8e1e5ef05f",
-  "traitCategories": "f3a19173c44e244414d44c885150b645caba53f8ff587a3b6f41fd3c1f45b615",
-  "traits": "e333132e4fe6b0ae4895b66a0fd42495ec4335cac82f679127b16d68f874e4c4",
-  "triggerDefinitions": "26b5600ac981cc7de085367c40ab2dd07224cb57592aa98aee14e34243867d5d",
+  "traitCategories": "874f2ec75701f74be273e89c2173e353390c77f97608720d58fa6f2950d3ea45",
+  "traits": "baa9306fe789d3a3498fce37949ff115dda3bcd76f8da26494eff556e374ceec",
+  "triggerDefinitions": "b33bb0013e311fa7911323a825e68494fb24c91b4292c15488dbcfa02fd6ba9f",
   "worldLore": "c9acd666120a5881f9c6333e13f52d7a682624741eabcf89aa6999d00fb3d343",
   "worldVoices": "6847273a9f45da109ce108b9c3483ccac507c94d996c48f542cfab49ff0966dc"
  },
@@ -12927,6 +12927,11 @@
     "name": "Path",
     "sha": "f91f83ccad638d882997a1e3ed261d2209e5945d6fc1707a466a5438d8ed2a3a"
    },
+   "One For All Successor": {
+    "file": "One For All Successor.json",
+    "name": "One For All Successor",
+    "sha": "abe81e9fbf03cbf37cd577ceb059a500e72164720347f486a94956cf868d3b16"
+   },
    "Quirk Type": {
     "file": "Quirk Type.json",
     "name": "Quirk Type",
@@ -12935,7 +12940,7 @@
    "Quirk Family": {
     "file": "Quirk Family.json",
     "name": "Quirk Family",
-    "sha": "8cf70ee5d7f3cc361e7dbbb4956928cf5c11649644807ce2a5ac3fb36b40129c"
+    "sha": "01f5f7583ab180f29c9f526440b6eed5b1e0f757f10c572916d5311f8796cba2"
    },
    "Quirk Drawback": {
     "file": "Quirk Drawback.json",
@@ -13005,7 +13010,7 @@
    "Appearance Builder": {
     "file": "Appearance Builder.json",
     "name": "Appearance Builder",
-    "sha": "628597c462519d47a5fbcf3c83cf0db2d6429acee04255006e37d171d91eb235"
+    "sha": "92257c15ece15a3e09dd9798f5297d51161da5b0796871cbc4ef9cd6afe593df"
    },
    "Challenge": {
     "file": "Challenge.json",
@@ -13967,252 +13972,252 @@
    "Fire Quirk": {
     "file": "Fire Quirk.json",
     "name": "Fire Quirk",
-    "sha": "fdaa495daa57ad2da6268931dada263989043baca9f0950d0ff38428f899b96f"
+    "sha": "cb67d1b9591bf7f31e6e856bead0af738d8f623abfe9658e9c45abcd21d604cd"
    },
    "Ice Quirk": {
     "file": "Ice Quirk.json",
     "name": "Ice Quirk",
-    "sha": "0a7823257c040f6c763edb641599c83f659eb1235d4c3f8b3cb64327a0cc2df6"
+    "sha": "0bdfd28dc1443cbad951be4508f93820ba49236f3eb61168b612a4357bd2ac7e"
    },
    "Electricity Quirk": {
     "file": "Electricity Quirk.json",
     "name": "Electricity Quirk",
-    "sha": "8b1ce055d61cbb3beb48d74c21dc21052199855839f21c92b20bb93cb5dc5a6f"
+    "sha": "424ec35c978e73ee0a81080eab83203eaacc931a408ff719affd7037e361a5ad"
    },
    "Explosion Quirk": {
     "file": "Explosion Quirk.json",
     "name": "Explosion Quirk",
-    "sha": "e71dcbc55abc66c45f163268b6aad80d5519a840fa10497c362fa29df0a22aff"
+    "sha": "e76cd3b51d26c476054921844f8374c26d402cae554e0a874af438f6d42c8a9c"
    },
    "Sound Quirk": {
     "file": "Sound Quirk.json",
     "name": "Sound Quirk",
-    "sha": "8a0836bf17b6f532149246a32fb6cb7db9f9d155587d0e57ffdaa067ec9795e5"
+    "sha": "1d9002db528a9488bc0e88a46bd49c560de45cbdecb50225e9306dd0dee74cf3"
    },
    "Light Quirk": {
     "file": "Light Quirk.json",
     "name": "Light Quirk",
-    "sha": "50d0075c7fab043a54f81e137f73f5f2b57934c4d2e9dfe4c8f0d68c9d8660e2"
+    "sha": "77a596bdc725d388052326e0d2e3eb44dc048bbbf70a501842a635abf12b48d0"
    },
    "Wind Quirk": {
     "file": "Wind Quirk.json",
     "name": "Wind Quirk",
-    "sha": "7f8537a1617a9c12a8e945f8643df1621fe0cf7dae823172337ca751d185e817"
+    "sha": "2f4c268be7328e9cecdd8864a3feb84dd1f1e82e5c7e179ddc3de1aef701bd69"
    },
    "Water Quirk": {
     "file": "Water Quirk.json",
     "name": "Water Quirk",
-    "sha": "0691dca21195e1d2eec0fe6a149d27544c6d176fc6f637e3a45dea451d17ab41"
+    "sha": "9404a161a05811b9e6dce8370bade3a35cd01bfebbfc88060d28d26aa24b1233"
    },
    "Gravity Quirk": {
     "file": "Gravity Quirk.json",
     "name": "Gravity Quirk",
-    "sha": "6672df5a56fc2eb87c1e34e12642dc6e47e6ca6397e255b3d14b9500fd49f78c"
+    "sha": "fa7e88069e6847888c76677295a0524528c8e008663e4ae0900842f61687a28c"
    },
    "Elasticity Quirk": {
     "file": "Elasticity Quirk.json",
     "name": "Elasticity Quirk",
-    "sha": "68fb092c7203de79bef18ceeff937b00d09c5affe2e708b41276ac72acf71677"
+    "sha": "001f840a889ac1b64e292f360630fdb5f07b4b32b4148a77962ed50eaaf8d154"
    },
    "Creation Quirk": {
     "file": "Creation Quirk.json",
     "name": "Creation Quirk",
-    "sha": "fb1ba7a73c8483a2223d85c8e7c1f6f8dfac3dfcbdc4a50b5a85f03c7ca12fd8"
+    "sha": "f29abc7c43f697e6ada1edf2c3a78187278f84499d915ce3652fbdfa41a586d2"
    },
    "Plant Quirk": {
     "file": "Plant Quirk.json",
     "name": "Plant Quirk",
-    "sha": "8e45269c7a93acff6b9648ead41ae63ba90e7b5e870331c769d1edb21ca8a530"
+    "sha": "4414690fdd1699fab96e9abfddae90f18b809f5aa32c2852f43084735f137e32"
    },
    "Earth Quirk": {
     "file": "Earth Quirk.json",
     "name": "Earth Quirk",
-    "sha": "f94a3dda9a5ddf9b76b6a62b1aa3ea215127375c5695b0fc2764d970fe948a82"
+    "sha": "4c040dbc5af8da88ce597a69837a178e1c2f497b85c9cff96c57ac1b0857d4ad"
    },
    "Magnetism Quirk": {
     "file": "Magnetism Quirk.json",
     "name": "Magnetism Quirk",
-    "sha": "3b072748d519dc043ae38333256a453d2148c20794074b6fbd358e5045af7a14"
+    "sha": "eda2b6f0ff3854e310fa3c18c254985dcc35e3ee2184428825cf3a46cd78ad9d"
    },
    "Acid Quirk": {
     "file": "Acid Quirk.json",
     "name": "Acid Quirk",
-    "sha": "d34b5e82ea9e992ef71e7e7f6472a8c704b3ee48b0508bf9c5ebacf75ec8fd6b"
+    "sha": "ef2329746afeade835b9c40696cead1f91e766130daa9a4a8d53f17fb921e490"
    },
    "Toxic Gas Quirk": {
     "file": "Toxic Gas Quirk.json",
     "name": "Toxic Gas Quirk",
-    "sha": "33e11b35bcbbbb7ad8c396a115d84f3e7f98f681de3f6987da1ffb85dbded352"
+    "sha": "65000ac85254ec476e48a315619d5a5ff4fb83c3304ced984506c9a61556d156"
    },
    "Warp Quirk": {
     "file": "Warp Quirk.json",
     "name": "Warp Quirk",
-    "sha": "0d9a91fcbf3a4f1f8cb5be516c2f34309139f9c2ae08261afdb6cec0f5beae7a"
+    "sha": "91bffc1f85b73abb579c4d1393c6991a79e42afe8786fbad054032b2e2b59ae2"
    },
    "Living Shadow Quirk": {
     "file": "Living Shadow Quirk.json",
     "name": "Living Shadow Quirk",
-    "sha": "9c196ee9ef22bf664254af77e844ea35d00c223f36064eeae57000dfeafb7989"
+    "sha": "9588c5e18efea6bf1945f7a544876ef509f38c9e16e6792a5c0a5f806cc44120"
    },
    "Healing Quirk": {
     "file": "Healing Quirk.json",
     "name": "Healing Quirk",
-    "sha": "f4159fa2cc7cc2f3a94d5d888f439e31f3d1db66484d9f4fdaa89da05419a0da"
+    "sha": "ec3787e5ea6d9302901e3167f040d5616a51f4461d4c151ded2a00db5eeb3b5d"
    },
    "Mental Command Quirk": {
     "file": "Mental Command Quirk.json",
     "name": "Mental Command Quirk",
-    "sha": "3db4a36a3a3be90b065721b5402dcdfa5beca6d734e1545e56dee05476153db3"
+    "sha": "7e5d86ef14591df2df983750e19da998ab7a3f44f38d239dbe5de2a7c6b1fb54"
    },
    "Suppression Quirk": {
     "file": "Suppression Quirk.json",
     "name": "Suppression Quirk",
-    "sha": "8c40db9fda478867798426422e4b3423ca799bb71d58ed4cde5299ca4be18aad"
+    "sha": "dbeb79431c670f84c8cd9a627b5d665504b855b884b4c2a353b7ac06afa9d3cd"
    },
    "Copy Quirk": {
     "file": "Copy Quirk.json",
     "name": "Copy Quirk",
-    "sha": "b75815602ca2e68f2bf823618dd293a16e03ccb5ff31f5a7eed7c64ae8eeda91"
+    "sha": "dbce1774962476e281332c458b433e108ba92366673a7fd595240de9ac9d2ff1"
    },
    "Telepathy Quirk": {
     "file": "Telepathy Quirk.json",
     "name": "Telepathy Quirk",
-    "sha": "3f2daabf729f7901dc44ecca0150cb7bf580fb8dd42ba3bc678e0c7b192ba586"
+    "sha": "252a7fc38c8259ff8009019b9c5f6fe4647f9a092b104bb51618043969aef59c"
    },
    "Adhesive Quirk": {
     "file": "Adhesive Quirk.json",
     "name": "Adhesive Quirk",
-    "sha": "41e904cec4f2c04d3ded39200345cc1500b5cce2685c6dac42a468b932510bea"
+    "sha": "c1c93925d63436bd8e160d0b8626b8f076efa0b2988447a564234d3b1b52931f"
    },
    "Duplication Quirk": {
     "file": "Duplication Quirk.json",
     "name": "Duplication Quirk",
-    "sha": "10ba20479e4cfd559f6d5347bc9b9fcabc4cbb5aba3cf504f1a20eb2e146fc46"
+    "sha": "1317e952faeda11ebc3d62d4b0ae2368b84f60ccb01816e456db64e0d6bf6f60"
    },
    "Disintegration Quirk": {
     "file": "Disintegration Quirk.json",
     "name": "Disintegration Quirk",
-    "sha": "0cd56de080f4ef42e2784f708d55537f6987bc912cdbe4c3439313df58c435f3"
+    "sha": "8a8f0719e90b58bf162e70470c20a09ca583db1a187274adc528e4fb55c2985a"
    },
    "Compression Quirk": {
     "file": "Compression Quirk.json",
     "name": "Compression Quirk",
-    "sha": "4de7ac19ba0be45000901153d073dfe6c39768214b6de6180e8c74fdbbee0f62"
+    "sha": "c51c6fab1e3c7da3750061943ab5c0e52d4609ebfa9d1bc27daedbc08fdbfbeb"
    },
    "Barrier Quirk": {
     "file": "Barrier Quirk.json",
     "name": "Barrier Quirk",
-    "sha": "b4f2b87d00ce92453d84fe020dea1782ac40733256ab4f412b9c812d436049d4"
+    "sha": "a521f0e540d5cc44b2f5d1ad63ea7e1cef74e0a92bbfa89123a1b4bf0ccfae74"
    },
    "Emotion Induction Quirk": {
     "file": "Emotion Induction Quirk.json",
     "name": "Emotion Induction Quirk",
-    "sha": "2cd6292b19f84320a5ef54271e0badb30091ab75e2a98864a2f3d9dd4cb01c97"
+    "sha": "fbc63ea31685df274f00297ef56fc6a71fa7a1b230aaa18d0ee269e0ef6d8299"
    },
    "Fiber Quirk": {
     "file": "Fiber Quirk.json",
     "name": "Fiber Quirk",
-    "sha": "8ba0934d18eded587c6a9727219aa238e406d9f4283cfcf67b63506fcd807454"
+    "sha": "30e3114cf2a31b0e78156f880b49021922fde657fbb5f77d494bc8002448dd35"
    },
    "Blood Quirk": {
     "file": "Blood Quirk.json",
     "name": "Blood Quirk",
-    "sha": "53cb37b7ab14b1516fb8221a8d70da103f0cb399fcbfd56297ec8bb5d4ffbd5c"
+    "sha": "dff3f820ee50507107ee3ba9b51e727132544c3883591bd292974f71328dd004"
    },
    "Animal Voice Quirk": {
     "file": "Animal Voice Quirk.json",
     "name": "Animal Voice Quirk",
-    "sha": "f5c4c09b445f50b5f3ecfb09bb61321e03cd4876e1f470562efc7b16c2248446"
+    "sha": "da895c5e3c33f8edd39361f8ebe8af8b7812c8648f9f165c4e08c1d5cfd6a47e"
    },
    "Hardening Quirk": {
     "file": "Hardening Quirk.json",
     "name": "Hardening Quirk",
-    "sha": "e30dede3ba0134965517c7d16d3ac4d25072adf414245a42d09aa5fdb973ebfa"
+    "sha": "780b9b67d13b78d2debe56566bcda0d32509c8157f33a7f983513ba0130e1044"
    },
    "Size Change Quirk": {
     "file": "Size Change Quirk.json",
     "name": "Size Change Quirk",
-    "sha": "a4e52d6bd5a0ecb22795465e82bd3f4fb55d276ad6768b980034667cc6e51ca8"
+    "sha": "88e95612d928a82ec06fa4c57fb3f0aeb5c9165524b20f456c84fdfd27f93f22"
    },
    "Beast Form Quirk": {
     "file": "Beast Form Quirk.json",
     "name": "Beast Form Quirk",
-    "sha": "eaf801d73ea1e50aa4336a49564e7255a5f38af8bd22f223d48793e78fcd6e5a"
+    "sha": "11de1fd97a5e65f6b5239746a6ccaaf6bfb3dc7508def17cf1c69b20af7856b6"
    },
    "Body Blades Quirk": {
     "file": "Body Blades Quirk.json",
     "name": "Body Blades Quirk",
-    "sha": "b6b8343c76736ccfa6cb468d612ee6aa915165b30796b3fb79da3d59aa82930c"
+    "sha": "26e0e7dfc2865556e199cff67e1d637fcd3af2d3bce607293b2c63750063067f"
    },
    "Mimicry Quirk": {
     "file": "Mimicry Quirk.json",
     "name": "Mimicry Quirk",
-    "sha": "c4e69eb8fb508d16f395ad8e49dd2fe94f83a64a8a8403fc89c0e6ee9122e7b1"
+    "sha": "45da9d96e828e78b860373a2db29c27236f39e62c42cc8b132788f2c0e7e4af4"
    },
    "Strength Boost Quirk": {
     "file": "Strength Boost Quirk.json",
     "name": "Strength Boost Quirk",
-    "sha": "4bb5e029af59f80144a8a708637c7b1360a0be1c1f12b4e49427e56a09dd839a"
+    "sha": "3af73f3cb223d2e65492863a761082ea83c5137280eb7baf6c87e02053a9257d"
    },
    "Speed Boost Quirk": {
     "file": "Speed Boost Quirk.json",
     "name": "Speed Boost Quirk",
-    "sha": "d615d500e67ada7339a40d0eae3a03ad80a6fb1a5866672520165c8ff9351114"
+    "sha": "c2587e07326b7d62bdbf41f1f105348bf423927bbf2a38566b5eabcdec1eb5e0"
    },
    "Phasing Quirk": {
     "file": "Phasing Quirk.json",
     "name": "Phasing Quirk",
-    "sha": "e8d49d5003adc3ebef5b4b9fe39274f8625e164ec870ef94bba5d66a751480cc"
+    "sha": "310b3ba97a3c788f39b552adbfa0037b1821d0a9eb9b2fc0b9f021e82435ec46"
    },
    "Impact Absorption Quirk": {
     "file": "Impact Absorption Quirk.json",
     "name": "Impact Absorption Quirk",
-    "sha": "b0e8840a92ecb0712c5a5e30cc839a8dbf9b480271c5662edd2c58521be8e88f"
+    "sha": "b4b3377934a60a6a2291a992459d4b2ba5f4e7db513e27e145cd6451f27ac579"
    },
    "Trait Manifestation Quirk": {
     "file": "Trait Manifestation Quirk.json",
     "name": "Trait Manifestation Quirk",
-    "sha": "dd9033248516e4b45863e626a87a778afbfe24955db6ef4e53a4548bb22b94b7"
+    "sha": "cbe1274fdded46f8071036d73739a6a145e5bb95d9cbbc37ee07270364044a05"
    },
    "Animal Heteromorph Quirk": {
     "file": "Animal Heteromorph Quirk.json",
     "name": "Animal Heteromorph Quirk",
-    "sha": "91b72637a628852b1e71733f3c54b7cd1e1fb3a03ed4d07fc6efd4f3ca5ef966"
+    "sha": "6e5a7f2c4c51772770adac9c9f09c788e3719a9f9118406e6133b2d8eb030776"
    },
    "Wings Quirk": {
     "file": "Wings Quirk.json",
     "name": "Wings Quirk",
-    "sha": "eff50800049f2d55c3c865d48e428e26e61a96de7fc9b1d466c6cb338b60dba4"
+    "sha": "31dd237f9a50ca8e145ebea2f0c89528f0e41a3750a54366adfc93b2dfcc609c"
    },
    "Aquatic Quirk": {
     "file": "Aquatic Quirk.json",
     "name": "Aquatic Quirk",
-    "sha": "0d7fa111318d2bb672bc3db973239e14c3d80b0379a4222f83ee546e1f404d11"
+    "sha": "23d0fe4bec2aa008d5d53ec8f0331385ae05c902a90b5fe08ecac5977143d1f7"
    },
    "Extra Limbs Quirk": {
     "file": "Extra Limbs Quirk.json",
     "name": "Extra Limbs Quirk",
-    "sha": "506ee9d93a1e2749b743f522eed4296762f38df17c598d12d49bb076f9ca15c2"
+    "sha": "99cf26a96c4d2dfab945f375a67ba66ddb193f431a009b71c5365913490810b6"
    },
    "Enhanced Senses Quirk": {
     "file": "Enhanced Senses Quirk.json",
     "name": "Enhanced Senses Quirk",
-    "sha": "5b255e4a6621136c8b7b3d63694900fae6c4f06378ac89ea3c33d16731310570"
+    "sha": "f4005ad1c356c533febd2b812bbf67ad10d5348b6c99d667ead123ebc2e82c45"
    },
    "Invisibility Quirk": {
     "file": "Invisibility Quirk.json",
     "name": "Invisibility Quirk",
-    "sha": "223de962ca7976abd42ab95d4581b54aaf4a279beab2cda1e1410e7778859c7d"
+    "sha": "bf97d2c7f995ecdda0a282eb26979afa40a3471b28a91d47595f5bcdc77fe761"
    },
    "Propulsion Quirk": {
     "file": "Propulsion Quirk.json",
     "name": "Propulsion Quirk",
-    "sha": "cba85c8b140b0225938d5c4e2d909da3d559f647899f98eb38c7fde73576f176"
+    "sha": "f4caaacf63e297720c81c08b3a8b15d60567c8d47da295c5f56667de73905a08"
    },
    "Regeneration Quirk": {
     "file": "Regeneration Quirk.json",
     "name": "Regeneration Quirk",
-    "sha": "81f083d512b62bfac968fee584f191349047dca0eaa2065741205c44184a8621"
+    "sha": "2d0c45c9225054caadd991675768717634bcbb13c83594e975d99533bea17500"
    },
    "U.A. Hero Course (Class 1-A)": {
     "file": "U.A. Hero Course (Class 1-A).json",
@@ -14267,27 +14272,27 @@
    "Emitter": {
     "file": "Emitter.json",
     "name": "Emitter",
-    "sha": "4084f9001a3230f5cb2b843b4deda6ff5dad0539e080abd7d5e77d0ccfc0cc12"
+    "sha": "3cbcf0bbe27e45fd569186fb2a39951da2c3611eedb34c4213a64310327c7bbd"
    },
    "Transformation": {
     "file": "Transformation.json",
     "name": "Transformation",
-    "sha": "ba759d8767e712d8b3c8aca751b247211eeca76b173f1620ee6b981c684c0b91"
+    "sha": "73c01db23821a9ff5ea2279e12cdfa0bfe45936dbb25f02cbee8f0bd23a80571"
    },
    "Mutant": {
     "file": "Mutant.json",
     "name": "Mutant",
-    "sha": "742fcc3654d9650163a5761c559362ebeadc972a9bb3611c36aef4dd95014004"
+    "sha": "2bb5131dd3d937139c8aebc6df5971906479cd401c31e8403642dc9788484175"
    },
    "Quirkless": {
     "file": "Quirkless.json",
     "name": "Quirkless",
-    "sha": "dbc292c7b2a2a64ad229a4beac74d32421e9a43265ddec86eb2c9cc3ee625af4"
+    "sha": "62d2b863013d068d556e716281ff6f190edce156ca708520f72449fdd2cd2a81"
    },
    "No Quirk": {
     "file": "No Quirk.json",
     "name": "No Quirk",
-    "sha": "1f55073bfcbc4b89c4807671e34888d7556d6ad0f61178c6427890d0de8dd810"
+    "sha": "0c8fd3154d84532f61b6289dc566ef5357c6f2f4676d454fe4ea5bf044843222"
    },
    "Drawback: Recoil": {
     "file": "Drawback_ Recoil.json",
@@ -17892,62 +17897,62 @@
    "Shadow Manipulation Quirk": {
     "file": "Shadow Manipulation Quirk.json",
     "name": "Shadow Manipulation Quirk",
-    "sha": "3c713fada3b72416a2939fdefc3d9cd0543470d8c12f406ee745864f1c2f81fc"
+    "sha": "707693267616216e5a9ae4800348aa670920c8492006cb687cc3c7eef117cb87"
    },
    "Vector Lock Quirk": {
     "file": "Vector Lock Quirk.json",
     "name": "Vector Lock Quirk",
-    "sha": "283bdf6bfb95f4b6e1e0442697a4d7baaad50f694f2614f7f2427969a4bb241b"
+    "sha": "f85a0cbb81bdd1472d5306be86d71a3105bfb71f18d3895a4fce3c67439524e4"
    },
    "Orbit Quirk": {
     "file": "Orbit Quirk.json",
     "name": "Orbit Quirk",
-    "sha": "f54d2efd539e8a9cd73e091a9111155dd8527eac9705aaf1ecff87725e281441"
+    "sha": "7d3529d8ecb29fc4d5e37b22612f179df01a39a29fa3c69f82d5a00eb18b48f1"
    },
    "Density Quirk": {
     "file": "Density Quirk.json",
     "name": "Density Quirk",
-    "sha": "5f69c766d05060681b6e9801193eebee902045cb89c8ce03c525be90e05f3f34"
+    "sha": "3c7e3947abe0be983e07078a28c17291a7b6fffb90790c989aaa09fa97c0b6d3"
    },
    "Vibration Quirk": {
     "file": "Vibration Quirk.json",
     "name": "Vibration Quirk",
-    "sha": "00f002f71f25f9c97c85a0069a6e4f3ca0859f369b6abf0465e2296291061d76"
+    "sha": "b31783981ace23e2cc865a8dea52744da5200c1ed10752abd0d0e50cc8aa6a19"
    },
    "Psychometry Quirk": {
     "file": "Psychometry Quirk.json",
     "name": "Psychometry Quirk",
-    "sha": "95756505b1344490a91f39b1dc3b37324ddca5962eb427148acfc8a76cff24ce"
+    "sha": "2f96d2e13f3e8573d22f05e22b6e9fca390441fb1ad1f384ee5484fd82cea42b"
    },
    "Machine Whisper Quirk": {
     "file": "Machine Whisper Quirk.json",
     "name": "Machine Whisper Quirk",
-    "sha": "18b979b677d18f8e409bdf780c767cbcae8018ba7a6db0de565954f9ff63427a"
+    "sha": "a76cd5827ccbd278b652f87986af20bfcb322b73b61af92afa34bc9cfb0ce40d"
    },
    "Afterimage Quirk": {
     "file": "Afterimage Quirk.json",
     "name": "Afterimage Quirk",
-    "sha": "aab776fe9b866b6b72b3b722b2ae633563cec8d6e3c264f3158ab1788be99d03"
+    "sha": "e6b04c6b8c17b5f1ec123a70910002457dff3b5ff32d047884d6eec45f336189"
    },
    "Anchor Point Quirk": {
     "file": "Anchor Point Quirk.json",
     "name": "Anchor Point Quirk",
-    "sha": "3feeada6de3fa9a757246180614e553463ca5889b93b3fad25d9d027da69281a"
+    "sha": "b494201fa29d6d02993e14bc12d6b2d42918be8c2d5c84859dbe41ec2e168a66"
    },
    "Glass Quirk": {
     "file": "Glass Quirk.json",
     "name": "Glass Quirk",
-    "sha": "ba1d46c30f4424bd8a1f24973cb1907e19c62a3c455d12bcd3fbb3559316a376"
+    "sha": "818f1c630916497ad361c801e2c905db0d56cbf9216ee3124acb725479b53bb7"
    },
    "Living Ink Quirk": {
     "file": "Living Ink Quirk.json",
     "name": "Living Ink Quirk",
-    "sha": "0e0c59f7a55282fedf12320d3853413604e3b73e7e780d089ce10c15ffcc98ba"
+    "sha": "ab93fa0bcc4f9d81bedc6c9400fcfe3ac5d1b308ffa9308899311b40d5483594"
    },
    "Undo Quirk": {
     "file": "Undo Quirk.json",
     "name": "Undo Quirk",
-    "sha": "b3e590534c8f001aad424f6d82d307b120b1e8478e673d2767460ed1d68a981e"
+    "sha": "4b1b53a0888964e5a28c03ea738b7ffce839de1921e494c227dac33e81c402b7"
    },
    "Portrait Style - Hero Academy Anime": {
     "file": "Portrait Style - Hero Academy Anime.json",
@@ -17967,12 +17972,12 @@
    "Precognition Quirk": {
     "file": "Precognition Quirk.json",
     "name": "Precognition Quirk",
-    "sha": "c820b0c9845ada187ca603b86c8fe5dd977fe61c9dcc5ab87941876080a1b6bb"
+    "sha": "db25445ae51aa2270658e763143f6b25f5b9fe074366f7c18cf051491051f461"
    },
    "Prognostication Quirk": {
     "file": "Prognostication Quirk.json",
     "name": "Prognostication Quirk",
-    "sha": "930ee55211b3f30292487fbca19e703da9115c6852b7b02cf663516658256822"
+    "sha": "9c3b1237d6386c2b6f733f1b8b3316f2f9bc8e9e48cc6ae994ecee9893911bc0"
    },
    "Notoriety: Watched": {
     "file": "Notoriety_ Watched.json",
@@ -17992,67 +17997,67 @@
    "Encore Quirk": {
     "file": "Encore Quirk.json",
     "name": "Encore Quirk",
-    "sha": "307298cb17b976eafdd6e85f8d7063c426bacc70dd76f4b7a80d73216793e504"
+    "sha": "04d9c3fb6071a72d746100bae48eee57f04fcd95ef5487d6f721aa2c6c61efce"
    },
    "Gelatinous Guardian Quirk": {
     "file": "Gelatinous Guardian Quirk.json",
     "name": "Gelatinous Guardian Quirk",
-    "sha": "4c197069abeae4dbec4a65be54ea8d7f6bed0ac601af083a73a46a81718e28e7"
+    "sha": "a4d736ffc5a45498b8443cb62265b5e7797d4b52306c8b714cf2d03bcf3326cb"
    },
    "Frostfire Quirk": {
     "file": "Frostfire Quirk.json",
     "name": "Frostfire Quirk",
-    "sha": "d7a78601858171fc9859f6bf7b43844fda347e0dba6f43925d70d8ddda53dc56"
+    "sha": "37298d84d4d890fd28e67b2891aa7572a70b7186720a0599ee76e3e872a6dcd4"
    },
    "Thunderhead Quirk": {
     "file": "Thunderhead Quirk.json",
     "name": "Thunderhead Quirk",
-    "sha": "337bb10defcd7e5dbcf88c7dbd0f7e476cff99883b219a458c324f52170edc77"
+    "sha": "6e5f72ab3b81e0074b74cb162364423e085085e12abeb0838a434a727be94cc4"
    },
    "Magma Heart Quirk": {
     "file": "Magma Heart Quirk.json",
     "name": "Magma Heart Quirk",
-    "sha": "ff9d18d14c251701a0b7f220534fab020936ab630646f2f860511466d7390b32"
+    "sha": "dee1d9bb9833672635251127ed27e1f567accfca1bd6112e93431405fd44633a"
    },
    "Pressure Steam Quirk": {
     "file": "Pressure Steam Quirk.json",
     "name": "Pressure Steam Quirk",
-    "sha": "2a9669ddcc9d1b2bf7a938975accdc4f9fb33e298fe1923078870749d9d854ee"
+    "sha": "c90039e8c2e8ca5ba4b5a67ba3f44fe48a9b949af25d3e91d9850ec1e311f168"
    },
    "Glacier Hide Quirk": {
     "file": "Glacier Hide Quirk.json",
     "name": "Glacier Hide Quirk",
-    "sha": "babe397f944b4dd2afea558e4da4d22c6a2b83a287ed6222e9c5f0decaff409a"
+    "sha": "5a6b770eba292cf3d4f06a2757bfddefd368e40352af4d8694381d28808e9f99"
    },
    "Mending Bloom Quirk": {
     "file": "Mending Bloom Quirk.json",
     "name": "Mending Bloom Quirk",
-    "sha": "4cfe9f499c0989e44cae1782eb34fa71ce3d93413cdee6c21a64e4a73f1571c1"
+    "sha": "29041deb807b94b1934c3047076803a5e1e77db4ccfd5bfd33a3a96b36432f97"
    },
    "Railstorm Quirk": {
     "file": "Railstorm Quirk.json",
     "name": "Railstorm Quirk",
-    "sha": "99ca9b5b5b0fef64ff0395bf68204852ef56bf7710aeaa1131393ea0d9f4a237"
+    "sha": "52c356780ed825f466ece3cf99461d701fa13f939896289099c455c4d0530f61"
    },
    "Rebound Quirk": {
     "file": "Rebound Quirk.json",
     "name": "Rebound Quirk",
-    "sha": "3ed386d843aa36cd914b6f390c0c76bc5b180637e6d2e33f6daceba6274503c7"
+    "sha": "be1683c6092aff675d6837d41aca10c48e89bbae8546fefefb9feedfcdbf6a18"
    },
    "Gale Wings Quirk": {
     "file": "Gale Wings Quirk.json",
     "name": "Gale Wings Quirk",
-    "sha": "f0f46f860f2a128a0de23d2f6ea38e6af2ed9dab815e57ebd2a3be5c369e82c9"
+    "sha": "f148f8fb3c84898572c0b1b9bfb7c8e8752871aa2bbfa30bd838dae4ff48139d"
    },
    "Echo Pulse Quirk": {
     "file": "Echo Pulse Quirk.json",
     "name": "Echo Pulse Quirk",
-    "sha": "a41403854b196ed077ed7f8c02945bae45b66f2ad4c108688ec5fac34738e274"
+    "sha": "69fe2a26eacfde337d33a8867921719215e0a9706b5eb50723446871a3f88f9d"
    },
    "Adaptation Quirk": {
     "file": "Adaptation Quirk.json",
     "name": "Adaptation Quirk",
-    "sha": "0131e7a711383556affe4191bb4e0e7267944134b30eccda9fce89ffce9eee6f"
+    "sha": "e05b5abc87a6ad162cbdc7a519250d8f197936de23c90439978335e35915add4"
    },
    "Second-Year at U.A.": {
     "file": "Second-Year at U.A.json",
@@ -18072,142 +18077,142 @@
    "Custom Quirk": {
     "file": "Custom Quirk.json",
     "name": "Custom Quirk",
-    "sha": "6479f0be78a00697c326ed93b7fab09b33a87921b46b0629414e83d78d05cb4c"
+    "sha": "b9d4dfd7ee5e89fe008bda67c71a4ee22d4614ef81747399d42b25ae49ae64c3"
    },
    "Duskglass Quirk": {
     "file": "Duskglass Quirk.json",
     "name": "Duskglass Quirk",
-    "sha": "8c8c7cfceead77131ef225198220357b628fdf9bac7e0a095eab492c23d9f122"
+    "sha": "70c6c27b2c9fcf03b10993af88b0ccae89288a51b2141566015190b50580950e"
    },
    "Arm Cannon Quirk": {
     "file": "Arm Cannon Quirk.json",
     "name": "Arm Cannon Quirk",
-    "sha": "ed7d3b99e5f0023a33bf0b32f934b8fae569ac1a1b4c7d4161c8fadffd63445c"
+    "sha": "8ce5c9db26ff684545aa1c4ef24023c452fbf96c39a0a3a580535e7241e76c0e"
    },
    "Half-Cold Half-Hot Quirk": {
     "file": "Half-Cold Half-Hot Quirk.json",
     "name": "Half-Cold Half-Hot Quirk",
-    "sha": "a7847b38cdd2feb84a4986b5b764a9c552fbef30f35c8686623e77bbc1618536"
+    "sha": "af8d731abf3ab6a048c536c8b4889f93f6828c7c1db3ca86f6b58eb81b754d6b"
    },
    "Zero Gravity Quirk": {
     "file": "Zero Gravity Quirk.json",
     "name": "Zero Gravity Quirk",
-    "sha": "211e0a8d0325fde20611defe5639f188ace9a40ef76270b4c52922417151f464"
+    "sha": "6e72d34fa9f9586ed9bd98a89fe45ec0a0dc709b6df3e334b55975c8f88a2324"
    },
    "Engine Quirk": {
     "file": "Engine Quirk.json",
     "name": "Engine Quirk",
-    "sha": "f8169346034391329a2900ccbd83656733c44ad6bed75e51c03e021bfb0b6479"
+    "sha": "cffe9d55221d6df82df9dece2f0db33ee99432e9f1da4ad2d071cf017246a474"
    },
    "Frog Quirk": {
     "file": "Frog Quirk.json",
     "name": "Frog Quirk",
-    "sha": "eeae35509fa2c09e800f99f9ec35f1643e73ef8b62150d8ed51116064d1ac393"
+    "sha": "8cebccff73de0f66f000aeebcba32fdb618e411155511ceda09486c1033d54d8"
    },
    "Dark Shadow Quirk": {
     "file": "Dark Shadow Quirk.json",
     "name": "Dark Shadow Quirk",
-    "sha": "59e03f683012bbefc4e337c76292457a17c7bc4ca37894cbb0a13a9e607caafc"
+    "sha": "dd28cb715d00d7b072918cf370e60f438802d3e20e0dc30115babfb1f335fba1"
    },
    "Earphone Jack Quirk": {
     "file": "Earphone Jack Quirk.json",
     "name": "Earphone Jack Quirk",
-    "sha": "0c66fd2a0615ef183a0d896fa416549998825bdff68d79aaf6889947a2e711c3"
+    "sha": "2bcc45e296309e104203571ba6bd4f87a4ae1a039ec9401834598d9ada12ff3e"
    },
    "Electrification Quirk": {
     "file": "Electrification Quirk.json",
     "name": "Electrification Quirk",
-    "sha": "9b050c90184fd8a4ebdce050c7ceb4a09ee2824a7374f66f20548ed0a819ab82"
+    "sha": "3d463f5658da2fe0a2f34777896c063ccfa264e37f69b13d8d7b742fad1e828b"
    },
    "Tape Quirk": {
     "file": "Tape Quirk.json",
     "name": "Tape Quirk",
-    "sha": "8b03551fc01f1e58cdf5ac76a0773dc1bf0659d0dc32a77909a857f80f7c2eea"
+    "sha": "ee0a9c89a09cb407fdab01242ff3079aa4936bed3eedd3e1633340e195f08482"
    },
    "Navel Laser Quirk": {
     "file": "Navel Laser Quirk.json",
     "name": "Navel Laser Quirk",
-    "sha": "0235e9984ce95e4f618241a804bf9753f404ea59657a15d1eb01dfc8cc87265e"
+    "sha": "930d39d2a608a358e2f03225512a643cbb72c192613482a6bbff424e34ca5cbe"
    },
    "Pop Off Quirk": {
     "file": "Pop Off Quirk.json",
     "name": "Pop Off Quirk",
-    "sha": "b56ebc2bbc2804ae7152a482328d1cbd8425ab3599b140b995917992166c7317"
+    "sha": "a7a76d601a0b1ac8bd1d29e0d1ba6d77772c6aa4a1bed9685f32e1b81762d682"
    },
    "Sugar Rush Quirk": {
     "file": "Sugar Rush Quirk.json",
     "name": "Sugar Rush Quirk",
-    "sha": "2dbe44a568971b181799e52deeec91c1200eccf7e142089b98bda3227695e233"
+    "sha": "dca09795b6e1258d3960dec8e860ce47f8b88156411db379b0587a814a29861f"
    },
    "Dupli-Arms Quirk": {
     "file": "Dupli-Arms Quirk.json",
     "name": "Dupli-Arms Quirk",
-    "sha": "ff7f1015ecccdefbf6c796b4c9251feaf1fbbc1c6cc743c6f3d7467a4d535170"
+    "sha": "0e3f26e28e35f78e9ca7aa992deebb80686862d92fb132a16defb3c3493257f6"
    },
    "Tail Quirk": {
     "file": "Tail Quirk.json",
     "name": "Tail Quirk",
-    "sha": "9a1e84038300489f99e5333e5fe397f43506326655831635aa3ba32be389f384"
+    "sha": "b2947b53e34150b53b86c7019c5d51a6cb51d1704371ffc506eb07c40f6cde39"
    },
    "Steel Quirk": {
     "file": "Steel Quirk.json",
     "name": "Steel Quirk",
-    "sha": "7461156c58d9772bee05fb10c135e4a77f6df87fd44db991e26babb90b4ddd86"
+    "sha": "d0a73dac04291c0fa875c04889057f822d3d619e65a44e720274bb260f5cb15c"
    },
    "Big Fist Quirk": {
     "file": "Big Fist Quirk.json",
     "name": "Big Fist Quirk",
-    "sha": "4e46d39fd91417896039007e132b3c3a042dabc62f864ad24c1de5d0df28adb4"
+    "sha": "7dcf42c570a72dd3619b4c5eab651fc4486c4d05582ad442851ae1bdfdd23902"
    },
    "Vines Quirk": {
     "file": "Vines Quirk.json",
     "name": "Vines Quirk",
-    "sha": "38c40d031fae0bd58ac9f1849f5dcb2ac778d67d644cc39c4b14c77b568be2dc"
+    "sha": "0d44f1c880e7be3e20f488f43cb4be41fab124b902bb9fcca4b51c12debe1510"
    },
    "Lizard Tail Splitter Quirk": {
     "file": "Lizard Tail Splitter Quirk.json",
     "name": "Lizard Tail Splitter Quirk",
-    "sha": "8047fc3f92112fa18a3eed7aa9efe941b6d7225486dc173f2c52f9ca778f04d1"
+    "sha": "604905a5f8b32db19671a370e17c12c89c9ad330f02968ec81c90b3b378736cb"
    },
    "Permeation Quirk": {
     "file": "Permeation Quirk.json",
     "name": "Permeation Quirk",
-    "sha": "e4cb2b2dac7725db7b816f021501b8d71be80d15ecb3d7afbb4b4147f033aa9a"
+    "sha": "18e889f960f5f09973f2f9886ae008a2e5924c2fad0e828c1605c8565c74acf2"
    },
    "Manifest Quirk": {
     "file": "Manifest Quirk.json",
     "name": "Manifest Quirk",
-    "sha": "6155f3ec2fd904e772b4cc6976a561b36b5b1741c037708e0d09e9b0a8f31f2d"
+    "sha": "82ff6a57e06440eca9fedcb2189cf6bd1b67067aa4f0ec085c1f97082e17a673"
    },
    "Wave Motion Quirk": {
     "file": "Wave Motion Quirk.json",
     "name": "Wave Motion Quirk",
-    "sha": "ef4bb9229deb71260fba7ab50586bb68735238bb9ed5539962701ee961e4101b"
+    "sha": "80730036c5dd2df4075810b3ba4901e090fe5ba00b3ab7861d09e8889c98448c"
    },
    "Fierce Wings Quirk": {
     "file": "Fierce Wings Quirk.json",
     "name": "Fierce Wings Quirk",
-    "sha": "82bb9a08ed5ffaba383946abb9da9b3d083211fe67ab1ee309b2790d82d0fdb3"
+    "sha": "1d09ef9fd4e2bfe69bdbc1b2eac22f2c7e399bdf9f6c192c2ba1620309e2709b"
    },
    "Hellflame Quirk": {
     "file": "Hellflame Quirk.json",
     "name": "Hellflame Quirk",
-    "sha": "d12dfc05838fb03f091211a5fb1f665c5db5191cc959d5ae400c2f58b144bae4"
+    "sha": "093a65e3a637e6cef58a27c9c6c0949dd3b8d4867096a50b015e22d16a14d543"
    },
    "Jet Quirk": {
     "file": "Jet Quirk.json",
     "name": "Jet Quirk",
-    "sha": "be9d83fd85a73fdc80710b5f46f6096d29c5cd22f89838f93fef5c063f9166f6"
+    "sha": "957298353f5ce6d38ba23437f613528ac48277808709f47740967bb391359d12"
    },
    "Cement Quirk": {
     "file": "Cement Quirk.json",
     "name": "Cement Quirk",
-    "sha": "d7d10ecf5169b6eafac78adf331988da7e124056520e1224831e03952cb691fe"
+    "sha": "90c5e900a6ca838a53ceb06ab86383009158c8e33f5414546213ce21dc729456"
    },
    "Eclipse Quirk": {
     "file": "Eclipse Quirk.json",
     "name": "Eclipse Quirk",
-    "sha": "7b84b462e19b7fa7d888383b3220782aab3ae658a0a8f8132632e6b5369808a5"
+    "sha": "12c354d0798e5f073fd431beaace988fb649d053bd8802fe1966af3a25524647"
    },
    "Mutant Feature - Fangs": {
     "file": "Mutant Feature - Fangs.json",
@@ -18342,7 +18347,7 @@
    "Slipstream Quirk": {
     "file": "Slipstream Quirk.json",
     "name": "Slipstream Quirk",
-    "sha": "b79261e8d2c3aaad4736bca9e441af11b06ae95d6772a18ac89b8229952574dc"
+    "sha": "b02ef9fa3c2d662ffa25af4ba7bba3c5ca95536acadaf20c6442a17d733de11d"
    },
    "PLUS ULTRA: Surge": {
     "file": "PLUS ULTRA_ Surge.json",
@@ -18392,37 +18397,37 @@
    "Chain Quirk": {
     "file": "Chain Quirk.json",
     "name": "Chain Quirk",
-    "sha": "b60dbd5bab2a104c3dc3ef6d99db6a2b0cf3a46eca602b170b3ace0845858b48"
+    "sha": "f89853ae5592471b16d6a34eed050aea42844ac0f94f839da887b26485b332d3"
    },
    "Smoke Body Quirk": {
     "file": "Smoke Body Quirk.json",
     "name": "Smoke Body Quirk",
-    "sha": "4f550488ac73662f1be8d4b465af26d09713ce70b29c3d9bc3000dd7a92b8808"
+    "sha": "32c38a80193f81fa9b445d12b6be1c2cbd1fac62579f8debe70593466c550a00"
    },
    "Ricochet Quirk": {
     "file": "Ricochet Quirk.json",
     "name": "Ricochet Quirk",
-    "sha": "cfc29472def21a00ae6544f5b007ec3b2831811653adb7c18db4be2c686418da"
+    "sha": "3ee768242c91e96765e6197cc1b79d3c3d0899504536ab633c4e8b9480b58049"
    },
    "Draconic Quirk": {
     "file": "Draconic Quirk.json",
     "name": "Draconic Quirk",
-    "sha": "0ba8c2981bec356e3bfd82536cf55614604465d8f1878c1ba5ba26989a76f1ae"
+    "sha": "69ac5ac4997364f6c46ed9a7bc1a1e90b252b3bae8cce7520f61a8b46e224c52"
    },
    "Blackflame Quirk": {
     "file": "Blackflame Quirk.json",
     "name": "Blackflame Quirk",
-    "sha": "d616473d532e0a47d6f9f79dacf050e3a58fd90aecaf8b0d1c5bc0ae51a5ec8e"
+    "sha": "acc6fccad6bb87f0683f17f98b48c3508ff71837bea5c872cb4f17c8cfc6327a"
    },
    "Sandstorm Quirk": {
     "file": "Sandstorm Quirk.json",
     "name": "Sandstorm Quirk",
-    "sha": "c3e9c5dbaa75aba9c6415f51d0605e905c1e04896471d565dcca729ef5adb747"
+    "sha": "c80e3debe13126249ae3e908e7f359d7f5d11abb68e35acaaa24783d0f7b15a3"
    },
    "Ironwood Quirk": {
     "file": "Ironwood Quirk.json",
     "name": "Ironwood Quirk",
-    "sha": "494dcac93ea55febba63b309e6fdd427aaaf9ec18a4a9d51e84ed04e254d2928"
+    "sha": "9b2241600495d7912c202e6c5235a8e128b1beb446f63a44ea285b25432db6cf"
    },
    "Struggling Family": {
     "file": "Struggling Family.json",
@@ -18497,7 +18502,7 @@
    "One For All Quirk": {
     "file": "One For All Quirk.json",
     "name": "One For All Quirk",
-    "sha": "76d7d4fdd428c828fc8ad875f374684981c602787c54aa722078cbcfcc2f669a"
+    "sha": "e773ad53dfd450dfcd4204eab4da56aafd5f5c64bf516e75ab86e54a55836fa5"
    },
    "One For All: Full Cowl 5%": {
     "file": "One For All_ Full Cowl 5%.json",
@@ -19499,62 +19504,62 @@
    "Placement: intern 1": {
     "file": "Placement_ intern 1.json",
     "name": "Placement: intern 1",
-    "sha": "222559673e5ae299478c9045515bfb602f8ab6646625f49bc675fe9df493109f"
+    "sha": "300c482b6320983485077cb7329db2601dabf3aea4f24ebd2f175e8a92a12566"
    },
    "Placement: intern 2": {
     "file": "Placement_ intern 2.json",
     "name": "Placement: intern 2",
-    "sha": "8e5088663ad5545f77b0ff1f6444e58be95da1bae8928af8dd6088d63ae4ee7b"
+    "sha": "bd8a65e8f0f547ea9f62a7fed5862fdd5c3e0c75be03ca0c2e02e0d5da4d8b6d"
    },
    "Placement: intern 3": {
     "file": "Placement_ intern 3.json",
     "name": "Placement: intern 3",
-    "sha": "1eb2f39a2b1e3d11e929fe8836ab48183c93ea662b26031ccce4bad32902608f"
+    "sha": "276c449e5ea920fbfcdfce43f4633b29c199c71d4675b9a81810efc8f3fd4aa6"
    },
    "Placement: intern 4": {
     "file": "Placement_ intern 4.json",
     "name": "Placement: intern 4",
-    "sha": "7820a61e8dfa5f9757b041b05a724e0f33cbff333023a564c6b06720527fa0c6"
+    "sha": "767c80b571c0cf13b1cd8bb4490ddbd1235b8b5762c2636ea7330d4e12ceea93"
    },
    "Placement: intern 5": {
     "file": "Placement_ intern 5.json",
     "name": "Placement: intern 5",
-    "sha": "c177b5005375aa593994c368ede25e6e68e9095d54338cfe2494b1fefa8f36e9"
+    "sha": "62e067759ddfb193c8e184b29344fd5b4882d7f924c7fdba304d8b947e8fb3d5"
    },
    "Placement: intern 6": {
     "file": "Placement_ intern 6.json",
     "name": "Placement: intern 6",
-    "sha": "c57082b13a9e7a93b6e4540a7d153417a3fc7f4af971e344dd23b24b5406910e"
+    "sha": "696717d6e81b47d15166573a26bf95f26074bd598eef3bb2c0df7d43068d9817"
    },
    "Placement: intern 7": {
     "file": "Placement_ intern 7.json",
     "name": "Placement: intern 7",
-    "sha": "81634fd1810573fb0ea9f9f78ccef12dccb152dbe17ca33df301b643735fa8dc"
+    "sha": "93a1e29834dce30046d566ceea258817ae6b20ad390ea72e6236830bfa22f14c"
    },
    "Placement: intern 8": {
     "file": "Placement_ intern 8.json",
     "name": "Placement: intern 8",
-    "sha": "e90a4bf503e2740764e030a4e3a2c2438e5c78131e7b9026600a14f8b9b37dc8"
+    "sha": "d2dc00d2c4042b90986ee154934e3d3c2fe8e98565b9a0f60565da97e74823e9"
    },
    "Placement: ws_fall 1": {
     "file": "Placement_ ws_fall 1.json",
     "name": "Placement: ws_fall 1",
-    "sha": "b8574f81218c112009fbd578328b27dbdeb9495bad867f9515523400fede9917"
+    "sha": "8252052a935ca27cfda4eb3ec7ed40a08ddcab5de85b9baeea8b18c7f2c4043f"
    },
    "Placement: ws_winter 1": {
     "file": "Placement_ ws_winter 1.json",
     "name": "Placement: ws_winter 1",
-    "sha": "a58470e800e9d769de7a0c01b4038707af103effaeda5c892d4956a42e1b100e"
+    "sha": "484c92dd53ab342254234aa5c799f711b7842dbfe15f6fbb7c07e9dc6ed383f9"
    },
    "Placement: ws_winter 2": {
     "file": "Placement_ ws_winter 2.json",
     "name": "Placement: ws_winter 2",
-    "sha": "40e3313089c40f3e3b24c50752cb535815bff8c98881c6fe46baf4ec753eb10b"
+    "sha": "5b61b47ff872ae6fc2f6ae0152848fafdbd2ba1f1e4551210c764656696788b7"
    },
    "Placement: release": {
     "file": "Placement_ release.json",
     "name": "Placement: release",
-    "sha": "e2d60ad67a0c089d1aff05a23a92055a2aa54f983ffd589a68fb8b13bb293463"
+    "sha": "b2cea344a23e7a0c62d58094c5f44c5751c15a4dd830e9e174c50bdd47a290de"
    },
    "Place Sync: skip landing": {
     "file": "Place Sync_ skip landing.json",
@@ -19614,7 +19619,7 @@
    "Travel: U.A. area": {
     "file": "Travel_ U.A. area.json",
     "name": "Travel: U.A. area",
-    "sha": "4e0135a3370eb09d2e41db24ed52e6e38e45bb603ebe10f1a4f0a36ec34605b2"
+    "sha": "3ab2be654cc489949d7194a18a6fe5da80dd1b34ab4799a841f285f4c19c89c7"
    },
    "Side Resume: The Dorm Room King Contest": {
     "file": "Side Resume_ The Dorm Room King Contest.json",
@@ -20319,37 +20324,37 @@
    "Side Cast: dispatcher 1": {
     "file": "Side Cast_ dispatcher 1.json",
     "name": "Side Cast: dispatcher 1",
-    "sha": "8efb868cc605b0c6f5a8222d41a72ac9f6c705345d44e7e7a1403e02243a545e"
+    "sha": "cc3869f98644715c69f11ed869c72a2ef12f82eef1df47ec46e440775b3a62e0"
    },
    "Side Cast: dispatcher 2": {
     "file": "Side Cast_ dispatcher 2.json",
     "name": "Side Cast: dispatcher 2",
-    "sha": "316079445dca8057ad521bca4ed4bcaee93b777a5f5c5b6afe41bfd6c4782520"
+    "sha": "3856b11f52c29a932f8f3a055652472d7a2f741105cd8967e24e935827deaf03"
    },
    "Side Cast: dispatcher 3": {
     "file": "Side Cast_ dispatcher 3.json",
     "name": "Side Cast: dispatcher 3",
-    "sha": "3d2f799a773762595c93c5186258c233af78f065d01ee4bbabe8f6ee076508ee"
+    "sha": "1067d1436ea17e1d34ac9f37f1648e3087e368e6d3d5fe1a4a3953389a78537e"
    },
    "Side Cast: dispatcher 4": {
     "file": "Side Cast_ dispatcher 4.json",
     "name": "Side Cast: dispatcher 4",
-    "sha": "bd551731b59f328f66832f5aa92373ecd880f5bd7c70bbaf895247b70f413d28"
+    "sha": "e6891dafb56606e181bb00ae2a893fdb5c68bda6849ba7a2bff05b5d51e3e889"
    },
    "Side Cast: dispatcher 5": {
     "file": "Side Cast_ dispatcher 5.json",
     "name": "Side Cast: dispatcher 5",
-    "sha": "58381b1d215522d5a7fc07b6199be78406c1c2f96c3d1a9d664cde47a41bc2fc"
+    "sha": "24bcfab01879244a33c631c1f2cecf102c9e42d6f25f1a4d778108b577f0f0bd"
    },
    "Side Cast: dispatcher 6": {
     "file": "Side Cast_ dispatcher 6.json",
     "name": "Side Cast: dispatcher 6",
-    "sha": "f1de469925b27482a6188ae8ffe1eb32e5871628b44fb038950779fa74134540"
+    "sha": "cd961cb9e6b91aae42313e8df267fd6db68c4eb2766d7c8112ec89c4f6a5fa90"
    },
    "Side Cast: dispatcher 7": {
     "file": "Side Cast_ dispatcher 7.json",
     "name": "Side Cast: dispatcher 7",
-    "sha": "cf3f9343ba807397eb1758b248c1e730d92338869790bb0f074296a7fdd53b79"
+    "sha": "29b68337db8a4f00f79b4b5915a0f1e4a01e3c492f28038087432c8be123813d"
    },
    "Side Lapse: dispatcher 1": {
     "file": "Side Lapse_ dispatcher 1.json",
@@ -20624,127 +20629,127 @@
    "Event Cast: dispatcher 1": {
     "file": "Event Cast_ dispatcher 1.json",
     "name": "Event Cast: dispatcher 1",
-    "sha": "57645c3ddc4e04a0ec823af6d30a3ccfc637d4edccb64a9bcd3eab5d411b949e"
+    "sha": "b5a629085269ffb682ac7389949676b9f687fca25fa935111843e43b1eaa5397"
    },
    "Event Cast: dispatcher 2": {
     "file": "Event Cast_ dispatcher 2.json",
     "name": "Event Cast: dispatcher 2",
-    "sha": "9811aa553b4afe7fde530b3ac6f1fb86eef221a0f1f5e4477d0a33c8df1e9a45"
+    "sha": "138fb0d72cddbfa0cae3ded61dd1bb0d0635e8cc342eab19abe8957991320e5d"
    },
    "Event Cast: dispatcher 3": {
     "file": "Event Cast_ dispatcher 3.json",
     "name": "Event Cast: dispatcher 3",
-    "sha": "1c5a25a3d6e1fd9bd746a778486ea9c2f31feccabc53e34055720cea25f9fd5d"
+    "sha": "f7d9ab98b6974b559c78ec879eb024277d233f004bf55e27168ab882542d4420"
    },
    "Event Cast: dispatcher 4": {
     "file": "Event Cast_ dispatcher 4.json",
     "name": "Event Cast: dispatcher 4",
-    "sha": "8caff7a6da8d57d5f25efb20ff9b34245e3f5317e404ffcd7645f7504c408f85"
+    "sha": "55467ee8b807d6b759289580e55b666f8b6e54428350a73b3835ea0df2856ded"
    },
    "Event Cast: dispatcher 5": {
     "file": "Event Cast_ dispatcher 5.json",
     "name": "Event Cast: dispatcher 5",
-    "sha": "5e7d527c2da35b1af9f38f1b760eb29a2660584a808021926910bc7dd1b32c32"
+    "sha": "c4464f6ef2435fc3fa93fb11c084649d26079398c5fb6e1fc1ae0f22cca12d2a"
    },
    "Event Cast: dispatcher 6": {
     "file": "Event Cast_ dispatcher 6.json",
     "name": "Event Cast: dispatcher 6",
-    "sha": "d4071f36822a1994c38c45fcac2ab124b17717f5c2211e8aecfdccdce479be71"
+    "sha": "9326274bcb7d9f54f5b1de00cde37f77158b98aea742a37ae6c0d94911a887ec"
    },
    "Event Cast: dispatcher 7": {
     "file": "Event Cast_ dispatcher 7.json",
     "name": "Event Cast: dispatcher 7",
-    "sha": "3d6a1091807c61f7741ed2c930507fb1823748ffafe6b5de88f1d301dad26a07"
+    "sha": "5248d078d63f48268d5b1f46e6013f9d564bf60aa9e4c89735a26a9106d7564a"
    },
    "Event Cast: dispatcher 8": {
     "file": "Event Cast_ dispatcher 8.json",
     "name": "Event Cast: dispatcher 8",
-    "sha": "f9e023299121d90dffa3126f177cb98b9757d49f331b2ab121fdf2e8da2d2c0d"
+    "sha": "896c5012960f0315832f229b3f0fe3059828fe54df40e4212212b4e27699d9bf"
    },
    "Event Cast: dispatcher 9": {
     "file": "Event Cast_ dispatcher 9.json",
     "name": "Event Cast: dispatcher 9",
-    "sha": "1f6f0eb16f96d58633d43a39a5faf6a97a2d381ff3fefb23a37fae09906dba0e"
+    "sha": "f1540b93aff7bb653deb9d809524c75e8d960ed61dcff563457e53e1516f111d"
    },
    "Event Cast: dispatcher 10": {
     "file": "Event Cast_ dispatcher 10.json",
     "name": "Event Cast: dispatcher 10",
-    "sha": "3d3a516552cb8fac3c30868efd5d680e28300221f0a42dd417fd05494e82abc7"
+    "sha": "199d933db762f92ab04c18cee67e1a65ab58b206e27689a882e60d986c6a9841"
    },
    "Event Return: dispatcher 1": {
     "file": "Event Return_ dispatcher 1.json",
     "name": "Event Return: dispatcher 1",
-    "sha": "207766f43892129706173ca6576d51a0c07cb69801d260f0a7abf63c6050ecc9"
+    "sha": "e602f0fc2583f73bf1b5a85439b712a118757f9354bd1a837f52ddd147b02747"
    },
    "Event Return: dispatcher 2": {
     "file": "Event Return_ dispatcher 2.json",
     "name": "Event Return: dispatcher 2",
-    "sha": "95bcd6a2f3f9bee446c68bd1c7b9883490de71dcfc52a1f85636bb1e045e7d03"
+    "sha": "c7fdd18c93db40b5643fd4a5b385da10d93937e050d6988cfff12582ee83200a"
    },
    "Event Return: dispatcher 3": {
     "file": "Event Return_ dispatcher 3.json",
     "name": "Event Return: dispatcher 3",
-    "sha": "056c7ecf9a66b4a4853043f5d3ba6028202b0dbd687ecd0766bad6743e359535"
+    "sha": "60294316d4145cb1a9da7db34cec8473a554eb15a8167ce40c2a2d6327179204"
    },
    "Event Return: dispatcher 4": {
     "file": "Event Return_ dispatcher 4.json",
     "name": "Event Return: dispatcher 4",
-    "sha": "f58f171bcca0976df9287e1e9c3f77a085903184b682cbd130a80af4a98e4452"
+    "sha": "3f7a380a2fb1a559484bfb91e3de3da6089b5b25d77eea94c094757cb729d580"
    },
    "Event Return: dispatcher 5": {
     "file": "Event Return_ dispatcher 5.json",
     "name": "Event Return: dispatcher 5",
-    "sha": "33fd54d8fc97c341e13cd9554358b698d2bbb5d421e6504d4ddd720b869642d0"
+    "sha": "f50e8b601e597fd68daba00fe9ce9e9e61459c03a6107cbccd62590f11c1b38a"
    },
    "Event Return: dispatcher 6": {
     "file": "Event Return_ dispatcher 6.json",
     "name": "Event Return: dispatcher 6",
-    "sha": "cc5f2331cede66f430ce187e1e2e2a3fdbbce3ac02f1528541f2cede409e78f5"
+    "sha": "dd0d63469d9d2d58a11740f3e86e6979e0fe337a82accf9f0454dbfce99fa709"
    },
    "Event Return: dispatcher 7": {
     "file": "Event Return_ dispatcher 7.json",
     "name": "Event Return: dispatcher 7",
-    "sha": "9cc6ad416fea251fb1a71c69c7fa795ef864fd7bfdd1aff77e51c6370c37082e"
+    "sha": "d6c258d55f6554a34fe0ae89212296ed382bfe30a4e3e4f840583bbe0ecb2be6"
    },
    "Event Return: dispatcher 8": {
     "file": "Event Return_ dispatcher 8.json",
     "name": "Event Return: dispatcher 8",
-    "sha": "ebe7579b5bf35fff143072e22f216743d8a643e4b504528379fe9ffd3c2d4a64"
+    "sha": "e7dec9b5c3f89d79623d5fb8a86db6d81587bc06f6cffe7c4415e616c089f222"
    },
    "Event Return: dispatcher 9": {
     "file": "Event Return_ dispatcher 9.json",
     "name": "Event Return: dispatcher 9",
-    "sha": "026a05d1e46c0e7ff07ee758dabb47213f1cc2696b836395ba9abb6863b30161"
+    "sha": "b45a5699832aa230b698d34c2e93de9840eedb2769ec053e2b5042912aa63712"
    },
    "Event Return: dispatcher 10": {
     "file": "Event Return_ dispatcher 10.json",
     "name": "Event Return: dispatcher 10",
-    "sha": "f42d38e1f879395f92dc6b4829c2df9a15d271d333ac155d56b546d525d19dfb"
+    "sha": "b5cc4b68ece641341d07ca607f2192808b670e0cc05fd9cf8b87add3aff519ab"
    },
    "Event Return: dispatcher 11": {
     "file": "Event Return_ dispatcher 11.json",
     "name": "Event Return: dispatcher 11",
-    "sha": "1c82b2269b8d5b96cbb8a37ba391931fb169cd3ed86815646802b724e6138147"
+    "sha": "25699eb8236aa046d377b09a95b586ad51522be8b0f62093d85a046eba60be0f"
    },
    "Event Return: dispatcher 12": {
     "file": "Event Return_ dispatcher 12.json",
     "name": "Event Return: dispatcher 12",
-    "sha": "8323047970c19523bb4d6869da9c24d355ae8c8286b9a5d4de72dbdaeda8e46c"
+    "sha": "ca396b4f71c0dcbc9aeb1098483b13009231e654bdf21a28df740a80a6d3cb82"
    },
    "Event Return: dispatcher 13": {
     "file": "Event Return_ dispatcher 13.json",
     "name": "Event Return: dispatcher 13",
-    "sha": "a40a4e6c8a0786440c0cdc945853343adc4bf3d6c6567f154179a4eb5349b727"
+    "sha": "a937219e03addd8c57a0e7bd4bbcd1c0a5d3463bd4ae6e7955a399874158bde3"
    },
    "Event Return: dispatcher 14": {
     "file": "Event Return_ dispatcher 14.json",
     "name": "Event Return: dispatcher 14",
-    "sha": "cd26576452c06cc78b0f7192da5b803f96f58b24acba42c0442a2c8d556974f5"
+    "sha": "136f7f23c225df20d0b048b24fe11eaa301f00fa834586249259e02062801e1f"
    },
    "Event Return: dispatcher 15": {
     "file": "Event Return_ dispatcher 15.json",
     "name": "Event Return: dispatcher 15",
-    "sha": "2846d634f735fca3eb225800b0a43e6a26584503ee39877fc971ea8a7cb4c91c"
+    "sha": "beed7b5615aca987855de9953c5a4cd42c4bd880096f75033b7c58034b120333"
    },
    "Trim: notes Secret Note": {
     "file": "Trim_ notes Secret Note.json",
@@ -21004,32 +21009,32 @@
    "Quest Offer: dispatcher 1": {
     "file": "Quest Offer_ dispatcher 1.json",
     "name": "Quest Offer: dispatcher 1",
-    "sha": "66ca976bf47b4ca48bce8968a6cf1582a1deba9ac61b6af4c66f4ee316894448"
+    "sha": "23c0f6262bd42958ed17943e176352866b06ad51b871eb1b9bda8d7a836d582a"
    },
    "Quest Offer: dispatcher 2": {
     "file": "Quest Offer_ dispatcher 2.json",
     "name": "Quest Offer: dispatcher 2",
-    "sha": "35e70d37f4b0a059a9f688575753825d9433e071b88f9f585c7cbb77d0d38648"
+    "sha": "1bac47702f1c35f645d086e02eda926dc3aecb4e7cbc6336b332c231b75ec151"
    },
    "Quest Offer: dispatcher 3": {
     "file": "Quest Offer_ dispatcher 3.json",
     "name": "Quest Offer: dispatcher 3",
-    "sha": "36307b5d1dd16234f3759327700b1321ed708a39cde8ac90d1fe5815fafc928e"
+    "sha": "26fc9c492dfd69726c908474728c106473a2e00c11aa6515a58e4a48c90abc6c"
    },
    "Quest Offer: dispatcher 4": {
     "file": "Quest Offer_ dispatcher 4.json",
     "name": "Quest Offer: dispatcher 4",
-    "sha": "4db5ae1de8a8e00d778363ae63fe234f82c71d9e211dde27f38f0fcbe5895e3c"
+    "sha": "366f1ac716928dcde26019a745ecf76a03b98d928dcf551dd338362a3c4a5fdf"
    },
    "Quest Offer: dispatcher 5": {
     "file": "Quest Offer_ dispatcher 5.json",
     "name": "Quest Offer: dispatcher 5",
-    "sha": "361bdd29aca73db4edf52c1bd67e04cff0b69c183ec9c413465dd0e0407b242a"
+    "sha": "3e2bff085c71649d4a1fb326a400512f48e00ebabceaf678684b6fc14f0d5532"
    },
    "Quest Offer: dispatcher 6": {
     "file": "Quest Offer_ dispatcher 6.json",
     "name": "Quest Offer: dispatcher 6",
-    "sha": "728281b819aa2bc85c060f5ab8de5bbb8fca031885b67aec833f9b2c02511cd7"
+    "sha": "7d0c974a47af82db4599c610fdbca93c83b1b5a2dfadab80101904ab5716f786"
    },
    "Portrait Swap: tenya_iida_hosu_injury": {
     "file": "Portrait Swap_ tenya_iida_hosu_injury.json",
@@ -21824,7 +21829,7 @@
    "Mechanics: Quirkless cleanup": {
     "file": "Mechanics_ Quirkless cleanup.json",
     "name": "Mechanics: Quirkless cleanup",
-    "sha": "20637dfd9da5c51b2511f8ae292d5b988c580fc4fd019301e6c700da502e3090"
+    "sha": "a2fdb6319410fdee4af520d5fdda6bc3789baf5ccf7cd7ad1feec0bd85d224cc"
    },
    "Quest Lapse: Choosing a Hero Name": {
     "file": "Quest Lapse_ Choosing a Hero Name.json",
@@ -22479,57 +22484,57 @@
    "Outcome Release: Bakugo Rescued at Kamino": {
     "file": "Outcome Release_ Bakugo Rescued at Kamino.json",
     "name": "Outcome Release: Bakugo Rescued at Kamino",
-    "sha": "683bf816ce13c3dd2b7a8e8e6e78a67af00c188623edadb14694c2cefab89756"
+    "sha": "e5f7cfcd55affbcbb55d56c649b386d7a5d8b8c402f1f46b3a39f9be02b2e98f"
    },
    "Outcome Release: Izuku takes their hands": {
     "file": "Outcome Release_ Izuku takes their hands.json",
     "name": "Outcome Release: Izuku takes their hands",
-    "sha": "dadf4c9fdfa77f46a7d0a452dbed8bba6ef6e9260fb9453c11e0e62baf00ee86"
+    "sha": "9d57583d896287a37981125eda505c557844d3669b4d5bd5ed054e5f6202e0df"
    },
    "Outcome Release: The shelter opens its gate": {
     "file": "Outcome Release_ The shelter opens its gate.json",
     "name": "Outcome Release: The shelter opens its gate",
-    "sha": "753be297c8ec2eb5ac4e6e462f34e86120fe271b52d73c4c14d367c1a89de91a"
+    "sha": "39c5fa94c2f2680916af59c37af40ea4876b622f2abb570bcdef441bee4c17ec"
    },
    "Outcome Release: Information and reconciliation reach home": {
     "file": "Outcome Release_ Information and reconciliation reach home.json",
     "name": "Outcome Release: Information and reconciliation reach home",
-    "sha": "f69296717b4204e93d57303a8ff4237b5dd76c9b9a98c882caa8515480e669d0"
+    "sha": "d33bf8f5f94a3521f0457708fef5bfea3d8e58e0f4343eff1f5a2666ebd3754c"
    },
    "Outcome Release: The family is secured": {
     "file": "Outcome Release_ The family is secured.json",
     "name": "Outcome Release: The family is secured",
-    "sha": "535c960374d21cf771d4f84fce5249d6b6e130d949792239401a2ef6a41ec4d2"
+    "sha": "51abaf2d18b66bacb7845cc30f069b5db280293c49ac5d1f84c953f8f6efc78b"
    },
    "Outcome Release: The prepared separation succeeds": {
     "file": "Outcome Release_ The prepared separation succeeds.json",
     "name": "Outcome Release: The prepared separation succeeds",
-    "sha": "d3840ee45b9cc53f927d5c3a2ff29bbde5cbf7247ccd158f94fbe1c5bdb5d376"
+    "sha": "fc619c924209a13e08b5c8424fd174f52a1557a72139f701661cf0a9c5424ecb"
    },
    "Outcome Release: Izuku takes the engagement": {
     "file": "Outcome Release_ Izuku takes the engagement.json",
     "name": "Outcome Release: Izuku takes the engagement",
-    "sha": "4a03373b0d132f29fc3ae2fa23397822f9a35d98dc09c02e1a6a518705d2bd91"
+    "sha": "71d06ac8383cfafde0bdbf864f1f3d1f710e794d505c144a4ad3492533572c8e"
    },
    "Outcome Release: A visit without easy forgiveness": {
     "file": "Outcome Release_ A visit without easy forgiveness.json",
     "name": "Outcome Release: A visit without easy forgiveness",
-    "sha": "2c1e37cb757ee653354abbcb2f6220f4f3a25e2184193dfbb54d15f9956caf5d"
+    "sha": "2afc7cbcd4d182d2cb17f07a3264515cc23e4505101c4cd69b124c6f9b15fbd2"
    },
    "Outcome Release: The message is delivered": {
     "file": "Outcome Release_ The message is delivered.json",
     "name": "Outcome Release: The message is delivered",
-    "sha": "bee863566e35cd6c188d4ff66a78f0aa0721098798a959f6815b94faf44233e4"
+    "sha": "a3af60ff555078f03882209f55812aa8b7abf18f70e8acd68bf01b782b619505"
    },
    "Outcome Release: Company for the return": {
     "file": "Outcome Release_ Company for the return.json",
     "name": "Outcome Release: Company for the return",
-    "sha": "27e16d3922139ed1b13f36abe409f349c3e3d8203e9b652bb9774b6039d207f9"
+    "sha": "c29a1656061155dae50d625ed96e0995071d84e0c3d4ca5c29bede4488974c3d"
    },
    "Outcome Release: Encouragement with a next step": {
     "file": "Outcome Release_ Encouragement with a next step.json",
     "name": "Outcome Release: Encouragement with a next step",
-    "sha": "a8aa648f8cb42813fdbe5ccfc81ab3a29849bb56397bfd2fc9ef2b578de99393"
+    "sha": "12c43a25aabadabe41d04914df5f5bee99e903163b8514951bc07650fde72408"
    },
    "Companions: downed companion lives": {
     "file": "Companions_ downed companion lives.json",
@@ -22974,17 +22979,17 @@
    "Outcome Apply: dispatcher 1": {
     "file": "Outcome Apply_ dispatcher 1.json",
     "name": "Outcome Apply: dispatcher 1",
-    "sha": "5fe28ab56a15a7bc9eacac1dc72f3a10a78be16c027df3493d3683691531a243"
+    "sha": "e5029a1325dcf220a9c08bb03f91b3810462ea3d9bc08e5a83953d1de98ef849"
    },
    "Outcome Apply: dispatcher 2": {
     "file": "Outcome Apply_ dispatcher 2.json",
     "name": "Outcome Apply: dispatcher 2",
-    "sha": "96cb8e30429ceafad1f8c0599c775ef62b2ed03fdfebe7a58ea69e9120b9b1f0"
+    "sha": "4c589d22eb0ddff88614ccbb04c937529b1153abb569dc6b51c623fd2f2c9074"
    },
    "Outcome Apply: dispatcher 3": {
     "file": "Outcome Apply_ dispatcher 3.json",
     "name": "Outcome Apply: dispatcher 3",
-    "sha": "d98f09cd3a2166f5b566939d121d9b68c3cb970ff5b50f62f463922cc553e63d"
+    "sha": "c8c52b5357856db99a7f74f6ffb16c020970c4543937b4138b2723d894bde0b1"
    },
    "Prune: path dispatcher 1": {
     "file": "Prune_ path dispatcher 1.json",
@@ -23634,7 +23639,7 @@
    "Place Light: away 3": {
     "file": "Place Light_ away 3.json",
     "name": "Place Light: away 3",
-    "sha": "ec90b558fc7687d003965558d6e4c9b67e55085c30eb8c10a80073b445d3151e"
+    "sha": "93fc1805c42278bc4b41b1f5893a1be322e711ded5cca2814c08baf8c1fb2e10"
    },
    "Place Light: away 4": {
     "file": "Place Light_ away 4.json",
@@ -23644,7 +23649,7 @@
    "Place Light: away 5": {
     "file": "Place Light_ away 5.json",
     "name": "Place Light: away 5",
-    "sha": "f5b74b0b24dfd740a874b61fa5d0d1c5218cd10ef1350a69fc99ed89564c3f4b"
+    "sha": "c2be0c11157354f7a8822c737f7c225da95ae30d804d28676c0af24e15bda616"
    },
    "Place Light: away 6": {
     "file": "Place Light_ away 6.json",
@@ -23654,12 +23659,12 @@
    "Place Light: away 7": {
     "file": "Place Light_ away 7.json",
     "name": "Place Light: away 7",
-    "sha": "c1b76f5adc188da6f3c06508baff0c518b69a96e325dbebb8a6a766da2fa9a48"
+    "sha": "bb3e2fd01d75dc3366b581308e33fdd5397db2e9a799dc8f5e0812b5bbf111b8"
    },
    "Place Light: away 8": {
     "file": "Place Light_ away 8.json",
     "name": "Place Light: away 8",
-    "sha": "a5eccc4aeb1bcfcb5899103f9564e70e1a5a51470620481f7cfb493092aaa28c"
+    "sha": "a689014bd5d682004b96dc07f53e9feddfca47e77ff0c5e3d98e158122db7a0e"
    },
    "Place Light: away 9": {
     "file": "Place Light_ away 9.json",
@@ -24049,17 +24054,17 @@
    "Pack: load 72": {
     "file": "Pack_ load 72.json",
     "name": "Pack: load 72",
-    "sha": "9b54764c8918c7b81377da285630c1ea2accbe0d3eb264f2a9d61d62bd846276"
+    "sha": "49eec3f0a62b38946a189f0e696cf840173b74572738498d093179e7ae403203"
    },
    "Pack: load 73": {
     "file": "Pack_ load 73.json",
     "name": "Pack: load 73",
-    "sha": "eb181f33c3813567bcf4a5d0c565eaeea9abcd0318b43d2d242329df0bd0b53b"
+    "sha": "020ed65cedfd6cae95e81589c0e6ea1cf10ca67ad791319311f58f96b64c2b5b"
    },
    "Pack: load 74": {
     "file": "Pack_ load 74.json",
     "name": "Pack: load 74",
-    "sha": "10f6574a107a775bdb13636340e5be39a60471923f68cd3d1cb93ff9df849b43"
+    "sha": "3e6d3e9ba7570d6befac24dacf55d3dfa8ae174405b432951eae53b897bfd409"
    },
    "Pack: load 75": {
     "file": "Pack_ load 75.json",

@@ -1,4 +1,4 @@
-# traitCategories: 18 entries (12.03)
+# traitCategories: 19 entries (12.03)
 
 Each file holds one entry as `{"key": value}`. Copy the value into the entry with the same key.
 
@@ -10,6 +10,7 @@ Each file holds one entry as `{"key": value}`. Copy the value into the entry wit
 | Gear Set | `Gear Set` | [Gear Set.json](<Gear Set.json>) |
 | Gifted Quirks | `Gifted Quirks` | [Gifted Quirks.json](<Gifted Quirks.json>) |
 | Motivation | `Motivation` | [Motivation.json](<Motivation.json>) |
+| One For All Successor | `One For All Successor` | [One For All Successor.json](<One For All Successor.json>) |
 | Origin | `Origin` | [Origin.json](<Origin.json>) |
 | Path | `Path` | [Path.json](<Path.json>) |
 | Personal Traits | `Personal Traits` | [Personal Traits.json](<Personal Traits.json>) |
