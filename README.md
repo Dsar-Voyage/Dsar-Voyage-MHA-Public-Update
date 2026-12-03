@@ -42,6 +42,10 @@ The short version:
    Never paste anything from `releases/`: those files are fingerprints, not game data.
 5. **Review changes**, **Save changes**, reload, and play a turn.
 
+**On Voyage v38 (sections named `entities.*` in the State Editor):** triggers are in `entities.Trigger`, keyed by
+8-character ids. Find each one by name and replace its fields, keeping the id. See
+[Saves on Voyage v38](UPDATE_GUIDE.md#saves-on-voyage-v38-entities-sections).
+
 ## Rules for this repository
 
 - It holds **published releases only**. A draft never appears here before it's published.

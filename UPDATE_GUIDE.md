@@ -43,6 +43,11 @@ flowchart TD
     class C,H,Y warn;
 ```
 
+> **Is your save on Voyage v38?** Since December 2026 Voyage runs saves in a new format. If the State Editor's
+> sidebar shows sections named `entities.parties`, `entities.Trigger`, `entities.npcs` and so on, follow
+> [Saves on Voyage v38](#saves-on-voyage-v38-entities-sections) below: the steps are the same idea, but entries are
+> found by name inside id-keyed records.
+
 ## Step by step (running game)
 
 1. **Back up.** In game, **Settings → Game → Save a Copy** (the copy appears on your home page), or copy your
@@ -80,6 +85,57 @@ flowchart TD
    "effect applied".
 9. **Never copy meta sections** (`compatibilityRevision`, `heroesVersion`) and never paste over `characters`,
    `chatLog` or other save-only sections.
+
+## Saves on Voyage v38 (`entities.*` sections)
+
+Tested 2026-12-03 on a real v38 save (674 changes across 7 sections, read back identical). The repository's files
+keep the older layout; each entry's content is the same record the live v38 world holds under that name, so you copy
+the same values, just into a different place.
+
+1. **Back up first:** **Settings → Game → Save a Copy**.
+2. **Running triggers are in `entities.Trigger`.** Each trigger is a record with an 8-character id, shaped like
+   `"Ab3dE7gH": { "id": "Ab3dE7gH", "components": { "Trigger": { "name": "Clock: Time Line", ... } } }`.
+   Search the trigger's **name**, then inside its `Trigger` block replace `conditions`, `effects`, `script`,
+   `recurring` and `phase` with the values from `entries/triggerDefinitions/<name>.json`. **Keep the record's id**
+   and any `definitionId` that is already there.
+3. **`entities.triggerDefinitions`** holds the templates. If the trigger has an entry there, update its
+   `TriggerDefinition` block the same way. Don't create new entries here: the editor refuses them, and triggers run
+   fine without one.
+4. **Adding a new trigger:**
+   1. In `entities.Trigger`, add a record with a new, unused 8-character id (letters and digits, e.g. `Nw1203aB`).
+      Put the published entry's fields inside `components → Trigger`.
+   2. In `entities.parties → (your party) → components → Party → triggers`, add `"Nw1203aB": true`. This list sets
+      the run order: put the new id right after the trigger the release says it follows.
+5. **Events and quests** (`entities.narrativeEvents`, `entities.quests`) are also keyed by generated ids. Find an
+   event by its `originId` (the event's name in this repository) and a quest by its name. Update the definition
+   fields (title, beats, target turns, completion effects; for quests the quest text and steps) and leave `status`
+   and `turnsActive` alone.
+6. **Places in typed conditions and effects are location ids.** In a v38 save, the place in a `party-location`
+   condition or effect, and the `location` of an `npc-placement` effect, is the id the save's `entities.locations`
+   uses for that place. For almost every place the id is just its name. Check these three: **U.A. Academy**,
+   **Endeavor Hero Agency** and **Hawks Hero Agency**. If one of them appears there under an 8-character code
+   instead of its name, use that code in typed conditions and effects. Area names stay names, and scripts keep the
+   place names.
+7. **Other sections** (`aiInstructions`, `entities.traits`, `entities.abilities` ...): replace single records by
+   name. The NPC rule from step 6 of [Step by step](#step-by-step-running-game) still applies: update
+   `entities.npcs` field by field, never the whole section.
+8. **Keep every trigger under 10,000 characters.** Paste published entries as they are; don't merge triggers or
+   append extra code. If one trigger is over the limit, the game discards every trigger change made in that
+   step, not only that trigger's.
+9. **Review changes → Save changes**, reload, play a turn, and check **Logs** for the trigger name.
+
+What the v38 editor refuses (nothing is saved when it does, so press **Discard**):
+
+| Message | Cause |
+|---|---|
+| `New entities require an unused 8-character entity ID` | A new record was keyed by its name. Use an 8-character id. |
+| `cannot edit protected entity ...` | Renaming or deleting a world record (a place, faction, NPC). Leave those as they are. |
+| `Entity ID ... is already owned by another collection` | An area was moved to a different location. Areas stay where the save has them. |
+| `Close and reopen the state editor` | The editor session expired. Close it, reopen, and paste again. |
+
+**Saves from before 12.03:** if U.A. Academy, Endeavor Hero Agency or Hawks Hero Agency appears under an 8-character
+code in `entities.locations`, scripts in that save that check those places by name won't recognize them. For those
+saves, the One For All mode and the campus-heavy updates are easiest on a new game.
 
 ## If the editor says "State edit did not save"
 
