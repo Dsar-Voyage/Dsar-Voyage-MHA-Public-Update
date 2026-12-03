@@ -6,7 +6,7 @@ save or remix (see the [README](README.md) for how). The machine-generated list 
 
 ---
 
-## 12.03 — One For All Mode (draft 952, prepared 2026-12-03; not yet published)
+## 12.03 — One For All Mode (draft 953, prepared 2026-12-03; not yet published)
 
 One For All mode: the new character-creation step "One For All Successor" right after Path (trait "One For All
 Quirk", Class 1-A, single player only; every Quirk Type, Family, Drawback, Strength and Inheritance option is excluded
