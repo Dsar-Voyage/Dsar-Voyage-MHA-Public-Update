@@ -1,4 +1,4 @@
-# triggerDefinitions: 1065 entries (12.03.1)
+# triggerDefinitions: 1068 entries (12.04)
 
 Each file holds one entry as `{"key": value}`. Copy the value into the entry with the same key.
 
@@ -101,6 +101,9 @@ Each file holds one entry as `{"key": value}`. Copy the value into the entry wit
 | Care: meal manners | `Care: meal manners` | [Care_ meal manners.json](<Care_ meal manners.json>) |
 | Care: three-day recovery cap | `Care: three-day recovery cap` | [Care_ three-day recovery cap.json](<Care_ three-day recovery cap.json>) |
 | Character: Eri grows | `Character: Eri grows` | [Character_ Eri grows.json](<Character_ Eri grows.json>) |
+| Class Roll: classmates in the scene | `Class Roll: classmates in the scene` | [Class Roll_ classmates in the scene.json](<Class Roll_ classmates in the scene.json>) |
+| Class Roll: more classmates 1 | `Class Roll: more classmates 1` | [Class Roll_ more classmates 1.json](<Class Roll_ more classmates 1.json>) |
+| Class Roll: more classmates 2 | `Class Roll: more classmates 2` | [Class Roll_ more classmates 2.json](<Class Roll_ more classmates 2.json>) |
 | Clock: Advance Band | `Clock: Advance Band` | [Clock_ Advance Band.json](<Clock_ Advance Band.json>) |
 | Clock: Battle Trial release | `Clock: Battle Trial release` | [Clock_ Battle Trial release.json](<Clock_ Battle Trial release.json>) |
 | Clock: Calendar 1 | `Clock: Calendar 1` | [Clock_ Calendar 1.json](<Clock_ Calendar 1.json>) |

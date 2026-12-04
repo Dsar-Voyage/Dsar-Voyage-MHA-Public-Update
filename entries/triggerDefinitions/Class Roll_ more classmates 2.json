@@ -1,0 +1,16 @@
+{
+  "Class Roll: more classmates 2": {
+    "name": "Class Roll: more classmates 2",
+    "recurring": true,
+    "effects": [],
+    "script": "(function(){const M=storage.crM||[];if(!M.length){skip=true;return;}for(const r of M.slice(0,10))effects.push({type:'npc-placement',npc:r,operation:'moveHere'});storage.crM=M.slice(10);log('class roll here more '+Math.min(10,M.length));})();;if(effects.some(e=>e&&e.type==='npc-placement'&&/^Izuku Midoriya/.test(e.npc||'')&&e.location!=='Midoriya Residence')&&JSON.stringify(check({type:'player-traits'})||{}).indexOf(\"One For All Quirk\")>=0){for(let i=effects.length-1;i>=0;i--){const e=effects[i];if(e&&e.type==='npc-placement'&&/^Izuku Midoriya/.test(e.npc||'')&&e.location!=='Midoriya Residence')effects.splice(i,1);}log('ofa izuku placement dropped');}",
+    "conditions": [
+      {
+        "type": "read-number",
+        "key": "currentDay",
+        "operator": "greaterThanOrEqual",
+        "value": 1
+      }
+    ]
+  }
+}

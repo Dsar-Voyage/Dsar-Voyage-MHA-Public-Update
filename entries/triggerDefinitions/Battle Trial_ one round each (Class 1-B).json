@@ -24,6 +24,12 @@
         "key": "btMode",
         "operator": "equals",
         "value": 0
+      },
+      {
+        "type": "read-number",
+        "key": "btRound",
+        "operator": "lessThan",
+        "value": 5
       }
     ],
     "effects": [

@@ -6,6 +6,31 @@ save or remix (see the [README](README.md) for how). The machine-generated list 
 
 ---
 
+## 12.04 — Your Class Shows Up (built 2026-12-04 from TEST build 971; not yet published)
+
+Class Roll: on Voyage v38 an NPC joins the scene only when the story names them, so placed classmates could stay
+unseen. Three new triggers (`Class Roll: classmates in the scene`, `more classmates 1`, `more classmates 2`) put every
+classmate placed where a Class 1-A / 1-B player is into the scene (`npc-placement` `moveHere`, at most 10 effects per
+trigger) and tell the narrator they are all present. Skips: on an exercise day a skip jumps to the Quirk Assessment or
+Battle Trial; while it runs, the first skip waits and the second wraps it up (`Clock: Skip waits for class exercises`,
+`Clock: Skip Days`, the 7 `Battle Trial: one round each` triggers stop after the wrap). Move-In Night opens at about
+5 p.m. (`storyStarts`, `Clock: Start`). Canon heights, birthdays and roster numbers in each record's `hiddenInfo`
+("Profile: ..."). One For All cover story in the `One For All Quirk` trait. Mei Hatsume's portrait redrawn.
+`Pack: load` / `Event Lazy: load` entries are the same data packs rebuilt around the new triggers.
+Full per-entry list: [`releases/12.04.changes.md`](releases/12.04.changes.md).
+
+| Section | What changed | Copy |
+|---|---|---|
+| `triggerDefinitions` | 3 new (`Class Roll`), 81 changed (skip helpers, Battle Trial rounds, `Clock: Start`, `Pack: load`, `Event Lazy: load`). | whole entries |
+| `npcs` | 239 changed: a "Profile:" line in `hiddenInfo`; Mei Hatsume's `portraitUrl`. | field by field |
+| `storyStarts` | "Move-In Night at Heights Alliance": about 5 p.m. | new game |
+| `traits` | "One For All Quirk": the "Superpower" cover story. | whole entry |
+
+**Classmates missing from the scene in an old save:** copy the three `Class Roll` entries from
+`entries/triggerDefinitions/` (in a save they live under `parties -> <party id> -> triggers`).
+
+---
+
 ## 12.03.1 — Fixes (published 2026-12-03, draft 955)
 
 Night clock: a same-date morning time line during the night is held once instead of turning the day (a second one in a
