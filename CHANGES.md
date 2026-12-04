@@ -6,7 +6,7 @@ save or remix (see the [README](README.md) for how). The machine-generated list 
 
 ---
 
-## 12.04 — Your Class Shows Up (built 2026-12-04 from TEST build 971; not yet published)
+## 12.04 — Your Class Shows Up (published 2026-12-04, draft 957 = TEST build 971)
 
 Class Roll: on Voyage v38 an NPC joins the scene only when the story names them, so placed classmates could stay
 unseen. Three new triggers (`Class Roll: classmates in the scene`, `more classmates 1`, `more classmates 2`) put every
