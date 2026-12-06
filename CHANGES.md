@@ -6,7 +6,7 @@ save or remix (see the [README](README.md) for how). The machine-generated list 
 
 ---
 
-## 12.06 — Your Own Story (draft 960 = TEST build 1018; not yet published)
+## 12.06 — Your Own Story (published 2026-12-06, draft 960 = TEST build 1018)
 
 One For All: Successor (the Dark Hero start, day 372): Izuku's own Smashes (Delaware, St. Louis, Manchester) no longer
 unlock; you invent and name your own moves with Special Move Training, and a learned move keeps the name you give it
