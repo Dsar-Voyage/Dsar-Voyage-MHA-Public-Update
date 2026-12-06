@@ -1,0 +1,20 @@
+{
+  "Smoke Draw": {
+    "name": "Smoke Draw",
+    "description": "The user holds two fingertips open and draws smoke, gas, dust or mist out of a room or a ten-meter stretch of street over one turn, restoring sight lines and breathable air for everyone there. The pull also tugs at loose papers, cloth and light gear in the cone. Strain: moderate.",
+    "requirements": [
+      {
+        "type": "trait",
+        "variable": "Black Hole Quirk",
+        "amount": 1
+      },
+      {
+        "type": "skill",
+        "variable": "Quirk Control",
+        "amount": 12
+      }
+    ],
+    "bonus": 8,
+    "cooldown": 1
+  }
+}

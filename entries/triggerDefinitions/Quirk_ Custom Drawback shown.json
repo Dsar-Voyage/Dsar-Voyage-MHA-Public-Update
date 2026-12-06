@@ -8,18 +8,9 @@
         "type": "player-traits",
         "operator": "contains",
         "value": "Drawback: Custom"
-      },
-      {
-        "type": "action-text",
-        "operator": "regex",
-        "value": "uirk|pell|cast|bolt|last|jet|ire|lame|urst|unch|wave|beam|ield|arrier|summon|power"
       }
     ],
-    "effects": [
-      {
-        "type": "story",
-        "instruction": "Narrator only: if the player character uses their Custom Quirk this turn beyond a light touch, show the cost from the \"Drawback:\" line of their Quirk paragraph on the page right after the use, a little stronger than last time, and let someone nearby react to it. Never skip it."
-      }
-    ]
+    "effects": [],
+    "script": "(function(){const LV0=check({type:'player-level'}),LV=typeof LV0==='number'?LV0:(LV0&&typeof LV0==='object'?Math.min(...Object.values(LV0).filter(x=>typeof x==='number')):1),L=Math.min(300,100+10*((LV>0&&isFinite(LV)?LV:1)-1));let v=check({type:'player-resource',resource:'Quirk Strain'});if(v&&typeof v==='object'){const x=Object.values(v).filter(y=>typeof y==='number');v=x.length?Math.min(...x):0;}const s=typeof v==='number'?v:0,p=Math.round(100*s/L);const st=p<60?'under 60%: this use shows NO body cost at all (no throb, ache, pressure, pain, blur, bleeding, nausea or roll penalty; at most a faint tell; any ache or blur from an earlier day or an earlier high-Strain stretch has already passed, even after a heavy or full-power use), unless this use itself takes Strain to 60% or more':p<80?'60% or more: the body cost is clear and gets in the way':'80% or more: the body cost is active and hard to work around';effects.push({type:'story',instruction:'Narrator only: if the player character uses their Custom Quirk this turn beyond a light touch (asked for or added by the story), show the cost from the \"Drawback:\" line of their Quirk paragraph by Quirk Strain, never by how many uses came before. Quirk Strain is '+s+' of '+L+' ('+p+'%), '+st+'. A behavioral cost shows in their words or manner right after each use, and someone nearby reacts.'});})();"
   }
 }

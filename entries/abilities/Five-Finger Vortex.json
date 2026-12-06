@@ -1,0 +1,24 @@
+{
+  "Five-Finger Vortex": {
+    "name": "Five-Finger Vortex",
+    "description": "The user opens all five fingertips and a vortex pulls every unanchored target within fifteen meters off their feet, dealing moderate bludgeoning damage as they are dragged across the ground this turn. The user closes the hand before anyone reaches it; allies in the cone are dragged too. Strain: heavy.",
+    "requirements": [
+      {
+        "type": "trait",
+        "variable": "Black Hole Quirk",
+        "amount": 1
+      },
+      {
+        "type": "skill",
+        "variable": "Quirk Output",
+        "amount": 28
+      },
+      {
+        "type": "characterLevel",
+        "amount": 12
+      }
+    ],
+    "bonus": 12,
+    "cooldown": 3
+  }
+}

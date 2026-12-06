@@ -1,0 +1,20 @@
+{
+  "Full Cowl 30%": {
+    "name": "Full Cowl 30%",
+    "description": "Full Cowl at 30%: lifting a bus full of people one-handed and keeping pace with a top villain's speed. Strain: heavy.",
+    "requirements": [
+      {
+        "type": "trait",
+        "variable": "One For All: Full Cowl 30%",
+        "amount": 1
+      },
+      {
+        "type": "skill",
+        "variable": "Quirk Control",
+        "amount": 28
+      }
+    ],
+    "bonus": 8,
+    "cooldown": 0
+  }
+}

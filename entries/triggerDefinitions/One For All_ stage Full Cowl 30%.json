@@ -1,0 +1,36 @@
+{
+  "One For All: stage Full Cowl 30%": {
+    "name": "One For All: stage Full Cowl 30%",
+    "recurring": true,
+    "conditions": [
+      {
+        "type": "player-traits",
+        "operator": "contains",
+        "value": "One For All Quirk"
+      },
+      {
+        "type": "read-boolean",
+        "key": "done_war_dawn",
+        "operator": "equals",
+        "value": true
+      },
+      {
+        "type": "player-traits",
+        "operator": "notContains",
+        "value": "One For All: Full Cowl 30%"
+      }
+    ],
+    "effects": [
+      {
+        "type": "player-traits",
+        "operator": "add",
+        "value": "One For All: Full Cowl 30%",
+        "target": "satisfyingPlayers"
+      },
+      {
+        "type": "story",
+        "instruction": "Narrator only: after what just happened the PC has earned a new level of One For All (Full Cowl 30%); show it the next time they reach for the power, as a discovery, never as a menu."
+      }
+    ]
+  }
+}

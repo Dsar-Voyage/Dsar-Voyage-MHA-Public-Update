@@ -1,0 +1,38 @@
+{
+  "One For All: in the hospital": {
+    "name": "One For All: in the hospital",
+    "recurring": true,
+    "conditions": [
+      {
+        "type": "player-traits",
+        "operator": "contains",
+        "value": "One For All Quirk"
+      },
+      {
+        "type": "read-number",
+        "key": "currentDay",
+        "operator": "greaterThanOrEqual",
+        "value": 372
+      },
+      {
+        "type": "party-location",
+        "operator": "equals",
+        "value": "Musutafu General Hospital"
+      },
+      {
+        "type": "read-boolean",
+        "key": "ofa_hosp",
+        "operator": "equals",
+        "value": false
+      }
+    ],
+    "effects": [
+      {
+        "type": "write-boolean",
+        "key": "ofa_hosp",
+        "operator": "set",
+        "value": true
+      }
+    ]
+  }
+}

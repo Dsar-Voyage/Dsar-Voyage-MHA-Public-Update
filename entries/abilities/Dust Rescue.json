@@ -1,0 +1,20 @@
+{
+  "Dust Rescue": {
+    "name": "Dust Rescue",
+    "description": "The user lays a hand close to a collapsed slab or a pile of rubble pinning people and draws it apart from the top down over two turns, turning it to dust until the trapped are free and unhurt. The user must see where the trapped are and keep the pull shallow; load-bearing pieces can still shift. Strain: heavy.",
+    "requirements": [
+      {
+        "type": "trait",
+        "variable": "Black Hole Quirk",
+        "amount": 1
+      },
+      {
+        "type": "skill",
+        "variable": "Quirk Control",
+        "amount": 12
+      }
+    ],
+    "bonus": 10,
+    "cooldown": 2
+  }
+}

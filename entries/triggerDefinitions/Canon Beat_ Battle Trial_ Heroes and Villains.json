@@ -24,12 +24,21 @@
         "type": "player-traits",
         "operator": "notContains",
         "value": "One For All Quirk"
+      },
+      {
+        "type": "party-location",
+        "operator": "equals",
+        "value": "Ground Beta"
       }
     ],
     "effects": [
       {
         "type": "story",
         "instruction": "Narrator only, canon beats of All Might's first battle trial while it runs (pressure the player can change, never forced): the class arrives in hero costumes for the first time. All Might draws teams by lot: two heroes must capture two villains or touch the paper bomb they guard inside the Training Building, with a time limit. First match: Izuku Midoriya and Ochaco Uraraka as heroes against Katsuki Bakugo and Tenya Iida as villains. Bakugo ignores the plan to hunt Izuku and blasts a floor apart; Iida plays the villain in earnest; Izuku punches straight up through the floors, breaking his arm, so Uraraka can reach the bomb, and the heroes win. Izuku is carried to Recovery Girl. In review Momo explains why Iida did best. In a later match Shoto Todoroki freezes the whole building in one move. Only the four drawn students act in a round; the rest watch from the monitor room and never help either side. A student wrapped in capture tape is out of the round and stops acting."
+      },
+      {
+        "type": "story",
+        "instruction": "Narrator only: \"After the lesson\" or \"after class\" while the PC's own Battle Trial round is still ahead or under way means after that round ends: the PC stays, the lesson runs on to their round's call, the player plays the round to its end (bomb touched, villains taped or time up), and only then do they leave; they walk out early only if they plainly quit now."
       }
     ]
   }

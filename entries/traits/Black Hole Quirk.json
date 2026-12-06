@@ -1,0 +1,41 @@
+{
+  "Black Hole Quirk": {
+    "name": "Black Hole Quirk",
+    "description": "🕳️ You open a black hole at your fingertips that pulls matter in and grinds it to dust.\n\n🌱 At the start one or two fingertips pull within five meters: debris, smoke, or an unbraced person dragged off their feet.\n📈 With training: pinning, projectile catching, rubble rescue, a five-finger vortex, a full-power pull.\n⚠️ The pull takes allies in its cone too, can't bend around cover or pull light and heat, and a living body that touches the opening is gravely hurt, so you close it in time.\n🔗 Canon Drawback, built in: Loss of Control, as a strong pull drags in more than you aim at.\n🎬 Canon Quirk: Thirteen's Black Hole. You are not related to them; people who know Thirteen's Quirk notice the resemblance.\n\n📈 Grants: Technique +1, Quirk Control +10, Quirk Output +10, Search and Rescue +5\n⚡ Starting techniques: Fingertip Debris Pull, Black Hole Tug",
+    "traitNarrativeEffects": "Anchor: it never moves, launches or drags the user, never pushes or throws anything; dashes, jumps and throws happen without it.\nScale: each opened fingertip is a black hole: matter in a cone in front of the hand flies INTO it and turns to dust. Start: 1-2 fingertips, 5 m: debris, smoke, an unbraced person. Five fingers, longer reach, fine control need training.\nLimits: matter only (gas, smoke yes; light, heat, sound no); straight cone, not around cover; allies in it are pulled too. A living body touching the opening is gravely hurt: close it before contact. Braced targets resist; a warp can turn it on the user.\nQuirk Strain: light: one-finger pull, debris; moderate: pinning, smoke; heavy: five-finger vortex, rubble rescue; severe: full power, two-handed wall.\nDrawback: Loss of Control: a strong pull takes more than aimed, never the user.\nCanon: Thirteen's Quirk; user unrelated unless the story says so.\nLaw: lethal; public use only in emergencies or licensed duty.",
+    "attributes": [
+      {
+        "attribute": "technique",
+        "modifier": 1
+      }
+    ],
+    "skills": [
+      {
+        "skill": "Quirk Control",
+        "modifier": 10
+      },
+      {
+        "skill": "Quirk Output",
+        "modifier": 10
+      },
+      {
+        "skill": "Search and Rescue",
+        "modifier": 5
+      }
+    ],
+    "resources": [],
+    "abilities": [
+      "Fingertip Debris Pull",
+      "Black Hole Tug"
+    ],
+    "startingItems": [],
+    "unlockedBy": [
+      "Emitter"
+    ],
+    "excludedBy": [
+      "Quirkless",
+      "One For All Quirk"
+    ],
+    "requirements": []
+  }
+}

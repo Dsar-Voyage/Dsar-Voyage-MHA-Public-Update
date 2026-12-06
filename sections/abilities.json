@@ -20737,7 +20737,7 @@
   },
   "Special Move Training": {
     "name": "Special Move Training",
-    "description": "The user tries to create a new Special Move: a use of their Quirk (or, with no Quirk, of their body, gear or fighting style) that they have drilled, had a teacher correct, or improvised under real pressure, aimed at one clear result. +10 on the attempt. On full success they learn it as a new Special Move; a failed or mixed attempt teaches nothing yet. New moves come at most every 6 turns: a success right after another new move is learned when that window opens. Cost: as the move attempted.",
+    "description": "The user tries to create a new Special Move: a use of their Quirk (or, with no Quirk, of their body, gear or fighting style) that they have drilled, had a teacher correct, or improvised under real pressure, aimed at one clear result. +10 on the attempt. On full success they learn it as a new Special Move, under the name the player gives it in their action; a failed or mixed attempt teaches nothing yet.New moves come at most every 6 turns: a success right after another new move is learned when that window opens. Cost: as the move attempted.",
     "requirements": [],
     "bonus": 10,
     "cooldown": 6
@@ -22603,19 +22603,6 @@
     "bonus": 8,
     "cooldown": 1
   },
-  "Delaware Smash": {
-    "name": "Delaware Smash",
-    "description": "A flick of one finger at full power: a blast of air that knocks back a vehicle-sized target or a crowd at range. The finger breaks (minor injury); each flick costs another. Strain: heavy.",
-    "requirements": [
-      {
-        "type": "trait",
-        "variable": "One For All Quirk",
-        "amount": 1
-      }
-    ],
-    "bonus": 6,
-    "cooldown": 0
-  },
   "Full Cowl 5%": {
     "name": "Full Cowl 5%",
     "description": "One For All runs through the whole body at 5% for the scene: faster, stronger and quicker to react, with no broken bones. Strain: moderate.",
@@ -22629,24 +22616,6 @@
         "type": "skill",
         "variable": "Quirk Control",
         "amount": 10
-      }
-    ],
-    "bonus": 6,
-    "cooldown": 0
-  },
-  "St. Louis Smash": {
-    "name": "St. Louis Smash",
-    "description": "A spinning heel kick at Full Cowl power that knocks one foe off their feet or sweeps a small group back. Strain: moderate.",
-    "requirements": [
-      {
-        "type": "trait",
-        "variable": "One For All: Full Cowl 5%",
-        "amount": 1
-      },
-      {
-        "type": "skill",
-        "variable": "Quirk Control",
-        "amount": 12
       }
     ],
     "bonus": 6,
@@ -22683,24 +22652,6 @@
         "type": "skill",
         "variable": "Quirk Control",
         "amount": 18
-      }
-    ],
-    "bonus": 7,
-    "cooldown": 0
-  },
-  "Manchester Smash": {
-    "name": "Manchester Smash",
-    "description": "A leaping axe kick dropped from above onto one target, cracking the ground around them. Strain: heavy.",
-    "requirements": [
-      {
-        "type": "trait",
-        "variable": "One For All: Shoot Style",
-        "amount": 1
-      },
-      {
-        "type": "skill",
-        "variable": "Quirk Control",
-        "amount": 20
       }
     ],
     "bonus": 7,
@@ -28449,5 +28400,248 @@
     ],
     "bonus": 18,
     "cooldown": 6
+  },
+  "Fingertip Debris Pull": {
+    "name": "Fingertip Debris Pull",
+    "description": "The user opens one fingertip and pulls loose debris, a thrown object or a dropped weapon within five meters into it, grinding it to dust and clearing a path or disarming a throw this turn. Bolted or held objects resist, and anything larger than a backpack only slides closer. Strain: light.",
+    "requirements": [
+      {
+        "type": "trait",
+        "variable": "Black Hole Quirk",
+        "amount": 1
+      },
+      {
+        "type": "skill",
+        "variable": "Quirk Control",
+        "amount": 1
+      }
+    ],
+    "bonus": 10,
+    "cooldown": 0
+  },
+  "Black Hole Tug": {
+    "name": "Black Hole Tug",
+    "description": "The user opens a fingertip toward one target within five meters and drags them off their feet toward the hand, dealing light bludgeoning damage as they hit the ground and pulling them out of position this turn. The user closes the fingertip before the target reaches it; a braced or anchored target slides only a step. Strain: light.",
+    "requirements": [
+      {
+        "type": "trait",
+        "variable": "Black Hole Quirk",
+        "amount": 1
+      },
+      {
+        "type": "skill",
+        "variable": "Quirk Output",
+        "amount": 1
+      }
+    ],
+    "bonus": 12,
+    "cooldown": 1
+  },
+  "Smoke Draw": {
+    "name": "Smoke Draw",
+    "description": "The user holds two fingertips open and draws smoke, gas, dust or mist out of a room or a ten-meter stretch of street over one turn, restoring sight lines and breathable air for everyone there. The pull also tugs at loose papers, cloth and light gear in the cone. Strain: moderate.",
+    "requirements": [
+      {
+        "type": "trait",
+        "variable": "Black Hole Quirk",
+        "amount": 1
+      },
+      {
+        "type": "skill",
+        "variable": "Quirk Control",
+        "amount": 12
+      }
+    ],
+    "bonus": 8,
+    "cooldown": 1
+  },
+  "Pinning Pull": {
+    "name": "Pinning Pull",
+    "description": "The user keeps a steady pull on one target within ten meters, holding them against a wall, a pole or the ground so they cannot move away until the end of their next turn. The pull stops short of the fingertip; heavy bracing, flight or a strength Quirk can break free, and anyone else in the cone is pulled too. Strain: moderate.",
+    "requirements": [
+      {
+        "type": "trait",
+        "variable": "Black Hole Quirk",
+        "amount": 1
+      },
+      {
+        "type": "skill",
+        "variable": "Quirk Control",
+        "amount": 12
+      }
+    ],
+    "bonus": 8,
+    "cooldown": 1
+  },
+  "Projectile Swallow": {
+    "name": "Projectile Swallow",
+    "description": "The user opens three fingertips across a frontal arc and pulls thrown objects, debris and slow projectiles aimed at them or at a person behind them into the hand, where they turn to dust; those attacks deal no damage this turn. Bullets and anything faster than a thrown stone are too quick to catch. Strain: heavy.",
+    "requirements": [
+      {
+        "type": "trait",
+        "variable": "Black Hole Quirk",
+        "amount": 1
+      },
+      {
+        "type": "skill",
+        "variable": "Quirk Output",
+        "amount": 12
+      }
+    ],
+    "bonus": 10,
+    "cooldown": 2
+  },
+  "Dust Rescue": {
+    "name": "Dust Rescue",
+    "description": "The user lays a hand close to a collapsed slab or a pile of rubble pinning people and draws it apart from the top down over two turns, turning it to dust until the trapped are free and unhurt. The user must see where the trapped are and keep the pull shallow; load-bearing pieces can still shift. Strain: heavy.",
+    "requirements": [
+      {
+        "type": "trait",
+        "variable": "Black Hole Quirk",
+        "amount": 1
+      },
+      {
+        "type": "skill",
+        "variable": "Quirk Control",
+        "amount": 12
+      }
+    ],
+    "bonus": 10,
+    "cooldown": 2
+  },
+  "Five-Finger Vortex": {
+    "name": "Five-Finger Vortex",
+    "description": "The user opens all five fingertips and a vortex pulls every unanchored target within fifteen meters off their feet, dealing moderate bludgeoning damage as they are dragged across the ground this turn. The user closes the hand before anyone reaches it; allies in the cone are dragged too. Strain: heavy.",
+    "requirements": [
+      {
+        "type": "trait",
+        "variable": "Black Hole Quirk",
+        "amount": 1
+      },
+      {
+        "type": "skill",
+        "variable": "Quirk Output",
+        "amount": 28
+      },
+      {
+        "type": "characterLevel",
+        "amount": 12
+      }
+    ],
+    "bonus": 12,
+    "cooldown": 3
+  },
+  "Event Horizon Wall": {
+    "name": "Event Horizon Wall",
+    "description": "The user opens both hands and holds a pulling screen across a twenty-meter arc for two turns: thrown objects, gas and charging enemies crossing it are caught and held in the pull, and nothing reaches the people behind the user. The user cannot move while holding it and the pull catches anyone in the arc, friend or foe. Strain: severe.",
+    "requirements": [
+      {
+        "type": "trait",
+        "variable": "Black Hole Quirk",
+        "amount": 1
+      },
+      {
+        "type": "trait",
+        "variable": "Quirk Breakthrough",
+        "amount": 1
+      },
+      {
+        "type": "skill",
+        "variable": "Quirk Control",
+        "amount": 10
+      }
+    ],
+    "bonus": 13,
+    "cooldown": 6
+  },
+  "Full Black Hole": {
+    "name": "Full Black Hole",
+    "description": "The user opens every fingertip at full power: within thirty meters, cars, walls and large objects tear loose and are pulled in and ground down, and every target in the cone takes massive force damage this turn. Held back, it only drags and pins without reaching the hand. Afterward the user cannot open a fingertip until the end of their next turn. Strain: severe.",
+    "requirements": [
+      {
+        "type": "trait",
+        "variable": "Black Hole Quirk",
+        "amount": 1
+      },
+      {
+        "type": "skill",
+        "variable": "Quirk Output",
+        "amount": 12
+      },
+      {
+        "type": "characterLevel",
+        "amount": 20
+      }
+    ],
+    "bonus": 15,
+    "cooldown": 4
+  },
+  "Singularity Field": {
+    "name": "Singularity Field",
+    "description": "The user opens both hands and sustains a pull across a city block for three turns, stripping the battlefield of cover, vehicles and loose weapons and grinding them to dust while every enemy in the field is held where they stand. The user chooses each moment to ease the pull so civilians in the area slide clear first; a target touching the opening is still gravely hurt, and afterward the user cannot use the Quirk until rested. Strain: severe.",
+    "requirements": [
+      {
+        "type": "trait",
+        "variable": "Black Hole Quirk",
+        "amount": 1
+      },
+      {
+        "type": "trait",
+        "variable": "Quirk Awakening",
+        "amount": 1
+      },
+      {
+        "type": "skill",
+        "variable": "Quirk Output",
+        "amount": 35
+      }
+    ],
+    "bonus": 14,
+    "cooldown": 4
+  },
+  "Rescue Gravity Well": {
+    "name": "Rescue Gravity Well",
+    "description": "The user holds a gentle, wide pull for three turns at a collapse or a flood within forty meters, drawing debris, water and smoke away from trapped people in an order the user chooses while leaving the people themselves still. The user must see or be told where survivors are; the pull carries no sense of its own, and a wrong estimate can still shift a load. Strain: severe.",
+    "requirements": [
+      {
+        "type": "trait",
+        "variable": "Black Hole Quirk",
+        "amount": 1
+      },
+      {
+        "type": "trait",
+        "variable": "Quirk Awakening",
+        "amount": 1
+      },
+      {
+        "type": "skill",
+        "variable": "Quirk Control",
+        "amount": 45
+      },
+      {
+        "type": "characterLevel",
+        "amount": 30
+      }
+    ],
+    "bonus": 18,
+    "cooldown": 6
+  },
+  "Full Cowl 30%": {
+    "name": "Full Cowl 30%",
+    "description": "Full Cowl at 30%: lifting a bus full of people one-handed and keeping pace with a top villain's speed. Strain: heavy.",
+    "requirements": [
+      {
+        "type": "trait",
+        "variable": "One For All: Full Cowl 30%",
+        "amount": 1
+      },
+      {
+        "type": "skill",
+        "variable": "Quirk Control",
+        "amount": 28
+      }
+    ],
+    "bonus": 8,
+    "cooldown": 0
   }
 }

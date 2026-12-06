@@ -6254,7 +6254,7 @@
   },
   "Transformation": {
     "name": "Transformation",
-    "description": "🔄 Your Quirk changes your own body while active: hardened skin, a bigger frame, blades, a beast form, a borrowed face, a surge of strength or speed.\n\n🌱 When the Quirk ends, you return to normal.\n⚠️ Eraser Head's Erasure forces you back to normal while he looks at you.\n🎬 Similar canon Quirks: Eijiro Kirishima (Hardening), Mount Lady (Gigantification), Rikido Sato (Sugar Rush).\n\n📈 Grants: Power +1, Quirk Stamina +5, Quirk Mobility +5, Quirk Analysis +5\n⚡ Starting technique: Special Move Training",
+    "description": "🔄 Your Quirk changes your own body while active: hardened skin, a bigger frame, blades, a beast form, a borrowed face, a surge of strength or speed.\n\n🌱 When the Quirk ends, you return to normal.\n🔄 While your form is active a \"Transformed\" card shows on your sheet; say you change back to end it.\n⚠️ Eraser Head's Erasure forces you back to normal while he looks at you.\n🎬 Similar canon Quirks: Eijiro Kirishima (Hardening), Mount Lady (Gigantification), Rikido Sato (Sugar Rush).\n\n📈 Grants: Power +1, Quirk Stamina +5, Quirk Mobility +5, Quirk Analysis +5\n⚡ Starting technique: Special Move Training",
     "traitNarrativeEffects": "The user's own body changes while active (skin, size, shape, mass, limbs, face or physical capacity), returning to base when it ends. At rest they look ordinary unless the family says otherwise. A change held through a long fight is sustained use. Size or shape changes tear normal clothes.\nErasure: while Aizawa (Eraser Head) looks at the user, Quirk active, no change can start and an active one drops to base at once. What it already did stays done (broken wall, torn clothes); the user can change again the instant the look breaks (blink, smoke, cover, looking away). Other Quirk suppression works the same while it lasts.\nSociety and law: sudden changes in crowds cause alarm; big or frightening forms bring police. Without a hero license, use in public or on a person is illegal except in self-defense or under supervision (school, licensed work). Big-form damage goes on the user's record and bill.\nConflicts: one Quirk Type only; Quirkless overrides it.",
     "attributes": [
       {
@@ -21092,8 +21092,8 @@
   },
   "Drawback: Custom": {
     "name": "Drawback: Custom",
-    "description": "✍️ Your Custom Quirk's own cost, in your words.\n\n📝 In the background box, end your Quirk paragraph with one line: \"Drawback: ...\" (what using it does to you: a body cost, a limit, or a change in how you act, like growing more theatrical with every spell).\n⚠️ It shows after every real use, and grows at Quirk Strain 60% and 80%; at 100% your Quirk stops.\n🎮 Custom Quirks only.",
-    "traitNarrativeEffects": "Rules: this Quirk's only drawback is the line starting \"Drawback:\" in the Quirk paragraph of the character's Background; use exactly what it says. Show it on the page after every use beyond light, never skipped: a small sign below Quirk Strain 60%, clear and getting in the way from 60%, active and hard to work around from 80%; at 100% the Quirk stops until Strain falls under 60%. A behavioral or personality cost (speech, mood, manner, beliefs) shows in the character's words and actions after each use: the narrator may voice that part of the PC's manner, but never their decisions. Other people react to it. If the paragraph has no Drawback line, use the cost the paragraph names. If the character chose Quirkless, this trait does not apply.",
+    "description": "✍️ Your Custom Quirk's own cost, in your words.\n\n📝 In the background box, end your Quirk paragraph with one line: \"Drawback: ...\" (what using it does to you: a body cost, a limit, or a change in how you act, like growing more theatrical with every spell).\n⚠️ A change in how you act shows after every real use; a body cost waits for Quirk Strain 60% and grows at 80%; at 100% your Quirk stops.\n🎮 Custom Quirks only.",
+    "traitNarrativeEffects": "Rules: this Quirk's only drawback is the line starting \"Drawback:\" in the Quirk paragraph of the character's Background; use exactly what it says, scaled to Quirk Strain, never to how many uses came before. A body cost (pain, bleeding, blurred sight, sickness, injury) never shows below Quirk Strain 60% (50% for an Exceptional Quirk): no symptom and no penalty, at most a faint tell; from 60% it is clear and gets in the way, from 80% it is active and hard to work around; at 100% the Quirk stops until Strain falls under 60%. A behavioral or personality cost (speech, mood, manner, beliefs) shows in the character's words and actions after each use beyond light: the narrator may voice that part of the PC's manner, but never their decisions. Other people react to it. If the paragraph has no Drawback line, use the cost the paragraph names. If the character chose Quirkless, this trait does not apply.",
     "attributes": [],
     "skills": [],
     "resources": [],
@@ -21109,8 +21109,8 @@
   },
   "One For All Quirk": {
     "name": "One For All Quirk",
-    "description": "⚠️ SINGLE PLAYER ONLY: in a multiplayer game One For All is removed and you play Quirkless, with no other Quirk.\n\n💪 All Might's stockpiled power, passed to you ten months ago on Dagobah Beach.\n\n🌱 At the start you cannot control it: any real use is 100%, breaks the arm, leg or finger that throws it, and sends you to Recovery Girl.\n📈 Control comes in stages as your story follows Izuku's: Full Cowl 5%, 8% and Shoot Style, 20%, Blackwhip, the vestiges' Quirks, and beyond.\n🤫 A secret: only All Might, Principal Nezu and Recovery Girl know, and Gran Torino once you meet him. To everyone else, your family included, it is a vague strength Quirk on record as \"Superpower\", and any new power you show is just more of it.\n⚠️ You take Izuku's place: Izuku Midoriya is not at U.A. in this story.\n🎓 Class 1-A only. It is your only Quirk and all of it is built in, so the other Quirk steps disappear once you pick it; your body is the cost.\n🎬 Story start: pick \"One For All: Successor\".",
-    "traitNarrativeEffects": "Rules: the PC holds One For All, All Might's stockpiled Quirk, inherited ten months ago; the PC is its ninth holder and stands in Izuku Midoriya's place in every canon beat (by default; the player decides). Izuku Midoriya is not at U.A.: Quirkless, at home in Musutafu. Control follows the One For All stage cards the PC holds; with none, any use beyond a held-back twitch is 100%: overwhelming force and a broken limb (one major injury). Never grant a percentage, technique or vestige the PC's cards do not list. The secret: only All Might, Nezu, Recovery Girl and Gran Torino know unless the PC tells someone. Everyone else, family included, knows a vague late-blooming strength Quirk on record as \"Superpower\"; new powers (Blackwhip) are more of it. Odd, but nobody presses; no one and no record calls it One For All, stored, stockpiled or passed down. All Might is the PC's mentor. The hero name is the PC's own; Deku is Izuku's. In multiplayer this trait does not apply.",
+    "description": "⚠️ SINGLE PLAYER ONLY: in a multiplayer game One For All is removed and you play Quirkless, with no other Quirk.\n\n💪 All Might's stockpiled power, passed to you ten months ago on Dagobah Beach.\n\n🌱 At the start you cannot control it: any real use is 100%, breaks the arm, leg or finger that throws it, and sends you to Recovery Girl.\n📈 Control comes in stages as your story follows Izuku's: Full Cowl 5%, 8% and Shoot Style, 20%, Blackwhip, 30% in the war, the vestiges' Quirks, then 45%.\n🎯 Your Smashes are your own: Detroit Smash comes with the power from All Might; every other move you invent and name yourself with Special Move Training (say its name the first time you train it).\n🤫 A secret: only All Might, Principal Nezu and Recovery Girl know, and Gran Torino once you meet him. To everyone else, your family included, it is a vague strength Quirk on record as \"Superpower\", and any new power you show is just more of it.\n⚠️ You take Izuku's place: Izuku Midoriya is not at U.A. in this story.\n🎓 Class 1-A only. It is your only Quirk and all of it is built in, so the other Quirk steps disappear once you pick it; your body is the cost.\n🎬 Story start: pick \"One For All: Successor\".",
+    "traitNarrativeEffects": "Rules: the PC holds One For All, All Might's stockpiled Quirk, inherited ten months ago; the PC is its ninth holder and stands in Izuku Midoriya's place in every canon beat (by default; the player decides). Izuku Midoriya is not at U.A.: Quirkless, at home in Musutafu. Control follows the One For All stage cards the PC holds; with none, any use beyond a held-back twitch is 100%: overwhelming force and a broken limb (one major injury). Never grant a percentage or vestige the PC's cards do not list. The secret: only All Might, Nezu, Recovery Girl and Gran Torino know unless the PC tells someone. Everyone else, family included, knows a vague late-blooming strength Quirk on record as \"Superpower\"; new powers (Blackwhip) are more of it. Nobody presses; no one and no record calls it One For All, stockpiled or passed down. All Might is the PC's mentor. The hero name and the PC's move names are their own; Deku and Izuku's Smashes are his. In multiplayer this trait does not apply.",
     "attributes": [
       {
         "attribute": "power",
@@ -21129,8 +21129,7 @@
     ],
     "resources": [],
     "abilities": [
-      "Detroit Smash",
-      "Delaware Smash"
+      "Detroit Smash"
     ],
     "startingItems": [],
     "unlockedBy": [
@@ -21156,8 +21155,7 @@
     ],
     "resources": [],
     "abilities": [
-      "Full Cowl 5%",
-      "St. Louis Smash"
+      "Full Cowl 5%"
     ],
     "startingItems": [],
     "unlockedBy": [],
@@ -21197,8 +21195,7 @@
     ],
     "resources": [],
     "abilities": [
-      "Shoot Style",
-      "Manchester Smash"
+      "Shoot Style"
     ],
     "startingItems": [],
     "unlockedBy": [],
@@ -21290,7 +21287,7 @@
   },
   "One For All: Full Cowl 45%": {
     "name": "One For All: Full Cowl 45%",
-    "description": "💥 For the last fight your body holds 45%.",
+    "description": "💥 Alone on the streets your body learned to hold 45%.",
     "traitNarrativeEffects": "Rules: the PC's safe Full Cowl limit is 45%.",
     "attributes": [],
     "skills": [
@@ -21304,68 +21301,6 @@
       "Full Cowl 45%"
     ],
     "startingItems": [],
-    "unlockedBy": [],
-    "excludedBy": [],
-    "requirements": []
-  },
-  "U.A. Faculty": {
-    "name": "U.A. Faculty",
-    "description": "🍎 You are a licensed pro hero on Principal Nezu's teaching staff, shaping the next generation in the year All Might joins U.A.\n\n⚖️ Fully licensed from the first scene. You may use your Quirk in hero work, in emergencies and to stop dangerous fights between students.\n🏫 Lesson plans, grading, supervised exercises and exams, staff meetings and school-event duty. The story start sets what you teach.\n🤝 Colleagues include Aizawa, Vlad King, Present Mic, Nemuri Kayama, Recovery Girl and All Might. Students, parents, the press and villains watch too.\n🔓 Learnable later: Live Correction, Security Lockdown.\n\n📈 Grants: Cooperativeness +1, Teaching +10, Leadership +10, Capture +5\n⚡ Starting technique: Halt Order\n🎒 Starts with: Business suit, Agency hero costume, U.A. faculty ID, ¥50,000, Shoulder bag, Casual clothes",
-    "traitNarrativeEffects": "Legal status: licensed pro hero teaching for Principal Nezu from scene one (story start adds Hero License). Quirk use: hero work, emergencies, stopping dangerous student fights, under Commission and U.A. rules. Story start sets the post (Hero Course, training, academics or homeroom assistant).\nAccess: whole campus: staff room, offices, security office/lockdown controls, training-ground control rooms, student records; Nezu by appointment.\nObligations: teaching, grading, drills, staff meetings, Commission reports, student safety; running the Sports Festival, work placements, exams, summer camp; hero work as time allows.\nWho notices: students, Nezu, colleagues (Aizawa/Eraser Head, Vlad King, Present Mic, Nemuri Kayama, Cementoss, Ectoplasm, Snipe, Thirteen, Hound Dog, Power Loader, Lunch Rush, Recovery Girl, All Might (new)), parents, press, Commission, villains.\nStanding pressures: press trail All Might; Nezu's high bar; every injury and security lapse is blamed on them.",
-    "attributes": [
-      {
-        "attribute": "cooperativeness",
-        "modifier": 1
-      }
-    ],
-    "skills": [
-      {
-        "skill": "Teaching",
-        "modifier": 10
-      },
-      {
-        "skill": "Leadership",
-        "modifier": 10
-      },
-      {
-        "skill": "Capture",
-        "modifier": 5
-      }
-    ],
-    "resources": [],
-    "abilities": [
-      "Halt Order"
-    ],
-    "startingItems": [
-      {
-        "item": "Business suit",
-        "quantity": 1
-      },
-      {
-        "item": "Agency hero costume",
-        "quantity": 1
-      },
-      {
-        "item": "U.A. faculty ID",
-        "quantity": 1
-      },
-      {
-        "item": "Yen",
-        "quantity": 50000
-      },
-      {
-        "item": "Shoulder bag",
-        "quantity": 1
-      },
-      {
-        "item": "Casual clothes",
-        "quantity": 1
-      },
-      {
-        "item": "Hero license",
-        "quantity": 1
-      }
-    ],
     "unlockedBy": [],
     "excludedBy": [],
     "requirements": []
@@ -23655,6 +23590,140 @@
     "unlockedBy": [
       "Vigilante"
     ],
+    "excludedBy": [],
+    "requirements": []
+  },
+  "U.A. Faculty": {
+    "name": "U.A. Faculty",
+    "description": "🍎 You are a licensed pro hero on Principal Nezu's teaching staff, shaping the next generation in the year All Might joins U.A.\n\n⚖️ Fully licensed from the first scene. You may use your Quirk in hero work, in emergencies and to stop dangerous fights between students.\n🏫 Lesson plans, grading, supervised exercises and exams, staff meetings and school-event duty. The story start sets what you teach.\n🤝 Colleagues include Aizawa, Vlad King, Present Mic, Nemuri Kayama, Recovery Girl and All Might. Students, parents, the press and villains watch too.\n🔓 Learnable later: Live Correction, Security Lockdown.\n\n📈 Grants: Cooperativeness +1, Teaching +10, Leadership +10, Capture +5\n⚡ Starting technique: Halt Order\n🎒 Starts with: Business suit, Agency hero costume, U.A. faculty ID, ¥50,000, Shoulder bag, Casual clothes",
+    "traitNarrativeEffects": "Legal status: licensed pro hero teaching for Principal Nezu from scene one (story start adds Hero License). Quirk use: hero work, emergencies, stopping dangerous student fights, under Commission and U.A. rules. Story start sets the post (Hero Course, training, academics or homeroom assistant).\nAccess: whole campus: staff room, offices, security office/lockdown controls, training-ground control rooms, student records; Nezu by appointment.\nObligations: teaching, grading, drills, meetings, reports, student safety, events, hero work. Timetable: the PC's stated plan (what, day, hour) is the schedule; nobody adds or moves a class.\nWho notices: students, Nezu, colleagues (Aizawa/Eraser Head, Vlad King, Present Mic, Nemuri Kayama, Cementoss, Ectoplasm, Snipe, Thirteen, Hound Dog, Power Loader, Lunch Rush, Recovery Girl, All Might (new)), parents, press, Commission, villains.\nStanding pressures: press trail All Might; Nezu's high bar; every injury and security lapse is blamed on them.",
+    "attributes": [
+      {
+        "attribute": "cooperativeness",
+        "modifier": 1
+      }
+    ],
+    "skills": [
+      {
+        "skill": "Teaching",
+        "modifier": 10
+      },
+      {
+        "skill": "Leadership",
+        "modifier": 10
+      },
+      {
+        "skill": "Capture",
+        "modifier": 5
+      }
+    ],
+    "resources": [],
+    "abilities": [
+      "Halt Order"
+    ],
+    "startingItems": [
+      {
+        "item": "Business suit",
+        "quantity": 1
+      },
+      {
+        "item": "Agency hero costume",
+        "quantity": 1
+      },
+      {
+        "item": "U.A. faculty ID",
+        "quantity": 1
+      },
+      {
+        "item": "Yen",
+        "quantity": 50000
+      },
+      {
+        "item": "Shoulder bag",
+        "quantity": 1
+      },
+      {
+        "item": "Casual clothes",
+        "quantity": 1
+      },
+      {
+        "item": "Hero license",
+        "quantity": 1
+      }
+    ],
+    "unlockedBy": [],
+    "excludedBy": [],
+    "requirements": []
+  },
+  "Black Hole Quirk": {
+    "name": "Black Hole Quirk",
+    "description": "🕳️ You open a black hole at your fingertips that pulls matter in and grinds it to dust.\n\n🌱 At the start one or two fingertips pull within five meters: debris, smoke, or an unbraced person dragged off their feet.\n📈 With training: pinning, projectile catching, rubble rescue, a five-finger vortex, a full-power pull.\n⚠️ The pull takes allies in its cone too, can't bend around cover or pull light and heat, and a living body that touches the opening is gravely hurt, so you close it in time.\n🔗 Canon Drawback, built in: Loss of Control, as a strong pull drags in more than you aim at.\n🎬 Canon Quirk: Thirteen's Black Hole. You are not related to them; people who know Thirteen's Quirk notice the resemblance.\n\n📈 Grants: Technique +1, Quirk Control +10, Quirk Output +10, Search and Rescue +5\n⚡ Starting techniques: Fingertip Debris Pull, Black Hole Tug",
+    "traitNarrativeEffects": "Anchor: it never moves, launches or drags the user, never pushes or throws anything; dashes, jumps and throws happen without it.\nScale: each opened fingertip is a black hole: matter in a cone in front of the hand flies INTO it and turns to dust. Start: 1-2 fingertips, 5 m: debris, smoke, an unbraced person. Five fingers, longer reach, fine control need training.\nLimits: matter only (gas, smoke yes; light, heat, sound no); straight cone, not around cover; allies in it are pulled too. A living body touching the opening is gravely hurt: close it before contact. Braced targets resist; a warp can turn it on the user.\nQuirk Strain: light: one-finger pull, debris; moderate: pinning, smoke; heavy: five-finger vortex, rubble rescue; severe: full power, two-handed wall.\nDrawback: Loss of Control: a strong pull takes more than aimed, never the user.\nCanon: Thirteen's Quirk; user unrelated unless the story says so.\nLaw: lethal; public use only in emergencies or licensed duty.",
+    "attributes": [
+      {
+        "attribute": "technique",
+        "modifier": 1
+      }
+    ],
+    "skills": [
+      {
+        "skill": "Quirk Control",
+        "modifier": 10
+      },
+      {
+        "skill": "Quirk Output",
+        "modifier": 10
+      },
+      {
+        "skill": "Search and Rescue",
+        "modifier": 5
+      }
+    ],
+    "resources": [],
+    "abilities": [
+      "Fingertip Debris Pull",
+      "Black Hole Tug"
+    ],
+    "startingItems": [],
+    "unlockedBy": [
+      "Emitter"
+    ],
+    "excludedBy": [
+      "Quirkless",
+      "One For All Quirk"
+    ],
+    "requirements": []
+  },
+  "One For All: Full Cowl 30%": {
+    "name": "One For All: Full Cowl 30%",
+    "description": "🔥 In the war against the Paranormal Liberation Front your body holds 30%.",
+    "traitNarrativeEffects": "Rules: the PC's safe Full Cowl limit is 30%. A single 100% burst still breaks the limb that throws it.",
+    "attributes": [],
+    "skills": [
+      {
+        "skill": "Quirk Control",
+        "modifier": 5
+      }
+    ],
+    "resources": [],
+    "abilities": [
+      "Full Cowl 30%"
+    ],
+    "startingItems": [],
+    "unlockedBy": [],
+    "excludedBy": [],
+    "requirements": []
+  },
+  "Transformed": {
+    "name": "Transformed",
+    "description": "🔄 Your Quirk's changed form is active right now. Say you change back to end it; a knockout or Eraser Head's stare also ends it.",
+    "traitNarrativeEffects": "Rules: the PC is in their Quirk's changed form right now (the Transformation their Quirk describes). Every turn describe and play them in that form (size, shape, strength, voice, what it can and cannot do), never as their normal body. It ends only when the player changes back, the PC is knocked out, or Erasure or exhaustion drops it; then the story says so plainly.",
+    "attributes": [],
+    "skills": [],
+    "resources": [],
+    "abilities": [],
+    "startingItems": [],
+    "unlockedBy": [],
     "excludedBy": [],
     "requirements": []
   }

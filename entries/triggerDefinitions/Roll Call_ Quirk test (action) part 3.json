@@ -26,14 +26,7 @@
         "value": "[Aa]thletic|[Ff]ield|[Tt]rack|[Qq]uirk [Aa]ssessment|[Qq]uirk [Tt]est"
       }
     ],
-    "effects": [
-      {
-        "type": "npc-placement",
-        "npc": "Shota Aizawa",
-        "operation": "moveTo",
-        "location": "U.A. Academy",
-        "area": "Athletics Field"
-      }
-    ]
+    "effects": [],
+    "script": "(function(){/*qt_hours:v2*/if(typeof storage.qtStep!=='number'&&!storage.sh_q2&&typeof storage.qtH==='number'&&storage.qtH<8){log('quirk test waits: before 8 a.m.');skip=true;return;}effects.push(...[{\"type\":\"npc-placement\",\"npc\":\"Shota Aizawa\",\"operation\":\"moveTo\",\"location\":\"U.A. Academy\",\"area\":\"Athletics Field\"}]);})();"
   }
 }

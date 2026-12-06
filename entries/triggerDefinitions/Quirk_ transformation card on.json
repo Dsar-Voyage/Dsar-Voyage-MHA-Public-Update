@@ -1,0 +1,32 @@
+{
+  "Quirk: transformation card on": {
+    "name": "Quirk: transformation card on",
+    "recurring": true,
+    "conditions": [
+      {
+        "type": "player-traits",
+        "operator": "contains",
+        "value": "Transformation"
+      },
+      {
+        "type": "player-traits",
+        "operator": "notContains",
+        "value": "Transformed"
+      },
+      {
+        "type": "read-boolean",
+        "key": "tf_on",
+        "operator": "equals",
+        "value": true
+      }
+    ],
+    "effects": [
+      {
+        "type": "player-traits",
+        "operator": "add",
+        "value": "Transformed",
+        "target": "satisfyingPlayers"
+      }
+    ]
+  }
+}

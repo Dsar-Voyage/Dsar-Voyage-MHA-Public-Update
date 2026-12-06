@@ -31,77 +31,7 @@
         "value": "One For All Quirk"
       }
     ],
-    "effects": [
-      {
-        "type": "npc-placement",
-        "npc": "Izuku Midoriya",
-        "operation": "moveTo",
-        "location": "U.A. Academy",
-        "area": "Athletics Field"
-      },
-      {
-        "type": "npc-placement",
-        "npc": "Ochaco Uraraka",
-        "operation": "moveTo",
-        "location": "U.A. Academy",
-        "area": "Athletics Field"
-      },
-      {
-        "type": "npc-placement",
-        "npc": "Katsuki Bakugo",
-        "operation": "moveTo",
-        "location": "U.A. Academy",
-        "area": "Athletics Field"
-      },
-      {
-        "type": "npc-placement",
-        "npc": "Eijiro Kirishima",
-        "operation": "moveTo",
-        "location": "U.A. Academy",
-        "area": "Athletics Field"
-      },
-      {
-        "type": "npc-placement",
-        "npc": "Shoto Todoroki",
-        "operation": "moveTo",
-        "location": "U.A. Academy",
-        "area": "Athletics Field"
-      },
-      {
-        "type": "npc-placement",
-        "npc": "Tenya Iida",
-        "operation": "moveTo",
-        "location": "U.A. Academy",
-        "area": "Athletics Field"
-      },
-      {
-        "type": "npc-placement",
-        "npc": "Momo Yaoyorozu",
-        "operation": "moveTo",
-        "location": "U.A. Academy",
-        "area": "Athletics Field"
-      },
-      {
-        "type": "npc-placement",
-        "npc": "Kyoka Jiro",
-        "operation": "moveTo",
-        "location": "U.A. Academy",
-        "area": "Athletics Field"
-      },
-      {
-        "type": "npc-placement",
-        "npc": "Tsuyu Asui",
-        "operation": "moveTo",
-        "location": "U.A. Academy",
-        "area": "Athletics Field"
-      },
-      {
-        "type": "npc-placement",
-        "npc": "Fumikage Tokoyami",
-        "operation": "moveTo",
-        "location": "U.A. Academy",
-        "area": "Athletics Field"
-      }
-    ]
+    "effects": [],
+    "script": "(function(){/*qt_hours:v2*/if(typeof storage.qtStep!=='number'&&!storage.sh_q2&&typeof storage.qtH==='number'&&storage.qtH<8){log('quirk test waits: before 8 a.m.');skip=true;return;}effects.push(...[{\"type\":\"npc-placement\",\"npc\":\"Izuku Midoriya\",\"operation\":\"moveTo\",\"location\":\"U.A. Academy\",\"area\":\"Athletics Field\"},{\"type\":\"npc-placement\",\"npc\":\"Ochaco Uraraka\",\"operation\":\"moveTo\",\"location\":\"U.A. Academy\",\"area\":\"Athletics Field\"},{\"type\":\"npc-placement\",\"npc\":\"Katsuki Bakugo\",\"operation\":\"moveTo\",\"location\":\"U.A. Academy\",\"area\":\"Athletics Field\"},{\"type\":\"npc-placement\",\"npc\":\"Eijiro Kirishima\",\"operation\":\"moveTo\",\"location\":\"U.A. Academy\",\"area\":\"Athletics Field\"},{\"type\":\"npc-placement\",\"npc\":\"Shoto Todoroki\",\"operation\":\"moveTo\",\"location\":\"U.A. Academy\",\"area\":\"Athletics Field\"},{\"type\":\"npc-placement\",\"npc\":\"Tenya Iida\",\"operation\":\"moveTo\",\"location\":\"U.A. Academy\",\"area\":\"Athletics Field\"},{\"type\":\"npc-placement\",\"npc\":\"Momo Yaoyorozu\",\"operation\":\"moveTo\",\"location\":\"U.A. Academy\",\"area\":\"Athletics Field\"},{\"type\":\"npc-placement\",\"npc\":\"Kyoka Jiro\",\"operation\":\"moveTo\",\"location\":\"U.A. Academy\",\"area\":\"Athletics Field\"},{\"type\":\"npc-placement\",\"npc\":\"Tsuyu Asui\",\"operation\":\"moveTo\",\"location\":\"U.A. Academy\",\"area\":\"Athletics Field\"},{\"type\":\"npc-placement\",\"npc\":\"Fumikage Tokoyami\",\"operation\":\"moveTo\",\"location\":\"U.A. Academy\",\"area\":\"Athletics Field\"}]);})();"
   }
 }

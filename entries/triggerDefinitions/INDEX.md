@@ -1,4 +1,4 @@
-# triggerDefinitions: 1068 entries (12.04)
+# triggerDefinitions: 1081 entries (12.06)
 
 Each file holds one entry as `{"key": value}`. Copy the value into the entry with the same key.
 
@@ -443,6 +443,7 @@ Each file holds one entry as `{"key": value}`. Copy the value into the entry wit
 | League: the newcomers arrive | `League: the newcomers arrive` | [League_ the newcomers arrive.json](<League_ the newcomers arrive.json>) |
 | League: the newcomers arrive (any Path) | `League: the newcomers arrive (any Path)` | [League_ the newcomers arrive (any Path).json](<League_ the newcomers arrive (any Path).json>) |
 | Mechanics: Canon Drawback Big Fist Quirk | `Mechanics: Canon Drawback Big Fist Quirk` | [Mechanics_ Canon Drawback Big Fist Quirk.json](<Mechanics_ Canon Drawback Big Fist Quirk.json>) |
+| Mechanics: Canon Drawback Black Hole Quirk | `Mechanics: Canon Drawback Black Hole Quirk` | [Mechanics_ Canon Drawback Black Hole Quirk.json](<Mechanics_ Canon Drawback Black Hole Quirk.json>) |
 | Mechanics: Canon Drawback Cement Quirk | `Mechanics: Canon Drawback Cement Quirk` | [Mechanics_ Canon Drawback Cement Quirk.json](<Mechanics_ Canon Drawback Cement Quirk.json>) |
 | Mechanics: Canon Drawback Dark Shadow Quirk | `Mechanics: Canon Drawback Dark Shadow Quirk` | [Mechanics_ Canon Drawback Dark Shadow Quirk.json](<Mechanics_ Canon Drawback Dark Shadow Quirk.json>) |
 | Mechanics: Canon Drawback Dupli-Arms Quirk | `Mechanics: Canon Drawback Dupli-Arms Quirk` | [Mechanics_ Canon Drawback Dupli-Arms Quirk.json](<Mechanics_ Canon Drawback Dupli-Arms Quirk.json>) |
@@ -505,6 +506,7 @@ Each file holds one entry as `{"key": value}`. Copy the value into the entry wit
 | One For All: calendar text | `One For All: calendar text` | [One For All_ calendar text.json](<One For All_ calendar text.json>) |
 | One For All: events written for Izuku 1 | `One For All: events written for Izuku 1` | [One For All_ events written for Izuku 1.json](<One For All_ events written for Izuku 1.json>) |
 | One For All: events written for Izuku 2 | `One For All: events written for Izuku 2` | [One For All_ events written for Izuku 2.json](<One For All_ events written for Izuku 2.json>) |
+| One For All: in the hospital | `One For All: in the hospital` | [One For All_ in the hospital.json](<One For All_ in the hospital.json>) |
 | One For All: Izuku elsewhere | `One For All: Izuku elsewhere` | [One For All_ Izuku elsewhere.json](<One For All_ Izuku elsewhere.json>) |
 | One For All: Izuku's place | `One For All: Izuku's place` | [One For All_ Izuku's place.json](<One For All_ Izuku's place.json>) |
 | One For All: Jaku | `One For All: Jaku` | [One For All_ Jaku.json](<One For All_ Jaku.json>) |
@@ -516,6 +518,7 @@ Each file holds one entry as `{"key": value}`. Copy the value into the entry wit
 | One For All: stage Blackwhip | `One For All: stage Blackwhip` | [One For All_ stage Blackwhip.json](<One For All_ stage Blackwhip.json>) |
 | One For All: stage Fa Jin and Gearshift | `One For All: stage Fa Jin and Gearshift` | [One For All_ stage Fa Jin and Gearshift.json](<One For All_ stage Fa Jin and Gearshift.json>) |
 | One For All: stage Full Cowl 20% | `One For All: stage Full Cowl 20%` | [One For All_ stage Full Cowl 20%.json](<One For All_ stage Full Cowl 20%.json>) |
+| One For All: stage Full Cowl 30% | `One For All: stage Full Cowl 30%` | [One For All_ stage Full Cowl 30%.json](<One For All_ stage Full Cowl 30%.json>) |
 | One For All: stage Full Cowl 45% | `One For All: stage Full Cowl 45%` | [One For All_ stage Full Cowl 45%.json](<One For All_ stage Full Cowl 45%.json>) |
 | One For All: stage Full Cowl 5% | `One For All: stage Full Cowl 5%` | [One For All_ stage Full Cowl 5%.json](<One For All_ stage Full Cowl 5%.json>) |
 | One For All: stage Full Cowl 8% | `One For All: stage Full Cowl 8%` | [One For All_ stage Full Cowl 8%.json](<One For All_ stage Full Cowl 8%.json>) |
@@ -623,6 +626,10 @@ Each file holds one entry as `{"key": value}`. Copy the value into the entry wit
 | Pack: load 81 | `Pack: load 81` | [Pack_ load 81.json](<Pack_ load 81.json>) |
 | Pack: load 82 | `Pack: load 82` | [Pack_ load 82.json](<Pack_ load 82.json>) |
 | Pack: load 83 | `Pack: load 83` | [Pack_ load 83.json](<Pack_ load 83.json>) |
+| Pack: load 84 | `Pack: load 84` | [Pack_ load 84.json](<Pack_ load 84.json>) |
+| Pack: load 85 | `Pack: load 85` | [Pack_ load 85.json](<Pack_ load 85.json>) |
+| Pack: load 86 | `Pack: load 86` | [Pack_ load 86.json](<Pack_ load 86.json>) |
+| Pack: load 87 | `Pack: load 87` | [Pack_ load 87.json](<Pack_ load 87.json>) |
 | Pack: load 9 | `Pack: load 9` | [Pack_ load 9.json](<Pack_ load 9.json>) |
 | Party: parting and quiet companions | `Party: parting and quiet companions` | [Party_ parting and quiet companions.json](<Party_ parting and quiet companions.json>) |
 | Path: off campus [Civilian Life] | `Path: off campus [Civilian Life]` | [Path_ off campus [Civilian Life].json](<Path_ off campus [Civilian Life].json>) |
@@ -816,6 +823,10 @@ Each file holds one entry as `{"key": value}`. Copy the value into the entry wit
 | Quest Offer: dispatcher 6 | `Quest Offer: dispatcher 6` | [Quest Offer_ dispatcher 6.json](<Quest Offer_ dispatcher 6.json>) |
 | Quirk: Custom Drawback shown | `Quirk: Custom Drawback shown` | [Quirk_ Custom Drawback shown.json](<Quirk_ Custom Drawback shown.json>) |
 | Quirk: gives out at 100 | `Quirk: gives out at 100` | [Quirk_ gives out at 100.json](<Quirk_ gives out at 100.json>) |
+| Quirk: transformation card off | `Quirk: transformation card off` | [Quirk_ transformation card off.json](<Quirk_ transformation card off.json>) |
+| Quirk: transformation card on | `Quirk: transformation card on` | [Quirk_ transformation card on.json](<Quirk_ transformation card on.json>) |
+| Quirk: transformation ends | `Quirk: transformation ends` | [Quirk_ transformation ends.json](<Quirk_ transformation ends.json>) |
+| Quirk: transformation state | `Quirk: transformation state` | [Quirk_ transformation state.json](<Quirk_ transformation state.json>) |
 | Quirk: Unstable overshoot | `Quirk: Unstable overshoot` | [Quirk_ Unstable overshoot.json](<Quirk_ Unstable overshoot.json>) |
 | Record Guard: All Might | `Record Guard: All Might` | [Record Guard_ All Might.json](<Record Guard_ All Might.json>) |
 | Record Guard: students (after the story) | `Record Guard: students (after the story)` | [Record Guard_ students (after the story).json](<Record Guard_ students (after the story).json>) |
@@ -842,6 +853,7 @@ Each file holds one entry as `{"key": value}`. Copy the value into the entry wit
 | Scene: changing rooms (women's) | `Scene: changing rooms (women's)` | [Scene_ changing rooms (women's).json](<Scene_ changing rooms (women's).json>) |
 | Scene: changing rooms keep sides | `Scene: changing rooms keep sides` | [Scene_ changing rooms keep sides.json](<Scene_ changing rooms keep sides.json>) |
 | Scene: dorms keep their class | `Scene: dorms keep their class` | [Scene_ dorms keep their class.json](<Scene_ dorms keep their class.json>) |
+| Scene: who left | `Scene: who left` | [Scene_ who left.json](<Scene_ who left.json>) |
 | School Day: class at the player's spot part 1 | `School Day: class at the player's spot part 1` | [School Day_ class at the player's spot part 1.json](<School Day_ class at the player's spot part 1.json>) |
 | School Day: class at the player's spot part 2 | `School Day: class at the player's spot part 2` | [School Day_ class at the player's spot part 2.json](<School Day_ class at the player's spot part 2.json>) |
 | School Day: private session | `School Day: private session` | [School Day_ private session.json](<School Day_ private session.json>) |
@@ -1012,6 +1024,7 @@ Each file holds one entry as `{"key": value}`. Copy the value into the entry wit
 | Side Resume: Yaoyorozu's Study Group | `Side Resume: Yaoyorozu's Study Group` | [Side Resume_ Yaoyorozu's Study Group.json](<Side Resume_ Yaoyorozu's Study Group.json>) |
 | Side Resume: Year-End Cleaning | `Side Resume: Year-End Cleaning` | [Side Resume_ Year-End Cleaning.json](<Side Resume_ Year-End Cleaning.json>) |
 | Side Resume: Year-End Staff Party | `Side Resume: Year-End Staff Party` | [Side Resume_ Year-End Staff Party.json](<Side Resume_ Year-End Staff Party.json>) |
+| Special Moves: the player's name | `Special Moves: the player's name` | [Special Moves_ the player's name.json](<Special Moves_ the player's name.json>) |
 | Stage Swap: 1 lane 1 | `Stage Swap: 1 lane 1` | [Stage Swap_ 1 lane 1.json](<Stage Swap_ 1 lane 1.json>) |
 | Stage Swap: 1 lane 2 | `Stage Swap: 1 lane 2` | [Stage Swap_ 1 lane 2.json](<Stage Swap_ 1 lane 2.json>) |
 | Stage Swap: 1 lane 3 | `Stage Swap: 1 lane 3` | [Stage Swap_ 1 lane 3.json](<Stage Swap_ 1 lane 3.json>) |

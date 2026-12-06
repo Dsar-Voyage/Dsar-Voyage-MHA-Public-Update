@@ -13,18 +13,9 @@
         "key": "currentDay",
         "operator": "greaterThanOrEqual",
         "value": 372
-      },
-      {
-        "type": "player-traits",
-        "operator": "notContains",
-        "value": "One For All: Full Cowl 45%"
       }
     ],
-    "effects": [
-      {
-        "type": "story",
-        "instruction": "Narrator only: if the player character left U.A. to hunt alone, they remain away until Class 1-A comes to bring them home: no classes, attendance or curfew; nobody returns them to campus, the dorms or Musutafu unless the player chooses it. U.A. is a refugee shelter they keep away from: a patrol never ends at its gate or with a check-in there; a patrol \"away from U.A.\" goes to a district far from it (Musutafu Station District, the Highway Outlets, Hosu). A skip or time jump lands where they were, never in their dorm room. Whatever the story already settled stands: a villain the player character already caught stays caught, and a later event about them plays only what is left. Villains with a canon event still ahead (Muscular, Lady Nagant, the Mansion's escapees) never show up on a patrol before that event. Never spend the player character's money unless the player asks, and never make promises or plans in the player character's voice."
-      }
-    ]
+    "effects": [],
+    "script": "(function(){const D=e=>storage['done_'+e]===true||check({type:'read-boolean',key:'done_'+e})===true;if(D('ua_gate_appeal')||D('final_war_workshop')){storage.ofaRd=false;skip=true;return;}storage.ofaRd=true;{const A=check({type:'action-text'})||[];const ax=String(Array.isArray(A)?(A[A.length-1]||''):A).toLowerCase();const ua=/\\b(u\\.?a\\.?|campus|school|dorms?|academy|heights alliance|class ?1-?a)\\b/.test(ax.replace(/\\b(away|far) from (u\\.?a\\.?|campus|school|the academy)/g,' '));if(/\\b(skip|fast[- ]?forward|jump(s|ed)? (ahead|forward|to)|wait (for|until|till))/.test(ax)&&!ua)effects.push({type:'story',instruction:\"Narrator only, first rule for this skip: the skipped hours and days pass on patrol in the city; the player character sleeps rough off campus (no paid lodging), nobody from U.A. calls, escorts, signs or logs them in, and the scene opens in a city district (where they were, Musutafu Station District, the Highway Outlets or Hosu), never at or beside U.A.: not its gate, fences, grounds, cameras, the wooded hills, slopes, roads and woods around it, its courtyard, shelter or dorms.\"});else if(!ua)effects.push({type:'story',instruction:\"Narrator only, first rule for this turn: the player character is on the road, away from U.A.; the scene stays in the city (where they were, Musutafu Station District, the Highway Outlets or Hosu) and never passes, reaches or overlooks U.A.: not its gate, fences, grounds, cameras, the wooded hills, slopes, roads and woods around it, its courtyard, shelter or dorms.\"});}effects.push({type:'story',instruction:\"Narrator only: if the player character left U.A. to hunt alone, they remain away until Class 1-A comes to bring them home: no classes, attendance or curfew, and nobody says they are expected in class or counted absent; nobody returns them to campus, the dorms or Musutafu unless the player chooses it. U.A. is a refugee shelter they keep away from: a patrol never ends at its gate or with a check-in there; a patrol \\\"away from U.A.\\\" goes to a district far from it (Musutafu Station District, the Highway Outlets, Hosu). A skip or time jump lands where they were, never in their dorm room. Whatever the story already settled stands: a villain the player character already caught stays caught, and a later event about them plays only what is left. Villains with a canon event still ahead (Muscular, Lady Nagant, the Mansion's escapees) never show up on a patrol before that event; a hunt for the League turns up traces and leads, never its leaders or their hideout, until a canon event brings them. Never spend the player character's money unless the player asks, and never make promises or plans in the player character's voice.\"});})();"
   }
 }

@@ -6,6 +6,46 @@ save or remix (see the [README](README.md) for how). The machine-generated list 
 
 ---
 
+## 12.06 — Your Own Story (draft 960 = TEST build 1018; not yet published)
+
+One For All: Successor (the Dark Hero start, day 372): Izuku's own Smashes (Delaware, St. Louis, Manchester) no longer
+unlock; you invent and name your own moves with Special Move Training, and a learned move keeps the name you give it
+(`Special Moves: the player's name`). Full Cowl 30% comes at the war's dawn raids and 45% + Fa Jin and Gearshift when you
+leave the hospital (`One For All: stage Full Cowl 30%`, `One For All: in the hospital`, `left the hospital`). Leaving
+the hospital is your call: nobody stops, escorts or drives you back to U.A.; on the road skips land in the city, never
+in the dorm, and nobody calls you to class. Izuku never appears in this start.
+Skip clock (`Clock: native follow`, `Clock: Skip Days`, `Clock: Skip Band`): after a skip the header follows the time
+the story states (a dated stamp, "nightfall", "just past midnight", a later "At 7:30 p.m." line); just past midnight
+keeps the same day until dawn; "skip to the next morning" right after waking plays that morning; talk about a movie's
+time jump never skips days. On exercise days the Quirk Assessment waits until 8 a.m., and the Battle Trial holds you
+until your own round is over.
+New Quirk: Black Hole (canon, Thirteen) with its drawback. Transformation Quirks show a `Transformed` card while the form
+is active. Custom Drawback: the body cost follows Quirk Strain (nothing below 60%, clear from 60%, hard from 80%; a
+note states the bar every turn), never the number of uses. Party members dress for where the party is (costume at
+training grounds, casual in the dorm and city, uniform in class) (`Wardrobe: group 1-6`). Izuku wears his U.S.J.
+outfit from the day after the Battle Trial until the USJ. NPCs the story sends away leave the scene (`Scene: who
+left`); a place you only talk about is not a destination (`Travel: resolve place`). Walking Back with Iida and Uraraka
+ends when you are already home; Bakugo at the Gate starts after the Battle Trial. Faculty: the timetable is your plan.
+Narrator: livelier rooms, People First memory summaries; Aizawa's voice is steadier.
+`Pack: load` / `Event Lazy: load` entries are the same data packs rebuilt around the new triggers.
+Full per-entry list: [`releases/12.06.changes.md`](releases/12.06.changes.md).
+
+| Section | What changed | Copy |
+|---|---|---|
+| `triggerDefinitions` | 13 new (One For All stages, transformation card, Black Hole drawback, `Scene: who left`, `Special Moves: the player's name`, `Pack: load 84-87`), 177 changed (clock, skips, Battle Trial, Wardrobe groups, `Quirk: Custom Drawback shown`, loaders). | whole entries |
+| `abilities` | 12 new (Black Hole moves, Full Cowl 30%), 3 removed (Delaware / St. Louis / Manchester Smash), 1 changed. | whole entries |
+| `traits` | 3 new (`Black Hole Quirk`, `One For All: Full Cowl 30%`, `Transformed`), 7 changed (`Drawback: Custom`, One For All stages, `Transformation`, `U.A. Faculty`). | whole entries |
+| `npcs` | 5 changed (Izuku records: U.S.J. outfit; Shota Aizawa). | field by field |
+| `parties.narrativeEvents` | 6 changed (One For All road events, Walking Back). | whole entries |
+| `aiInstructions` | story, summary and learned-ability instructions. | whole section |
+| `storyStarts` | `One For All: Successor`, `New on the Faculty`. | new game |
+| `traitCategories`, `worldVoices` | Quirk Family list; Aizawa's voice. | whole entry |
+
+**Custom Drawback still hurting at low Strain in an old save:** copy `Quirk: Custom Drawback shown` and the
+`Drawback: Custom` trait. **Party members stuck in costumes:** copy the 12 `Wardrobe: group` entries.
+
+---
+
 ## 12.04 — Your Class Shows Up (published 2026-12-04, draft 957 = TEST build 971)
 
 Class Roll: on Voyage v38 an NPC joins the scene only when the story names them, so placed classmates could stay

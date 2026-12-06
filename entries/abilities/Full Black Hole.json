@@ -1,0 +1,24 @@
+{
+  "Full Black Hole": {
+    "name": "Full Black Hole",
+    "description": "The user opens every fingertip at full power: within thirty meters, cars, walls and large objects tear loose and are pulled in and ground down, and every target in the cone takes massive force damage this turn. Held back, it only drags and pins without reaching the hand. Afterward the user cannot open a fingertip until the end of their next turn. Strain: severe.",
+    "requirements": [
+      {
+        "type": "trait",
+        "variable": "Black Hole Quirk",
+        "amount": 1
+      },
+      {
+        "type": "skill",
+        "variable": "Quirk Output",
+        "amount": 12
+      },
+      {
+        "type": "characterLevel",
+        "amount": 20
+      }
+    ],
+    "bonus": 15,
+    "cooldown": 4
+  }
+}

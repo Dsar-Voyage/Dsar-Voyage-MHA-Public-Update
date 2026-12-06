@@ -1,4 +1,4 @@
-# traits: 1182 entries (12.04)
+# traits: 1185 entries (12.06)
 
 Each file holds one entry as `{"key": value}`. Copy the value into the entry with the same key.
 
@@ -78,6 +78,7 @@ Each file holds one entry as `{"key": value}`. Copy the value into the entry wit
 | Bio-Modified Patterning | `Bio-Modified Patterning` | [Bio-Modified Patterning.json](<Bio-Modified Patterning.json>) |
 | Black Eyes | `Black Eyes` | [Black Eyes.json](<Black Eyes.json>) |
 | Black Hair | `Black Hair` | [Black Hair.json](<Black Hair.json>) |
+| Black Hole Quirk | `Black Hole Quirk` | [Black Hole Quirk.json](<Black Hole Quirk.json>) |
 | Black Skin | `Black Skin` | [Black Skin.json](<Black Skin.json>) |
 | Blackflame Quirk | `Blackflame Quirk` | [Blackflame Quirk.json](<Blackflame Quirk.json>) |
 | Blade and Baton | `Blade and Baton` | [Blade and Baton.json](<Blade and Baton.json>) |
@@ -764,6 +765,7 @@ Each file holds one entry as `{"key": value}`. Copy the value into the entry wit
 | One For All: Blackwhip | `One For All: Blackwhip` | [One For All_ Blackwhip.json](<One For All_ Blackwhip.json>) |
 | One For All: Fa Jin and Gearshift | `One For All: Fa Jin and Gearshift` | [One For All_ Fa Jin and Gearshift.json](<One For All_ Fa Jin and Gearshift.json>) |
 | One For All: Full Cowl 20% | `One For All: Full Cowl 20%` | [One For All_ Full Cowl 20%.json](<One For All_ Full Cowl 20%.json>) |
+| One For All: Full Cowl 30% | `One For All: Full Cowl 30%` | [One For All_ Full Cowl 30%.json](<One For All_ Full Cowl 30%.json>) |
 | One For All: Full Cowl 45% | `One For All: Full Cowl 45%` | [One For All_ Full Cowl 45%.json](<One For All_ Full Cowl 45%.json>) |
 | One For All: Full Cowl 5% | `One For All: Full Cowl 5%` | [One For All_ Full Cowl 5%.json](<One For All_ Full Cowl 5%.json>) |
 | One For All: Full Cowl 8% | `One For All: Full Cowl 8%` | [One For All_ Full Cowl 8%.json](<One For All_ Full Cowl 8%.json>) |
@@ -1116,6 +1118,7 @@ Each file holds one entry as `{"key": value}`. Copy the value into the entry wit
 | Toxic Gas Quirk | `Toxic Gas Quirk` | [Toxic Gas Quirk.json](<Toxic Gas Quirk.json>) |
 | Trait Manifestation Quirk | `Trait Manifestation Quirk` | [Trait Manifestation Quirk.json](<Trait Manifestation Quirk.json>) |
 | Transformation | `Transformation` | [Transformation.json](<Transformation.json>) |
+| Transformed | `Transformed` | [Transformed.json](<Transformed.json>) |
 | Translucent Skin | `Translucent Skin` | [Translucent Skin.json](<Translucent Skin.json>) |
 | Transparent Energy Hair | `Transparent Energy Hair` | [Transparent Energy Hair.json](<Transparent Energy Hair.json>) |
 | Trimmed Beard | `Trimmed Beard` | [Trimmed Beard.json](<Trimmed Beard.json>) |

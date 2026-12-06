@@ -1,0 +1,29 @@
+{
+  "Rescue Gravity Well": {
+    "name": "Rescue Gravity Well",
+    "description": "The user holds a gentle, wide pull for three turns at a collapse or a flood within forty meters, drawing debris, water and smoke away from trapped people in an order the user chooses while leaving the people themselves still. The user must see or be told where survivors are; the pull carries no sense of its own, and a wrong estimate can still shift a load. Strain: severe.",
+    "requirements": [
+      {
+        "type": "trait",
+        "variable": "Black Hole Quirk",
+        "amount": 1
+      },
+      {
+        "type": "trait",
+        "variable": "Quirk Awakening",
+        "amount": 1
+      },
+      {
+        "type": "skill",
+        "variable": "Quirk Control",
+        "amount": 45
+      },
+      {
+        "type": "characterLevel",
+        "amount": 30
+      }
+    ],
+    "bonus": 18,
+    "cooldown": 6
+  }
+}

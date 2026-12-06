@@ -1,0 +1,20 @@
+{
+  "Black Hole Tug": {
+    "name": "Black Hole Tug",
+    "description": "The user opens a fingertip toward one target within five meters and drags them off their feet toward the hand, dealing light bludgeoning damage as they hit the ground and pulling them out of position this turn. The user closes the fingertip before the target reaches it; a braced or anchored target slides only a step. Strain: light.",
+    "requirements": [
+      {
+        "type": "trait",
+        "variable": "Black Hole Quirk",
+        "amount": 1
+      },
+      {
+        "type": "skill",
+        "variable": "Quirk Output",
+        "amount": 1
+      }
+    ],
+    "bonus": 12,
+    "cooldown": 1
+  }
+}

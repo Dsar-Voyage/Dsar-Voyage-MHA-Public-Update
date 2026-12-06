@@ -1,0 +1,20 @@
+{
+  "Projectile Swallow": {
+    "name": "Projectile Swallow",
+    "description": "The user opens three fingertips across a frontal arc and pulls thrown objects, debris and slow projectiles aimed at them or at a person behind them into the hand, where they turn to dust; those attacks deal no damage this turn. Bullets and anything faster than a thrown stone are too quick to catch. Strain: heavy.",
+    "requirements": [
+      {
+        "type": "trait",
+        "variable": "Black Hole Quirk",
+        "amount": 1
+      },
+      {
+        "type": "skill",
+        "variable": "Quirk Output",
+        "amount": 12
+      }
+    ],
+    "bonus": 10,
+    "cooldown": 2
+  }
+}

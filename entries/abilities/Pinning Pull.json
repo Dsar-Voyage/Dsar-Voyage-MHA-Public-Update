@@ -1,0 +1,20 @@
+{
+  "Pinning Pull": {
+    "name": "Pinning Pull",
+    "description": "The user keeps a steady pull on one target within ten meters, holding them against a wall, a pole or the ground so they cannot move away until the end of their next turn. The pull stops short of the fingertip; heavy bracing, flight or a strength Quirk can break free, and anyone else in the cone is pulled too. Strain: moderate.",
+    "requirements": [
+      {
+        "type": "trait",
+        "variable": "Black Hole Quirk",
+        "amount": 1
+      },
+      {
+        "type": "skill",
+        "variable": "Quirk Control",
+        "amount": 12
+      }
+    ],
+    "bonus": 8,
+    "cooldown": 1
+  }
+}

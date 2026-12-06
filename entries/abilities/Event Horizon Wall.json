@@ -1,0 +1,25 @@
+{
+  "Event Horizon Wall": {
+    "name": "Event Horizon Wall",
+    "description": "The user opens both hands and holds a pulling screen across a twenty-meter arc for two turns: thrown objects, gas and charging enemies crossing it are caught and held in the pull, and nothing reaches the people behind the user. The user cannot move while holding it and the pull catches anyone in the arc, friend or foe. Strain: severe.",
+    "requirements": [
+      {
+        "type": "trait",
+        "variable": "Black Hole Quirk",
+        "amount": 1
+      },
+      {
+        "type": "trait",
+        "variable": "Quirk Breakthrough",
+        "amount": 1
+      },
+      {
+        "type": "skill",
+        "variable": "Quirk Control",
+        "amount": 10
+      }
+    ],
+    "bonus": 13,
+    "cooldown": 6
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "Fingertip Debris Pull": {
+    "name": "Fingertip Debris Pull",
+    "description": "The user opens one fingertip and pulls loose debris, a thrown object or a dropped weapon within five meters into it, grinding it to dust and clearing a path or disarming a throw this turn. Bolted or held objects resist, and anything larger than a backpack only slides closer. Strain: light.",
+    "requirements": [
+      {
+        "type": "trait",
+        "variable": "Black Hole Quirk",
+        "amount": 1
+      },
+      {
+        "type": "skill",
+        "variable": "Quirk Control",
+        "amount": 1
+      }
+    ],
+    "bonus": 10,
+    "cooldown": 0
+  }
+}

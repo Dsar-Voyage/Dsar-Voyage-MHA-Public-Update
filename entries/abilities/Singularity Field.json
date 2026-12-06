@@ -1,0 +1,25 @@
+{
+  "Singularity Field": {
+    "name": "Singularity Field",
+    "description": "The user opens both hands and sustains a pull across a city block for three turns, stripping the battlefield of cover, vehicles and loose weapons and grinding them to dust while every enemy in the field is held where they stand. The user chooses each moment to ease the pull so civilians in the area slide clear first; a target touching the opening is still gravely hurt, and afterward the user cannot use the Quirk until rested. Strain: severe.",
+    "requirements": [
+      {
+        "type": "trait",
+        "variable": "Black Hole Quirk",
+        "amount": 1
+      },
+      {
+        "type": "trait",
+        "variable": "Quirk Awakening",
+        "amount": 1
+      },
+      {
+        "type": "skill",
+        "variable": "Quirk Output",
+        "amount": 35
+      }
+    ],
+    "bonus": 14,
+    "cooldown": 4
+  }
+}

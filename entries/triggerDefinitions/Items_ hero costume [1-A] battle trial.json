@@ -18,6 +18,17 @@
         "item": "Student hero costume",
         "operator": "lessThan",
         "value": 1
+      },
+      {
+        "type": "read-number",
+        "key": "currentBandIndex",
+        "operator": "greaterThanOrEqual",
+        "value": 3
+      },
+      {
+        "type": "party-area",
+        "operator": "notEquals",
+        "value": "Lunch Rush's Cafeteria"
       }
     ],
     "effects": [

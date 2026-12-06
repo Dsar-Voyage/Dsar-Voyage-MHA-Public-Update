@@ -1,0 +1,27 @@
+{
+  "Quirk: transformation card off": {
+    "name": "Quirk: transformation card off",
+    "recurring": true,
+    "conditions": [
+      {
+        "type": "player-traits",
+        "operator": "contains",
+        "value": "Transformed"
+      },
+      {
+        "type": "read-boolean",
+        "key": "tf_on",
+        "operator": "equals",
+        "value": false
+      }
+    ],
+    "effects": [
+      {
+        "type": "player-traits",
+        "operator": "remove",
+        "value": "Transformed",
+        "target": "satisfyingPlayers"
+      }
+    ]
+  }
+}
