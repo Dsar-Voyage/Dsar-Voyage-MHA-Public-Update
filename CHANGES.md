@@ -6,7 +6,7 @@ save or remix (see the [README](README.md) for how). The machine-generated list 
 
 ---
 
-## 12.08 — A Living Class (not yet published; main draft 961 = TEST build 1033)
+## 12.08 — A Living Class (published 2026-12-08, draft 961 = TEST build 1033)
 
 The class feels alive: the First-Day Quirk Assessment plays as scenes, one event at a time, with your classmates
 reacting (`Day Plan: Quirk test turns [1-A]`, `Canon Beat: The First-Day Quirk Assessment`). A new narrator note
