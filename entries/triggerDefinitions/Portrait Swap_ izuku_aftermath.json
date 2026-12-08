@@ -13,6 +13,11 @@
         "key": "done_embers_through_graduation",
         "operator": "equals",
         "value": false
+      },
+      {
+        "type": "player-traits",
+        "operator": "notContains",
+        "value": "One For All Quirk"
       }
     ],
     "recurring": false,

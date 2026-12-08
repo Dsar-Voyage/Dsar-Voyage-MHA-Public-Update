@@ -1,4 +1,4 @@
-# triggerDefinitions: 1081 entries (12.06)
+# triggerDefinitions: 1082 entries (12.08)
 
 Each file holds one entry as `{"key": value}`. Copy the value into the entry with the same key.
 
@@ -853,6 +853,7 @@ Each file holds one entry as `{"key": value}`. Copy the value into the entry wit
 | Scene: changing rooms (women's) | `Scene: changing rooms (women's)` | [Scene_ changing rooms (women's).json](<Scene_ changing rooms (women's).json>) |
 | Scene: changing rooms keep sides | `Scene: changing rooms keep sides` | [Scene_ changing rooms keep sides.json](<Scene_ changing rooms keep sides.json>) |
 | Scene: dorms keep their class | `Scene: dorms keep their class` | [Scene_ dorms keep their class.json](<Scene_ dorms keep their class.json>) |
+| Scene: Living Cast | `Scene: Living Cast` | [Scene_ Living Cast.json](<Scene_ Living Cast.json>) |
 | Scene: who left | `Scene: who left` | [Scene_ who left.json](<Scene_ who left.json>) |
 | School Day: class at the player's spot part 1 | `School Day: class at the player's spot part 1` | [School Day_ class at the player's spot part 1.json](<School Day_ class at the player's spot part 1.json>) |
 | School Day: class at the player's spot part 2 | `School Day: class at the player's spot part 2` | [School Day_ class at the player's spot part 2.json](<School Day_ class at the player's spot part 2.json>) |

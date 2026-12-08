@@ -6,6 +6,43 @@ save or remix (see the [README](README.md) for how). The machine-generated list 
 
 ---
 
+## 12.08 — A Living Class (not yet published; main draft 961 = TEST build 1033)
+
+The class feels alive: the First-Day Quirk Assessment plays as scenes, one event at a time, with your classmates
+reacting (`Day Plan: Quirk test turns [1-A]`, `Canon Beat: The First-Day Quirk Assessment`). A new narrator note
+(`Scene: Living Cast`) brings in quieter classmates on their own, spreads the spotlight to two people who haven't
+spoken lately (Logs: `spotlight <name>, <name>`), and lets NPCs do small everyday things without asking your
+permission. The whole class comes to the afternoon hero lesson wherever it is held: the narrator names the day's
+training ground (`Clock: Show Time`), and classmates join you on any training ground (`School Day: class at the
+player's spot part 1/2`). Record voices: Kirishima says "man" or "dude" at most once a scene, Bakugo's "extras" at
+most once a scene, Aizawa varies his replies, and Mineta talks normally until there is real danger (one leer a
+classmate shuts down). Nobody calls Iida "class rep" before the vote (`Tenya Iida`, `U.A. Courses`).
+Rest: a night's sleep or the night catch-up restores a quarter of max health, and so does every skipped day
+(`Clock: Sleep`, `Clock: Night Catch-up`, `Clock: Skip Days`, `Place Sync: skip landing`); an evening nap is never a
+night. "A Place to Rest" keeps a Class 1-B player with their own class. All Might and Toshinori Yagi never share a
+scene (`Record Guard: All Might`).
+Villain play: an Independent Villain's story stays on the villain side (brokers, jobs, rivals, fences, the League's
+year), police are someone to slip past, and canon events reach villains through the underworld (`Event Fold:
+dispatcher 2/3`, `Side Event: starts 2`, `Debts and Triggers`, `The League's Year`, quest and encounter guidance).
+Gear: each item tier now has a real bonus size (Quality +3 to +5 skill, never +1 on support gear) (`itemSettings`,
+`ItemGenerationAndUsage`). One For All: NPC Izuku keeps his own portraits while you are the Successor (`Portrait Swap:
+izuku_*`, `ep_izuku`, `Wardrobe: group 2`).
+`Pack: load` / `Event Lazy: load` entries are the same data packs rebuilt around the new triggers.
+Full per-entry list: [`releases/12.08.changes.md`](releases/12.08.changes.md).
+
+| Section | What changed | Copy |
+|---|---|---|
+| `triggerDefinitions` | 1 new (`Scene: Living Cast`), 97 changed (Quirk test, clock and rest, lesson grounds, villain events, Izuku portraits, loaders). | whole entries |
+| `npcs` | 14 changed (Kirishima, Bakugo and Mineta records; Shota Aizawa; Tenya Iida). | field by field |
+| `parties.narrativeEvents` | 1 changed (`A Place to Rest`). | whole entries |
+| `gameModes` | 2 changed (`Debts and Triggers`, `The League's Year`). | whole entries |
+| `itemSettings` | item tier bonus sizes. | whole section |
+| `storySettings` | quest guidance (Independent Villain). | whole section |
+| `aiInstructions` | story, summary, encounter and item instructions. | whole section |
+| `worldLore` | 1 changed (`U.A. Courses`). | whole entries |
+
+---
+
 ## 12.06 — Your Own Story (published 2026-12-06, draft 960 = TEST build 1018)
 
 One For All: Successor (the Dark Hero start, day 372): Izuku's own Smashes (Delaware, St. Louis, Manchester) no longer

@@ -1,0 +1,16 @@
+{
+  "Scene: Living Cast": {
+    "name": "Scene: Living Cast",
+    "recurring": true,
+    "phase": "planning",
+    "conditions": [
+      {
+        "type": "action-text",
+        "operator": "regex",
+        "value": ".*"
+      }
+    ],
+    "effects": [],
+    "script": "(function(){let SP='';{const SC=check({type:'npc-in-scene',npc:'anySceneNPC'})||{};const nm=[...new Set(Object.keys(SC).filter(k=>SC[k]===true).map(k=>k.replace(/ \\([^)]*\\)$/,'')))];if(nm.length>=4){const C=storage.spC||{},tk=check({type:'game-tick'})||0;nm.sort((a,b)=>(C[a]===undefined?-1:C[a])-(C[b]===undefined?-1:C[b]));const p=nm.slice(0,2);for(const n of p)C[n]=tk;storage.spC=C;SP=' (7) Spread the spotlight: this turn give '+p[0]+' and '+p[1]+' a line or a small moment of their own when they are part of the moment, and let the people heard most lately rest. Nobody needs a line every turn: a regular can just act, nod or listen.';log('spotlight '+p.join(', '));}}effects.push({type:'story',instruction:\"Narrator only, people in scenes outside combat: (1) Shared moments draw reactions: when something happens in front of people, two or three present react briefly in their own voices and ways, often to each other, then the scene moves on. (2) People have their own business: someone present is busy with their own task, talk or mood, not waiting on the PC. Side conversations: in a group, two present NPCs often hold a short exchange of their own (two to four lines on their own topic: a rivalry, a plan, gossip, a complaint), which the PC may overhear or join; it moves on, never loops. People also talk when the PC is not there: plans, gossip and opinions formed off-screen surface later in what they say or do. (3) Asks are rare: across everyone present, at most one question, invitation, offer (food, a seat, help) or errand aimed at the PC this turn, and none right after the PC ignored or declined one. Nobody asks the PC's permission for small everyday things (a glass of water, chopping vegetables, a seat, a snack): they just do them. Work orders come only from the PC's actual boss or teacher when the job needs one. An unanswered ask is dropped, never repeated or pressed. (4) A class exercise or contest plays each event or round as its own beat with names and results; never sum several up in one paragraph. (5) A catchphrase, nickname, running joke or record habit (a stammer, whining, chopping the air, a pet name for the PC) shows at most once or twice a scene, never on every line; never reuse a line or exchange from Recent Story. A teacher or boss calls on the PC only when it is the PC's turn or job. (6) The PC does only what the player wrote: never give the PC lines, calls, moves or credit for anything not played.\"+SP});})();"
+  }
+}
