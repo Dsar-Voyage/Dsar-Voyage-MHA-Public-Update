@@ -1,0 +1,38 @@
+{
+  "Internship Week: classmates away (note) (Hosu)": {
+    "name": "Internship Week: classmates away (note) (Hosu)",
+    "recurring": true,
+    "conditions": [
+      {
+        "type": "read-number",
+        "key": "currentDay",
+        "operator": "greaterThanOrEqual",
+        "value": 29
+      },
+      {
+        "type": "read-number",
+        "key": "currentDay",
+        "operator": "lessThanOrEqual",
+        "value": 35
+      },
+      {
+        "type": "read-boolean",
+        "key": "done_sports_festival",
+        "operator": "equals",
+        "value": true
+      },
+      {
+        "type": "read-boolean",
+        "key": "done_hosu_incident",
+        "operator": "equals",
+        "value": true
+      }
+    ],
+    "effects": [
+      {
+        "type": "story",
+        "instruction": "Narrator only, internship week: After the Hosu Incident, Tenya Iida is in the Hospital Ward of Hosu General Hospital with his injured arms, not at school or at his agency."
+      }
+    ]
+  }
+}

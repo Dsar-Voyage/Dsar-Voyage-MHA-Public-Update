@@ -1,13 +1,13 @@
-# Sections (12.08)
+# Sections (12.11)
 
 Every section of the world, as one file in [`sections/`](sections/). The big sections are also split
 into one file per entry in [`entries/`](entries/). **content** and **settings** sections are safe to
 copy into your own save; leave **meta** sections alone.
 
-| Section | Category | What it holds | Size | Entries | Changed in 12.08 |
+| Section | Category | What it holds | Size | Entries | Changed in 12.11 |
 |---|---|---|---|---|---|
 | [abilities](sections/abilities.json) · [entries](entries/abilities/INDEX.md) | content | Every Quirk technique and ability, with unlock levels and effects | 1,076,487 B | 1430 | no |
-| [aiInstructions](sections/aiInstructions.json) · [entries](entries/aiInstructions/INDEX.md) | settings | Narrator and engine instruction blocks (story, NPCs, encounters, starts) | 283,705 B | 18 | **yes** |
+| [aiInstructions](sections/aiInstructions.json) · [entries](entries/aiInstructions/INDEX.md) | settings | Narrator and engine instruction blocks (story, NPCs, encounters, starts) | 283,705 B | 18 | no |
 | [attributeSettings](sections/attributeSettings.json) | settings | Attributes and their modifiers | 670 B |  | no |
 | [authorSeeds](sections/authorSeeds.json) | content | Writing-style seeds for the narrator | 1,353 B |  | no |
 | [characterArchetypes](sections/characterArchetypes.json) · [entries](entries/characterArchetypes/INDEX.md) | content | Templates for generated characters | 8,480 B | 22 | no |
@@ -19,23 +19,23 @@ copy into your own save; leave **meta** sections alone.
 | [encounterElements](sections/encounterElements.json) · [entries](entries/encounterElements/INDEX.md) | content | Building blocks for generated encounters | 2,500 B | 14 | no |
 | [endGame](sections/endGame.json) | settings | Ending narration | 916 B |  | no |
 | [factions](sections/factions.json) · [entries](entries/factions/INDEX.md) | content | Hero agencies, the League, U.A. and other groups | 18,264 B | 11 | no |
-| [gameModes](sections/gameModes.json) · [entries](entries/gameModes/INDEX.md) | content | Play modes and their narrator rules | 39,857 B | 5 | **yes** |
+| [gameModes](sections/gameModes.json) · [entries](entries/gameModes/INDEX.md) | content | Play modes and their narrator rules | 39,857 B | 5 | no |
 | [gameplayMusicSettings](sections/gameplayMusicSettings.json) | settings | Gameplay music | 10,990 B |  | no |
 | [heroesVersion](sections/heroesVersion.json) | meta | World schema version | 3 B |  | no |
 | [imagePromptConfiguration](sections/imagePromptConfiguration.json) | settings | Image prompt routing for portraits and scenes | 13,705 B |  | no |
-| [itemSettings](sections/itemSettings.json) | settings | Item categories, tiers and slots | 3,962 B |  | **yes** |
+| [itemSettings](sections/itemSettings.json) | settings | Item categories, tiers and slots | 3,962 B |  | no |
 | [itemTypes](sections/itemTypes.json) · [entries](entries/itemTypes/INDEX.md) | content | Every item: gear, costumes, food, documents, currency | 59,984 B | 87 | no |
 | [locationArchetypes](sections/locationArchetypes.json) · [entries](entries/locationArchetypes/INDEX.md) | content | Templates for generated locations | 3,622 B | 11 | no |
 | [locationSettings](sections/locationSettings.json) | settings | Location rules | 261 B |  | no |
-| [locations](sections/locations.json) · [entries](entries/locations/INDEX.md) | content | Every place, its areas, pictures and hidden info | 702,578 B | 62 | no |
+| [locations](sections/locations.json) · [entries](entries/locations/INDEX.md) | content | Every place, its areas, pictures and hidden info | 702,573 B | 62 | **yes** |
 | [mods](sections/mods.json) | meta | Installed mods | 60 B |  | no |
 | [nameFilterSettings](sections/nameFilterSettings.json) | settings | Name filter rules | 2,749 B |  | no |
 | [narratorStyle](sections/narratorStyle.json) | settings | Narrator voice | 1,978 B |  | no |
 | [npcTypes](sections/npcTypes.json) · [entries](entries/npcTypes/INDEX.md) | content | Types used for generated NPCs | 32,096 B | 15 | no |
-| [npcs](sections/npcs.json) · [entries](entries/npcs/INDEX.md) | content | Every character: profiles, stages, looks and hidden info | 1,423,518 B | 299 | **yes** |
-| [otherSettings](sections/otherSettings.json) | settings | Miscellaneous numbers | 89 B |  | no |
+| [npcs](sections/npcs.json) · [entries](entries/npcs/INDEX.md) | content | Every character: profiles, stages, looks and hidden info | 1,423,518 B | 299 | no |
+| [otherSettings](sections/otherSettings.json) | settings | Miscellaneous numbers | 121 B |  | **yes** |
 | [parties.arcs](sections/parties.arcs.json) | content | Long story arcs (inside Parties) | 3 B |  | no |
-| [parties.narrativeEvents](sections/parties.narrativeEvents.json) · [entries](entries/parties.narrativeEvents/INDEX.md) | content | Canon events and side events (inside Parties) | 551,744 B | 225 | **yes** |
+| [parties.narrativeEvents](sections/parties.narrativeEvents.json) · [entries](entries/parties.narrativeEvents/INDEX.md) | content | Canon events and side events (inside Parties) | 551,744 B | 225 | no |
 | [parties.questTriggers](sections/parties.questTriggers.json) · [entries](entries/parties.questTriggers/INDEX.md) | content | Quest progress triggers (inside Parties) | 28,016 B | 54 | no |
 | [parties.quests](sections/parties.quests.json) · [entries](entries/parties.quests/INDEX.md) | content | Every quest (inside Parties) | 90,254 B | 54 | no |
 | [premadeCharacters](sections/premadeCharacters.json) | content | The premade player characters | 25,378 B |  | no |
@@ -48,12 +48,12 @@ copy into your own save; leave **meta** sections alone.
 | [resourceSettings](sections/resourceSettings.json) | settings | Health, Stamina and Strain | 7,814 B |  | no |
 | [skillSettings](sections/skillSettings.json) | settings | Skill rules | 641 B |  | no |
 | [skills](sections/skills.json) · [entries](entries/skills/INDEX.md) | content | Every skill | 23,361 B | 66 | no |
-| [storySettings](sections/storySettings.json) | settings | Story settings | 9,746 B |  | **yes** |
+| [storySettings](sections/storySettings.json) | settings | Story settings | 9,746 B |  | no |
 | [storyStarts](sections/storyStarts.json) · [entries](entries/storyStarts/INDEX.md) | content | Every story start | 132,323 B | 18 | no |
 | [successLevelSettings](sections/successLevelSettings.json) | settings | Success level narration | 3,258 B |  | no |
 | [tipSettings](sections/tipSettings.json) | settings | Loading tips | 2,029 B |  | no |
 | [traitCategories](sections/traitCategories.json) · [entries](entries/traitCategories/INDEX.md) | content | Trait categories (Paths, Quirk families, backgrounds ...) | 69,514 B | 19 | no |
-| [traits](sections/traits.json) · [entries](entries/traits/INDEX.md) | content | Every trait: Paths, Quirks, backgrounds and their narrator rules | 1,467,152 B | 1185 | no |
-| [triggerDefinitions](sections/triggerDefinitions.json) · [entries](entries/triggerDefinitions/INDEX.md) | content | Every trigger: the clock, skips, events, wardrobe, travel ... | 3,103,494 B | 1082 | **yes** |
-| [worldLore](sections/worldLore.json) · [entries](entries/worldLore/INDEX.md) | content | World lore entries | 110,340 B | 95 | **yes** |
+| [traits](sections/traits.json) · [entries](entries/traits/INDEX.md) | content | Every trait: Paths, Quirks, backgrounds and their narrator rules | 1,467,420 B | 1185 | **yes** |
+| [triggerDefinitions](sections/triggerDefinitions.json) · [entries](entries/triggerDefinitions/INDEX.md) | content | Every trigger: the clock, skips, events, wardrobe, travel ... | 3,117,960 B | 1089 | **yes** |
+| [worldLore](sections/worldLore.json) · [entries](entries/worldLore/INDEX.md) | content | World lore entries | 110,340 B | 95 | no |
 | [worldVoices](sections/worldVoices.json) · [entries](entries/worldVoices/INDEX.md) | settings | Voice assignments | 65,577 B | 147 | no |

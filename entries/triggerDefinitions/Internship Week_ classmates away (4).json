@@ -1,0 +1,28 @@
+{
+  "Internship Week: classmates away (4)": {
+    "name": "Internship Week: classmates away (4)",
+    "recurring": true,
+    "conditions": [
+      {
+        "type": "read-number",
+        "key": "currentDay",
+        "operator": "greaterThanOrEqual",
+        "value": 26
+      },
+      {
+        "type": "read-number",
+        "key": "currentDay",
+        "operator": "lessThanOrEqual",
+        "value": 35
+      },
+      {
+        "type": "read-boolean",
+        "key": "done_sports_festival",
+        "operator": "equals",
+        "value": true
+      }
+    ],
+    "effects": [],
+    "script": "(function(){const d=Math.max(check({type:'read-number',key:'currentDay'})||1,+storage.currentDay||0);if(d<29||d>35){skip=true;return;}const tk=check({type:'game-tick'})||0;if(storage['iwTk'+\"3\"]===tk){skip=true;return;}storage['iwTk'+\"3\"]=tk;const sg=Math.max(0,Math.min(3,check({type:'read-number',key:'studentStage'})||0)),STG=['',' (Sports Festival)',' (Summer Training)',' (Provisional License)'];const S=[\"Yosetsu Awase\",\"Sen Kaibara\",\"Shihai Kuroiro\",\"Kojiro Bondo\",\"Kinoko Komori\",\"Kosei Tsuburaba\",\"Nirengeki Shoda\",\"Yui Kodai\",\"Reiko Yanagi\",\"Manga Fukidashi\"];const pl=check({type:'party-location'})||'',pa=check({type:'party-area'})||'';const hosu=check({type:'read-boolean',key:'done_hosu_incident'})===true;const live=check({type:'narrative-event-status',eventId:'hosu_incident'})==='active';const OW=storage.castOwner||{},GN=storage.castGone||{},DS=storage.deadStu||{};for(const b of S){if(effects.length>=10)break;const o=OW[b];if((o!==undefined&&o!==900)||GN[b]||DS[b])continue;const n=b+STG[sg];const l=check({type:'npc-location',npc:n})||'';if(!l||check({type:'npc-in-party',npc:n})===true)continue;const a=check({type:'npc-area',npc:n})||'';const h=check({type:'npc-health',npc:n});if(typeof h==='number'&&h<=0)continue;const withPC=l===pl&&a===pa;if(b==='Tenya Iida'){if(live)continue;const p=hosu?['Hosu General Hospital','Hospital Ward']:['Manual Hero Agency','Manual Agency Front Office'];if(l===p[0]&&a===p[1])continue;if(!hosu&&l!=='U.A. Academy')continue;if(withPC&&l!=='U.A. Academy')continue;effects.push({type:'npc-placement',npc:n,operation:'moveTo',location:p[0],area:p[1]});log('intern week: '+n+' -> '+p[0]);continue;}if(l!=='U.A. Academy'||withPC)continue;effects.push({type:'npc-placement',npc:n,operation:'moveAway'});log('intern week: '+n+' away');}if(!effects.length)skip=true;})();"
+  }
+}

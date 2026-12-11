@@ -20,6 +20,12 @@
         "key": "rs_b1_monoma_provocation",
         "operator": "equals",
         "value": false
+      },
+      {
+        "type": "read-number",
+        "key": "currentDay",
+        "operator": "lessThanOrEqual",
+        "value": 28
       }
     ],
     "effects": [

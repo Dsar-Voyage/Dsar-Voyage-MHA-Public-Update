@@ -7,6 +7,12 @@
         "key": "done_usj_attack",
         "operator": "equals",
         "value": true
+      },
+      {
+        "type": "read-boolean",
+        "key": "usj_early",
+        "operator": "equals",
+        "value": false
       }
     ],
     "recurring": false,

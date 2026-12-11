@@ -1,0 +1,32 @@
+{
+  "Internship Week: classmates away (note)": {
+    "name": "Internship Week: classmates away (note)",
+    "recurring": true,
+    "conditions": [
+      {
+        "type": "read-number",
+        "key": "currentDay",
+        "operator": "greaterThanOrEqual",
+        "value": 29
+      },
+      {
+        "type": "read-number",
+        "key": "currentDay",
+        "operator": "lessThanOrEqual",
+        "value": 35
+      },
+      {
+        "type": "read-boolean",
+        "key": "done_sports_festival",
+        "operator": "equals",
+        "value": true
+      }
+    ],
+    "effects": [
+      {
+        "type": "story",
+        "instruction": "Narrator only, internship week: the first-year Hero Course students of Classes 1-A and 1-B are away at their hero agencies all week, many in other cities, and are not at U.A. Academy: the dorm lounges, homerooms and cafeteria hold no 1-A or 1-B students, and none drop by. Only a student who interns at the same agency as the player, or who travels with the player, appears in person; anyone else is reached by phone or the class chat. Other courses and the teachers are at school as usual. In a 1-A or 1-B dorm lounge, homeroom or the cafeteria, show the room without any Class 1-A or 1-B student: none sits there, speaks in person or has come back early; one who wants to talk sends a text."
+      }
+    ]
+  }
+}

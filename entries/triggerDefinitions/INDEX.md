@@ -1,4 +1,4 @@
-# triggerDefinitions: 1082 entries (12.08)
+# triggerDefinitions: 1089 entries (12.11)
 
 Each file holds one entry as `{"key": value}`. Copy the value into the entry with the same key.
 
@@ -93,6 +93,7 @@ Each file holds one entry as `{"key": value}`. Copy the value into the entry wit
 | Canon Beat: The First-Day Quirk Assessment | `Canon Beat: The First-Day Quirk Assessment` | [Canon Beat_ The First-Day Quirk Assessment.json](<Canon Beat_ The First-Day Quirk Assessment.json>) |
 | Canon Beat: The First-Day Quirk Assessment (One For All) | `Canon Beat: The First-Day Quirk Assessment (One For All)` | [Canon Beat_ The First-Day Quirk Assessment (One For All).json](<Canon Beat_ The First-Day Quirk Assessment (One For All).json>) |
 | Canon Beat: USJ climax clock | `Canon Beat: USJ climax clock` | [Canon Beat_ USJ climax clock.json](<Canon Beat_ USJ climax clock.json>) |
+| Canon: League attack before the USJ | `Canon: League attack before the USJ` | [Canon_ League attack before the USJ.json](<Canon_ League attack before the USJ.json>) |
 | Care Note: Hosu General Hospital | `Care Note: Hosu General Hospital` | [Care Note_ Hosu General Hospital.json](<Care Note_ Hosu General Hospital.json>) |
 | Care Note: Jaku General Hospital | `Care Note: Jaku General Hospital` | [Care Note_ Jaku General Hospital.json](<Care Note_ Jaku General Hospital.json>) |
 | Care Note: Musutafu General Hospital | `Care Note: Musutafu General Hospital` | [Care Note_ Musutafu General Hospital.json](<Care Note_ Musutafu General Hospital.json>) |
@@ -383,6 +384,12 @@ Each file holds one entry as `{"key": value}`. Copy the value into the entry wit
 | Housing: General Studies player's places | `Housing: General Studies player's places` | [Housing_ General Studies player's places.json](<Housing_ General Studies player's places.json>) |
 | Housing: Management Course player's places | `Housing: Management Course player's places` | [Housing_ Management Course player's places.json](<Housing_ Management Course player's places.json>) |
 | Housing: Support Course player's places | `Housing: Support Course player's places` | [Housing_ Support Course player's places.json](<Housing_ Support Course player's places.json>) |
+| Internship Week: classmates away | `Internship Week: classmates away` | [Internship Week_ classmates away.json](<Internship Week_ classmates away.json>) |
+| Internship Week: classmates away (2) | `Internship Week: classmates away (2)` | [Internship Week_ classmates away (2).json](<Internship Week_ classmates away (2).json>) |
+| Internship Week: classmates away (3) | `Internship Week: classmates away (3)` | [Internship Week_ classmates away (3).json](<Internship Week_ classmates away (3).json>) |
+| Internship Week: classmates away (4) | `Internship Week: classmates away (4)` | [Internship Week_ classmates away (4).json](<Internship Week_ classmates away (4).json>) |
+| Internship Week: classmates away (note) | `Internship Week: classmates away (note)` | [Internship Week_ classmates away (note).json](<Internship Week_ classmates away (note).json>) |
+| Internship Week: classmates away (note) (Hosu) | `Internship Week: classmates away (note) (Hosu)` | [Internship Week_ classmates away (note) (Hosu).json](<Internship Week_ classmates away (note) (Hosu).json>) |
 | Items: agency phone [Hero Work-Study] | `Items: agency phone [Hero Work-Study]` | [Items_ agency phone [Hero Work-Study].json](<Items_ agency phone [Hero Work-Study].json>) |
 | Items: agency phone [Internship Week] | `Items: agency phone [Internship Week]` | [Items_ agency phone [Internship Week].json](<Items_ agency phone [Internship Week].json>) |
 | Items: arrest confiscation | `Items: arrest confiscation` | [Items_ arrest confiscation.json](<Items_ arrest confiscation.json>) |

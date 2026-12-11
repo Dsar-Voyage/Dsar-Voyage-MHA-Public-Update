@@ -1,5 +1,6 @@
 {
   "npcHealthPerLevel": 30,
   "npcMinHealth": 300,
-  "visualNovelModeByDefault": true
+  "visualNovelModeByDefault": true,
+  "alwaysRunNPCIntents": false
 }

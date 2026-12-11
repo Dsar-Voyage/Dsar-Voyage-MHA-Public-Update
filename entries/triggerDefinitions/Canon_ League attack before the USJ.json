@@ -1,0 +1,43 @@
+{
+  "Canon: League attack before the USJ": {
+    "name": "Canon: League attack before the USJ",
+    "recurring": false,
+    "conditions": [
+      {
+        "type": "read-boolean",
+        "key": "done_usj_attack",
+        "operator": "equals",
+        "value": false
+      },
+      {
+        "type": "read-boolean",
+        "key": "live_usj_attack",
+        "operator": "equals",
+        "value": false
+      },
+      {
+        "type": "action-text",
+        "operator": "regex",
+        "value": "Shigaraki|Kurogiri|League|Nomu|[Vv]illain|USJ|[Pp]ortal|[Ww]arp|[Mm]ist|[Aa]ttack|[Ff]ight"
+      },
+      {
+        "type": "story",
+        "query": "In this turn's story, Tomura Shigaraki, Kurogiri or the League of Villains openly attacked U.A. Academy students or teachers (a real attack on the page, not a sighting, a rumor, a plan, a dream, a drill or a news report)"
+      }
+    ],
+    "effects": [
+      {
+        "type": "write-boolean",
+        "key": "done_usj_attack",
+        "operator": "set",
+        "value": true
+      },
+      {
+        "type": "write-boolean",
+        "key": "usj_early",
+        "operator": "set",
+        "value": true
+      }
+    ]
+  }
+}
