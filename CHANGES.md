@@ -6,7 +6,7 @@ save or remix (see the [README](README.md) for how). The machine-generated list 
 
 ---
 
-## 12.14 — Internship Week (from main draft 967; not yet published)
+## 12.14 — Internship Week (published 2026-12-14, draft 967 = TEST build 1068 + longer USJ)
 
 This release replaces the 12.11 notes (12.11 was never published) and covers everything since 12.08.
 
