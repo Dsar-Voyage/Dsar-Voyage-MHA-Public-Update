@@ -6,7 +6,7 @@ save or remix (see the [README](README.md) for how). The machine-generated list 
 
 ---
 
-## 12.14 — Internship Week (from main draft 965; not yet published)
+## 12.14 — Internship Week (from main draft 967; not yet published)
 
 This release replaces the 12.11 notes (12.11 was never published) and covers everything since 12.08.
 
@@ -18,7 +18,7 @@ player picks their own internship: skips stop when the offers go out, and a One 
 Gran Torino's (hero-name day plans, `worldLore` > `Internships and Work-Studies`).
 **One For All.** Training with Gran Torino teaches Full Cowl 5% (`One For All: stage Full Cowl 5% (Gran Torino)`, Gran
 Torino's record); Full Cowl 45% unlocks at the end of the Paranormal Liberation War (One For All stage triggers).
-**Story and time.** A League attack before the scheduled day counts as the USJ (`Canon: League attack before the USJ`,
+**Story and time.** The USJ is longer: no All Might for the first 12 turns of the attack, the Nomu pins Aizawa at turn 12, All Might arrives at 20, the roof at 25, the escape at 30 (`Canon Beat: USJ climax clock`, `narrativeEvents` > `The USJ Attack`, targetTurns 45). A League attack before the scheduled day counts as the USJ (`Canon: League attack before the USJ`,
 `Portrait Swap: shota_aizawa_bandaged_after_usj`). Skip parsers ignore time phrases inside quoted speech (`Clock: Skip
 Band`, `Clock: Skip Days`, `Clock: Skip waits for class exercises`, `Day Plan: after a skip`). After Hero Name Day any
 other hero name in the summary is an old guess (`Hero Name: note`). The real Nemuri Kayama arrives at the USJ and

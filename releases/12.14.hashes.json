@@ -31,7 +31,7 @@
   "npcs": "e74c3236228d60b2fb99edde557cbca6a8e607b1d95fd3c17c0a724d16d74403",
   "otherSettings": "8fc20db58613a062065e3a61e03fed66a4c89f2dea40d7873a009fb00933d5c2",
   "parties.arcs": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
-  "parties.narrativeEvents": "0af47c5fa791b02ab9254af1a6e5993184379a88ee7c7f54d4d76436536f42ac",
+  "parties.narrativeEvents": "c08bac0ee4ccbf1f093abeb5874afaaaff305b4220ca9c7e8de2c6f0427cede4",
   "parties.questTriggers": "c34efb882ec96a967eb57d9170ccd83d49479228db2559e63d80b46e07593736",
   "parties.quests": "cb6dd530c90dd7015ca331177ac2dbd3ea7e43ec05268c7f956b63bab765218b",
   "premadeCharacters": "1ea027a4c8565ce703569a6245c1dff00e56685d6a8616b92ddd278c75d38669",
@@ -50,7 +50,7 @@
   "tipSettings": "7db7e00eb20c5a61c37a03c51c2e57f404f255058753c71fbf572c8e1e5ef05f",
   "traitCategories": "5a9ccf34d824d3d7667f144129532cf657187dc4cdaf9f449b0f72c94f85406f",
   "traits": "058abecf6b0bd3c0ce67b2e1556a1270537936513cdc18ba7a6ee325348d078a",
-  "triggerDefinitions": "69bc950e2cd5a33fe7c59394c0648fc71a8fa7593036886b0de0c61e9f3532b3",
+  "triggerDefinitions": "81f7ba8c5d98c538f97e3a638b78c82c373ca5a0dc0362e3c2261d8e43adcbcb",
   "worldLore": "16b6c81f7aed92cc9b4421cf6fca6ac4ba3998e6499921a214c74bbc2c9e7b85",
   "worldVoices": "c5e628cdd4f172a1d73d729dbf0a45ce3e5f154c1db68ac2edec45535e0a0e72"
  },
@@ -9956,7 +9956,7 @@
    "usj_attack": {
     "file": "usj_attack.json",
     "name": "The USJ Attack",
-    "sha": "fc40b324169121fbcadb2007d776309920ac8d947497a040c3905ba8a5cd8654"
+    "sha": "40a7e746e6c7646dda5dec218735d447405a94254c78ec1b244e536e3da92e29"
    },
    "sports_festival": {
     "file": "sports_festival.json",
@@ -23519,7 +23519,7 @@
    "Canon Beat: USJ climax clock": {
     "file": "Canon Beat_ USJ climax clock.json",
     "name": "Canon Beat: USJ climax clock",
-    "sha": "deec3671da20d74c78dc44c8e8ea59353f509c2c7d39e6e350e5b6bf172172ba"
+    "sha": "d6c30b2312b303f9e71a81b1dfc456b4f0402b6acc64fac449026afde39994e9"
    },
    "Travel: my homeroom (General Studies)": {
     "file": "Travel_ my homeroom (General Studies).json",
@@ -24259,17 +24259,17 @@
    "Pack: load 76": {
     "file": "Pack_ load 76.json",
     "name": "Pack: load 76",
-    "sha": "f68a09078948aa0949750a6ce0be9cb846e262d28666b218b150ff3b25f2a170"
+    "sha": "1227d766b8dc5ba1992628fbb6af5bbb401c46f1f1c4be2eadc4c808ccd53c93"
    },
    "Pack: load 77": {
     "file": "Pack_ load 77.json",
     "name": "Pack: load 77",
-    "sha": "ae678e481064abdf827f0b77b6e54dde0a1b4bf4d4ae5e43ac499b5832ccccd9"
+    "sha": "cf5e67d25730cb674589f7a9bc9ee9fce00407519236e1ae3009b240605e73fe"
    },
    "Pack: load 78": {
     "file": "Pack_ load 78.json",
     "name": "Pack: load 78",
-    "sha": "d1ea42a0a4b08fb0a84edc09e4b02233c2505b3e68ad7dce1f51dbdc6deec786"
+    "sha": "f966c8543180a715e69e166b6b168bcfcc960f8cedc45af12cf039282cb55646"
    },
    "Pack: load 79": {
     "file": "Pack_ load 79.json",

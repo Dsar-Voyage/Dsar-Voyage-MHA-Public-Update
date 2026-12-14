@@ -35,7 +35,7 @@ copy into your own save; leave **meta** sections alone.
 | [npcs](sections/npcs.json) · [entries](entries/npcs/INDEX.md) | content | Every character: profiles, stages, looks and hidden info | 1,423,843 B | 299 | **yes** |
 | [otherSettings](sections/otherSettings.json) | settings | Miscellaneous numbers | 121 B |  | **yes** |
 | [parties.arcs](sections/parties.arcs.json) | content | Long story arcs (inside Parties) | 3 B |  | no |
-| [parties.narrativeEvents](sections/parties.narrativeEvents.json) · [entries](entries/parties.narrativeEvents/INDEX.md) | content | Canon events and side events (inside Parties) | 551,971 B | 225 | **yes** |
+| [parties.narrativeEvents](sections/parties.narrativeEvents.json) · [entries](entries/parties.narrativeEvents/INDEX.md) | content | Canon events and side events (inside Parties) | 552,008 B | 225 | **yes** |
 | [parties.questTriggers](sections/parties.questTriggers.json) · [entries](entries/parties.questTriggers/INDEX.md) | content | Quest progress triggers (inside Parties) | 28,016 B | 54 | no |
 | [parties.quests](sections/parties.quests.json) · [entries](entries/parties.quests/INDEX.md) | content | Every quest (inside Parties) | 90,254 B | 54 | no |
 | [premadeCharacters](sections/premadeCharacters.json) | content | The premade player characters | 25,378 B |  | **yes** |
@@ -54,6 +54,6 @@ copy into your own save; leave **meta** sections alone.
 | [tipSettings](sections/tipSettings.json) | settings | Loading tips | 2,029 B |  | no |
 | [traitCategories](sections/traitCategories.json) · [entries](entries/traitCategories/INDEX.md) | content | Trait categories (Paths, Quirk families, backgrounds ...) | 69,514 B | 19 | no |
 | [traits](sections/traits.json) · [entries](entries/traits/INDEX.md) | content | Every trait: Paths, Quirks, backgrounds and their narrator rules | 1,467,420 B | 1185 | **yes** |
-| [triggerDefinitions](sections/triggerDefinitions.json) · [entries](entries/triggerDefinitions/INDEX.md) | content | Every trigger: the clock, skips, events, wardrobe, travel ... | 3,136,716 B | 1094 | **yes** |
+| [triggerDefinitions](sections/triggerDefinitions.json) · [entries](entries/triggerDefinitions/INDEX.md) | content | Every trigger: the clock, skips, events, wardrobe, travel ... | 3,137,170 B | 1094 | **yes** |
 | [worldLore](sections/worldLore.json) · [entries](entries/worldLore/INDEX.md) | content | World lore entries | 111,049 B | 95 | **yes** |
 | [worldVoices](sections/worldVoices.json) · [entries](entries/worldVoices/INDEX.md) | settings | Voice assignments | 65,577 B | 147 | no |
