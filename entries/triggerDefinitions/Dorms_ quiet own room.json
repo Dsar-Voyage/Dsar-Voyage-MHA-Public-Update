@@ -1,0 +1,19 @@
+{
+  "Dorms: quiet own room": {
+    "name": "Dorms: quiet own room",
+    "recurring": true,
+    "conditions": [
+      {
+        "type": "party-area",
+        "operator": "equals",
+        "value": "Your Dorm Room"
+      }
+    ],
+    "effects": [
+      {
+        "type": "story",
+        "instruction": "Narrator only: the player character is in their own dorm room. Keep this turn on what they do in the room. No overheard conversations, voices from other rooms, floors, the kitchen or the other wing, and no neighbors' noise filling the text; at most one short sound from the hall. This does not stop visits: if someone comes by, they knock or call through the door, and a classmate the player invited does come."
+      }
+    ]
+  }
+}

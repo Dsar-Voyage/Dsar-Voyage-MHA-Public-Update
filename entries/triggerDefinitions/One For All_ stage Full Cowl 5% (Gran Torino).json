@@ -1,0 +1,35 @@
+{
+  "One For All: stage Full Cowl 5% (Gran Torino)": {
+    "name": "One For All: stage Full Cowl 5% (Gran Torino)",
+    "recurring": false,
+    "conditions": [
+      {
+        "type": "player-traits",
+        "operator": "contains",
+        "value": "One For All Quirk"
+      },
+      {
+        "type": "party-location",
+        "operator": "equals",
+        "value": "Gran Torino's Apartment"
+      },
+      {
+        "type": "player-traits",
+        "operator": "notContains",
+        "value": "One For All: Full Cowl 5%"
+      }
+    ],
+    "effects": [
+      {
+        "type": "player-traits",
+        "operator": "add",
+        "value": "One For All: Full Cowl 5%",
+        "target": "satisfyingPlayers"
+      },
+      {
+        "type": "story",
+        "instruction": "Narrator only: training with Gran Torino, the PC has learned One For All: Full Cowl (about 5% through the whole body); show it the next time they reach for the power, as a discovery, never as a menu."
+      }
+    ]
+  }
+}

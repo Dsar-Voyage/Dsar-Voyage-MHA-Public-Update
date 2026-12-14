@@ -13,6 +13,11 @@
         "key": "done_hosu_incident",
         "operator": "equals",
         "value": true
+      },
+      {
+        "type": "player-traits",
+        "operator": "notContains",
+        "value": "One For All: Full Cowl 5%"
       }
     ],
     "effects": [

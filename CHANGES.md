@@ -6,29 +6,51 @@ save or remix (see the [README](README.md) for how). The machine-generated list 
 
 ---
 
-## 12.11 — Internship Week (from main draft 963 = TEST build 1044; not yet published)
+## 12.14 — Internship Week (from main draft 965; not yet published)
 
-Internship week: "Skip to the internship week" now moves the calendar to day 30, Monday April 29 (`Clock: Skip unclear`).
-For the whole week the Class 1-A and 1-B students are away from U.A. on every path, and after the Hosu Incident Tenya
-Iida is in the Hospital Ward of Hosu General Hospital (`Internship Week: classmates away` 1-4 move them; `Internship
-Week: classmates away (note)` and `(note) (Hosu)` are plain story rules for the narrator). "Monoma's Provocation" now
-starts only on days 27-28 (`Side Event: starts 2`, `Side Resume: Monoma's Provocation`).
-The USJ happens once: a League attack before the scheduled day counts as the USJ (`Canon: League attack before the
-USJ`, `Portrait Swap: shota_aizawa_bandaged_after_usj`). Skip parsers ignore time phrases inside quoted speech (`Clock:
-Skip Band`, `Clock: Skip Days`, `Clock: Skip waits for class exercises`, `Day Plan: after a skip`). After Hero Name Day
-the narrator treats any other hero name in the summary as an old guess (`Hero Name: note`). "Back to the dorm" lands in
-your own dorm lounge (`Travel: U.A. area`). Gym Gamma's map pin moved off U.A.'s circle (`locations` > `Gym Gamma`).
-Draconic fire breath counts as spent only after your own previous turn used it (`traits` > `Draconic Quirk`, `Gifted:
-Draconic`). `otherSettings` gained the engine's default `alwaysRunNPCIntents: false` (no change in play).
-`Pack: load` / `Event Lazy: load` entries are the same data packs rebuilt around the new triggers.
-Full per-entry list: [`releases/12.11.changes.md`](releases/12.11.changes.md).
+This release replaces the 12.11 notes (12.11 was never published) and covers everything since 12.08.
+
+**Internship week.** "Skip to the internship week" moves the calendar to Monday, April 29 (`Clock: Skip unclear`). All
+week the Class 1-A and 1-B students are away from U.A. on every path; after the Hosu Incident Tenya Iida is in the
+Hospital Ward of Hosu General Hospital (`Internship Week: classmates away` 1-4, `... (note)`, `... (note) (Hosu)`).
+"Monoma's Provocation" starts only on days 27-28 (`Side Event: starts 2`, `Side Resume: Monoma's Provocation`). The
+player picks their own internship: skips stop when the offers go out, and a One For All successor is always offered
+Gran Torino's (hero-name day plans, `worldLore` > `Internships and Work-Studies`).
+**One For All.** Training with Gran Torino teaches Full Cowl 5% (`One For All: stage Full Cowl 5% (Gran Torino)`, Gran
+Torino's record); Full Cowl 45% unlocks at the end of the Paranormal Liberation War (One For All stage triggers).
+**Story and time.** A League attack before the scheduled day counts as the USJ (`Canon: League attack before the USJ`,
+`Portrait Swap: shota_aizawa_bandaged_after_usj`). Skip parsers ignore time phrases inside quoted speech (`Clock: Skip
+Band`, `Clock: Skip Days`, `Clock: Skip waits for class exercises`, `Day Plan: after a skip`). After Hero Name Day any
+other hero name in the summary is an old guess (`Hero Name: note`). The real Nemuri Kayama arrives at the USJ and
+referees the Sports Festival (`narrativeEvents` > `The USJ Attack`, `The U.A. Sports Festival`).
+**Places.** "Back to the dorm" lands in your own dorm lounge (`Travel: U.A. area`); Gym Gamma's pin moved (`locations` >
+`Gym Gamma`); your own dorm room is quiet, visitors still knock (`Dorms: quiet own room`, `worldLore` > `Heights
+Alliance Dorms`).
+**Fights, bonds and the Battle Trial.** After the Sports Festival, hits and relationship changes land on the classmate
+version in front of you (`Combat: stage version takes the hits`, `Bonds: stage version follows the relationship`). The
+Battle Trial is a random lottery for both classes, five rounds, every student fights once, with a hidden way to pick
+your teammates (`Battle Trial: lottery`, `Day Plan: day 3 [random]`, the round-end checks; the old fixed rounds stay in
+the file but never run).
+**Quirks.** Draconic fire breath counts as spent only after your own previous turn used it (`traits` > `Draconic
+Quirk`, `Gifted: Draconic`).
+**Portraits.** 530 portraits redrawn: `npcs` and `premadeCharacters` image links, plus the `Portrait Swap` and
+`Wardrobe` triggers that name them.
+**Trigger order.** Data loaders (`Pack: load`, `Event Lazy: load`) now run after every other trigger, and the Battle
+Trial day plan runs first, so a slow loader can no longer stop the other scripts. In a save, the order of the
+`triggerDefinitions` entries is the run order. `otherSettings` gained the engine default `alwaysRunNPCIntents: false`
+(no change in play).
+Full per-entry list: [`releases/12.14.changes.md`](releases/12.14.changes.md).
 
 | Section | What changed | Copy |
 |---|---|---|
-| `triggerDefinitions` | 7 new (League attack before the USJ, internship week 1-4, the two internship notes), 82 changed (skips, hero name, dorm travel, Monoma, loaders). | whole entries |
+| `triggerDefinitions` | 12 new, 214 changed (and a new order). | whole entries |
+| `npcs` | 285 changed (portraits, Gran Torino). | field by field |
+| `premadeCharacters` | 3 portraits. | field by field |
+| `parties.narrativeEvents` | 2 changed (`The USJ Attack`, `The U.A. Sports Festival`). | whole entries |
+| `worldLore` | 2 changed (`Heights Alliance Dorms`, `Internships and Work-Studies`). | whole entries |
 | `traits` | 2 changed (`Draconic Quirk`, `Gifted: Draconic`). | whole entries |
 | `locations` | 1 changed (`Gym Gamma` pin). | field by field |
-| `otherSettings` | engine default added. | whole section |
+| `otherSettings` | `alwaysRunNPCIntents: false` added. | field by field |
 
 ---
 

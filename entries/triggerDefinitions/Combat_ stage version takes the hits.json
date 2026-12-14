@@ -1,0 +1,16 @@
+{
+  "Combat: stage version takes the hits": {
+    "name": "Combat: stage version takes the hits",
+    "recurring": true,
+    "conditions": [
+      {
+        "type": "read-number",
+        "key": "studentStage",
+        "operator": "greaterThanOrEqual",
+        "value": 1
+      }
+    ],
+    "effects": [],
+    "script": "(function(){const sg=Math.max(0,Math.min(3,check({type:'read-number',key:'studentStage'})||0));if(!sg){skip=true;return;}const cbt=check({type:'npc-in-combat',npc:'anySceneNPC'}),inC=cbt===true||(!!cbt&&typeof cbt==='object'&&Object.values(cbt).some(x=>x===true));if(!inC&&!storage.hsP){skip=true;return;}storage.hsP=inC;const STG=['',' (Sports Festival)',' (Summer Training)',' (Provisional License)'];const S=[\"Izuku Midoriya\", \"Ochaco Uraraka\", \"Katsuki Bakugo\", \"Eijiro Kirishima\", \"Shoto Todoroki\", \"Tenya Iida\", \"Momo Yaoyorozu\", \"Kyoka Jiro\", \"Tsuyu Asui\", \"Fumikage Tokoyami\", \"Denki Kaminari\", \"Hanta Sero\", \"Mina Ashido\", \"Toru Hagakure\", \"Mezo Shoji\", \"Koji Koda\", \"Mashirao Ojiro\", \"Rikido Sato\", \"Yuga Aoyama\", \"Minoru Mineta\", \"Itsuka Kendo\", \"Neito Monoma\", \"Tetsutetsu Tetsutetsu\", \"Ibara Shiozaki\", \"Juzo Honenuki\", \"Setsuna Tokage\", \"Togaru Kamakiri\", \"Hiryu Rin\", \"Pony Tsunotori\", \"Jurota Shishida\", \"Yosetsu Awase\", \"Sen Kaibara\", \"Shihai Kuroiro\", \"Kojiro Bondo\", \"Kinoko Komori\", \"Kosei Tsuburaba\", \"Nirengeki Shoda\", \"Yui Kodai\", \"Reiko Yanagi\", \"Manga Fukidashi\"];const M=storage.hsM||(storage.hsM={});for(const b of S){if(effects.length>=10)break;const p=check({type:'npc-health-percent',npc:b});if(typeof p!=='number')continue;const h=check({type:'npc-health',npc:b});if(p>=100){if(typeof h==='number'&&h>0)M[b]=h;continue;}let mx=M[b];if(!mx&&p>0&&typeof h==='number')mx=Math.round(h*100/p);if(!mx)continue;const v=b+STG[sg];const pv=check({type:'npc-health-percent',npc:v}),hv=check({type:'npc-health',npc:v});if(typeof pv!=='number'||typeof hv!=='number'||pv<=0)continue;const mv=hv*100/pv,lost=100-p,nv=Math.max(0,Math.round(hv-lost*mv/100));effects.push({type:'npc-health',npc:v,operator:'set',value:nv},{type:'npc-health',npc:b,operator:'set',value:mx});log('stage hit: '+b+' -'+lost+'% -> '+v+' '+nv+' HP');}if(!effects.length)skip=true;})();"
+  }
+}

@@ -1,4 +1,4 @@
-# triggerDefinitions: 1089 entries (12.11)
+# triggerDefinitions: 1094 entries (12.14)
 
 Each file holds one entry as `{"key": value}`. Copy the value into the entry with the same key.
 
@@ -71,6 +71,7 @@ Each file holds one entry as `{"key": value}`. Copy the value into the entry wit
 | Battle Trial: the player's match (Class 1-B) [2v2 Yanagi] | `Battle Trial: the player's match (Class 1-B) [2v2 Yanagi]` | [Battle Trial_ the player's match (Class 1-B) [2v2 Yanagi].json](<Battle Trial_ the player's match (Class 1-B) [2v2 Yanagi].json>) |
 | Bonds: a close friend comes by | `Bonds: a close friend comes by` | [Bonds_ a close friend comes by.json](<Bonds_ a close friend comes by.json>) |
 | Bonds: quest rewards stay small | `Bonds: quest rewards stay small` | [Bonds_ quest rewards stay small.json](<Bonds_ quest rewards stay small.json>) |
+| Bonds: stage version follows the relationship | `Bonds: stage version follows the relationship` | [Bonds_ stage version follows the relationship.json](<Bonds_ stage version follows the relationship.json>) |
 | Campus Schedule: 1A-1 | `Campus Schedule: 1A-1` | [Campus Schedule_ 1A-1.json](<Campus Schedule_ 1A-1.json>) |
 | Campus Schedule: 1A-1 (after a skip) | `Campus Schedule: 1A-1 (after a skip)` | [Campus Schedule_ 1A-1 (after a skip).json](<Campus Schedule_ 1A-1 (after a skip).json>) |
 | Campus Schedule: 1A-2 | `Campus Schedule: 1A-2` | [Campus Schedule_ 1A-2.json](<Campus Schedule_ 1A-2.json>) |
@@ -145,6 +146,7 @@ Each file holds one entry as `{"key": value}`. Copy the value into the entry wit
 | Combat: Quirk form on | `Combat: Quirk form on` | [Combat_ Quirk form on.json](<Combat_ Quirk form on.json>) |
 | Combat: Quirk form upkeep | `Combat: Quirk form upkeep` | [Combat_ Quirk form upkeep.json](<Combat_ Quirk form upkeep.json>) |
 | Combat: spar opponent leaves the party | `Combat: spar opponent leaves the party` | [Combat_ spar opponent leaves the party.json](<Combat_ spar opponent leaves the party.json>) |
+| Combat: stage version takes the hits | `Combat: stage version takes the hits` | [Combat_ stage version takes the hits.json](<Combat_ stage version takes the hits.json>) |
 | Combat: the downed stay down | `Combat: the downed stay down` | [Combat_ the downed stay down.json](<Combat_ the downed stay down.json>) |
 | Combat: turning points | `Combat: turning points` | [Combat_ turning points.json](<Combat_ turning points.json>) |
 | Companion: Dark Shadow | `Companion: Dark Shadow` | [Companion_ Dark Shadow.json](<Companion_ Dark Shadow.json>) |
@@ -210,6 +212,7 @@ Each file holds one entry as `{"key": value}`. Copy the value into the entry wit
 | Day Plan: day 3 [1-B] [2v2 Tokage] | `Day Plan: day 3 [1-B] [2v2 Tokage]` | [Day Plan_ day 3 [1-B] [2v2 Tokage].json](<Day Plan_ day 3 [1-B] [2v2 Tokage].json>) |
 | Day Plan: day 3 [1-B] [2v2 Yanagi] | `Day Plan: day 3 [1-B] [2v2 Yanagi]` | [Day Plan_ day 3 [1-B] [2v2 Yanagi].json](<Day Plan_ day 3 [1-B] [2v2 Yanagi].json>) |
 | Day Plan: day 3 [Faculty] | `Day Plan: day 3 [Faculty]` | [Day Plan_ day 3 [Faculty].json](<Day Plan_ day 3 [Faculty].json>) |
+| Day Plan: day 3 [random] | `Day Plan: day 3 [random]` | [Day Plan_ day 3 [random].json](<Day Plan_ day 3 [random].json>) |
 | Day Plan: day 363 [1-A] | `Day Plan: day 363 [1-A]` | [Day Plan_ day 363 [1-A].json](<Day Plan_ day 363 [1-A].json>) |
 | Day Plan: day 363 [1-B] | `Day Plan: day 363 [1-B]` | [Day Plan_ day 363 [1-B].json](<Day Plan_ day 363 [1-B].json>) |
 | Day Plan: day 363 [Faculty] | `Day Plan: day 363 [Faculty]` | [Day Plan_ day 363 [Faculty].json](<Day Plan_ day 363 [Faculty].json>) |
@@ -225,6 +228,7 @@ Each file holds one entry as `{"key": value}`. Copy the value into the entry wit
 | Day Plan: day 5 [Management] | `Day Plan: day 5 [Management]` | [Day Plan_ day 5 [Management].json](<Day Plan_ day 5 [Management].json>) |
 | Day Plan: day 5 [Support] | `Day Plan: day 5 [Support]` | [Day Plan_ day 5 [Support].json](<Day Plan_ day 5 [Support].json>) |
 | Day Plan: Quirk test turns [1-A] | `Day Plan: Quirk test turns [1-A]` | [Day Plan_ Quirk test turns [1-A].json](<Day Plan_ Quirk test turns [1-A].json>) |
+| Dorms: quiet own room | `Dorms: quiet own room` | [Dorms_ quiet own room.json](<Dorms_ quiet own room.json>) |
 | Dorms: room map note | `Dorms: room map note` | [Dorms_ room map note.json](<Dorms_ room map note.json>) |
 | Dorms: the player's room on move-in night (Class 1-A) | `Dorms: the player's room on move-in night (Class 1-A)` | [Dorms_ the player's room on move-in night (Class 1-A).json](<Dorms_ the player's room on move-in night (Class 1-A).json>) |
 | Dorms: the player's room on move-in night (Class 1-B) | `Dorms: the player's room on move-in night (Class 1-B)` | [Dorms_ the player's room on move-in night (Class 1-B).json](<Dorms_ the player's room on move-in night (Class 1-B).json>) |
@@ -528,6 +532,7 @@ Each file holds one entry as `{"key": value}`. Copy the value into the entry wit
 | One For All: stage Full Cowl 30% | `One For All: stage Full Cowl 30%` | [One For All_ stage Full Cowl 30%.json](<One For All_ stage Full Cowl 30%.json>) |
 | One For All: stage Full Cowl 45% | `One For All: stage Full Cowl 45%` | [One For All_ stage Full Cowl 45%.json](<One For All_ stage Full Cowl 45%.json>) |
 | One For All: stage Full Cowl 5% | `One For All: stage Full Cowl 5%` | [One For All_ stage Full Cowl 5%.json](<One For All_ stage Full Cowl 5%.json>) |
+| One For All: stage Full Cowl 5% (Gran Torino) | `One For All: stage Full Cowl 5% (Gran Torino)` | [One For All_ stage Full Cowl 5% (Gran Torino).json](<One For All_ stage Full Cowl 5% (Gran Torino).json>) |
 | One For All: stage Full Cowl 8% | `One For All: stage Full Cowl 8%` | [One For All_ stage Full Cowl 8%.json](<One For All_ stage Full Cowl 8%.json>) |
 | One For All: stage Shoot Style | `One For All: stage Shoot Style` | [One For All_ stage Shoot Style.json](<One For All_ stage Shoot Style.json>) |
 | One For All: stage sync | `One For All: stage sync` | [One For All_ stage sync.json](<One For All_ stage sync.json>) |

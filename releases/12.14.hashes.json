@@ -1,6 +1,6 @@
 {
  "_note": "Fingerprints for comparing releases. NOT game data: never paste this file into the State Editor or Studio. Copy from sections/ or entries/ instead.",
- "label": "12.11",
+ "label": "12.14",
  "sections": {
   "abilities": "5a4e498563f2108672a47fb401617b9cc262bdb2b198647f29d9bc448f067269",
   "aiInstructions": "0be49ccaa2704e17e2d9543f3efdddb5d8b46afa74722b72ac959caa45cbf674",
@@ -28,13 +28,13 @@
   "nameFilterSettings": "5338e9d7dcae6df66a522b59eb7507dbe3558e9e1cc522a24ef4dd9cb5824f7b",
   "narratorStyle": "520766505ed5b523cb473c90a1928e4a67dbe5cd3d0f92bb85c6d8e8a1e7b0d3",
   "npcTypes": "7ff16e8055e5c97c5626616e49d26e1ea4f57ba3554fdd53887d645821477dd7",
-  "npcs": "9425d1772d66ac18aa6fcf87afb5af23f3254c896b42c38756a0d88559b2f450",
+  "npcs": "e74c3236228d60b2fb99edde557cbca6a8e607b1d95fd3c17c0a724d16d74403",
   "otherSettings": "8fc20db58613a062065e3a61e03fed66a4c89f2dea40d7873a009fb00933d5c2",
   "parties.arcs": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
-  "parties.narrativeEvents": "2064fd6894561f489acde34a6aee805d6909cb74e5c4eb59916c4ce3b1b16138",
+  "parties.narrativeEvents": "0af47c5fa791b02ab9254af1a6e5993184379a88ee7c7f54d4d76436536f42ac",
   "parties.questTriggers": "c34efb882ec96a967eb57d9170ccd83d49479228db2559e63d80b46e07593736",
   "parties.quests": "cb6dd530c90dd7015ca331177ac2dbd3ea7e43ec05268c7f956b63bab765218b",
-  "premadeCharacters": "694c9fe9524f9493f2c4ca052a6c848aec465d891b9e0c5c58b29216b596a0ce",
+  "premadeCharacters": "1ea027a4c8565ce703569a6245c1dff00e56685d6a8616b92ddd278c75d38669",
   "progressionSettings": "0ae8308654adb8e2ea6a8f0b8774b5f44c67d0a5b78957d264d41ddd3968c3fa",
   "randomNames": "8d48b14c9cb4c24a1e882d78d11ad5d25b18851b3ce77e737e9a5ed042591c5c",
   "realms": "654e1c6a9f0437e7119d68ded72c1fc3e125ef726be36a1b29a2fe4e22540043",
@@ -50,8 +50,8 @@
   "tipSettings": "7db7e00eb20c5a61c37a03c51c2e57f404f255058753c71fbf572c8e1e5ef05f",
   "traitCategories": "5a9ccf34d824d3d7667f144129532cf657187dc4cdaf9f449b0f72c94f85406f",
   "traits": "058abecf6b0bd3c0ce67b2e1556a1270537936513cdc18ba7a6ee325348d078a",
-  "triggerDefinitions": "1b315f274d504dbd57cfd4c228ea8cf7599119ad462c9dfddf46c6b204504968",
-  "worldLore": "b11aa776e91b58c73e67a50003076019464820e9c6e29bc252e6d83312477067",
+  "triggerDefinitions": "69bc950e2cd5a33fe7c59394c0648fc71a8fa7593036886b0de0c61e9f3532b3",
+  "worldLore": "16b6c81f7aed92cc9b4421cf6fca6ac4ba3998e6499921a214c74bbc2c9e7b85",
   "worldVoices": "c5e628cdd4f172a1d73d729dbf0a45ce3e5f154c1db68ac2edec45535e0a0e72"
  },
  "entries": {
@@ -8454,837 +8454,837 @@
    "Izuku Midoriya": {
     "file": "Izuku Midoriya.json",
     "name": "Izuku Midoriya",
-    "sha": "cdb3efc8726f055c91a8533fea8f486d143ab2c391c0dee95f7442b640d194b0"
+    "sha": "09cf6797636ac6aa4af17ae384713b8ec483878c3595c32788aaf2001c347c00"
    },
    "Izuku Midoriya (Sports Festival)": {
     "file": "Izuku Midoriya (Sports Festival).json",
     "name": "Izuku Midoriya (Sports Festival)",
-    "sha": "088397c922d6e91b743617c9ae698fb4d90c0ab70ed6e17bb097a5500cdd9e76"
+    "sha": "05f2f3449b8211238515adbbfe1bd17d3bba44d6889ba9bba68fb6b2eb6c645f"
    },
    "Ochaco Uraraka": {
     "file": "Ochaco Uraraka.json",
     "name": "Ochaco Uraraka",
-    "sha": "bfc03b249940a138bb8039ebf00c7d7082dce6a048c415394f2aa157d8e93937"
+    "sha": "0526f38d320ad81e90c7c2dfc84824b1e8e13e363db547bcdff6529a3d8a369d"
    },
    "Shota Aizawa": {
     "file": "Shota Aizawa.json",
     "name": "Shota Aizawa",
-    "sha": "6aeec4485671e506c22cf65f28989c313d9f42e512ca07007fe035cb6b83b7a5"
+    "sha": "e5f22eb4fda1d12ddf395f13befe39e2a249c531a9b9ca852fc5474076764a63"
    },
    "All Might": {
     "file": "All Might.json",
     "name": "All Might",
-    "sha": "b0c20fbbdb75094910a7549c8c57b215df500bf2c1339718dbcb0f3dd6c42df0"
+    "sha": "17e3c94a91ca0aed82c101562c4c9891c43d1005d49430f411473ea879a6f59f"
    },
    "Tomura Shigaraki": {
     "file": "Tomura Shigaraki.json",
     "name": "Tomura Shigaraki",
-    "sha": "9179b1f0cd57e8d40b6477dd9160504c2d128f6ac93fa75bc1eca70113feecfc"
+    "sha": "51a3da8a4277927cd98e2a9b0767c4e85e2ef47c1310ac3fb812d933636df850"
    },
    "Eri": {
     "file": "Eri.json",
     "name": "Eri",
-    "sha": "ab644df156adb829ee2c6413e530b236be726f47a3f3992aae5ad637fab9ee03"
+    "sha": "dd0883e22ab782cbe867bfe6f451a9d97198e8ab3c3bff66b76185e064ecd893"
    },
    "Naomasa Tsukauchi": {
     "file": "Naomasa Tsukauchi.json",
     "name": "Naomasa Tsukauchi",
-    "sha": "6e6d8a81ebb940d7f4d1ad58580f4a875900ad036c9690244b7fcad8cea4974e"
+    "sha": "ecd858425e648052fd3de780651321b10476859ac7c263104faf595a7a107946"
    },
    "Izuku Midoriya (Summer Training)": {
     "file": "Izuku Midoriya (Summer Training).json",
     "name": "Izuku Midoriya (Summer Training)",
-    "sha": "406d6878c55d89a20be130b2489bbf69277ba098c7f0fdfdaf016d097842329f"
+    "sha": "00597d319ea44cf3c9bed67ee79ef2875e2d45130073ed709fa94993f01106b3"
    },
    "Izuku Midoriya (Provisional License)": {
     "file": "Izuku Midoriya (Provisional License).json",
     "name": "Izuku Midoriya (Provisional License)",
-    "sha": "b3c362eb1d4e8cddf48cba2a6cf7a76fab749393c72771fea1bcd7308bc00ea6"
+    "sha": "a6f5f531c9522e85cff204d50e7de40ffec90a043d0ced5ae87fa3edfe04d0e6"
    },
    "Ochaco Uraraka (Sports Festival)": {
     "file": "Ochaco Uraraka (Sports Festival).json",
     "name": "Ochaco Uraraka (Sports Festival)",
-    "sha": "97c6c14c2b8cdbd507467708c8b17df2041bf64ed31033de18b0aad7e3ce38e4"
+    "sha": "d57c04e8b7dc491de26bbd842fc7ead46bcfdece63e8b0c2315fe5e377e0de41"
    },
    "Ochaco Uraraka (Summer Training)": {
     "file": "Ochaco Uraraka (Summer Training).json",
     "name": "Ochaco Uraraka (Summer Training)",
-    "sha": "54bb606143bd73648baff2960a3572898781d8c5a60f5ceb9c9757ee433b5d43"
+    "sha": "168665c1ad20914f6599f7e7f820d0c01e27030fd926a49ac1b7b8ecf8920e05"
    },
    "Ochaco Uraraka (Provisional License)": {
     "file": "Ochaco Uraraka (Provisional License).json",
     "name": "Ochaco Uraraka (Provisional License)",
-    "sha": "64f4e2cb7240fea2b49faf26bad1384f1c6a8943c300198dae5919a473b73f2b"
+    "sha": "faf08c2de95e47af832df6b2df13afd80ec48ff84b469529a3343476d0c11e10"
    },
    "Katsuki Bakugo": {
     "file": "Katsuki Bakugo.json",
     "name": "Katsuki Bakugo",
-    "sha": "0425580f711e978bf8518df3545a5d20c8a2a8b37d82f304a2de92d18bebd79b"
+    "sha": "2bf3e326e111bf4e03d91e46d0a4fe76e82c9622df7de002287c4bce7888a51b"
    },
    "Katsuki Bakugo (Sports Festival)": {
     "file": "Katsuki Bakugo (Sports Festival).json",
     "name": "Katsuki Bakugo (Sports Festival)",
-    "sha": "5bfceebffe4933ad1ceeaa8e1d0ac87a0c71dc381ece63016014d0b433f7bb5b"
+    "sha": "f2a37a2f38f1a203089add2182ed1956bdeb693eda611ff0bb99fd9d3826966e"
    },
    "Katsuki Bakugo (Summer Training)": {
     "file": "Katsuki Bakugo (Summer Training).json",
     "name": "Katsuki Bakugo (Summer Training)",
-    "sha": "be271d4d8c2cb5d347412a2e82865a8ce0b14e903ccf244bfe4945133830a259"
+    "sha": "9fd1b8d34aa8f45acb90691a37d00567f8693db916328cf95d1b895262e50de2"
    },
    "Katsuki Bakugo (Provisional License)": {
     "file": "Katsuki Bakugo (Provisional License).json",
     "name": "Katsuki Bakugo (Provisional License)",
-    "sha": "b1c285f6a9bbce69c5eb5d92f252f63927fb2304f1cd9147c979cfa2e6001ebd"
+    "sha": "7c2be90f9638adaf423c281256c39362bf5f5d7a0146f11cff2bf08fdf3ea5e0"
    },
    "Eijiro Kirishima": {
     "file": "Eijiro Kirishima.json",
     "name": "Eijiro Kirishima",
-    "sha": "69fea29f92354441edb94136608a48c2b2928c03ea55a4026930673bb0da8914"
+    "sha": "7f75df086af0647b197f233f16e54b0c2c9f68c55491fb1f90bc82741647c9bf"
    },
    "Eijiro Kirishima (Sports Festival)": {
     "file": "Eijiro Kirishima (Sports Festival).json",
     "name": "Eijiro Kirishima (Sports Festival)",
-    "sha": "f3886e51abb0ab6797fa27de1e06213243525cb40e86606e3cde16d068fa1df1"
+    "sha": "624a49b4c8642443222da6245dfd3a1406dea9dd425e1e9f3884aa60ac7fc8ee"
    },
    "Eijiro Kirishima (Summer Training)": {
     "file": "Eijiro Kirishima (Summer Training).json",
     "name": "Eijiro Kirishima (Summer Training)",
-    "sha": "d3db369ce4a415382da94adbc5d421cf5d4d183d546a822b3684df465db2f4f7"
+    "sha": "865417e687413aae9b5a5414fc0538b99b11cc6043b0cf9c899c7603c7d012cc"
    },
    "Eijiro Kirishima (Provisional License)": {
     "file": "Eijiro Kirishima (Provisional License).json",
     "name": "Eijiro Kirishima (Provisional License)",
-    "sha": "2892839e2b717cf6f60edb851356c12c014812db43afb81fd1b33d892b37d57c"
+    "sha": "4b429fdc9099382dd041ed5c540d66b383fcb9d749ea5217e48979bbdc150d15"
    },
    "Shoto Todoroki": {
     "file": "Shoto Todoroki.json",
     "name": "Shoto Todoroki",
-    "sha": "b759526634afd66cd58c355b2febdc06acb6fa7f206b16d87b71269a133bc058"
+    "sha": "778805629e325064ce7fbbcd4ba5e8af2ab0940fcbf8624d19cbb3de841b73a1"
    },
    "Shoto Todoroki (Sports Festival)": {
     "file": "Shoto Todoroki (Sports Festival).json",
     "name": "Shoto Todoroki (Sports Festival)",
-    "sha": "b8e8501fe43cd15b873d1c4386b240a86381559b6c1ac5e3998cbb6589da4a29"
+    "sha": "d129db46c55aa032b7a16d093a3d7735a50424c8be339878e0458cdbe85f7d13"
    },
    "Shoto Todoroki (Summer Training)": {
     "file": "Shoto Todoroki (Summer Training).json",
     "name": "Shoto Todoroki (Summer Training)",
-    "sha": "9a4d595ba7eca1d19928b6cd1e1c57a487004b74752fa69efc1316b1172b212b"
+    "sha": "4e1f97a6d4d6ade5724a600c3bc0f5d259d3a4bec985277d6289223bddc3eeb9"
    },
    "Shoto Todoroki (Provisional License)": {
     "file": "Shoto Todoroki (Provisional License).json",
     "name": "Shoto Todoroki (Provisional License)",
-    "sha": "816394cdfab8f9f74ae7af8b0533f9feced8269e661294e94b34f88d50dbc434"
+    "sha": "f6214c8d2ede5b41795cb5e8ae4e97c8de6a04c1131f3302b2e0025745e1e6e5"
    },
    "Tenya Iida": {
     "file": "Tenya Iida.json",
     "name": "Tenya Iida",
-    "sha": "00e6c5ed1f4f8840f53e4c709fde0ce615646e58497a97c480bac57cad4a881f"
+    "sha": "e46245c332f3aa27510cab41b857cbc34e617529f275a3a4c2a1cbf8f9b20556"
    },
    "Tenya Iida (Sports Festival)": {
     "file": "Tenya Iida (Sports Festival).json",
     "name": "Tenya Iida (Sports Festival)",
-    "sha": "0b23c30428626a71e72c5576844a5d90e00ccae03f3bf7843ede938931b927b5"
+    "sha": "b6e7edfd26c9dd20b512ee358514b9d602e928ec66e40ca78fb2225d82561cb6"
    },
    "Tenya Iida (Summer Training)": {
     "file": "Tenya Iida (Summer Training).json",
     "name": "Tenya Iida (Summer Training)",
-    "sha": "82ffef71032154f03afa369a1a2e8b92b976afe9f15e76d0fdd7c83ccc5f5493"
+    "sha": "914f11e238631942c874ad8ecc415ee85266a5572552660cf8d91d58934ed72e"
    },
    "Tenya Iida (Provisional License)": {
     "file": "Tenya Iida (Provisional License).json",
     "name": "Tenya Iida (Provisional License)",
-    "sha": "63be81bfa83fe1c5d47cf4faad69e8c753a5729f7d94720cf5ac31588fd9a614"
+    "sha": "3eb5311871c70ad81be3497ab51f60681d6650280ef6ecd7d913dbd5c74b6fc7"
    },
    "Momo Yaoyorozu": {
     "file": "Momo Yaoyorozu.json",
     "name": "Momo Yaoyorozu",
-    "sha": "edd10ae36ee47d18b4016f2e97ee43428d4f932f0f117243413869238a501814"
+    "sha": "e76cc67d80b7fe5b93f313aaa9c3e5a93a7170e7c5b2ddc31d52c85de355b587"
    },
    "Momo Yaoyorozu (Sports Festival)": {
     "file": "Momo Yaoyorozu (Sports Festival).json",
     "name": "Momo Yaoyorozu (Sports Festival)",
-    "sha": "9ac9414801a960e3fd84ec2e648f6d56737c750960b4daad474ddf9d0812c095"
+    "sha": "86ed45c3b6e691895712947ad31db5a599e7743e98e6fd4371c70ee20c6a7ef8"
    },
    "Momo Yaoyorozu (Summer Training)": {
     "file": "Momo Yaoyorozu (Summer Training).json",
     "name": "Momo Yaoyorozu (Summer Training)",
-    "sha": "b2529d3f9d1683fa87b77fe06f9bbc6a688c9b0290e6de9b659ba7bbf905d6d8"
+    "sha": "0c514aea5b18361e720c359409a2a48890d9f24888836ef8111225f56b81c414"
    },
    "Momo Yaoyorozu (Provisional License)": {
     "file": "Momo Yaoyorozu (Provisional License).json",
     "name": "Momo Yaoyorozu (Provisional License)",
-    "sha": "8c8fbfa61c13b4f7fb56a11a4fc36478068a3551ff03ff432742f87fac141dae"
+    "sha": "9341b6d13c8c252d81824327fca18ad4a150ba378f2302cea503763a3e2391b6"
    },
    "Kyoka Jiro": {
     "file": "Kyoka Jiro.json",
     "name": "Kyoka Jiro",
-    "sha": "1bc8e5e01e377c8714af1eb6eaca1c9197bbe4734222f20ae6185f5f2f60f367"
+    "sha": "64bcae69a54a739a03608a5429b50741244a227883b4248ae3aa83aed371126e"
    },
    "Kyoka Jiro (Sports Festival)": {
     "file": "Kyoka Jiro (Sports Festival).json",
     "name": "Kyoka Jiro (Sports Festival)",
-    "sha": "26b1400facd129184625650a3087ed247d806c5c3314a9c7a0e4784c0e126c43"
+    "sha": "640382eea11638d7b628220ed95c1faa328df070399d4345f60d7333c7ebe0b4"
    },
    "Kyoka Jiro (Summer Training)": {
     "file": "Kyoka Jiro (Summer Training).json",
     "name": "Kyoka Jiro (Summer Training)",
-    "sha": "782d267decb499536cbd678a8d5a6a0dfb21403a9e54ef1aa787d38910f669b8"
+    "sha": "c19824a6be2b7e8ccbd1518479398738b62eb027dd40a378a48d1f5011994f9f"
    },
    "Kyoka Jiro (Provisional License)": {
     "file": "Kyoka Jiro (Provisional License).json",
     "name": "Kyoka Jiro (Provisional License)",
-    "sha": "b5cc2f2ec6c960249a426e667f1ee8397276aef51bee6933670ed62f0185311e"
+    "sha": "77609acf30ea29b6be25b3ed74ed18be67f040e9cb581fa368f97417706d592b"
    },
    "Tsuyu Asui": {
     "file": "Tsuyu Asui.json",
     "name": "Tsuyu Asui",
-    "sha": "8975cb1001a8c185478e048f58c5107f1f02cd5a1b5b30454265ac85d3a56058"
+    "sha": "b25e9ee04b32c8280a0ed58270bccc2c2746a6e391a0b77675f131325946df61"
    },
    "Tsuyu Asui (Sports Festival)": {
     "file": "Tsuyu Asui (Sports Festival).json",
     "name": "Tsuyu Asui (Sports Festival)",
-    "sha": "f7f61caea0648a77a731e2058c7584896148de28913d77e69af9813d0621b0c4"
+    "sha": "c3203c40bca8c60e159384c3c6575406b41be0463288d027c7b3eb3041eecc21"
    },
    "Tsuyu Asui (Summer Training)": {
     "file": "Tsuyu Asui (Summer Training).json",
     "name": "Tsuyu Asui (Summer Training)",
-    "sha": "4999bd8f540c3f6058695d16aa8e18e133bcf2c36fb1750cdf590b33313a72b8"
+    "sha": "fba44acdedcfb4c5152fc0f914f14f4c502cc5ac433093b374ca18d46dcc29a0"
    },
    "Tsuyu Asui (Provisional License)": {
     "file": "Tsuyu Asui (Provisional License).json",
     "name": "Tsuyu Asui (Provisional License)",
-    "sha": "5727843c2ed00f6790f1969d9e9a1f6797d64dbe9ab1e8dc1c93cc4492289440"
+    "sha": "3d6e1d35087a9f138c7f5f5c06b420da3b1d00889710c55cf710b588cbab7083"
    },
    "Fumikage Tokoyami": {
     "file": "Fumikage Tokoyami.json",
     "name": "Fumikage Tokoyami",
-    "sha": "5e34872bca0ff37743e70f0752031bd2425dc15a99bd63c50da4899a441afaf3"
+    "sha": "2513a8b7f8430c953a562fa7e2eca1b43142c957a4c6c9c2ebd1d87fffc6c10f"
    },
    "Fumikage Tokoyami (Sports Festival)": {
     "file": "Fumikage Tokoyami (Sports Festival).json",
     "name": "Fumikage Tokoyami (Sports Festival)",
-    "sha": "be4e0994d883cd5707103028950fcd16f225ba4cd019e62cf75a6c13d50cdacf"
+    "sha": "a8a130aa39191e2ae61b2f112ac9ce0fb7698d557fcb785feda49727a4e0324a"
    },
    "Fumikage Tokoyami (Summer Training)": {
     "file": "Fumikage Tokoyami (Summer Training).json",
     "name": "Fumikage Tokoyami (Summer Training)",
-    "sha": "8ecf3bab8117421156208fc27f6f69de2ccb7e479983df5d16d9c2e9f076c84c"
+    "sha": "10cd14d92a60c17ed041e8be71cc20c9c52464d5e0b4cf5c7b4a6fdbcf116bb1"
    },
    "Fumikage Tokoyami (Provisional License)": {
     "file": "Fumikage Tokoyami (Provisional License).json",
     "name": "Fumikage Tokoyami (Provisional License)",
-    "sha": "2835ded3305f4a5801562d4f0c18f2cead5e7a8717b9ad390798b29710c7e472"
+    "sha": "9bbf06e56f5025a3f5749739e9a05f069a5a70c95c59f0da600a31f74f67f254"
    },
    "Denki Kaminari": {
     "file": "Denki Kaminari.json",
     "name": "Denki Kaminari",
-    "sha": "0130029bb64cf67bb5474913bb3b3c9de1d7b6099ae9463943d16a09576d6f74"
+    "sha": "37c0caac39b0749ed9dd9e701705a20cbf10758e572e71b2373dd2fd2c0690c5"
    },
    "Denki Kaminari (Sports Festival)": {
     "file": "Denki Kaminari (Sports Festival).json",
     "name": "Denki Kaminari (Sports Festival)",
-    "sha": "4c6f38f28d3a47d23624dc79f4e506eaf674db6e3c69d5167adca204c738524e"
+    "sha": "d512c2ea984f0dd607176aaf0812a73c7d17b105f882ea6927f1893519fcc4de"
    },
    "Denki Kaminari (Summer Training)": {
     "file": "Denki Kaminari (Summer Training).json",
     "name": "Denki Kaminari (Summer Training)",
-    "sha": "6407dc3151e45038d3290c61b6ad477e24720c54bb8b727bfb89130537bb14a0"
+    "sha": "cf09a6545d78e3b047a8abc644c3ed01d0e9e8443f6840e393fc1ba88ac3f836"
    },
    "Denki Kaminari (Provisional License)": {
     "file": "Denki Kaminari (Provisional License).json",
     "name": "Denki Kaminari (Provisional License)",
-    "sha": "94b8b92169d36475f5b0792453980c1c50da78a0a673cd6d1ac36eda05fa1a97"
+    "sha": "7dcf1695c9f35d3793238f4a93da5c28e82beeeabce6f3de606b13a5ab23e2a8"
    },
    "Hanta Sero": {
     "file": "Hanta Sero.json",
     "name": "Hanta Sero",
-    "sha": "f2a1d695e4955c4bc2a73e10f547f6ffc80112006816fdb2574b689e7a2d1cfc"
+    "sha": "5e6a2abf7a4cab07511aa5e16c26890e655f0ac865e2afdaa7ca8e557e726e3b"
    },
    "Hanta Sero (Sports Festival)": {
     "file": "Hanta Sero (Sports Festival).json",
     "name": "Hanta Sero (Sports Festival)",
-    "sha": "fb656da19d6f9d29ee95be6479f717d04b536dc0b87112d3d0809108e174412d"
+    "sha": "f170f9deb54873e1601735cee5ad4365eb257aeed3bf852e4cffee20639834b3"
    },
    "Hanta Sero (Summer Training)": {
     "file": "Hanta Sero (Summer Training).json",
     "name": "Hanta Sero (Summer Training)",
-    "sha": "0b277c6675c82792319098389edd3f17d78c5d91b851523f0ac9575d3931c2c6"
+    "sha": "3ac3c7ff229f5dcd547611f7ad3bdfffbb7f8149b743b01a548b4f107f475ba4"
    },
    "Hanta Sero (Provisional License)": {
     "file": "Hanta Sero (Provisional License).json",
     "name": "Hanta Sero (Provisional License)",
-    "sha": "8c2f4a8715cb2dce703bf77476629a7c38f0b3953f540f5e31efc00d196d731f"
+    "sha": "0fc0da985d34958e9ebe435b1033f1f793c93baab4cc6ed60e070288f705cf03"
    },
    "Mina Ashido": {
     "file": "Mina Ashido.json",
     "name": "Mina Ashido",
-    "sha": "e81f78f28cb4f26291ad0e2c143192804de24a219737451bf8577814a06749f1"
+    "sha": "7bffe7a9aa2219d4646d46f2d8b537fe5024e46ad9ab828ab512f159476aa5fb"
    },
    "Mina Ashido (Sports Festival)": {
     "file": "Mina Ashido (Sports Festival).json",
     "name": "Mina Ashido (Sports Festival)",
-    "sha": "acba89b315dee3e0c863235b4fd59a65700f4ea941631b0d02977304642c30d3"
+    "sha": "2c48c245b775ef40a3f003bffebdd2bb92c151b69e1bdc5977b943f9a9ba53db"
    },
    "Mina Ashido (Summer Training)": {
     "file": "Mina Ashido (Summer Training).json",
     "name": "Mina Ashido (Summer Training)",
-    "sha": "3761b7c9b4b3cac9d7189d4fb4ba5bc4a3afba077eadbdae3ea45188302d473c"
+    "sha": "675daf1a4ceb00cae57001ebf15a0478a51777c0a321f0bdced44c2d9ff1ba58"
    },
    "Mina Ashido (Provisional License)": {
     "file": "Mina Ashido (Provisional License).json",
     "name": "Mina Ashido (Provisional License)",
-    "sha": "995bd183ea262a5ffa694c0021830d9666305ef120f287cbe774ae1ef7ced1c8"
+    "sha": "3c7e69f3b7c2f7453c44ea7b177d0d3ac90534cd28579b5c3ed476945d70de77"
    },
    "Toru Hagakure": {
     "file": "Toru Hagakure.json",
     "name": "Toru Hagakure",
-    "sha": "03ba7dcabff76d8518c56180128d3dc9e4f1d7ad35dd5aeab1b4cacee47845c9"
+    "sha": "e727a7f62670e906ad6086799009f6bd6d049da8fa05e6620bc0c36e987ad334"
    },
    "Toru Hagakure (Sports Festival)": {
     "file": "Toru Hagakure (Sports Festival).json",
     "name": "Toru Hagakure (Sports Festival)",
-    "sha": "f007cafa169b336e6240cbafa15e2457c73ca1b591fd2da0e4d82d23ab6ee4e1"
+    "sha": "9b3f16bcf759b2e337aef5b73d8471d31e69309470954301a30d4a714bb08a5f"
    },
    "Toru Hagakure (Summer Training)": {
     "file": "Toru Hagakure (Summer Training).json",
     "name": "Toru Hagakure (Summer Training)",
-    "sha": "24fd25a3357050aded51df8ed11b912fce3bb2e2a574e9d6308dec02929e4940"
+    "sha": "3456f1a582f4c2d26baa0bbc427ff6c1dad7f4acf5472deac3224cc3c50cc05c"
    },
    "Toru Hagakure (Provisional License)": {
     "file": "Toru Hagakure (Provisional License).json",
     "name": "Toru Hagakure (Provisional License)",
-    "sha": "8b593c0f1f8f3cae12673ee762a6dbee130a136ebacd39c20b503231cde63fe5"
+    "sha": "b0bba905afb8ce58739cb5127afc4a870611fcb86ffe87d79e6eb6dd3262a663"
    },
    "Mezo Shoji": {
     "file": "Mezo Shoji.json",
     "name": "Mezo Shoji",
-    "sha": "02acb74285920cb02fa852bb3fb683a883a70c5e2968785b1f468b1cba730a16"
+    "sha": "12c0b2555b8003fb0b1d63bfffdfb137ba42625383aa1093fe6d538e634558ba"
    },
    "Mezo Shoji (Sports Festival)": {
     "file": "Mezo Shoji (Sports Festival).json",
     "name": "Mezo Shoji (Sports Festival)",
-    "sha": "c8c76a49601800793e8c82e681fbd65321397460eafbc1edf85a7aeae3f0012e"
+    "sha": "a6c860a358f0c9b6de7731799b8d668b7aa63792e0010f6ee0b5ebd597cef96f"
    },
    "Mezo Shoji (Summer Training)": {
     "file": "Mezo Shoji (Summer Training).json",
     "name": "Mezo Shoji (Summer Training)",
-    "sha": "d0483320fa76430de00242db300bf52132c62fbc1f2feac9a5cc0cf3aed258f1"
+    "sha": "71df1a71cd7b442a08fb58515aadb7bfd46d12fb1f7d86afce8e8ba0982699a4"
    },
    "Mezo Shoji (Provisional License)": {
     "file": "Mezo Shoji (Provisional License).json",
     "name": "Mezo Shoji (Provisional License)",
-    "sha": "75dc2c8867c1de057f81e457cf8320676e861534929275e3402cc73bfff1d052"
+    "sha": "97104f874cd42a331ca9a8acee60d7fb5024c8be1bf3eeebb596070cda45096b"
    },
    "Koji Koda": {
     "file": "Koji Koda.json",
     "name": "Koji Koda",
-    "sha": "e3cee5747d4bcbe67fc15c96698fdb1625502212c73c543246a3ca01ce2cba3d"
+    "sha": "a2f58285f5ada0d724eb01803a9925cad8864971a25b59c258c119058b16568f"
    },
    "Koji Koda (Sports Festival)": {
     "file": "Koji Koda (Sports Festival).json",
     "name": "Koji Koda (Sports Festival)",
-    "sha": "cdb228effd3d2ed67e4385d30ebe9494a27d7d6854958af331fb336d8c040704"
+    "sha": "df25da8f375b00e8eb38c388f83c3deac3b3b58d0246a1cd8b5026d32d2a4b44"
    },
    "Koji Koda (Summer Training)": {
     "file": "Koji Koda (Summer Training).json",
     "name": "Koji Koda (Summer Training)",
-    "sha": "b9bbd49317d0c07152544a8e8c1101f501abd2bc037fa4c067d79d3a8781ae29"
+    "sha": "de149d9dd2eafae48fa63af349eba51b29351e9d5431886b86c52e8463b3376a"
    },
    "Koji Koda (Provisional License)": {
     "file": "Koji Koda (Provisional License).json",
     "name": "Koji Koda (Provisional License)",
-    "sha": "d26359c3e805701e0c70a18aaa5876e935d87ce5bec842b1fe70b46710649857"
+    "sha": "bb77358d5d0bc34b34b5307025b35c179411dffd93fc822faa27a045fb3b8b4b"
    },
    "Mashirao Ojiro": {
     "file": "Mashirao Ojiro.json",
     "name": "Mashirao Ojiro",
-    "sha": "03f856c788dfdd80b675f0bd44e432888b673f52e4dd5709314cf78e9b891077"
+    "sha": "17c51848a91980516f1393b2ee24b0d4f0cadf34777af344b3a5d47435219fae"
    },
    "Mashirao Ojiro (Sports Festival)": {
     "file": "Mashirao Ojiro (Sports Festival).json",
     "name": "Mashirao Ojiro (Sports Festival)",
-    "sha": "e44c9d2b462db7ea9a0cf05c8ea6d627fd463a930546b78212580f62247091d7"
+    "sha": "10e683c9b9c74f0d286ff82e3544c3cd2a96f1cf53059d2346036416218f0b17"
    },
    "Mashirao Ojiro (Summer Training)": {
     "file": "Mashirao Ojiro (Summer Training).json",
     "name": "Mashirao Ojiro (Summer Training)",
-    "sha": "493efa1ff4e0e64cc09e8b9b722feefd25382cde8c64ca42b83eaa0386a1b9f2"
+    "sha": "bcc075bd92e0b99dafa1fb444f48bf4d22914a22a7f7ca7b4a487224cb7e842e"
    },
    "Mashirao Ojiro (Provisional License)": {
     "file": "Mashirao Ojiro (Provisional License).json",
     "name": "Mashirao Ojiro (Provisional License)",
-    "sha": "db52706c0754e7b1d881163a050edbbac3e9f433c37d776f615b23d7428d4992"
+    "sha": "80ad916f32b8540a1e6923d2211b6fbd23fc1d4ff8155d3af5308e9035545368"
    },
    "Rikido Sato": {
     "file": "Rikido Sato.json",
     "name": "Rikido Sato",
-    "sha": "ae972d31658437ceadac945d2f28387dbb42329297944c95e655c83e4777c4db"
+    "sha": "9d7f126dcedd58707b98d9bb2371af33d7d4516525f0cf86a1bb75ea1d41419d"
    },
    "Rikido Sato (Sports Festival)": {
     "file": "Rikido Sato (Sports Festival).json",
     "name": "Rikido Sato (Sports Festival)",
-    "sha": "a6dd2e0262c1bab364b6d3833e2b01de11d047d05c1bb0ff5dac7d19d87cfc1b"
+    "sha": "69bea76c97e88af93d88730671debc6f5070b2d289d3b65e6c71daa96d68da1f"
    },
    "Rikido Sato (Summer Training)": {
     "file": "Rikido Sato (Summer Training).json",
     "name": "Rikido Sato (Summer Training)",
-    "sha": "bdd09f3da74158babc7462844cb5ea6672147dee898c8e29dff1ad841dcf4f6a"
+    "sha": "dc9c2275605ae145a881d3c8ea4a9eac09ca940eae51dacc8b99e02d883722b7"
    },
    "Rikido Sato (Provisional License)": {
     "file": "Rikido Sato (Provisional License).json",
     "name": "Rikido Sato (Provisional License)",
-    "sha": "6f586d201d830c38f94cfd3c0179713b50dfff6cd806f7139b1e3abb694870c3"
+    "sha": "3bac38abcdaa984ad63b8acf05ce8de8f8df50bfc1cb5ec3c10a629be011c9b0"
    },
    "Yuga Aoyama": {
     "file": "Yuga Aoyama.json",
     "name": "Yuga Aoyama",
-    "sha": "552738e977f335ec825bc8c8b5f49872ba4bbe9e1bb6b3ad5f219735ff9a4739"
+    "sha": "c58ce467d206b845d9a834fb487baa9dfc99d5ffb4fcc8cfb56727eb7d3b64f8"
    },
    "Yuga Aoyama (Sports Festival)": {
     "file": "Yuga Aoyama (Sports Festival).json",
     "name": "Yuga Aoyama (Sports Festival)",
-    "sha": "c078f11feb403795f97b45aa125c38877fafba6802b65a4d9712f97edcd07cab"
+    "sha": "5c5ad26bcc7bd79c0b25c9eb08fb8c6c30d10094cebe72514b2b105cf1633210"
    },
    "Yuga Aoyama (Summer Training)": {
     "file": "Yuga Aoyama (Summer Training).json",
     "name": "Yuga Aoyama (Summer Training)",
-    "sha": "dab49bf4fcf8d7df2fcff48bc42d2fdecc82cb9b7749adee0221c04e475b9d3c"
+    "sha": "2488c072a54ed261eda40d85db1bb54da21a663a679c1fd7f7bcbc442a21de2b"
    },
    "Yuga Aoyama (Provisional License)": {
     "file": "Yuga Aoyama (Provisional License).json",
     "name": "Yuga Aoyama (Provisional License)",
-    "sha": "f932049c2498dce50102c0d0261678f2c6e4df2848f01bbacf5108dc2468c46c"
+    "sha": "b027f9d383579c3e212036813906b2824c451b4c3337cceef36e2850a6cac8b3"
    },
    "Minoru Mineta": {
     "file": "Minoru Mineta.json",
     "name": "Minoru Mineta",
-    "sha": "003a04ff0f453ea3fa5b6c1185c91567c5d2ca304b5b6d08d43794c09da9d6e7"
+    "sha": "eb179187e4e2f557195b81a94aab85d896a7eb172c514e0c75e6e55ad9956fa6"
    },
    "Minoru Mineta (Sports Festival)": {
     "file": "Minoru Mineta (Sports Festival).json",
     "name": "Minoru Mineta (Sports Festival)",
-    "sha": "59146d51360fb54a82bd18cc16b3da711ab3bf2fb91caa74315ad51714e4fad1"
+    "sha": "750a902ca85b4449161521f0eafc32bab2791b2915b5062c84be32dee62dc6cd"
    },
    "Minoru Mineta (Summer Training)": {
     "file": "Minoru Mineta (Summer Training).json",
     "name": "Minoru Mineta (Summer Training)",
-    "sha": "155fb4f610298cf39cdd92494ea021ac0d47df4bd8273b39c39c42be2fd9b398"
+    "sha": "32e5a7c046ac8915dd29e3c70ca3d72ae7eda414b2b1e875307a09168dbb6488"
    },
    "Minoru Mineta (Provisional License)": {
     "file": "Minoru Mineta (Provisional License).json",
     "name": "Minoru Mineta (Provisional License)",
-    "sha": "8b3c5c82a9543fb23be658f52362faecda42303488ff9938c28f890a35e50eaa"
+    "sha": "1bfbd205c366400417e0f10988c563e7a3960ebbb67ec8c38518fec020a87a3d"
    },
    "Itsuka Kendo": {
     "file": "Itsuka Kendo.json",
     "name": "Itsuka Kendo",
-    "sha": "d4cd967f0876f748fbb0203fab653d1dcb7b1aa96fd52b34f7063db75578ccc3"
+    "sha": "cce21f167dea5e41612f04cea6249c51ab47534d3a4ac0329d0c8a026be50199"
    },
    "Itsuka Kendo (Sports Festival)": {
     "file": "Itsuka Kendo (Sports Festival).json",
     "name": "Itsuka Kendo (Sports Festival)",
-    "sha": "b2947da2fefa9d4491e3fb2ebda6593e8354f49d5f9d8282e5434bb5f639b5cf"
+    "sha": "e559229f71530d3b12bc58d5c0e85f67da564b4ba4af5ef9cdf57a70125807b5"
    },
    "Itsuka Kendo (Summer Training)": {
     "file": "Itsuka Kendo (Summer Training).json",
     "name": "Itsuka Kendo (Summer Training)",
-    "sha": "80d7b707e373779f9a733a77a08a8d1fa9ef6458d65838848e6e8133876f8c76"
+    "sha": "af908590ed0864b4bb0b669ddb71419caff24240a4352fbe223cf4e8ac93ab93"
    },
    "Itsuka Kendo (Provisional License)": {
     "file": "Itsuka Kendo (Provisional License).json",
     "name": "Itsuka Kendo (Provisional License)",
-    "sha": "2a8738ebde76076dacbf1d78380581d4141531763b83faa8403a6eb7e9c53334"
+    "sha": "6a1d243028dc3f2e35da3de2dbf4830c66cf2a88ab55041dd75ec4b018b54f0e"
    },
    "Neito Monoma": {
     "file": "Neito Monoma.json",
     "name": "Neito Monoma",
-    "sha": "da9ffb25c29efa6760956d6572a8e28a31883f349078598c006bed7c1e21a248"
+    "sha": "0ee08aa7e8ee12c5ed1f10e30aad8528f1ad2f657961befbea67695344944023"
    },
    "Neito Monoma (Sports Festival)": {
     "file": "Neito Monoma (Sports Festival).json",
     "name": "Neito Monoma (Sports Festival)",
-    "sha": "259835e9cd9504ee1c7632a46993f741f313dbd00ef981792df269c44c85ba8c"
+    "sha": "d1155522590ae3f2c89ecb269355729ea8fed5d315d4c981a2ac07699fce9f56"
    },
    "Neito Monoma (Summer Training)": {
     "file": "Neito Monoma (Summer Training).json",
     "name": "Neito Monoma (Summer Training)",
-    "sha": "460c7ccf23d1bcfa14bfeaad8467867fa7221083fdd6b3e17344ca0dd87dad39"
+    "sha": "eae471b947c3500942606b7811ffcb4bb5288d0c8aa4155dbf18ed8926905851"
    },
    "Neito Monoma (Provisional License)": {
     "file": "Neito Monoma (Provisional License).json",
     "name": "Neito Monoma (Provisional License)",
-    "sha": "728db48071e44c98ffca6419c068808ef423ee984ac5dac9966ba2f98a56410f"
+    "sha": "988f092a94ac75da93c6595c85b94748a4e6ccb935090c6625c6f655b46e35af"
    },
    "Tetsutetsu Tetsutetsu": {
     "file": "Tetsutetsu Tetsutetsu.json",
     "name": "Tetsutetsu Tetsutetsu",
-    "sha": "7f329f0a026866fc33f98e2a9242b5c4e0a0d1672030c0be2ad461f0967b842b"
+    "sha": "b507211623d6c9ea0a14833750188d9da680a14fe16a76188cfd3ad9b7635d19"
    },
    "Tetsutetsu Tetsutetsu (Sports Festival)": {
     "file": "Tetsutetsu Tetsutetsu (Sports Festival).json",
     "name": "Tetsutetsu Tetsutetsu (Sports Festival)",
-    "sha": "95d099db30c2f1b3045544ea2405c683565a343583c60713a25d7cb8dd6d421c"
+    "sha": "dfeacdb68b35f107da39abc3f7094ef28516a1f17a0f5ffc5e0d23913decc312"
    },
    "Tetsutetsu Tetsutetsu (Summer Training)": {
     "file": "Tetsutetsu Tetsutetsu (Summer Training).json",
     "name": "Tetsutetsu Tetsutetsu (Summer Training)",
-    "sha": "0dd808bdf5855fc4232a23f8c1cd07966e5cdd456c6cb40162d24c96e60ab270"
+    "sha": "4eaf5de50fc300fac45a07ec45375c91d6dd3271c4ccb74e5cf9a2d8afea3616"
    },
    "Tetsutetsu Tetsutetsu (Provisional License)": {
     "file": "Tetsutetsu Tetsutetsu (Provisional License).json",
     "name": "Tetsutetsu Tetsutetsu (Provisional License)",
-    "sha": "c0358aded33e4efbd0361da794b2882f751291ae262a29651cdfc42e13b67591"
+    "sha": "204c7bf0bb39ccc9bfce86904003b258b128ecd94f4e7c87f38bf47b2589db1e"
    },
    "Ibara Shiozaki": {
     "file": "Ibara Shiozaki.json",
     "name": "Ibara Shiozaki",
-    "sha": "834c836106cff11dc4ad0b6444c8fb937a4a50d0d6f40760e26a7cd1aef46d70"
+    "sha": "1eab50c46c6146eeccaace65c490cfa8486893cd43b48d83dff2046c5f42f2ba"
    },
    "Ibara Shiozaki (Sports Festival)": {
     "file": "Ibara Shiozaki (Sports Festival).json",
     "name": "Ibara Shiozaki (Sports Festival)",
-    "sha": "e19d904d8945b2224e5c6ac5d392d17aa090caa04e5038a399ac291b28f1c8ef"
+    "sha": "fe6bd478032ef46dad523190f7075b880069994c7b25a8f93a65843ba53128f3"
    },
    "Ibara Shiozaki (Summer Training)": {
     "file": "Ibara Shiozaki (Summer Training).json",
     "name": "Ibara Shiozaki (Summer Training)",
-    "sha": "77e3859d98bab8d687b468f2bf1229622590b4c3b1dc68d2d1156e2b6d48a35b"
+    "sha": "91c8d2da21d1707bdba245f294f17812cba6620696dee9a576fac5805d6e476b"
    },
    "Ibara Shiozaki (Provisional License)": {
     "file": "Ibara Shiozaki (Provisional License).json",
     "name": "Ibara Shiozaki (Provisional License)",
-    "sha": "d77e61b85047cfc583519073b0b45d1e87133fd8945a3665c9e61c53f07f34ef"
+    "sha": "4f7df980c39bf5ace4f9ccfcfa3fd2ba2b1cede6b7ac68758023fa434b8cdcdd"
    },
    "Juzo Honenuki": {
     "file": "Juzo Honenuki.json",
     "name": "Juzo Honenuki",
-    "sha": "72b3bfa42a7256f990e7fab4db7e45da6d92be0836c6bffa96a129b00999b6a8"
+    "sha": "be1efb54ca855a90656020bc995c5d49a8417fcfcb2f06b9f20d00589b5e509f"
    },
    "Juzo Honenuki (Sports Festival)": {
     "file": "Juzo Honenuki (Sports Festival).json",
     "name": "Juzo Honenuki (Sports Festival)",
-    "sha": "a66405ccab2b282ce0f986fb33c0221350b619da902d72541cbe1a74b4fc7abc"
+    "sha": "346988a97119dda17f13b7037bf3b76b65e4490d7ca1e45f08c21afa79f59578"
    },
    "Juzo Honenuki (Summer Training)": {
     "file": "Juzo Honenuki (Summer Training).json",
     "name": "Juzo Honenuki (Summer Training)",
-    "sha": "ad90238d4d499209f53dbf05165c9ff4af0e59fb8c9d4ae56f0cff2bacbec625"
+    "sha": "2d4572dfe783b50064aefa702551549644dead9db292520506d78fdc4238edb5"
    },
    "Juzo Honenuki (Provisional License)": {
     "file": "Juzo Honenuki (Provisional License).json",
     "name": "Juzo Honenuki (Provisional License)",
-    "sha": "e0f7bcf77342b97b1a4807917319f51fbf0421ed7e850203a688a7c344aa7db3"
+    "sha": "758baeaecfe0ad0da4ff12b69660aecae55089414fa0eb0dff94b217f1b6211f"
    },
    "Setsuna Tokage": {
     "file": "Setsuna Tokage.json",
     "name": "Setsuna Tokage",
-    "sha": "4fcf4a1238cc3db01800d613b1cba606d5c1a195acde9c1ccac353888babc855"
+    "sha": "0a263961daf3359de624618639358eeed10fde3e1fcf2ac9b6cbab6c7a25f214"
    },
    "Setsuna Tokage (Sports Festival)": {
     "file": "Setsuna Tokage (Sports Festival).json",
     "name": "Setsuna Tokage (Sports Festival)",
-    "sha": "1e9830ddbb2940004ad636619f68fa8884fce16e503a6db4a1341c0ea686b091"
+    "sha": "1e9a9abdf5895a6bcc5efbf4895534cc627e200a438d9f8d39811b7ac88d8522"
    },
    "Setsuna Tokage (Summer Training)": {
     "file": "Setsuna Tokage (Summer Training).json",
     "name": "Setsuna Tokage (Summer Training)",
-    "sha": "5831d1a3bdd96d883ecae28f30c091c4fc68deb47b9ff8b91bcd7b3d5dd7094f"
+    "sha": "c426bfb43d064213bde546477750a096787cb0dcb39f332a4f4a351a51badca1"
    },
    "Setsuna Tokage (Provisional License)": {
     "file": "Setsuna Tokage (Provisional License).json",
     "name": "Setsuna Tokage (Provisional License)",
-    "sha": "15042732db3c81d9712c6695d339d326aba74342c413a73223c5d30629819bba"
+    "sha": "cd795c6ac0267be4072a4feb72db320f5720df061d7f72de1a7dfe5119131092"
    },
    "Togaru Kamakiri": {
     "file": "Togaru Kamakiri.json",
     "name": "Togaru Kamakiri",
-    "sha": "e882ffc89ee7d2c09aa86cb1254c7b5ab51bc5c75422760fcb2d4976e5d03248"
+    "sha": "aa2db69f9c8e6559a34754a8e19ead60cbecf98e2124e5598dbc8acce43015d0"
    },
    "Togaru Kamakiri (Sports Festival)": {
     "file": "Togaru Kamakiri (Sports Festival).json",
     "name": "Togaru Kamakiri (Sports Festival)",
-    "sha": "a496866946de0ba77095167360333619050b31865bff3ba24bfe16c816b43672"
+    "sha": "7fd8aadb273852bfc4fc65eea3adf7eba86ed5f28b56e1a17d172f05e0dd1d19"
    },
    "Togaru Kamakiri (Summer Training)": {
     "file": "Togaru Kamakiri (Summer Training).json",
     "name": "Togaru Kamakiri (Summer Training)",
-    "sha": "2bde25fb2b3d68f28136a057426c27e02ce4071870502ef812c5a03bd553a54a"
+    "sha": "1c90ab1fc982ffa13ebb951c7d64a2ab4c9f18c5ae112e529cb95090bfa45d34"
    },
    "Togaru Kamakiri (Provisional License)": {
     "file": "Togaru Kamakiri (Provisional License).json",
     "name": "Togaru Kamakiri (Provisional License)",
-    "sha": "576b962d02eb40569e7da64c7ffaabbb459c2cd3af03f412f7767e0c0edaf036"
+    "sha": "2dd09da3a824be261d76607368350dded967bb18273c034034e2b6ff0fd8b576"
    },
    "Hiryu Rin": {
     "file": "Hiryu Rin.json",
     "name": "Hiryu Rin",
-    "sha": "50c1d4eac5c8b2b7cb398dac0a5cf09495587d290c21840e95acb5accb4f2ca2"
+    "sha": "1c4cdfafb47c51e373880909526060c2818eea04e088030eec2983c3aafaae01"
    },
    "Hiryu Rin (Sports Festival)": {
     "file": "Hiryu Rin (Sports Festival).json",
     "name": "Hiryu Rin (Sports Festival)",
-    "sha": "62ef4b8b3db0982c05708b1dc1acc932150cb0d6f7ea7c8a5009e485d7064bf7"
+    "sha": "fb389111de0e3793178ed096666e6ba9e1d797b98523f9af12813fe62eb8b5e3"
    },
    "Hiryu Rin (Summer Training)": {
     "file": "Hiryu Rin (Summer Training).json",
     "name": "Hiryu Rin (Summer Training)",
-    "sha": "9e1745d645006f7531537bc99c78b217360042f9ed9d7ba0ffb6f61c4609eadd"
+    "sha": "5f91266c590df23de68062f733cfc85a3954b24f59a00a28a1333bf6e960fb34"
    },
    "Hiryu Rin (Provisional License)": {
     "file": "Hiryu Rin (Provisional License).json",
     "name": "Hiryu Rin (Provisional License)",
-    "sha": "a66a943eea8393b5ba315b9f5e354bb6f0a79025a39ae6374b2d48c76123b988"
+    "sha": "b697bbda2132000d27a4960d167711569a9ef538eef18ec30b740ae2d893c76d"
    },
    "Pony Tsunotori": {
     "file": "Pony Tsunotori.json",
     "name": "Pony Tsunotori",
-    "sha": "18cacd48e19cbb8ee8ea98715077484a968e1617006b783a29d9ac20380dcd45"
+    "sha": "28cd9b2889c31902f0aaca6e8b958b082cdeb1a23524e1bccece2ad97298be6e"
    },
    "Pony Tsunotori (Sports Festival)": {
     "file": "Pony Tsunotori (Sports Festival).json",
     "name": "Pony Tsunotori (Sports Festival)",
-    "sha": "836a266852bb92d438be04443932424362498a3f242cc71a25256b0c37566c3e"
+    "sha": "259f7d219618c9a55971167f5cc3d08e228153cff34e9713c37951c14a803c27"
    },
    "Pony Tsunotori (Summer Training)": {
     "file": "Pony Tsunotori (Summer Training).json",
     "name": "Pony Tsunotori (Summer Training)",
-    "sha": "d1777de3e2b73399e3b931746552b0fc0d43b19b086ef5b413483aea6bd65938"
+    "sha": "1c5cf51eb6d3647536db4b0dad948bce72b3b5c6e2443785e36677eb4d62b79d"
    },
    "Pony Tsunotori (Provisional License)": {
     "file": "Pony Tsunotori (Provisional License).json",
     "name": "Pony Tsunotori (Provisional License)",
-    "sha": "adfbbf3c5c29e240a0d0f270ed4a729bbb9b357655b6e7547fcce95cd8159228"
+    "sha": "f52e8c8109387306637f900c9083729c0da347dfe4b131cd0a67304b64bc38b9"
    },
    "Jurota Shishida": {
     "file": "Jurota Shishida.json",
     "name": "Jurota Shishida",
-    "sha": "07736573ce81998fd6b3cb0d8571a8ff6135d10955bcf241c1e5cba87a814d94"
+    "sha": "76c0ba71df27764ade29f66f9cef1ca271c5e3e1f230410171b2d939b93cdc18"
    },
    "Jurota Shishida (Sports Festival)": {
     "file": "Jurota Shishida (Sports Festival).json",
     "name": "Jurota Shishida (Sports Festival)",
-    "sha": "50ef53a20d155076e3048313bc5e3ed217b6cc357e89ed327e319ca6d6e1aae8"
+    "sha": "25f0c9cc25bfd947c2a22a5267dcd6711145ad83b2866622b9d665b66438069b"
    },
    "Jurota Shishida (Summer Training)": {
     "file": "Jurota Shishida (Summer Training).json",
     "name": "Jurota Shishida (Summer Training)",
-    "sha": "616b23ec12af816f1f68eabb3b9265819c943af6ea4757e251a5858a8dd24093"
+    "sha": "01054bcd1625d791412364c8d1eafbb54fb99cd7b9f977c3f8ee9caa7668f428"
    },
    "Jurota Shishida (Provisional License)": {
     "file": "Jurota Shishida (Provisional License).json",
     "name": "Jurota Shishida (Provisional License)",
-    "sha": "732f947aac9dc86d5be6e4cf1d5424d0b137b64ab58dcd3a1a789392f897556f"
+    "sha": "52e9c300c0ed023cb5be9709e832f7021c46444346baf56cc2f64977313a27c4"
    },
    "Yosetsu Awase": {
     "file": "Yosetsu Awase.json",
     "name": "Yosetsu Awase",
-    "sha": "3462f65cf5ea88ecf69ace0bc021fe5e0e2fd5ee1ab1d34eeafc871c85ac5737"
+    "sha": "692e23eb0510d975d40c30cf1c52c55d9ecaf130af62df3f4688ed3d272d0909"
    },
    "Yosetsu Awase (Sports Festival)": {
     "file": "Yosetsu Awase (Sports Festival).json",
     "name": "Yosetsu Awase (Sports Festival)",
-    "sha": "b586919a0c381de93a56112454eff66650037f1d8d35793422bc02beac4acaf6"
+    "sha": "6c445ea7a05bf361fa13f936d79e0bf83c59f67b7ab858466e021a6eb2769ce4"
    },
    "Yosetsu Awase (Summer Training)": {
     "file": "Yosetsu Awase (Summer Training).json",
     "name": "Yosetsu Awase (Summer Training)",
-    "sha": "18003e9f0a0c0599e389f52300bf340f92e3bd61421a82c1f19e26cc5ee573f7"
+    "sha": "324d5c8658fce38668d95bf9ce9084a8844b1d242aeb32103728c87df4888871"
    },
    "Yosetsu Awase (Provisional License)": {
     "file": "Yosetsu Awase (Provisional License).json",
     "name": "Yosetsu Awase (Provisional License)",
-    "sha": "71bc8eac7c8af23f1d10cbdc6ae93bccda7317ab58d4c7d42915bb9ef6af6075"
+    "sha": "085d5ac9bd4d45ad3768811fee2a48423a12d3c4b5a7312550d3e55eb860c805"
    },
    "Sen Kaibara": {
     "file": "Sen Kaibara.json",
     "name": "Sen Kaibara",
-    "sha": "dd1f45d91d1759cfbfebd82ec2eb93e44da75110813d0483feb3859f9022ee31"
+    "sha": "b54a96dc708559ff3c95fcf84c408a293fed01704f70b1603e92f85d6a4b3e0b"
    },
    "Sen Kaibara (Sports Festival)": {
     "file": "Sen Kaibara (Sports Festival).json",
     "name": "Sen Kaibara (Sports Festival)",
-    "sha": "ed27f83399c19d7eebbbd28845136597b2fd2f404ab59607a233e72acbc79a91"
+    "sha": "87b8627799f92c604e8b910e40306b590161ab1e2cddf20e80d99370eb1e31a8"
    },
    "Sen Kaibara (Summer Training)": {
     "file": "Sen Kaibara (Summer Training).json",
     "name": "Sen Kaibara (Summer Training)",
-    "sha": "ae50db5de11cefd24317e5c25837871e1757308f02e4b25a63938c722f7fd0ac"
+    "sha": "37b97c749292d8cd433c9374aac8f38425c0a5871dec49ff9081164e23e238a4"
    },
    "Sen Kaibara (Provisional License)": {
     "file": "Sen Kaibara (Provisional License).json",
     "name": "Sen Kaibara (Provisional License)",
-    "sha": "8b2d31349f45fc7cfdf08bd5bbca715dced330019685df342ca0c034c8c1a7fc"
+    "sha": "b1905d5b3d2443c80da45aabe68230d0126c688158138899a6a3a8dd91d9aa0f"
    },
    "Shihai Kuroiro": {
     "file": "Shihai Kuroiro.json",
     "name": "Shihai Kuroiro",
-    "sha": "366c67cfdb90438b5694f5a66b045651b897065b1e3cdf842db043abff9f9a46"
+    "sha": "4d70efc32b77ea44568b2b5aeb8bafd306ddd07e4abafd4cd9de3d0a19dc8e3f"
    },
    "Shihai Kuroiro (Sports Festival)": {
     "file": "Shihai Kuroiro (Sports Festival).json",
     "name": "Shihai Kuroiro (Sports Festival)",
-    "sha": "ae61598794f8e2ecf4257280e10787cb5b17475fe20ba66bd924d6e3505aa885"
+    "sha": "3ba5f0c5ae12cb0bccb50ef981e7672f4103acb0899297782696a19b1a831424"
    },
    "Shihai Kuroiro (Summer Training)": {
     "file": "Shihai Kuroiro (Summer Training).json",
     "name": "Shihai Kuroiro (Summer Training)",
-    "sha": "792856d01ee08568ec1a35d9543bbf1159aa52ae678bb4e88a5c9d6e250d61fe"
+    "sha": "3efad80c5cfee55f40da02aab2c775b3e5b878ee463686751f0790d403a53ab2"
    },
    "Shihai Kuroiro (Provisional License)": {
     "file": "Shihai Kuroiro (Provisional License).json",
     "name": "Shihai Kuroiro (Provisional License)",
-    "sha": "e8d72d825340f480efde5e0f4289cd17c5f01e8693012aa972a9105aab9e19c9"
+    "sha": "ba99e70faedd36961ae326658a3c2a6b248340b1f4aa4b52ee13379148e0798e"
    },
    "Kojiro Bondo": {
     "file": "Kojiro Bondo.json",
     "name": "Kojiro Bondo",
-    "sha": "30c58440b0e623f9e9f3626012583b3175c29a27da540c62e7ca69eb8afa958f"
+    "sha": "b6ba8b4b35ae568dcddf0167da2714ee9f6d49d1b1212eec90be9dbd51fa4bee"
    },
    "Kojiro Bondo (Sports Festival)": {
     "file": "Kojiro Bondo (Sports Festival).json",
     "name": "Kojiro Bondo (Sports Festival)",
-    "sha": "a3dfca296c1aeacfd151fca7221c3a075e41012d8102891e27fed5ca41692f8e"
+    "sha": "8f2b82031a27e797c6d8e895093ac7cd3e35a738d0499b91a74994b2ff02b899"
    },
    "Kojiro Bondo (Summer Training)": {
     "file": "Kojiro Bondo (Summer Training).json",
     "name": "Kojiro Bondo (Summer Training)",
-    "sha": "7d5013b4b85cac9010e3a8f269d8e7c3a0174fbb08bbc62c7dd20bc3d00239fd"
+    "sha": "239a8b7aa6d855683007e3b238528050efdd5bd1ec1c89c4eb448a6075c362c9"
    },
    "Kojiro Bondo (Provisional License)": {
     "file": "Kojiro Bondo (Provisional License).json",
     "name": "Kojiro Bondo (Provisional License)",
-    "sha": "e43df8ef46dca9a146da22f1a84c09fc43e0bd7c4888bf62fccdb093b60fd2ec"
+    "sha": "8916b7c4db2cab7fc2be56ed5386d46177e893343c5662d13f5de93f20faeb02"
    },
    "Kinoko Komori": {
     "file": "Kinoko Komori.json",
     "name": "Kinoko Komori",
-    "sha": "d40275e81cc4a711a169913aa886ac83a1a0030ab8a70aa561550d47a4427e54"
+    "sha": "eb697d7d25fa7c2e3fce245427d3c855701d8c6440874105b50f9165f1165db0"
    },
    "Kinoko Komori (Sports Festival)": {
     "file": "Kinoko Komori (Sports Festival).json",
     "name": "Kinoko Komori (Sports Festival)",
-    "sha": "53b0862878995207a1ba2aaac91c5f925f549914b4703b0e910bd747e125bc61"
+    "sha": "5020be72cff5c94e80d707f7c5c08d3f00fa22a753627c28449ea86f71b65eba"
    },
    "Kinoko Komori (Summer Training)": {
     "file": "Kinoko Komori (Summer Training).json",
     "name": "Kinoko Komori (Summer Training)",
-    "sha": "ef24f024b034a8c084ad5a5d250094fea9966f0d900d3c8daf30bcb91ed770d6"
+    "sha": "4d867a9541b9e1885b300d2d78954b107d30acd5cc98f1bd164b1d9ec2e39726"
    },
    "Kinoko Komori (Provisional License)": {
     "file": "Kinoko Komori (Provisional License).json",
     "name": "Kinoko Komori (Provisional License)",
-    "sha": "0257355395629f5615cf07f6057ebd2d061443f0b68a33e4f7511d9644c05e07"
+    "sha": "58cfc381bcac9fc8a5b9f49f4ebc2d7a36f644c5c1d6a9a49185650bd77c5893"
    },
    "Kosei Tsuburaba": {
     "file": "Kosei Tsuburaba.json",
     "name": "Kosei Tsuburaba",
-    "sha": "bbaf173b8de9fa37fb489e1bcdbbd1cabd50cf9d2d6409d0d4b94f0baf4856d4"
+    "sha": "cbd85362d414f91443d41767bd8267fef952658c9fc7b1cd2824ca13814c428c"
    },
    "Kosei Tsuburaba (Sports Festival)": {
     "file": "Kosei Tsuburaba (Sports Festival).json",
     "name": "Kosei Tsuburaba (Sports Festival)",
-    "sha": "fb647bbdfe61ce8850343f2e39304ce6ca4e2048796c149d34cb621db16eeeef"
+    "sha": "b04d1772aa952a1af8bb77f9620299832c88e77d016d633b786785c130f6fa4a"
    },
    "Kosei Tsuburaba (Summer Training)": {
     "file": "Kosei Tsuburaba (Summer Training).json",
     "name": "Kosei Tsuburaba (Summer Training)",
-    "sha": "3c2d6b625933cb90502d47c83edb66a6fe33ad41d449b05e635c58292194ebfe"
+    "sha": "3a8f63f91df76574057c1893711a71f047ae2048649fc64b6e93bc51452ef8ff"
    },
    "Kosei Tsuburaba (Provisional License)": {
     "file": "Kosei Tsuburaba (Provisional License).json",
     "name": "Kosei Tsuburaba (Provisional License)",
-    "sha": "d58c13f92cd9381b1b41827e1ed31d70ff4f2724cdedd6159bc89e018df9db66"
+    "sha": "80b13008dca367a1f7396f745e85db772e6b5ec27a7db94ec0ee939234b52986"
    },
    "Nirengeki Shoda": {
     "file": "Nirengeki Shoda.json",
     "name": "Nirengeki Shoda",
-    "sha": "0fc6cf940db787fba32de98200c2182376c88113a87027075ed58fd03d8f78de"
+    "sha": "64c6b890bfd4a6d8a4f8f60b5f45a299d0f41c64356b971cc8c6bab276b0bdb1"
    },
    "Nirengeki Shoda (Sports Festival)": {
     "file": "Nirengeki Shoda (Sports Festival).json",
     "name": "Nirengeki Shoda (Sports Festival)",
-    "sha": "2f01c99c2cd65f6da02f978d00f3309182b6d39b6975034e5562eae43fcce353"
+    "sha": "cf8877ec2e59fd53605238be76db8aadabc3af0e27e0a8b10e816cd42ef02c5f"
    },
    "Nirengeki Shoda (Summer Training)": {
     "file": "Nirengeki Shoda (Summer Training).json",
     "name": "Nirengeki Shoda (Summer Training)",
-    "sha": "be3058f7812c52c33fe5a67bc0f97e8b241e1069622cf615cc315f3c71ae88d4"
+    "sha": "0b102bdd51fcf7250d5ca451ee7ed2f3618d8e38e3b32a43dd5d09285bbcde36"
    },
    "Nirengeki Shoda (Provisional License)": {
     "file": "Nirengeki Shoda (Provisional License).json",
     "name": "Nirengeki Shoda (Provisional License)",
-    "sha": "e2f8fccd0f7481a7e62c9eb79cb879afbd2141ab85873cf189ef041be0fb840d"
+    "sha": "6521231ec2d6c15736843275abd756423dde40cf1c1ec5618e968f798f3cc48c"
    },
    "Yui Kodai": {
     "file": "Yui Kodai.json",
     "name": "Yui Kodai",
-    "sha": "846c691642f899accb60092f11db4d4e545eb17aabda95acd4e1c0a090582e8b"
+    "sha": "0bb23d700790d7c8aed4e5eba10b9ed6f8b6ca473c31c73474416d96885fbe25"
    },
    "Yui Kodai (Sports Festival)": {
     "file": "Yui Kodai (Sports Festival).json",
     "name": "Yui Kodai (Sports Festival)",
-    "sha": "efb6112b41f8c40882c9b270f07481c8e4fe2b3530e0930e5eb9713b381ce4e8"
+    "sha": "59d2c62717a175ebf2f2f9a29a58ee0b3f344c8ca54d4aa5e08c4a691c50a380"
    },
    "Yui Kodai (Summer Training)": {
     "file": "Yui Kodai (Summer Training).json",
     "name": "Yui Kodai (Summer Training)",
-    "sha": "f140732c2f5fd37eeeeb17d28288e2fd7fac6faa443b22b6b615858c53b99a2d"
+    "sha": "f188b27cd0278f7c32a34510a57430c4bf33c0a4e00eacde2aab05dbfcbfa7ce"
    },
    "Yui Kodai (Provisional License)": {
     "file": "Yui Kodai (Provisional License).json",
     "name": "Yui Kodai (Provisional License)",
-    "sha": "ad2ad8bf3334a0f14cf4dbcf53827c91ca5ef99b9a986e4499b51f8334dee85f"
+    "sha": "22d9e320520a9924d33ebd18bd56f64fbd7849fa5bc26ddb03c3a95fbe4e9297"
    },
    "Reiko Yanagi": {
     "file": "Reiko Yanagi.json",
     "name": "Reiko Yanagi",
-    "sha": "0b04a38cbe03359b52564db047c5c7cb8865b0b64cd68bee25f334bd11cf731e"
+    "sha": "a0962c27114f7a8ae13674386682432724ac0b38ca33210b51fd4109d8a7d9b2"
    },
    "Reiko Yanagi (Sports Festival)": {
     "file": "Reiko Yanagi (Sports Festival).json",
     "name": "Reiko Yanagi (Sports Festival)",
-    "sha": "edf540c90d080c59dd699c2db2d7d53805c3b6e81b042906df8da61abdf4be98"
+    "sha": "30385daf821bcef1b36102c8faa23e471fb2b4aeca48d534addd841b6b223b5d"
    },
    "Reiko Yanagi (Summer Training)": {
     "file": "Reiko Yanagi (Summer Training).json",
     "name": "Reiko Yanagi (Summer Training)",
-    "sha": "6d80691e65ac52f02377647ca0bbfa03c84dfb778055b38e3fc634097d96ce31"
+    "sha": "c6e0dfa11cdcf9daf05c047b8e9d14161e9bd3e1c6e967ecec184ec70c24da9b"
    },
    "Reiko Yanagi (Provisional License)": {
     "file": "Reiko Yanagi (Provisional License).json",
     "name": "Reiko Yanagi (Provisional License)",
-    "sha": "6b5091be607cfad026809c7ce43951ffa10ef6fac0b9c65702759d8bb0e735e9"
+    "sha": "d36a8b2df33d00f565a8200ebf4f2ae71d13fbe8fca80c2ea95c26dfa6e1bb94"
    },
    "Manga Fukidashi": {
     "file": "Manga Fukidashi.json",
     "name": "Manga Fukidashi",
-    "sha": "bd9c0627fdc244af5eb1f903c0cba59a752dc042c4255280280f3e59525de293"
+    "sha": "00e8a5cb23c1206b21cadeb4f323013713c547a8d4c66c09157a258f2f38fc32"
    },
    "Manga Fukidashi (Sports Festival)": {
     "file": "Manga Fukidashi (Sports Festival).json",
     "name": "Manga Fukidashi (Sports Festival)",
-    "sha": "8ca30d90e8eb16cde5dcd44b696457fa1647764997d1a4a527a91988e9ff3725"
+    "sha": "a3c3839c80d722d38a5e9c6eebf0f597594378b56d6f2197e902b3ab494414fb"
    },
    "Manga Fukidashi (Summer Training)": {
     "file": "Manga Fukidashi (Summer Training).json",
     "name": "Manga Fukidashi (Summer Training)",
-    "sha": "08086ac9e4e16d6648a324e55541ea38b71d7ce90cb750ab1d6bb143e9c2887e"
+    "sha": "fe28bbb434eab0c3f4837805a3081e5834b305e8168b0706199e87938ebcd23f"
    },
    "Manga Fukidashi (Provisional License)": {
     "file": "Manga Fukidashi (Provisional License).json",
     "name": "Manga Fukidashi (Provisional License)",
-    "sha": "cb2462aee0dbf7e66bb4bf3367ebc88145b40b5287a5ad313ca8d9cf4e684d4c"
+    "sha": "112551358322d31d571a5a963c665e37a0051639e36044576c1764b7a22c37f7"
    },
    "Hitoshi Shinso": {
     "file": "Hitoshi Shinso.json",
     "name": "Hitoshi Shinso",
-    "sha": "dbf9cfc5be82c76f757461963d5ab984a9f51263e6563bc39e505e16fd5c21ed"
+    "sha": "5c55674c9adb7dec87057c8c48f3ae240561d90a259336cc4f4320c1e5f6494e"
    },
    "Mei Hatsume": {
     "file": "Mei Hatsume.json",
     "name": "Mei Hatsume",
-    "sha": "2c330d385677ae84a4aa4eed6b26fa9c8a1bbf0a3783c07bb2d730261660d383"
+    "sha": "4f97a12cc98cb9ae92de1dc5663e7f95be2d4f7d90364f17ecf937f1dce09c0c"
    },
    "Mirio Togata": {
     "file": "Mirio Togata.json",
@@ -9294,37 +9294,37 @@
    "Tamaki Amajiki": {
     "file": "Tamaki Amajiki.json",
     "name": "Tamaki Amajiki",
-    "sha": "0b337135d6f3e191601afdcdf7a9a9b5f8cd950f98b6b9654a5888ece2f35e3c"
+    "sha": "5a08563bce790dfd60cf4380a352a1d389475988e26673b70b1b1810b0d04370"
    },
    "Nejire Hado": {
     "file": "Nejire Hado.json",
     "name": "Nejire Hado",
-    "sha": "cf896c7841fbab79a7126c1a43f643488622196b69051753d882cf8322dff9db"
+    "sha": "4375292104056c1993d8b5861e53b4236acd75d0ecf1228019dd66b0bd0959f1"
    },
    "Principal Nezu": {
     "file": "Principal Nezu.json",
     "name": "Principal Nezu",
-    "sha": "c542e74a2f259b09ba74bc1ad91adc0006ffa1eff272bec4e989deb3e255d00e"
+    "sha": "bb5c8827fa9f74af748b054cd1dd0d5436bf513de786cd552ee9c0ec5c2fc516"
    },
    "Present Mic": {
     "file": "Present Mic.json",
     "name": "Present Mic",
-    "sha": "d0f5837ce72bf98a39899bae3ea6f69ceb307c280b33cf4a42b4e40ad394a29a"
+    "sha": "699a4c188e5426985eab3652ba0373db7f80f2c1a2e68cffbfe2614d3aadb6ec"
    },
    "Nemuri Kayama": {
     "file": "Nemuri Kayama.json",
     "name": "Nemuri Kayama",
-    "sha": "8bf28d24c6f39e072b758a1801b4f60373425dc80ddea6a50c7c806ad12f555d"
+    "sha": "9deeecd6413e9b522142f20f073e1f0fb4fc0fdf9fe0ff7990d679c806cfcf19"
    },
    "Recovery Girl": {
     "file": "Recovery Girl.json",
     "name": "Recovery Girl",
-    "sha": "9349b8c07e5e37680e50bf366fe3ab26e5fbb59b02d0a619266e4d2954c03bc2"
+    "sha": "fdd0bc5a7e6023c47b45b2ddbcf79cd5a8bfad0ed9687fd1b2ed439831fe33c1"
    },
    "Vlad King": {
     "file": "Vlad King.json",
     "name": "Vlad King",
-    "sha": "cff3f2da60dd76fd220059e11fd9ff7198886562dd52e6fe47e00df3d31dd877"
+    "sha": "e9522e73ecfa467ac28f07c0a516d19190bc8cd3e3197b753740a1ada1d16d63"
    },
    "Cementoss": {
     "file": "Cementoss.json",
@@ -9334,192 +9334,192 @@
    "Thirteen": {
     "file": "Thirteen.json",
     "name": "Thirteen",
-    "sha": "d495725b1d434ee1914bdfa7fe93c5cf6c833c5e3d97d72421679fdbf2db2f58"
+    "sha": "ab85410555b373939b69d1c00d34c91207c06011eebea4f81343daae788b38fb"
    },
    "Power Loader": {
     "file": "Power Loader.json",
     "name": "Power Loader",
-    "sha": "76874a8083e2b4879097e28fc3ee2fc77613ea4f00889f92681204f24b091569"
+    "sha": "6a25956f43353c5a62eeb79f40b8b68d82b92b8f2352b3b991d0b5c87ca5b3f3"
    },
    "Ectoplasm": {
     "file": "Ectoplasm.json",
     "name": "Ectoplasm",
-    "sha": "37243186238e98c9e633933281ad979757bf131c70c1f088d6ef5c72dcc44f33"
+    "sha": "85341b2932ebb1e08ed4ebed0d803fe810176fbc71e9c36ceebaf6571463c650"
    },
    "Snipe": {
     "file": "Snipe.json",
     "name": "Snipe",
-    "sha": "dd7807db5ccb7f428f8acfc52c355682da2ad1f86960a32a05d2040387746684"
+    "sha": "5c2caff618d31ac99e292add7293d973111a12e8197be43c4d62576f666e1df8"
    },
    "Hound Dog": {
     "file": "Hound Dog.json",
     "name": "Hound Dog",
-    "sha": "a77a260076722c52f48d4da3ee8f2dd731b4d4a4e142979af4a2499854e4ce36"
+    "sha": "b2e746245fd7729666d7548d191ff369975bfce9d8087fc816909fb424187a62"
    },
    "Lunch Rush": {
     "file": "Lunch Rush.json",
     "name": "Lunch Rush",
-    "sha": "b96d2123680e18217c702c8a1b9cc8c7c518efeb2aad441ec693fde4eb22f18e"
+    "sha": "272f63da42563b8fa14aac2ba9bd2550e9aa2a6d9f2d7adb67d62ad25b867121"
    },
    "Endeavor": {
     "file": "Endeavor.json",
     "name": "Endeavor",
-    "sha": "48bbcb13ccba0e0b93f3240b61a160e11511aa9833eb3082915248e97829c1db"
+    "sha": "64b8a3944e9a9d2eb0a96df77e3ae5d7e61c4e3941916331786951f6f957712b"
    },
    "Hawks": {
     "file": "Hawks.json",
     "name": "Hawks",
-    "sha": "85161e63a63d189aeea909c43b6f846f05e21d954483ef9f34c4c08eb9c6c759"
+    "sha": "6f2c6dd70192bfb4e301f4a6c51825072b8dd7e7ca5390b20231353d02db4057"
    },
    "Best Jeanist": {
     "file": "Best Jeanist.json",
     "name": "Best Jeanist",
-    "sha": "d59ae0a69647758b968bb66475b03197e4ddb3612953c872dfc2799800d90827"
+    "sha": "58bae8c152353a267d4aca7b0c4e00b2b8075cb8d1bf2e2bc2905f9d591ea287"
    },
    "Mirko": {
     "file": "Mirko.json",
     "name": "Mirko",
-    "sha": "450f49138a0548d951e08e85b0536241d356d293008c5232a5f3e3664cf2bdfa"
+    "sha": "6f51954041a7063afabc6c8569064704a8984bfa011f613173ce4247fc18c967"
    },
    "Edgeshot": {
     "file": "Edgeshot.json",
     "name": "Edgeshot",
-    "sha": "e7475355ba8c0461d6bde2bd4fc5e4432dfb7b07198897a77e096387066870d1"
+    "sha": "0f8276a06a599f0532905a1b29ad96ccc6cadf84e4e91653efc66576f36b5c6a"
    },
    "Ryukyu": {
     "file": "Ryukyu.json",
     "name": "Ryukyu",
-    "sha": "f3f5ab3058285ffda5f3d5799943ec7ebd9eb03d4b983329552d20b8cde43847"
+    "sha": "f02e9bddec8c230571131b644ecc0bd31c8d1c01cfe0bfd1157baf848532d166"
    },
    "Gran Torino": {
     "file": "Gran Torino.json",
     "name": "Gran Torino",
-    "sha": "32049ed276f6dbba4d725c98f2c6b0e9e64aa5d5bae11b19bf019afa91a457d3"
+    "sha": "e89b6d1208bb86e2e05dcfff45df911d8f82f655d67943c54f9995dbf1ce24cd"
    },
    "Sir Nighteye": {
     "file": "Sir Nighteye.json",
     "name": "Sir Nighteye",
-    "sha": "a22cf0f4243ada5de5150de3f93a857e862bcdabc00002024dd23dd68691d7e1"
+    "sha": "5d806dd0dadc9ce9f57960d5a289bd9fc9fa76ac3dd1604e983b6336d3f02dda"
    },
    "Fat Gum": {
     "file": "Fat Gum.json",
     "name": "Fat Gum",
-    "sha": "2a5b37b4b0066dbe6cc21b1a0726fb6b8fc65931b6720ce86f4ed3d1937b50a6"
+    "sha": "90c171b3100a321ff117d5f2ed53f26379a14ab31b127729fc9fe8f6e7f653a0"
    },
    "Kamui Woods": {
     "file": "Kamui Woods.json",
     "name": "Kamui Woods",
-    "sha": "0b3a77bda8e08474b910a116aacdb4152c7562eb02ba758154a77faef95afd6b"
+    "sha": "96256ce3650556f0270b4e4566c44a006e69feafb444c8d61b632f8056ebac6f"
    },
    "Mount Lady": {
     "file": "Mount Lady.json",
     "name": "Mount Lady",
-    "sha": "3c3958d36e79302f14852227cdc7c92b3cc04803bc4c41e8d701cb9ecd589d37"
+    "sha": "0fd660dfa0b6b9c9714b12214a31952575a5d9c494bff4d2e4972082d6721914"
    },
    "Death Arms": {
     "file": "Death Arms.json",
     "name": "Death Arms",
-    "sha": "14e8a3d1381e387fe627e9b863f9d5150057cf79f40d4bdf5fefecb56d8e996f"
+    "sha": "cd0b66012e44106f7affe4dca9fa4122394d0f0770acc26aaa31ea270a5e9bdc"
    },
    "Backdraft": {
     "file": "Backdraft.json",
     "name": "Backdraft",
-    "sha": "4b01b0b03eea08fced8787e7f389658090058572d3d157154220cf5905d78cef"
+    "sha": "0c79b37d18b448d66841360984debb8b750663b01fdbb3d0be403ff74c258f26"
    },
    "Gang Orca": {
     "file": "Gang Orca.json",
     "name": "Gang Orca",
-    "sha": "0813026de54d8e5d70ca2e1758899d9855ce573d7ec263a9fd70d16cea8086ad"
+    "sha": "1abd07f19360392365175a134e17de7ad9d325c504e7ee115b25d1c9eec3c237"
    },
    "Crust": {
     "file": "Crust.json",
     "name": "Crust",
-    "sha": "854a5bdd42d9a85a647cd2cd1ac7f53725271f17e5e47513c2df7cb3310a302e"
+    "sha": "36a2f2855ff5e0e813ee70d735cc169f61b50675da5d201651d192b575b895a5"
    },
    "Manual": {
     "file": "Manual.json",
     "name": "Manual",
-    "sha": "045891cb8dceaa1aac2a318a0a6cf6f2dfdf72f58e8d566d80d456b483738d02"
+    "sha": "02799170cf66f8cc771866ba6ae89f0d81048aa9be210459f17906c56c166e82"
    },
    "Native": {
     "file": "Native.json",
     "name": "Native",
-    "sha": "5dcb20da80cbe867a306a0d47def4facca6c790b52aefea72194ac0c5a34176b"
+    "sha": "6275c86b060f921f4f1bfb9a85b026bf1e60c104a086836f262876491909188e"
    },
    "Tensei Iida": {
     "file": "Tensei Iida.json",
     "name": "Tensei Iida",
-    "sha": "754c1067349993c7cbc93624b7492206e1309d665ac798efc8aa436cc6e9251c"
+    "sha": "ba34c7fd42ea88dcc4f14bec3aaf29d602663f0e9d7dcf8604d18409f6ad7551"
    },
    "Ms. Joke": {
     "file": "Ms. Joke.json",
     "name": "Ms. Joke",
-    "sha": "aae45e02e2d7ab7c78ecd3fe3f2cff99edf1a0c297629fcb106db5165e1f2790"
+    "sha": "34c5791222b1fa5684a340660a9651296f87a207b7e5682f8830d7734020a4e3"
    },
    "Mandalay": {
     "file": "Mandalay.json",
     "name": "Mandalay",
-    "sha": "f5ca2bc050dcc5d44d6cf5697379edb041b462250276c2e8291e6e0a1a5940a9"
+    "sha": "73b434520e7fff622f1298656cba79e227474e858d9f09af98c2c97c2507d977"
    },
    "Pixie-Bob": {
     "file": "Pixie-Bob.json",
     "name": "Pixie-Bob",
-    "sha": "f8d97cf2dd1b3370077ffc285fdfcdf51d1d99604843e9af6e1671894afc94d0"
+    "sha": "9972d4307977b4dba7508fa5d59363021894a565adce51143bded3b782e5ccae"
    },
    "Ragdoll": {
     "file": "Ragdoll.json",
     "name": "Ragdoll",
-    "sha": "84a27b9eb979f09b8b0e90a897fb335c83307086fc2d6d471b57f75d531afac8"
+    "sha": "8a6268e2ff1cfec0de7e2e18ab0dbec32be9c85d522af034b2df655fe94af3f3"
    },
    "Tiger": {
     "file": "Tiger.json",
     "name": "Tiger",
-    "sha": "2dc1d7acc0eff0cbbb4385befd0f19af9302431c2db304b02c257e651173b496"
+    "sha": "2a07561fe454b62d70ccb438afeae13f3a50813550d764a84e43ebc9bed273e2"
    },
    "Kota Izumi": {
     "file": "Kota Izumi.json",
     "name": "Kota Izumi",
-    "sha": "3bdf9289f690390fc7a3b8e404615337d5d5728beacdf09fd3396aa5422b5112"
+    "sha": "7ef07949d20170dd1caf16e1a9cb5bdd945a3229c46c35371628ebe7f57e5e6c"
    },
    "Burnin": {
     "file": "Burnin.json",
     "name": "Burnin",
-    "sha": "75262fc55daec62fb6caf1e280ebb00ff80e9f9202b6929b60b3617008a6790a"
+    "sha": "1674348921fd342ce15bf9e2b5f2b139ef7768f5d50385bffea2aa9e4da2712a"
    },
    "Bubble Girl": {
     "file": "Bubble Girl.json",
     "name": "Bubble Girl",
-    "sha": "ab6a86981ea80d349686c509e446778e37c165fa66e706644141778a8fb32fd1"
+    "sha": "d7542d2f8b795ace59096d57bb7b98297e0e3e6e7966474c950219515501f74d"
    },
    "Centipeder": {
     "file": "Centipeder.json",
     "name": "Centipeder",
-    "sha": "e159429e246162eaa67b3c67e846bb8c053195636fae5d22bf640786c2c7d0aa"
+    "sha": "d656ea17434aa2e5931e1ea55ef915a077f62766ade1b31548626f55a0897fec"
    },
    "Gunhead": {
     "file": "Gunhead.json",
     "name": "Gunhead",
-    "sha": "ffe7efc6dfc90b828881cc0d531addd18c180091e5ad0cee92bd6492c7096ce0"
+    "sha": "91ca21bbe7a8e80a94c915e5db80ab99ec60679211779ce67da5019a5a2149b0"
    },
    "Selkie": {
     "file": "Selkie.json",
     "name": "Selkie",
-    "sha": "629e877aa5f0560a5d6b1522df463651fc85cc9431628575d443080ce0bd6247"
+    "sha": "594eaff684e02315372613535091fb250b47e42fd77d4176f212da8085b881ca"
    },
    "Fourth Kind": {
     "file": "Fourth Kind.json",
     "name": "Fourth Kind",
-    "sha": "b9dd3ce04c6af92ff483e30fb5edbff9942ec9fa0e68eb39f83d3306eaccec52"
+    "sha": "5e7cd66836d64f2a68d97180ca737e744d3417f11ae0c7a7d8c3585c522f7d69"
    },
    "Uwabami": {
     "file": "Uwabami.json",
     "name": "Uwabami",
-    "sha": "3b63ae2c0e9a5ad7dc75e943f6c80f1034a1ea207e1ceeef40fb29befc73aa49"
+    "sha": "fb1e89fd822199b02b3d6de717492b877c50c14457873bf326b7097bab90895c"
    },
    "Rock Lock": {
     "file": "Rock Lock.json",
     "name": "Rock Lock",
-    "sha": "25f44f001eb60cdb570bc507ac3a6e9cd08215355db8c68c5c3032a0554cf608"
+    "sha": "9116868f2afa381ad2d912974d6c4f56fc648ce7faf07aad4e107e09d6deccd7"
    },
    "Yoroi Musha": {
     "file": "Yoroi Musha.json",
@@ -9539,7 +9539,7 @@
    "Commission President": {
     "file": "Commission President.json",
     "name": "Commission President",
-    "sha": "c7187aa54f1ba308094d1aaa210f94dcf8bc2e2b07c7d3fca8638e599cd1d09b"
+    "sha": "e0e401af9d088dfe4d9dedf98f8cd94a7a6bf6f2c7aa2aa8c0a1f6fceebd0d6b"
    },
    "Yokumiru Mera": {
     "file": "Yokumiru Mera.json",
@@ -9549,22 +9549,22 @@
    "Inko Midoriya": {
     "file": "Inko Midoriya.json",
     "name": "Inko Midoriya",
-    "sha": "bd4a38ab2fabd7f74187e3b4ac1b86b2c839d6973e05de665f25dc87e407a667"
+    "sha": "bbeac21a73ef8575211d47cf74230d85fe883819de011de7c6c56fea63902ec1"
    },
    "Mitsuki Bakugo": {
     "file": "Mitsuki Bakugo.json",
     "name": "Mitsuki Bakugo",
-    "sha": "7504fa2b899d4b2a83d770b3a2b1f8bff5ba5ecbc6dcb5df8cb1ad81cb7bd941"
+    "sha": "a2058caea5c6a15a9252574fbe6e9b3842457cb92bc0705291813019711c0dd1"
    },
    "Masaru Bakugo": {
     "file": "Masaru Bakugo.json",
     "name": "Masaru Bakugo",
-    "sha": "3d8fa3ae2112290632c5cb70956c59b315628688793b3c44f4dedeebce580ea3"
+    "sha": "cb4bca143f7fb96fac2b4b06cf691b282a7ac1001919aa08afaba520cbf676db"
    },
    "Rei Todoroki": {
     "file": "Rei Todoroki.json",
     "name": "Rei Todoroki",
-    "sha": "6a4cd03885e799bab7954a265a276f5a0744639af0db0764482f10f95d5380e4"
+    "sha": "44889be3399ed832fd800de9edf8deee96a06555edaf530a39878dd599c3c450"
    },
    "Fuyumi Todoroki": {
     "file": "Fuyumi Todoroki.json",
@@ -9574,17 +9574,17 @@
    "Natsuo Todoroki": {
     "file": "Natsuo Todoroki.json",
     "name": "Natsuo Todoroki",
-    "sha": "31ba442f090262e31e1c338c55be1ebd49610fc614ea4a529ddcc4b16dc3fdb7"
+    "sha": "e28a25f42ab109ac9508c8c07f43310414caf85d925ba20c2498ee08ebf69023"
    },
    "Kurogiri": {
     "file": "Kurogiri.json",
     "name": "Kurogiri",
-    "sha": "c6d714879f16a36825e06fc004a09cd3a40a8200832e58e7b6a80b2b213bbd30"
+    "sha": "a1efeba1edd71d689fab8ffa40acb74bb944c1ff9c90309596d7f625c9b6706e"
    },
    "Dabi": {
     "file": "Dabi.json",
     "name": "Dabi",
-    "sha": "b07afd18a8fbd9cf329abb3afa4beb194d4ce866c1a546cee2cfa70d7515984b"
+    "sha": "186286b28c50c74a42735d789ebf2f3fe92d1d97f6612139fe5692179f69e9de"
    },
    "Himiko Toga": {
     "file": "Himiko Toga.json",
@@ -9594,22 +9594,22 @@
    "Twice": {
     "file": "Twice.json",
     "name": "Twice",
-    "sha": "2bb6ca378e6640bbd94972974bbc468a50de5fe4cfd39039d1ee7d7b454804e7"
+    "sha": "f7a4a43779bccac08523e010bc67976489a49f857fb856f07730f1e791477934"
    },
    "Mr. Compress": {
     "file": "Mr. Compress.json",
     "name": "Mr. Compress",
-    "sha": "bf00cc91354f10c87f6b54ad45146d65074ce0ff375f9140dc317c68f40135b7"
+    "sha": "2e08cfe3bff7db20464c0f37ba3274d5a42494e6c619726c554ed6bf4785947e"
    },
    "Spinner": {
     "file": "Spinner.json",
     "name": "Spinner",
-    "sha": "1e79f3c77238aab5250277da319226bc55af388a224f65814e82e3f6b4f76f10"
+    "sha": "3746074d3c0e898ea012dd86fcd4223be582ef89a9ba2b314cf64227fe2e18c5"
    },
    "Magne": {
     "file": "Magne.json",
     "name": "Magne",
-    "sha": "9b40e50c691e8be192213fb8cfdd4cbe997f1371ff8103383ef68a2a8519f833"
+    "sha": "b7f255afe20211d64a2aa49dc2e6156451e75af70353f05d371c2df2fafc2469"
    },
    "Muscular": {
     "file": "Muscular.json",
@@ -9619,92 +9619,92 @@
    "Moonfish": {
     "file": "Moonfish.json",
     "name": "Moonfish",
-    "sha": "eaa76c188dd430a44ea05f68058a920618dbbad31ab9ab2a3ad9602bd1608721"
+    "sha": "301f5382faaf285954bc09e4a9ceb2f4806038b860f6227b666daf4d4c703d39"
    },
    "Mustard": {
     "file": "Mustard.json",
     "name": "Mustard",
-    "sha": "2ac60526c3ec76383de5aa1b4712256bdce014d242a6a251d6699d102c4a0d2d"
+    "sha": "74932d8e8b4bf72eff84cb6a72ea2a1116fee28e070f36f30c2f983aeaff0f80"
    },
    "Shigaraki's Sensei": {
     "file": "Shigaraki's Sensei.json",
     "name": "Shigaraki's Sensei",
-    "sha": "213207b8f3fd79d7a3acb0b2d95acf59b09fd1f336bd84bbf771ee6ddb92ea1a"
+    "sha": "e51421630cef216716967ea9958c80257198c6ec2b6c4573b3a217cab31e8141"
    },
    "Kyudai Garaki": {
     "file": "Kyudai Garaki.json",
     "name": "Kyudai Garaki",
-    "sha": "7c3e1262f0c5f0046410296c11f4c01c6b08ed9b765cbea75ceeaf1cd6af95b6"
+    "sha": "541135f07f9fe790426f82ce1a1ce66e9e89d871a341371218c53f9aba3fa018"
    },
    "Gigantomachia": {
     "file": "Gigantomachia.json",
     "name": "Gigantomachia",
-    "sha": "7db69c715f39ba7d1eaaab4cadf67a9d3b70d6b9c2018e45457f3b9a92b5b3bb"
+    "sha": "0049ce337573660e903ef524a0350d5efb00a67a6335567ecf1f841119d30a24"
    },
    "U.S.J. Nomu": {
     "file": "U.S.J. Nomu.json",
     "name": "U.S.J. Nomu",
-    "sha": "5967d39bb6da3daf6eedce19cbc25f1e6ff0fdca2f9d0ecc722e146d08c0caee"
+    "sha": "248ab80f35fe8b37f69e102b835c372de8608e513fa4981858872429813f7a7c"
    },
    "Hosu Winged Nomu": {
     "file": "Hosu Winged Nomu.json",
     "name": "Hosu Winged Nomu",
-    "sha": "b40cc0854693f692aedd7eb24b0daea535b2b38d21d9ea4217bb27c7e9ca72bc"
+    "sha": "b2d71a2a9f08c98138cacb0845a51211963d394edea89ec076c86cb6f61bad9c"
    },
    "Hood": {
     "file": "Hood.json",
     "name": "Hood",
-    "sha": "3c5d9b76f4a7c0cdfa0270a81c9640d30e7b61809500301eaac6541e384dd2ba"
+    "sha": "61a6cb93ac02b0ee32876d141c2cfc7249174c4f8c30bd3d3497445d11073272"
    },
    "Giran": {
     "file": "Giran.json",
     "name": "Giran",
-    "sha": "3177c3ee248801ff0a405ca814f65c29ceacfca75177bc4e632918484b00b5ef"
+    "sha": "f492d2921a202685c9f6713090b999cc7525ab152b851e4f79c81b730ea15046"
    },
    "Stain": {
     "file": "Stain.json",
     "name": "Stain",
-    "sha": "fb2133a0d215a0aeec7b9a393aa15d643d2365299010be20f4f925573bfe859e"
+    "sha": "c6d35251e40b4607e2079f08b6b0eb485355a0880491a1a6872d54f91fa9a074"
    },
    "Gentle Criminal": {
     "file": "Gentle Criminal.json",
     "name": "Gentle Criminal",
-    "sha": "e89eb91594747541a76f182aed3dc8394773802ba725e6f507757edee8aadd72"
+    "sha": "a22a371ede374f0387c53a699471dc81ff3f632227d68c1ba5104426126efd2c"
    },
    "La Brava": {
     "file": "La Brava.json",
     "name": "La Brava",
-    "sha": "0fae64a0004db02965b5e61018c744fe4c19752e2589e2390ffe913cb12e3475"
+    "sha": "3e6604544d5eaf54fc33febdefe6abb9e160896f9c3dd3056ad274ff42782f67"
    },
    "Overhaul": {
     "file": "Overhaul.json",
     "name": "Overhaul",
-    "sha": "b54b0544443ac6ba346bc942131fbfd91333b3bbb9a78ecb834f6553e912d15c"
+    "sha": "1352a7eb5e1cf3351b107ff6df18bf8139b93f041a9acd10c7397cba235de786"
    },
    "Chronostasis": {
     "file": "Chronostasis.json",
     "name": "Chronostasis",
-    "sha": "37a65c61e6f067bfa73244690901afec679c913bc80774d5a714f03d1f66e4bd"
+    "sha": "ff2ab1c560cd42d79000c1ed51a197dfa3df8ed458f9eca2edb8bd4aad586a51"
    },
    "Mimic": {
     "file": "Mimic.json",
     "name": "Mimic",
-    "sha": "6140d93e95d2bb86fde45bb105120ee82d18fc4e1d9218ec789648691d122e01"
+    "sha": "bb01be7f816b4296382a069360a675eb0635728fd2696cebc60eb6437a3f0611"
    },
    "Rappa": {
     "file": "Rappa.json",
     "name": "Rappa",
-    "sha": "42b705483c55325c1ce3b51a745158605906a99c5dc480c21db8d97345290e77"
+    "sha": "907a8f2c0a96690e9a1c770f0ef7e60dfdf9c76c872ec0b280af16a4f4b73452"
    },
    "Tengai": {
     "file": "Tengai.json",
     "name": "Tengai",
-    "sha": "1ba5980cea0ab93a3acf13f0419c435327f838623ff713681d7524d126518478"
+    "sha": "7536f16aff76eb7aa6d49d15473828f376efd2b5f7c0512f104b3fab0215dec0"
    },
    "Shin Nemoto": {
     "file": "Shin Nemoto.json",
     "name": "Shin Nemoto",
-    "sha": "07f6bd02d85e71f0b0cec895e6b086757017f8cdd43d5941d891492dca88d86d"
+    "sha": "b6eb5cc05ff204cef0dc9bd2ce6cd5defc5e13d0a1bbdab526304e63fed32571"
    },
    "Yu Hojo": {
     "file": "Yu Hojo.json",
@@ -9714,32 +9714,32 @@
    "Soramitsu Tabe": {
     "file": "Soramitsu Tabe.json",
     "name": "Soramitsu Tabe",
-    "sha": "5167bd8bc4ce82725fcd8edee532a4c4b688ec2387723190d951167e56b4334e"
+    "sha": "771e7fdc1104e692d91613578523cd5be2808ae4aedcf1aec50f8cf5694bdc2e"
    },
    "Toya Setsuno": {
     "file": "Toya Setsuno.json",
     "name": "Toya Setsuno",
-    "sha": "177b227203006dcbb3487950e92ae8a019f79901879da1ef49deb6f2afb00490"
+    "sha": "b44434780aa795fe07f07ff44101d3d99ea1f0a1235916a99791f96541e60121"
    },
    "Deidoro Sakaki": {
     "file": "Deidoro Sakaki.json",
     "name": "Deidoro Sakaki",
-    "sha": "7450c1ac02d74367c97649144226d58d3e8e9be0d9a44ed60c33aadb734b9c75"
+    "sha": "790f48162128525a3276272fae0f915a78102ea9273326f24c6310d15167add3"
    },
    "Rikiya Katsukame": {
     "file": "Rikiya Katsukame.json",
     "name": "Rikiya Katsukame",
-    "sha": "7de32b18093fc4d991a2613dc9597a0c34c2b552b499693a0ea0cdd4caa83bb4"
+    "sha": "d07e62904ac610473ed733c32d44a098140cdd8b58411ebe811831b4a248b6c5"
    },
    "Rikiya Yotsubashi": {
     "file": "Rikiya Yotsubashi.json",
     "name": "Rikiya Yotsubashi",
-    "sha": "7f1eda1b72d6c865ea0e17138c75a39c8abbf89cbb2ec26d55df11081e5e0905"
+    "sha": "f8df72d39f09a18a5070052cf6a62b544f5629f5f25e459f7e07a7391003a44f"
    },
    "Chitose Kizuki": {
     "file": "Chitose Kizuki.json",
     "name": "Chitose Kizuki",
-    "sha": "7537c5fce3930eaf6e6db44705cdb38166f6be5b2eb1bde965934f0233c45713"
+    "sha": "220cd57470ca46069c38229cf648fd0b53a08c7a432910c47a8cff7bee00035a"
    },
    "Koku Hanabata": {
     "file": "Koku Hanabata.json",
@@ -9749,52 +9749,52 @@
    "Tomoyasu Chikazoku": {
     "file": "Tomoyasu Chikazoku.json",
     "name": "Tomoyasu Chikazoku",
-    "sha": "e92e7b5c295c80dedb4d51abf7a80a13f3c1da10856adc1f1f26e0a88117c2fe"
+    "sha": "085be473a55bc4e96dccff1cdaa59cf22b8b743c39a31997c9b06e2ff30a72e0"
    },
    "Geten": {
     "file": "Geten.json",
     "name": "Geten",
-    "sha": "f1659bf53a0d356eddd772ddf8b0e9ddd7679c6636ea679371ee7a724ff45dce"
+    "sha": "cced6d816121303df75d96153f5f81d90108ee927f3129fc809a2c34fe8f40fd"
    },
    "Inasa Yoarashi": {
     "file": "Inasa Yoarashi.json",
     "name": "Inasa Yoarashi",
-    "sha": "0a9b65451b25cf6839e780963997711d032a2370d1194d3aac483e10259f6222"
+    "sha": "5d7118d1e3d6c2c00b0adb61a239ba220efb2c8438965cdba12934433aa3eaaa"
    },
    "Seiji Shishikura": {
     "file": "Seiji Shishikura.json",
     "name": "Seiji Shishikura",
-    "sha": "06cf9edf833f475b586079949dce70f95137d2c0efcc54d21d6beba1116d8f81"
+    "sha": "403d03570f4758d276505620653844dc784d095d0d5695a16fd61222f13519f9"
    },
    "Camie Utsushimi": {
     "file": "Camie Utsushimi.json",
     "name": "Camie Utsushimi",
-    "sha": "76d441b93377dc537b37d050137d14d17c540547b54f426a27a0b7e4a65c5ab2"
+    "sha": "53f545bed3c60de0bfeb4203e7f8cd6ab4fc6259369a2c779d30de5b2d531598"
    },
    "Nagamasa Mora": {
     "file": "Nagamasa Mora.json",
     "name": "Nagamasa Mora",
-    "sha": "abea613eb031480da1704fec19021466bcf249c0aaf5e83ec46a836794ca2fab"
+    "sha": "7261a343b920b4aa39125193ec139c5b2a9d92af5bafaa8474852c167744a9f6"
    },
    "Yo Shindo": {
     "file": "Yo Shindo.json",
     "name": "Yo Shindo",
-    "sha": "f8170fbfd64a50c4593e06d47a96c0a17f4bf892e6cc161c8db94579f540959c"
+    "sha": "2e5b9c4dacab5c8abaebe904bfbd830b198c857efaa818ca80f241b3cee537eb"
    },
    "All Might (Retired)": {
     "file": "All Might (Retired).json",
     "name": "All Might (Retired)",
-    "sha": "76e39e17133a10298492cb1889d5941a4b022decee41e234ff74fa1465090e5f"
+    "sha": "356af5837925f016e74defa07ac310844b5bf45f48bdb25fb483efca2b9dcb58"
    },
    "Star and Stripe": {
     "file": "Star and Stripe.json",
     "name": "Star and Stripe",
-    "sha": "20c785cb01f069e2260578866a7d5634fa69432a77cd790826015dac8792d6fd"
+    "sha": "f01b11b720a144c103c1abe945f7e831656e06eb4bd8338d7991c1e5ed8dc73f"
    },
    "Lady Nagant": {
     "file": "Lady Nagant.json",
     "name": "Lady Nagant",
-    "sha": "4e83780bb287da17b23f9bccc187b7b4e990ee9b91f3f37ac069157a95f5730e"
+    "sha": "3dceeeff9d3f4b5195be2f8751b06f8d9355614ba981c504ca792c6d257470a3"
    },
    "Dictator": {
     "file": "Dictator.json",
@@ -9804,32 +9804,32 @@
    "Kunieda": {
     "file": "Kunieda.json",
     "name": "Kunieda",
-    "sha": "249d09dfaee2d584478072af7e536894310c5ba242bd1811bef325aabef56b47"
+    "sha": "79d717e506031ad59d936bf37a41a47e5b01b3ea279648658ef12fa98eed2eff"
    },
    "Gashly Eijiju": {
     "file": "Gashly Eijiju.json",
     "name": "Gashly Eijiju",
-    "sha": "13b47237f6796cabe74a554bac89877de6248cdac15efd0503aed653c96b29ca"
+    "sha": "ef30d041b543dbb5722e9a733ee598690fd772cbf5d173e17a5e162abc922f08"
    },
    "Takaie Kanigumo": {
     "file": "Takaie Kanigumo.json",
     "name": "Takaie Kanigumo",
-    "sha": "359c23789199a352c2aab694a0ad4866b73f737f0302dea724765a10c79d29fe"
+    "sha": "c487e19e6def87f6355d151ddc9df89183b9a59ece52d72daeb64769f784e4c0"
    },
    "Wash": {
     "file": "Wash.json",
     "name": "Wash",
-    "sha": "cc2aca0be32568ebfb2bd299230c946fa856067d14a710b9b15394fecc842f65"
+    "sha": "31b40f818eaa6aa9e54ea5feb3dbde96db4325cfcfcafc51e1abd133eed77406"
    },
    "Shishido": {
     "file": "Shishido.json",
     "name": "Shishido",
-    "sha": "b3689b8b1806016dae34b2e162de980595fef65f6a06cdca9c1b595727383034"
+    "sha": "355bcc31b6de2f7904b2a03b379042daad81728bbcbc02320487564488ba36cd"
    },
    "Onima": {
     "file": "Onima.json",
     "name": "Onima",
-    "sha": "4167bb89aaf40a4ba9f9c54f84f33f4f2e1dbbe222494ac04a4c032d3b495026"
+    "sha": "1efded1cd0dcc5de5d5b2824098e1738c9f7a88baaa5fcc06deb09eeb867b62d"
    },
    "Kido": {
     "file": "Kido.json",
@@ -9839,72 +9839,72 @@
    "Gori": {
     "file": "Gori.json",
     "name": "Gori",
-    "sha": "6e9031010a85f6e2c45a028fc8770e788c247465afaf3857c0b0838641f6106c"
+    "sha": "7653f66cdeb0c00f97ac47528b8a5fa5a1f1a47a0cbe63d93953000f6026df9c"
    },
    "Ryu Yoshida": {
     "file": "Ryu Yoshida.json",
     "name": "Ryu Yoshida",
-    "sha": "2d4a46d8db5eb54dcdde22d70d6a6467569150d9f5f6db61c75a390f4fd49903"
+    "sha": "8c595283e51a113a131e35f2dc15521e9a7933931f1c24027918b6bb5de84c94"
    },
    "Sirius": {
     "file": "Sirius.json",
     "name": "Sirius",
-    "sha": "7ec797449ddc5139c61f4087225b3156f24e7f6deb1499126d3cb05f3855a3c7"
+    "sha": "f57cc5f8b3916ae671511a39f30e0abab5ff836d1dd2eae2534410294fb3cacc"
    },
    "Yuyu Haya": {
     "file": "Yuyu Haya.json",
     "name": "Yuyu Haya",
-    "sha": "e00928e3ad5f712c3ff50e4c7188a2515d844411cddd31547f93cd801539fa0f"
+    "sha": "f45b945145bb7c683505f607c27d2b626bfc5cd21075fb131caf12184aaceb1d"
    },
    "Futo Nagashira": {
     "file": "Futo Nagashira.json",
     "name": "Futo Nagashira",
-    "sha": "6499583c2b8a30e7bde2fc725de832c97bb1463774a4a932ac38e602402a224b"
+    "sha": "4bd6033f3368cf92b55d3f9b9b3f9ca3b8acb7151ff117a961378463af88e5fe"
    },
    "Tatami Nakagame": {
     "file": "Tatami Nakagame.json",
     "name": "Tatami Nakagame",
-    "sha": "39c7f01057bffdcca0264b56cd7566eccc05846268c1648d38dc6d4daba13809"
+    "sha": "fbd869d91962771704cd5bbe1ef567b50d733ca8149b9c05e4d96cb44eb26835"
    },
    "Ethan Drive": {
     "file": "Ethan Drive.json",
     "name": "Ethan Drive",
-    "sha": "3867a61f14ba830725c927181a805ef21e1032449d33a1ea7378e77bf3ec5dd6"
+    "sha": "fcd6bf14463b12bc7eb13697e35688a8286f670cb0bcd6e734ca37315255403f"
    },
    "Moko Tamashi": {
     "file": "Moko Tamashi.json",
     "name": "Moko Tamashi",
-    "sha": "8fa93af0d08a6ad24f50ebd8fd5d6a1caf47e52e003e39926eb950567a76edf6"
+    "sha": "93f0236189f905f8fdbfaa290f0b8736b6709f22f43da64175c1474ac41dc628"
    },
    "Tamashiro": {
     "file": "Tamashiro.json",
     "name": "Tamashiro",
-    "sha": "f412b672d2ffa79e36f4d8afbfb5aba645eab292d2d9a09403fa25363c1bf376"
+    "sha": "92b1e9c7daae1b48fb7dbefc7eec74786ce125b56cf7bc95e117aed95f5aa4b9"
    },
    "Komari Ikoma": {
     "file": "Komari Ikoma.json",
     "name": "Komari Ikoma",
-    "sha": "9902356db5dbf8047037844c355fed13be4c07e0c9f0c33cc28eb1ff37e17887"
+    "sha": "5209e2e19cf2ecca962eb0b8a3847a72aade7e758475e967063a67bce3096d18"
    },
    "Koki Terumoto": {
     "file": "Koki Terumoto.json",
     "name": "Koki Terumoto",
-    "sha": "bfdb1be9e108d9c9ca7ea84f301f45cd614dff1b419082a3778764874ef46bcb"
+    "sha": "17c690f6a5748063c9a0d715a035769319ab4311f4508e3285bc53f02c347066"
    },
    "Dai": {
     "file": "Dai.json",
     "name": "Dai",
-    "sha": "89d7cd31c9afea4b63fd7cf47e11cbd5a91d22214c535c97a55a0ca347c9083d"
+    "sha": "ba2077cbfd2c9384bc0a9a3be612e417b7d84cde50c5a4225727d86bf1dcd043"
    },
    "Slidin' Go": {
     "file": "Slidin' Go.json",
     "name": "Slidin' Go",
-    "sha": "800d66b132de5e5f58fa9abe696f17f9a4358da21b48f2e27d905ac83ef51d69"
+    "sha": "9b369aece302f5aa7e7b16e21eab45d2650b1ceea5b0e40208bc855c3a0789ba"
    },
    "Starservant": {
     "file": "Starservant.json",
     "name": "Starservant",
-    "sha": "c17912980fbe1ae00efa4e0b5e689069bf501a3c0676ceedfc3fee011bfa8920"
+    "sha": "fffb1ce8fa3c5b31db1702a446230c72b0834def869d98ad2a3c563aa26d979c"
    },
    "Ending": {
     "file": "Ending.json",
@@ -9914,37 +9914,37 @@
    "Mr. Aoyama": {
     "file": "Mr. Aoyama.json",
     "name": "Mr. Aoyama",
-    "sha": "94de8cf7970216ae7b3b0979dfa1cf1ae7829c5fe69769725e787a074117f1f6"
+    "sha": "1b345e8c1b2f564f8375dcda570b65a3d478cc655334cbe5912491f10ea4b50a"
    },
    "Mrs. Aoyama": {
     "file": "Mrs. Aoyama.json",
     "name": "Mrs. Aoyama",
-    "sha": "72d4e1a097eb8d8950fa3c9f48bc3e5d077e06ec95e3149ae40a31fd7dce6e6b"
+    "sha": "4a35080ca842cf62e848460a924b0a6605c81bfb8ee52f71c1cbe3051c75797b"
    },
    "Toshinori Yagi": {
     "file": "Toshinori Yagi.json",
     "name": "Toshinori Yagi",
-    "sha": "4ebd1c57f923d84892541bd38d59ae66f0954d15a9d6c3ff5cec8cb467fbdc86"
+    "sha": "c9940ef240c55351fa12add423fda690381fa1456b28929fff2c67454797ebf6"
    },
    "Dark Shadow": {
     "file": "Dark Shadow.json",
     "name": "Dark Shadow",
-    "sha": "33422db0ef605fb6d5d616cc68d8c6c8cc8d15c3f811c342a1c5594e8b92cdde"
+    "sha": "649b073fc1b6429738f30c8f911105901b445fa83293ba8405efb0077b7e2eca"
    },
    "Dark Shadow (Festival Arc)": {
     "file": "Dark Shadow (Festival Arc).json",
     "name": "Dark Shadow (Festival Arc)",
-    "sha": "9a47dd027025aa41360942e5ae8690a5474d4aa4810e0799dc948c931b177af1"
+    "sha": "70f52636e5c49f47dfceb053dec1cc09ae8dbebcea61cd56a3016067ccb3982b"
    },
    "Dark Shadow (Summer Arc)": {
     "file": "Dark Shadow (Summer Arc).json",
     "name": "Dark Shadow (Summer Arc)",
-    "sha": "631517bef8cb1826113765039e02388cf80cbd204704da976f229abe2938570a"
+    "sha": "a4a6ac29b37d0eedd1928bb8acb999e403f2a2e0237852e0c1d60fdd81b5dc67"
    },
    "Dark Shadow (License Arc)": {
     "file": "Dark Shadow (License Arc).json",
     "name": "Dark Shadow (License Arc)",
-    "sha": "4be23ffec4c37e412e3b1f27fa29e298b9d2760a2fb7f2b79509bd465a8e6756"
+    "sha": "383495924f4ecf23c667d51497df8085259d49bb850ef29dfc02a69945b4070d"
    }
   },
   "parties.narrativeEvents": {
@@ -9956,12 +9956,12 @@
    "usj_attack": {
     "file": "usj_attack.json",
     "name": "The USJ Attack",
-    "sha": "f83866ba204e0e75986e50b194e74f722035fa595c5f3f414f3b4a66a049e456"
+    "sha": "fc40b324169121fbcadb2007d776309920ac8d947497a040c3905ba8a5cd8654"
    },
    "sports_festival": {
     "file": "sports_festival.json",
     "name": "The U.A. Sports Festival",
-    "sha": "389b8ba4011985254f00690fc2e65b91c366e8c5e330798060a2d9a40c816a11"
+    "sha": "11efadd2c010c6cf06afc5f238b7c8a17b79ebbc4fbdcd1f7b17ade69933a2db"
    },
    "hero_names": {
     "file": "hero_names.json",
@@ -18991,6 +18991,11 @@
    }
   },
   "triggerDefinitions": {
+   "Day Plan: day 3 [random]": {
+    "file": "Day Plan_ day 3 [random].json",
+    "name": "Day Plan: day 3 [random]",
+    "sha": "11d6135701758687ebe5fb0a405c8aa4fa278f2e1f58956fe27de39563a04d32"
+   },
    "Clock: native sync": {
     "file": "Clock_ native sync.json",
     "name": "Clock: native sync",
@@ -19164,7 +19169,7 @@
    "Battle Trial: lottery": {
     "file": "Battle Trial_ lottery.json",
     "name": "Battle Trial: lottery",
-    "sha": "c0465da0ebf5fecfef8ad982a12d2585d5eb8d4be3aea83082b6d27ecdaaa3bf"
+    "sha": "711c04526af3569812167ca9f5a744bdc83b6fafae9d978f22bb9133d8d4acb8"
    },
    "Companion: Dark Shadow": {
     "file": "Companion_ Dark Shadow.json",
@@ -19374,7 +19379,7 @@
    "Festival: the day's schedule": {
     "file": "Festival_ the day's schedule.json",
     "name": "Festival: the day's schedule",
-    "sha": "ac4587c5341d893c4ad6eccd5709caa669d924d99e1eaa62e34f2f3e94f93cf5"
+    "sha": "57731a043ee4bbc61f1a2d4d6aefcc71f3bb84cce94dcf283a31be2c66209a72"
    },
    "Money: Student Allowance": {
     "file": "Money_ Student Allowance.json",
@@ -19399,7 +19404,7 @@
    "One For All: stage Full Cowl 5%": {
     "file": "One For All_ stage Full Cowl 5%.json",
     "name": "One For All: stage Full Cowl 5%",
-    "sha": "d3e278f25030200a8d4a9cb0ca57af14435605dbd058ba8ad4d6b7d142cde890"
+    "sha": "f23da6ef3c0bed5c2df20a1625d392c71fd2ba51154fb986be89c04f9c46af3f"
    },
    "One For All: stage Full Cowl 8%": {
     "file": "One For All_ stage Full Cowl 8%.json",
@@ -19434,7 +19439,7 @@
    "One For All: stage Full Cowl 45%": {
     "file": "One For All_ stage Full Cowl 45%.json",
     "name": "One For All: stage Full Cowl 45%",
-    "sha": "5cb226e38310e98ef320dd28ca34dc8b1295f632004d63920df616abe366733e"
+    "sha": "9f54e19cd0d2adcef23ac33494731daa09def8b6cbc7e72d0ddc1edcc944c729"
    },
    "One For All: Izuku elsewhere": {
     "file": "One For All_ Izuku elsewhere.json",
@@ -19455,6 +19460,21 @@
     "file": "One For All_ no control yet.json",
     "name": "One For All: no control yet",
     "sha": "a5e7645b365b9b078eae8241f27d3d8794e200e66e41567b4f85bcddc1afe259"
+   },
+   "Special Moves: the player's name": {
+    "file": "Special Moves_ the player's name.json",
+    "name": "Special Moves: the player's name",
+    "sha": "845fd735a70702c2a6f1228b01a3ed4e38c760382e3d315893c515d0bd6a58a2"
+   },
+   "One For All: stage Full Cowl 30%": {
+    "file": "One For All_ stage Full Cowl 30%.json",
+    "name": "One For All: stage Full Cowl 30%",
+    "sha": "9faa0c09e366987abcdf079434e7517fc99f7d20cb03ef64757bc4e1838d1199"
+   },
+   "Canon: League attack before the USJ": {
+    "file": "Canon_ League attack before the USJ.json",
+    "name": "Canon: League attack before the USJ",
+    "sha": "71598ffac8c480e5bdb74c4c4a918be02891645681cc631e5886b55868957bf8"
    },
    "Clock: Start": {
     "file": "Clock_ Start.json",
@@ -21016,6 +21036,26 @@
     "name": "Campus Schedule: campus",
     "sha": "96ee3ce59bcb8518ae5cb0f05f9a24d178eab484e3472ff56828501ff3ea22c2"
    },
+   "Class Roll: classmates in the scene": {
+    "file": "Class Roll_ classmates in the scene.json",
+    "name": "Class Roll: classmates in the scene",
+    "sha": "58bddcfe707fdf987fdedfec0197813e30b8ffaad329dece9ee439a5e050971c"
+   },
+   "Class Roll: more classmates 1": {
+    "file": "Class Roll_ more classmates 1.json",
+    "name": "Class Roll: more classmates 1",
+    "sha": "31415cdd65852a61e86a7153a28e7d502d8c99d6105b4b606a214d8ca00380c5"
+   },
+   "Class Roll: more classmates 2": {
+    "file": "Class Roll_ more classmates 2.json",
+    "name": "Class Roll: more classmates 2",
+    "sha": "4f9c8c271ae4ee0539aedf38aa413119e73f006c1d3dded28dc8cf2a9dba0612"
+   },
+   "Scene: who left": {
+    "file": "Scene_ who left.json",
+    "name": "Scene: who left",
+    "sha": "ea50f2f184e1e614b858a22be4fea19fed1a56cef082f9c3cd3cc842837a4507"
+   },
    "Place Note: League Hideout Bar (before the USJ)": {
     "file": "Place Note_ League Hideout Bar (before the USJ).json",
     "name": "Place Note: League Hideout Bar (before the USJ)",
@@ -21099,42 +21139,42 @@
    "Portrait Swap: tenya_iida_hosu_injury": {
     "file": "Portrait Swap_ tenya_iida_hosu_injury.json",
     "name": "Portrait Swap: tenya_iida_hosu_injury",
-    "sha": "d86b075ba164438a89f2e8b2c4aebf3fda52d0bc0f05f5a041037ab4d392d8eb"
+    "sha": "4b02d291a6836325c14e7795948a8fddb3d309c446c58ad9073cabe16b99beb3"
    },
    "Portrait Swap: tenya_iida_hosu_injury ends": {
     "file": "Portrait Swap_ tenya_iida_hosu_injury ends.json",
     "name": "Portrait Swap: tenya_iida_hosu_injury ends",
-    "sha": "4bd06a58eaab5667ce1eac9a34dbf5cc2579d0c896619a8efa93703b8a3cad8c"
+    "sha": "a1dcafa3b3e390de3f027c0c1cb8cefc18e71358ab6fdc7d0805ef7fcb7bf369"
    },
    "Portrait Swap: tensei_iida_after_stain": {
     "file": "Portrait Swap_ tensei_iida_after_stain.json",
     "name": "Portrait Swap: tensei_iida_after_stain",
-    "sha": "6988ffbd898b5441388e53e989bcd69434cf9e8fb1c4620737938b15426c6ad7"
+    "sha": "38e9e738030956108463ed2ddc3b4f6b813e5330f39163fa3cbaafda1fb35de8"
    },
    "Portrait Swap: gran_torino_after_kamino": {
     "file": "Portrait Swap_ gran_torino_after_kamino.json",
     "name": "Portrait Swap: gran_torino_after_kamino",
-    "sha": "cdbe506e84a0e6894c5d778b05f41cc3b5bef153923c0aef7d71d3eaddca5f08"
+    "sha": "e86268107fb5b050cdc2b49b5e0132172f92f148d57d82b873aea27e6634de7d"
    },
    "Portrait Swap: gran_torino_after_kamino ends": {
     "file": "Portrait Swap_ gran_torino_after_kamino ends.json",
     "name": "Portrait Swap: gran_torino_after_kamino ends",
-    "sha": "461daec4ad6a6c19e20f85eebbc5336d34e067030dfa229dc4737113c164c3e3"
+    "sha": "7f9ea5001269dd495bf92f052c77ed5aed46f6801a5732707426bd58cdf7f506"
    },
    "Portrait Swap: endeavor_scarred": {
     "file": "Portrait Swap_ endeavor_scarred.json",
     "name": "Portrait Swap: endeavor_scarred",
-    "sha": "18516eb3b9d6398bf105407f465a7b2602ce3c0dcfb394402181d355b7ee9612"
+    "sha": "c0b3decdb231e3293a4f52d3faec8e6107d333e313839c068a53118b9a38c5b1"
    },
    "Portrait Swap: shota_aizawa_after_war": {
     "file": "Portrait Swap_ shota_aizawa_after_war.json",
     "name": "Portrait Swap: shota_aizawa_after_war",
-    "sha": "2173c6323773bf864196fb310064685c679a3b4b0e44e9c5d50911002b721d2b"
+    "sha": "eb4955c34a0ba212439bdc5e3df59cf6b3c26b071137e71bb66984ff51cde6f7"
    },
    "Portrait Swap: eri_smiling": {
     "file": "Portrait Swap_ eri_smiling.json",
     "name": "Portrait Swap: eri_smiling",
-    "sha": "a0a01f4b50020bfa5ec5977b9838330fd4b2b4c59f1c80a7fe53020fabb7bd3a"
+    "sha": "a42b85e1a604a308e3f58e2b8ddbf4435bda4ed464a28ba8467d0fdcd91b21d9"
    },
    "Portrait Swap: shota_aizawa_bandaged_after_usj": {
     "file": "Portrait Swap_ shota_aizawa_bandaged_after_usj.json",
@@ -21144,67 +21184,67 @@
    "Portrait Swap: shota_aizawa_bandaged_after_usj ends": {
     "file": "Portrait Swap_ shota_aizawa_bandaged_after_usj ends.json",
     "name": "Portrait Swap: shota_aizawa_bandaged_after_usj ends",
-    "sha": "5120091cdbb64f3b77f32fbdaf7d38a318686df1a83faf69121bc95eae7e4847"
+    "sha": "80140b0291a5730268105a68173e1c39e89629f7255880a439487b13c446aead"
    },
    "Portrait Swap: izuku_midoriya_festival_injury": {
     "file": "Portrait Swap_ izuku_midoriya_festival_injury.json",
     "name": "Portrait Swap: izuku_midoriya_festival_injury",
-    "sha": "0dd856f8603ac34d6b05f17d55ded804ae09cbd3f050ad1d894b85adade28df2"
+    "sha": "025517a48b09aa92ef66b0a152bc1436073e3fcb5d4b957f488ca7d15c42db7f"
    },
    "Portrait Swap: ochaco_uraraka_festival_injury": {
     "file": "Portrait Swap_ ochaco_uraraka_festival_injury.json",
     "name": "Portrait Swap: ochaco_uraraka_festival_injury",
-    "sha": "a03c7d84505249a85477b215e481ab1d4006aace5522b30381260691f8158388"
+    "sha": "12ddff31ba0324afa29e6797433380269b9e6626573916f906af237e169556ed"
    },
    "Portrait Swap: izuku_midoriya_hosu_injury": {
     "file": "Portrait Swap_ izuku_midoriya_hosu_injury.json",
     "name": "Portrait Swap: izuku_midoriya_hosu_injury",
-    "sha": "311e6669890410be572419fc38d975b31d8202f51bf895e65eae755a173a12a6"
+    "sha": "9ff5fcdfdc58de81c2b5bb79eaea6b7991d8470d513ae0ee1b33aecd8a2d109c"
    },
    "Portrait Swap: shoto_todoroki_hosu_injury": {
     "file": "Portrait Swap_ shoto_todoroki_hosu_injury.json",
     "name": "Portrait Swap: shoto_todoroki_hosu_injury",
-    "sha": "c1808dfa6eba535e60a51070ebf2789765d1b76f08de9a48f3df9f2512c714ee"
+    "sha": "2f9c61d6a44fcc1eeb9e97097f981379c41ba4633e551d810567d1f238b3747f"
    },
    "Portrait Swap: izuku_midoriya_camp_injury": {
     "file": "Portrait Swap_ izuku_midoriya_camp_injury.json",
     "name": "Portrait Swap: izuku_midoriya_camp_injury",
-    "sha": "5f5b67a40bca9d7e0be8e44e3e0a10e4189ad730c1c5c3f219ca921685fbdf8b"
+    "sha": "bcc7d0271469ccb1cefeb08e195c07d5e413a303a16f157781594298756c6db1"
    },
    "Portrait Swap: momo_yaoyorozu_camp_injury": {
     "file": "Portrait Swap_ momo_yaoyorozu_camp_injury.json",
     "name": "Portrait Swap: momo_yaoyorozu_camp_injury",
-    "sha": "2827a3ff53898447fda259f1ff58625c17c50798e95e6657a60066e2c4629340"
+    "sha": "2cf2c49e0c9f96362b218477a29a68cd8eb5d73c93f92ae725c167c4d0b77b9a"
    },
    "Portrait Swap: mezo_shoji_camp_injury": {
     "file": "Portrait Swap_ mezo_shoji_camp_injury.json",
     "name": "Portrait Swap: mezo_shoji_camp_injury",
-    "sha": "aaf11b9b0311126b28765fc2ee5edae61071529f3e314035fcd05180c95c6f6e"
+    "sha": "4af95578c26f432cba1b7646f83c9bd93fe6bd0be3445f636e83419b090c42e7"
    },
    "Portrait Swap: yosetsu_awase_camp_injury": {
     "file": "Portrait Swap_ yosetsu_awase_camp_injury.json",
     "name": "Portrait Swap: yosetsu_awase_camp_injury",
-    "sha": "bd21a2fc321f59ea8f896468328c30f697335b03cd88b8aa70633814ca8e2269"
+    "sha": "40f2ef54c7178ae9c04c86e16f76c03e0e2a48994a469d770d2a71902ab4bbac"
    },
    "Portrait Swap: katsuki_bakugo_after_kamino": {
     "file": "Portrait Swap_ katsuki_bakugo_after_kamino.json",
     "name": "Portrait Swap: katsuki_bakugo_after_kamino",
-    "sha": "31fefe7aca0bc357ffa4939dc0a1edf35a8d4c9ccd7582b812ab7384dd4fda79"
+    "sha": "e3afb12c12837f4f9ed2d38b932ecf0a4334688670a55e879852a0ec0bd844d9"
    },
    "Portrait Swap: eijiro_kirishima_raid_injury": {
     "file": "Portrait Swap_ eijiro_kirishima_raid_injury.json",
     "name": "Portrait Swap: eijiro_kirishima_raid_injury",
-    "sha": "c255bcbd9c103d1bd31d86ce7db6c41c55986a5774587ec217e0a30b5c11a722"
+    "sha": "2ede5eccd446feddfc36868e06d0368ae685c5376dc98c7133f4a7069d815b44"
    },
    "Portrait Swap: izuku_midoriya_raid_injury": {
     "file": "Portrait Swap_ izuku_midoriya_raid_injury.json",
     "name": "Portrait Swap: izuku_midoriya_raid_injury",
-    "sha": "e32814abdea8dfa587a0e5335d40568993daca4ea5d2b6f1facd36a0b0b44cb4"
+    "sha": "1524b3036c017c10c45dab58572e311c10f26b86f271354fd7a57ba55a0bd225"
    },
    "Portrait Swap: mirio_togata_after_raid": {
     "file": "Portrait Swap_ mirio_togata_after_raid.json",
     "name": "Portrait Swap: mirio_togata_after_raid",
-    "sha": "71930fecaca86d44cca5d11369fd3469b2f10e3b3e9dff2a97ab85fd2b4883cd"
+    "sha": "28b6acb1a69b13f9e697cf7da05299962c4684df63b55d6126cf21228bb4093f"
    },
    "Portrait Swap: mirio_togata_after_raid ends": {
     "file": "Portrait Swap_ mirio_togata_after_raid ends.json",
@@ -21214,337 +21254,337 @@
    "Portrait Swap: tamaki_amajiki_raid_injury": {
     "file": "Portrait Swap_ tamaki_amajiki_raid_injury.json",
     "name": "Portrait Swap: tamaki_amajiki_raid_injury",
-    "sha": "a0f845f1e31a944400546f989264db651706fa562f9fae61daac68b3d5582c0a"
+    "sha": "cae6b917b208d721a2a705ab5462e426aff4cf2058741f3b9286238807f3f7de"
    },
    "Portrait Swap: tamaki_amajiki_raid_injury ends": {
     "file": "Portrait Swap_ tamaki_amajiki_raid_injury ends.json",
     "name": "Portrait Swap: tamaki_amajiki_raid_injury ends",
-    "sha": "6dbdd8796a8633e465a797bc789a4d36b2f23ed85f26552310ff5ddc2e050272"
+    "sha": "abd0137d1b82e680ce15757f70f27f2b9068ce655c1043823e44b85ed6473207"
    },
    "Portrait Swap: izuku_midoriya_war_injury": {
     "file": "Portrait Swap_ izuku_midoriya_war_injury.json",
     "name": "Portrait Swap: izuku_midoriya_war_injury",
-    "sha": "25ffa2a6aa6331c0090b1e25cfe76539aaf97c23c9a881f51ab4c3bbe3fb28f2"
+    "sha": "0293b86d12b1d4d69b32959339beaf9e9f12d9eabd1afe49f0574cbbd357e4fc"
    },
    "Portrait Swap: katsuki_bakugo_war_injury": {
     "file": "Portrait Swap_ katsuki_bakugo_war_injury.json",
     "name": "Portrait Swap: katsuki_bakugo_war_injury",
-    "sha": "9fa7e523121971b66842254bfb17b515ce86c438dc60ece900232cab409481e7"
+    "sha": "3d7e8d125c774664db1f10e07a6c3de0ed7e399b6b07fdd6b8729258141c17f2"
    },
    "Portrait Swap: fumikage_tokoyami_war_injury": {
     "file": "Portrait Swap_ fumikage_tokoyami_war_injury.json",
     "name": "Portrait Swap: fumikage_tokoyami_war_injury",
-    "sha": "1d6911938ba2d623984eceabc2c95fd0dddbbac4cad3171e345bcc837225d820"
+    "sha": "0554352a802461ee178784bf070de8ec41564a3f72d15d41dbce9b206b095038"
    },
    "Portrait Swap: izuku_dark_hero": {
     "file": "Portrait Swap_ izuku_dark_hero.json",
     "name": "Portrait Swap: izuku_dark_hero",
-    "sha": "c3591007d64ce956bd4e78b3b54d95148b5291c4f415c74585e97db613f6702f"
+    "sha": "8dd050193e158f44ea3a3405da72d837cc009ac12e07708274ff8676f69c4cb7"
    },
    "Portrait Swap: izuku_zeta": {
     "file": "Portrait Swap_ izuku_zeta.json",
     "name": "Portrait Swap: izuku_zeta",
-    "sha": "9f37ad64844183acfcbc883ec8487dfefbdb3333f22066c269af4e6555a8eff6"
+    "sha": "e88b882744002a5a9d0130b4481100d531112ec10a7e080cbd2c2ba25a60e03c"
    },
    "Portrait Swap: izuku_aftermath": {
     "file": "Portrait Swap_ izuku_aftermath.json",
     "name": "Portrait Swap: izuku_aftermath",
-    "sha": "9776d82ed1ac7d0a1604352edbafa6b3e61f2f5b301429e4ccaba18452db1bdf"
+    "sha": "2ad6521c6abb06306d1a30b313572fd732a4a427066866cf04724df8a92df1aa"
    },
    "Portrait Swap: katsuki_final_war": {
     "file": "Portrait Swap_ katsuki_final_war.json",
     "name": "Portrait Swap: katsuki_final_war",
-    "sha": "68f7e63e8a3432805bb8339b9608935f53dbd995cc999919d4310e8f042fb33b"
+    "sha": "10093a0f534fb2ac5ca895a6cd48f2bcdffb33d1430a3fc747cb788f7a49dded"
    },
    "Portrait Swap: katsuki_aftermath": {
     "file": "Portrait Swap_ katsuki_aftermath.json",
     "name": "Portrait Swap: katsuki_aftermath",
-    "sha": "924a2b09cac19492a24c9cafaa217474574bff5c381a3d945150e6ff0c9a3444"
+    "sha": "5fb2944607d3c395d337780c7c8357e9b7303189733473fc643c51cf40e0830b"
    },
    "Portrait Swap: shoto_gamma": {
     "file": "Portrait Swap_ shoto_gamma.json",
     "name": "Portrait Swap: shoto_gamma",
-    "sha": "d24444889674a89f312e7c2e1ee97412216da47db86b72fcd212de5e10b66816"
+    "sha": "c1f909c23a00afe033366a6a8516d07aedacb467b66b8e301d22d9014a48fa19"
    },
    "Portrait Swap: kyoka_prosthetic_ear": {
     "file": "Portrait Swap_ kyoka_prosthetic_ear.json",
     "name": "Portrait Swap: kyoka_prosthetic_ear",
-    "sha": "51499d89cc269348b9f0eb96c2f46943e7ac3a854b482af8a970907cf6ca9c46"
+    "sha": "6084d2155929d66a0f9a598b79d38bc4312d5a2edc4bef28d2788f870290cc70"
    },
    "Portrait Swap: denki_post_war": {
     "file": "Portrait Swap_ denki_post_war.json",
     "name": "Portrait Swap: denki_post_war",
-    "sha": "e0b4ccbb65ad168f06fca71ad76e5405d6deca50ac3ecf1b18c011df41b9e3a6"
+    "sha": "983e45d1e037ad5185d4270107ba63b7e3e6c2d56a20288d792c9cc3697256ed"
    },
    "Portrait Swap: mezo_unmasked": {
     "file": "Portrait Swap_ mezo_unmasked.json",
     "name": "Portrait Swap: mezo_unmasked",
-    "sha": "5c8ee428a4c4d9f9d1f54c72d20fb14d64d4147e57e2e41c118d7924efafc8b6"
+    "sha": "cfbfe9089c83ad7def637f35f37133181afd20e2010d82b8b3d2b26b7aaf9bd7"
    },
    "Portrait Swap: mina_horns": {
     "file": "Portrait Swap_ mina_horns.json",
     "name": "Portrait Swap: mina_horns",
-    "sha": "bed61b35d940cd0e0c9ea899eaa0208f7402cc74350ba346eeb37184740c175d"
+    "sha": "994a05fb6c21c84e7bb56a0ddcd81bb157ba98e7a9593deadf72d600b6b22f92"
    },
    "Portrait Swap: koji_horns": {
     "file": "Portrait Swap_ koji_horns.json",
     "name": "Portrait Swap: koji_horns",
-    "sha": "fa60bb3796f47cf8012bd08db9872de505858df496bc61b803dcb1b6844432c3"
+    "sha": "75e7f6869317d505b2c13b79f32504751a83244a8d7be9911adba8df3360eed2"
    },
    "Portrait Swap: yuga_black_jacket": {
     "file": "Portrait Swap_ yuga_black_jacket.json",
     "name": "Portrait Swap: yuga_black_jacket",
-    "sha": "d25f33c0489b7aa3a0746ff564ba6e5b3ad7ffcd4e8370ab5cb7ae4e80be6a23"
+    "sha": "59bb767271b601642132127bf8c230044b11b2f773a78151c7e5467a0c8b0dd0"
    },
    "Portrait Swap: hitoshi_costume": {
     "file": "Portrait Swap_ hitoshi_costume.json",
     "name": "Portrait Swap: hitoshi_costume",
-    "sha": "3122dad8e4cedf9755b5e3128954fafa748da5cad75f969f19daea1bffd06f07"
+    "sha": "e8466b5ffb4a47047c7c0b7e956767cef361b6f3995bab95da610c70558be0b3"
    },
    "Portrait Swap: mirio_final_war": {
     "file": "Portrait Swap_ mirio_final_war.json",
     "name": "Portrait Swap: mirio_final_war",
-    "sha": "64e8aa651f71be6f4bd121b623fdaad850dfd8337e9bf5c51a2e33c905ddf613"
+    "sha": "0f54174044ba42e4a84c4470faf9a93f51f80251cd9366a25eb2d53eb53fefe5"
    },
    "Portrait Swap: nejire_short_hair": {
     "file": "Portrait Swap_ nejire_short_hair.json",
     "name": "Portrait Swap: nejire_short_hair",
-    "sha": "93f0d04b007ef7d0a4f54b5971b952e13683aa15ed69081e3ba8a0bb58883670"
+    "sha": "5d7a8c0f523c467ea11c4ed78077e81836e6f85cf42018cd929200e8cf112498"
    },
    "Portrait Swap: aizawa_eyepatch": {
     "file": "Portrait Swap_ aizawa_eyepatch.json",
     "name": "Portrait Swap: aizawa_eyepatch",
-    "sha": "5e6bc366ba814dac625ab1d754815e09e7f3bbccde042f30d2503285fbe6d841"
+    "sha": "341e3a78819e117a6cbc20f2a759f107f9439274aa0ddeb30b83d8363458e2a0"
    },
    "Portrait Swap: all_might_armored": {
     "file": "Portrait Swap_ all_might_armored.json",
     "name": "Portrait Swap: all_might_armored",
-    "sha": "d612d845b04e043e21a1b58be0df56e584e43a8ccaa4799306198891e9a0e68c"
+    "sha": "875ab126e08916d874d773a5a1efe93ad610dc4820c3c61b8177035474a531cd"
    },
    "Portrait Swap: all_might_armored ends": {
     "file": "Portrait Swap_ all_might_armored ends.json",
     "name": "Portrait Swap: all_might_armored ends",
-    "sha": "07c6b0aa67ded14e75bd3294c21a168a2c47ec77bb52b3e774e5b12ebb495f71"
+    "sha": "39cb6468a3a8df3421837f24a6035cfcb13c4f18f3ff1177ee2e383c9c7b53af"
    },
    "Portrait Swap: endeavor_lost_arm": {
     "file": "Portrait Swap_ endeavor_lost_arm.json",
     "name": "Portrait Swap: endeavor_lost_arm",
-    "sha": "cad4989537d3a640e180ecfd418c81fe6f2ce314078b0f5a13b82122728decb9"
+    "sha": "c82f60c00662e2c716dea330e4a4e041060a75c3ab8dc30ec25f6a4849779de2"
    },
    "Portrait Swap: hawks_burned_wings": {
     "file": "Portrait Swap_ hawks_burned_wings.json",
     "name": "Portrait Swap: hawks_burned_wings",
-    "sha": "b0d4671263a092a828ddef7b1ca1e0f2459dcb6a905ba990f1b847135b6eb637"
+    "sha": "494ef8b693327e084ccb94889d05d52bdcc19ec8e7ce6ad4cceaf46e01729d0b"
    },
    "Portrait Swap: mirko_prosthetics": {
     "file": "Portrait Swap_ mirko_prosthetics.json",
     "name": "Portrait Swap: mirko_prosthetics",
-    "sha": "53d20f6bb2ad51cba6610a102df5a505bda0dbebfc05097a8af5bef1f4905d7d"
+    "sha": "101e3ecd40221ebb912e036b158423f3f37221dc761f07cb9f34f830b9f12200"
    },
    "Portrait Swap: edgeshot_after": {
     "file": "Portrait Swap_ edgeshot_after.json",
     "name": "Portrait Swap: edgeshot_after",
-    "sha": "a4cf0ca07a11cd05197e2eb85a4de03c7231432a7efe5e4f941682891e0466f7"
+    "sha": "f26de74a9e130678aedfa26692238262c67777eb0fac3c522157778c86b55494"
    },
    "Portrait Swap: mount_lady_scar": {
     "file": "Portrait Swap_ mount_lady_scar.json",
     "name": "Portrait Swap: mount_lady_scar",
-    "sha": "8ce022b5ee4d19df008fdc02df5637d6d064bfa0756c3930eb06fa8cec9ad650"
+    "sha": "eb5315bd220655c2385be872b14d286b2117db135773e92ff96d3d91115e015e"
    },
    "Portrait Swap: mount_lady_scar ends": {
     "file": "Portrait Swap_ mount_lady_scar ends.json",
     "name": "Portrait Swap: mount_lady_scar ends",
-    "sha": "cb27ebe94c9513ebf8083bcba5c2180057535bca10c5358d65814bae3201a2a7"
+    "sha": "d262e7a94c6a70dd1b1fbbe60dab9e9289555ef9394e74e8f694bfe2e43d7d3b"
    },
    "Portrait Swap: best_jeanist_return": {
     "file": "Portrait Swap_ best_jeanist_return.json",
     "name": "Portrait Swap: best_jeanist_return",
-    "sha": "f5022b1070495a0b734f459a3ba8c304c0490579f6f553bd4fecedce3bab2d89"
+    "sha": "d188e1ed93e3faf737e12a2e7201de40337c17df29aae9777435b9e7e8f3db60"
    },
    "Portrait Swap: dabi_final": {
     "file": "Portrait Swap_ dabi_final.json",
     "name": "Portrait Swap: dabi_final",
-    "sha": "bf7d14e8c536e040ded5d16da9da6bd6a6abcf1d5596446c4f348225b1b3c8a7"
+    "sha": "d395c805060c401fd37e2e6779e8e7d555bf6052df644154413912436469d4e7"
    },
    "Portrait Swap: tomura_awakened": {
     "file": "Portrait Swap_ tomura_awakened.json",
     "name": "Portrait Swap: tomura_awakened",
-    "sha": "a54afa6ac3315b58e6c7a24fbc521d73fceb1ce0242f4bcf12cde1033305620d"
+    "sha": "66de24bdef1586d3910da0211ea59f80016effbed508023dc0583837818153e6"
    },
    "Portrait Swap: tomura_afo": {
     "file": "Portrait Swap_ tomura_afo.json",
     "name": "Portrait Swap: tomura_afo",
-    "sha": "dcc81bc9ef5986a5aca0ee3d206dcbb9c9d7f73aa46448efc042053c7212c619"
+    "sha": "b25150ec28f4a8ce050f214de3d08a86161803c070fb032eea4801e05d760cc8"
    },
    "Portrait Swap: toga_final_war": {
     "file": "Portrait Swap_ toga_final_war.json",
     "name": "Portrait Swap: toga_final_war",
-    "sha": "ad678c983f2fec4465597edc912cf6fe80673856597a3ee4169b39f0c4895d1b"
+    "sha": "2c8310b7be0cf8f06921ab004afd4211288ee8e0679aa19fc278e9b497889673"
    },
    "Portrait Swap: spinner_giant": {
     "file": "Portrait Swap_ spinner_giant.json",
     "name": "Portrait Swap: spinner_giant",
-    "sha": "2514828a68939a10355a34abf8ce3b2fe5a60a81460c95fd3e44642712c6edd5"
+    "sha": "62d5935c61e4d0dafedfb5ba9c27af113a0100dfa73d6aba20c91fedfe53c44e"
    },
    "Portrait Swap: overhaul_armless": {
     "file": "Portrait Swap_ overhaul_armless.json",
     "name": "Portrait Swap: overhaul_armless",
-    "sha": "593daa4275ad8c29b2dacaa00feaa46c3c50752fb5bf03d8458a7e356672df27"
+    "sha": "5ae1948a6a5764a16d2f3f74d42cb1af99fff4fd724af1f02c5ed6eca9920d3f"
    },
    "Portrait Swap: muscular_tartarus": {
     "file": "Portrait Swap_ muscular_tartarus.json",
     "name": "Portrait Swap: muscular_tartarus",
-    "sha": "0ab90328745feb014465c89f1e22d4d997b135120ce061ca888a4c4485baee68"
+    "sha": "6163cb830ac409353a068045977071be46ed2fbf7a5efe930cd25644f8965ad5"
    },
    "Portrait Swap: rei_scarred": {
     "file": "Portrait Swap_ rei_scarred.json",
     "name": "Portrait Swap: rei_scarred",
-    "sha": "94a4f029c5a33a3b59a78bfba5976b1962abd71e4d74088b685eff0ca78a0513"
+    "sha": "960ac7fb353e4938a2f9c12799bad642c71d120a4f584f3080c5534f21ee4101"
    },
    "Portrait Swap: fuyumi_scarred": {
     "file": "Portrait Swap_ fuyumi_scarred.json",
     "name": "Portrait Swap: fuyumi_scarred",
-    "sha": "eaec92322c2d8ed5ee759d21f8f87013735ba431cd911dba24edcf9125806820"
+    "sha": "444d4570599cf788cf8cdab4d69023c22b68f50ed5c406ffd51f259c02e2efe7"
    },
    "Portrait Swap: natsuo_scarred": {
     "file": "Portrait Swap_ natsuo_scarred.json",
     "name": "Portrait Swap: natsuo_scarred",
-    "sha": "b6d8deffa266e9030accfc841285801890f80771158bbae0f7764cbcde79d303"
+    "sha": "fd1e0ca49c99faba9567da57f69edfe84501d2862798086ef6c4c9c20c367df2"
    },
    "Portrait Swap: ep_izuku": {
     "file": "Portrait Swap_ ep_izuku.json",
     "name": "Portrait Swap: ep_izuku",
-    "sha": "446b230dc987080167d94b1a5d76eac18837853ae1016b1b840c6e99deeb7bab"
+    "sha": "a19a90bd90cd37be7da5b00709137d3df6e4e1503c6aa36374e540116c8af941"
    },
    "Portrait Swap: ep_katsuki": {
     "file": "Portrait Swap_ ep_katsuki.json",
     "name": "Portrait Swap: ep_katsuki",
-    "sha": "d7aa5438b56e1f454633024e278dd462df10ba248a72f064d5f031016ea1ff61"
+    "sha": "b1220a21d4e1a1ad8de82e6742a12e84cf859376fff6e806ff18587949608feb"
    },
    "Portrait Swap: ep_shoto": {
     "file": "Portrait Swap_ ep_shoto.json",
     "name": "Portrait Swap: ep_shoto",
-    "sha": "8176b345b5bde6761c1bd5e2ab57ffad70bebba912c46210b2db94c2ebe1d6a4"
+    "sha": "314e89e4b3a6dd156e55fc5f9395d8745858f221b1dfc6db08e630678af1f980"
    },
    "Portrait Swap: ep_ochaco": {
     "file": "Portrait Swap_ ep_ochaco.json",
     "name": "Portrait Swap: ep_ochaco",
-    "sha": "509350417d8461ad8eb072854170f2a4a7267c13639651bf0c74c530e4179d61"
+    "sha": "0b80aba37b197629e142c9413ce7d6f42994dcb107c864cda9f7f487f701abf4"
    },
    "Portrait Swap: ep_tenya": {
     "file": "Portrait Swap_ ep_tenya.json",
     "name": "Portrait Swap: ep_tenya",
-    "sha": "7d8fbf71b460a8e96d2c2fa9800e5d118de45151bc0721fe506d8b6c33508864"
+    "sha": "e12e734c0983f692e4883ffebd2c5e06cd28bf496f37811874519fb3a7b42759"
    },
    "Portrait Swap: ep_kyoka": {
     "file": "Portrait Swap_ ep_kyoka.json",
     "name": "Portrait Swap: ep_kyoka",
-    "sha": "4063776d3f04a64b08126e09b214b4eaa41bb4b0cad02ba66b680b99df583f48"
+    "sha": "c46fb359d8ce3cbc1175ec126b98fcadefd53e96aa5e6cc3a156807fc6284fde"
    },
    "Portrait Swap: ep_denki": {
     "file": "Portrait Swap_ ep_denki.json",
     "name": "Portrait Swap: ep_denki",
-    "sha": "d15d5bfd981d2d0455221c12edf71834df1824319c1380beeed0ff84a4d9e9cf"
+    "sha": "4a99053dc2721c9ce49a89dcc8517db8dfb75919aa5ac004b72ebd0881f86d03"
    },
    "Portrait Swap: ep_eijiro": {
     "file": "Portrait Swap_ ep_eijiro.json",
     "name": "Portrait Swap: ep_eijiro",
-    "sha": "a67a9b77a085c8f5cd4c8d937c94b39567a14ba8a6a66020104521236f5e451b"
+    "sha": "07a52e8bc16314e2b54e93f1e2c4b268ada9bff6e3114923dbf1355cc4ec1c3d"
    },
    "Portrait Swap: ep_momo": {
     "file": "Portrait Swap_ ep_momo.json",
     "name": "Portrait Swap: ep_momo",
-    "sha": "9407c60d288b75da0bdad981dbd926b4ebb22c7726e0f43bdda4d209ab36cc15"
+    "sha": "0e503fbc2c471d411d01623d8ac942e8a7f273fe0b445115d77e0f16cfe509cb"
    },
    "Portrait Swap: ep_tsuyu": {
     "file": "Portrait Swap_ ep_tsuyu.json",
     "name": "Portrait Swap: ep_tsuyu",
-    "sha": "ed89bb47e48d902e9cdb1472605be3c7c5ffbd2aa70860d22917de83015c2f65"
+    "sha": "502101e3a364bb3a630d4c4d2b0919f8750103d1a2131a4e8e30632855799576"
    },
    "Portrait Swap: ep_fumikage": {
     "file": "Portrait Swap_ ep_fumikage.json",
     "name": "Portrait Swap: ep_fumikage",
-    "sha": "34fc6669d51320afa7442d085b63ec87d901f252e2d9bbc80963979708c224f9"
+    "sha": "b6151978bedac8afd410b7caf399630d3b44a5d77bb5780f2655f4f542ab9a9b"
    },
    "Portrait Swap: ep_mina": {
     "file": "Portrait Swap_ ep_mina.json",
     "name": "Portrait Swap: ep_mina",
-    "sha": "213dd320b470b576c4b04f977a29fb01e386563c907ddcf0fcb9736e10f01315"
+    "sha": "2cc039d3c247c3953c058b51dd99bd2772f516aa040076bd0386bf6eeac8ede3"
    },
    "Portrait Swap: ep_mezo": {
     "file": "Portrait Swap_ ep_mezo.json",
     "name": "Portrait Swap: ep_mezo",
-    "sha": "e38760bde950c577863d1aa922e80ff50ac1e2ae08f38abdd41f77d3cac00903"
+    "sha": "507fb4e15984fe56b92a2175edceb7c2c37efc07c07be394c354384b4f98ac9a"
    },
    "Portrait Swap: ep_hanta": {
     "file": "Portrait Swap_ ep_hanta.json",
     "name": "Portrait Swap: ep_hanta",
-    "sha": "34e6ca5bad2061dcc0a0837c884bc020ba34b5113d019162735f0894092919ae"
+    "sha": "7def2bd9f5d4e38419af8914d852dcfbd2ecc1b6ed36d2c8fc9a2a83e0503cb6"
    },
    "Portrait Swap: ep_minoru": {
     "file": "Portrait Swap_ ep_minoru.json",
     "name": "Portrait Swap: ep_minoru",
-    "sha": "e34e2e27b5447bbbb501faae2e89f14682c703ad6dc60eeb0fb4c71ba4e4afde"
+    "sha": "f5b5ea8600575c3a0ea504eb6df4fbf6f7fbe1c0058665733f2a64f345b31fda"
    },
    "Portrait Swap: ep_mashirao": {
     "file": "Portrait Swap_ ep_mashirao.json",
     "name": "Portrait Swap: ep_mashirao",
-    "sha": "4c5a4e38dac2c80b9046eac62b62858fa3000826e5ef45f04a04e500be58ec72"
+    "sha": "59d5ad1edc31d7263de0aa7811c31d507e5ba95d460c63da4122dedc6d3a6165"
    },
    "Portrait Swap: ep_rikido": {
     "file": "Portrait Swap_ ep_rikido.json",
     "name": "Portrait Swap: ep_rikido",
-    "sha": "b669b6ef5a959509f9b84367aeb88186d4a23e5eca24b1cfb4090a28008c840c"
+    "sha": "5e696f678fc903f444a82cb506c749e0fdd0d78446f62b6075f14fddc21f7a19"
    },
    "Portrait Swap: ep_koji": {
     "file": "Portrait Swap_ ep_koji.json",
     "name": "Portrait Swap: ep_koji",
-    "sha": "5e3c62c5a1a888b0c411059840afe82f20d8edb8efcb903cc6069b55ae0bbbb3"
+    "sha": "e6e53659df03759c95806932ad00c8a3fbda5cd388974cd4e217a9c601e8f2bf"
    },
    "Portrait Swap: ep_yuga": {
     "file": "Portrait Swap_ ep_yuga.json",
     "name": "Portrait Swap: ep_yuga",
-    "sha": "c295e15550362e71cfb60b2b9391cf385bbef71a39fe5147ac84e5f879bfcfc3"
+    "sha": "3b2931b138fd5d14f00fdaf152ee2eaccb3a5bd301a73220c19ad836cabfa0da"
    },
    "Portrait Swap: ep_toru": {
     "file": "Portrait Swap_ ep_toru.json",
     "name": "Portrait Swap: ep_toru",
-    "sha": "1f2789edec19ff886efc4070526e17a612be098c31f8fa4f8272627eec3b9bbc"
+    "sha": "ac2076e2e04a812f11893888218a995ce39df93a7c9664a929bb3b419ebef156"
    },
    "Portrait Swap: ep_hitoshi": {
     "file": "Portrait Swap_ ep_hitoshi.json",
     "name": "Portrait Swap: ep_hitoshi",
-    "sha": "c5f439d505e2e6d490631aa06973533cf0a3cb1e98d1e6dd3f24b1b1318a9f52"
+    "sha": "e05281bd7a4f97d74288a127f374f4ce1d080b9db7a4408364e942096b6fdef0"
    },
    "Portrait Swap: ep_mirio": {
     "file": "Portrait Swap_ ep_mirio.json",
     "name": "Portrait Swap: ep_mirio",
-    "sha": "201fde98f0912df96c35f0851a29a8b3004d60c6115b0f43194abfc0e5820839"
+    "sha": "82866ff3620276f5a5d657bab9c19020c0cff3624379c31433d0c487cb49d222"
    },
    "Portrait Swap: ep_aizawa": {
     "file": "Portrait Swap_ ep_aizawa.json",
     "name": "Portrait Swap: ep_aizawa",
-    "sha": "b8bb100571a7ca5b7859fc73e3b9bf4113480c7c6163d41029bdfeab01f341af"
+    "sha": "f8264f86ac9faee5520eee85b8f0cb91aa853e98433208e9b0bd7b1ad9c7b68e"
    },
    "Portrait Swap: ep_all_might": {
     "file": "Portrait Swap_ ep_all_might.json",
     "name": "Portrait Swap: ep_all_might",
-    "sha": "5fcd72a83e07695d79ff9e0964f97c028df418879f37f5054fcae56b8d481dc9"
+    "sha": "3b7897886594869dfa427ee3763769816828fd051a78747907df7431c921b082"
    },
    "Portrait Swap: ep_present_mic": {
     "file": "Portrait Swap_ ep_present_mic.json",
     "name": "Portrait Swap: ep_present_mic",
-    "sha": "ff9613ea883a982ed9213dbaa9f00b0e04c06f46103c22da11e189cf98943df4"
+    "sha": "8215fc80b81cb157951d293a370eca2def1db542562c98645e6b6b8d099798b1"
    },
    "Portrait Swap: ep_eri": {
     "file": "Portrait Swap_ ep_eri.json",
     "name": "Portrait Swap: ep_eri",
-    "sha": "d82719c29f816436a89f9c71210e3a1469348f36a88633a97cf592ddcdf137a6"
+    "sha": "814decf4254be65cefb2ffaf87f35f176b729229dc24c159e764b1970526d11a"
    },
    "Portrait Swap: ep_kota": {
     "file": "Portrait Swap_ ep_kota.json",
     "name": "Portrait Swap: ep_kota",
-    "sha": "be0131a1023e11ea6551880d37027728c1772ffa769cf5c61fcd22cf6d7001b2"
+    "sha": "1b70829b303f9b72040c83f4f07c353bd774c2066ae268d00e1d3ded764e84ef"
    },
    "Hero Name: record [1-A]": {
     "file": "Hero Name_ record [1-A].json",
@@ -21574,62 +21614,62 @@
    "Battle Trial: one round each (Class 1-A)": {
     "file": "Battle Trial_ one round each (Class 1-A).json",
     "name": "Battle Trial: one round each (Class 1-A)",
-    "sha": "43dd23c0a12648c031478610955f7d66ae9d700dbbaa837f7aa4adaf88ec189b"
+    "sha": "01980c7e60a0fc3448d70296383d3d84f3ab82231d446f2c337a29d7537c139e"
    },
    "Battle Trial: round 1 (Class 1-A)": {
     "file": "Battle Trial_ round 1 (Class 1-A).json",
     "name": "Battle Trial: round 1 (Class 1-A)",
-    "sha": "93485f7b17bf3fc7511316a3b980cdb4cc5e5d24eb75ccf4d0c7dd2fdd8b9693"
+    "sha": "f989fc6b59054be28d1382fb9ff14cbfc422df816ee3466994677af0ae116a7b"
    },
    "Battle Trial: round 1 ends (Class 1-A)": {
     "file": "Battle Trial_ round 1 ends (Class 1-A).json",
     "name": "Battle Trial: round 1 ends (Class 1-A)",
-    "sha": "6197dc52943386feb270262b2201c602c0d0db00af531f55f4b7fcc23e553ae8"
+    "sha": "e46af049febf25d21a04886d02e7a0c55ad8ed95faa2cc0574133e04ec3a82f2"
    },
    "Battle Trial: round 2 (Class 1-A)": {
     "file": "Battle Trial_ round 2 (Class 1-A).json",
     "name": "Battle Trial: round 2 (Class 1-A)",
-    "sha": "33b99bf8dc3327fc0b24397468a75ac4441eeb63f871eb73176c0c6461cc838c"
+    "sha": "b73e57f62bd9f60c2ec3908bdc5aae8f2cdccb44ccd925c6999c26e9ff2a9b52"
    },
    "Battle Trial: the player's match (Class 1-A)": {
     "file": "Battle Trial_ the player's match (Class 1-A).json",
     "name": "Battle Trial: the player's match (Class 1-A)",
-    "sha": "68b725e0fefa3028065e2a67531ccdd78bf0759ffb56a6a779dae1505b21316b"
+    "sha": "6e6f2f4718898d5f6f0900a8ab6caca80baa595d0893d1440c68a553b25728bc"
    },
    "Battle Trial: round 2 ends (Class 1-A)": {
     "file": "Battle Trial_ round 2 ends (Class 1-A).json",
     "name": "Battle Trial: round 2 ends (Class 1-A)",
-    "sha": "2e1c9797815a3ad58e79da1d13263a4f87938e738b8810212dc09dd86832bbfc"
+    "sha": "fea63055cdf14dc74ca04dff6c935c2c7254adc663b0a2ff04e531808806fc7f"
    },
    "Battle Trial: round 3 (Class 1-A)": {
     "file": "Battle Trial_ round 3 (Class 1-A).json",
     "name": "Battle Trial: round 3 (Class 1-A)",
-    "sha": "96946c08ad18c9d48ece55af4ee16b4f6dd8e7f1c300601262a600b6fa2093e3"
+    "sha": "2bfb9e6fdacab1469db157c80efe0286ae56e8abd32835e5edbdf0813ff0b177"
    },
    "Battle Trial: round 3 ends (Class 1-A)": {
     "file": "Battle Trial_ round 3 ends (Class 1-A).json",
     "name": "Battle Trial: round 3 ends (Class 1-A)",
-    "sha": "352497860faaa5facc6d3a330a9ea8a13dbd380935b1ba61196298b0ff7aaf5f"
+    "sha": "e2be18e03418ebf178fa02a493c23672de4721f60c00613189f1cfcd6a6abf6d"
    },
    "Battle Trial: round 4 (Class 1-A)": {
     "file": "Battle Trial_ round 4 (Class 1-A).json",
     "name": "Battle Trial: round 4 (Class 1-A)",
-    "sha": "e17db83c17869dc78d2a0d05f11a1992bd90f23dd800a6fb4d2d522131873411"
+    "sha": "7ac75eecb6453d6c302d8451d17ff5347156450b963ba0f90fe819a081b84e43"
    },
    "Battle Trial: round 4 ends (Class 1-A)": {
     "file": "Battle Trial_ round 4 ends (Class 1-A).json",
     "name": "Battle Trial: round 4 ends (Class 1-A)",
-    "sha": "807eb3ea6473ba88925877d9e46e1a489343fbe0db1d3277ad3ff97bae655596"
+    "sha": "e26533a3a2b2d5cec3a7144293a2c904184756319ddea977fa783b91ad3c13eb"
    },
    "Battle Trial: round 5 (Class 1-A)": {
     "file": "Battle Trial_ round 5 (Class 1-A).json",
     "name": "Battle Trial: round 5 (Class 1-A)",
-    "sha": "43917502d587990b3c037ec48d0b6519e66e09a9812b6e0b2f2198052392cbf7"
+    "sha": "05450d3dddd13ee6f7f39fb8631784f83c927d19dcb773b8a143e4236743c89e"
    },
    "Battle Trial: round 5 ends (Class 1-A)": {
     "file": "Battle Trial_ round 5 ends (Class 1-A).json",
     "name": "Battle Trial: round 5 ends (Class 1-A)",
-    "sha": "9712072985bb1280de70fa5c3e1f5f28f16616e54db52d9ab545c83119eaa5ea"
+    "sha": "3152f037a41596fbb457baec1386bc9876b624f68cc04cc14e152d70e000ad05"
    },
    "Battle Trial: over (Class 1-A)": {
     "file": "Battle Trial_ over (Class 1-A).json",
@@ -21709,62 +21749,62 @@
    "Battle Trial: one round each (Class 1-B)": {
     "file": "Battle Trial_ one round each (Class 1-B).json",
     "name": "Battle Trial: one round each (Class 1-B)",
-    "sha": "171c2f6dc84a7b81900ec2cdd86d8864cb3fdda354dd86bfdb0710592c3857f9"
+    "sha": "754b068d11fe176b214c1cdf0dff9c93916bf2f7e865f62fa0bceb4ba3577af2"
    },
    "Battle Trial: round 1 (Class 1-B)": {
     "file": "Battle Trial_ round 1 (Class 1-B).json",
     "name": "Battle Trial: round 1 (Class 1-B)",
-    "sha": "30dce0d5e85ef7db1d8a90cd347f655f558a17394c10a9161b558f44482f3ee3"
+    "sha": "956a8521ed95b16f9cc8c8c50e4e9fef9cf8968ef1adcf7685f1cf63927d3e20"
    },
    "Battle Trial: the player's match (Class 1-B)": {
     "file": "Battle Trial_ the player's match (Class 1-B).json",
     "name": "Battle Trial: the player's match (Class 1-B)",
-    "sha": "1df34dc0bf569cd46f1194e50f20a05ab2bc22996f30641fd5ac0dcdb0dba196"
+    "sha": "d951c7b72fddc7a45a41e41e4304231ea12907bd1cf9cc122b9474bb6e1adc3b"
    },
    "Battle Trial: round 1 ends (Class 1-B)": {
     "file": "Battle Trial_ round 1 ends (Class 1-B).json",
     "name": "Battle Trial: round 1 ends (Class 1-B)",
-    "sha": "8c4738a910949f42daf72af4082a193dbf8c3887c4293d217ac7bc681af8be91"
+    "sha": "ce9edebf42361eaa0c4855e6167fbfed22f4689011dbdea13869b9bfef1d8c44"
    },
    "Battle Trial: round 2 (Class 1-B)": {
     "file": "Battle Trial_ round 2 (Class 1-B).json",
     "name": "Battle Trial: round 2 (Class 1-B)",
-    "sha": "dd37c75cfe2365cd1994578a564158ca0c6c4a0401ca10ef0a0eccb36a21e0e9"
+    "sha": "eb2e12ba73c267e787f3c008fcee3494ab6975d307fe41602b2f82cefbd6b74e"
    },
    "Battle Trial: round 2 ends (Class 1-B)": {
     "file": "Battle Trial_ round 2 ends (Class 1-B).json",
     "name": "Battle Trial: round 2 ends (Class 1-B)",
-    "sha": "c41c59b1186c4a48b1c0b5ad9d814dc56673557d8ca1d3b746a3f69e9869d28f"
+    "sha": "55483ecefcf2ea2ef3d569e7aeb3fd587732164f2d4c1034c91bf56ffa7728ac"
    },
    "Battle Trial: round 3 (Class 1-B)": {
     "file": "Battle Trial_ round 3 (Class 1-B).json",
     "name": "Battle Trial: round 3 (Class 1-B)",
-    "sha": "2aa6ee33691443744ef34b3999c845d91f3a920a09ef8abeb2da4b91b63bffcd"
+    "sha": "890982f6e9cf4c557292f94ca21a57ae49e3273ef62c730aa231a0d38a592d56"
    },
    "Battle Trial: round 3 ends (Class 1-B)": {
     "file": "Battle Trial_ round 3 ends (Class 1-B).json",
     "name": "Battle Trial: round 3 ends (Class 1-B)",
-    "sha": "5842569b9c5749d97567e084e1f71265a5fb3092e37a58ebc8959b8bd1c01cdb"
+    "sha": "a9c28c26ef31eec07e42395f42e96c3f47c931e203889ad7d5ab0bf2acd9d55d"
    },
    "Battle Trial: round 4 (Class 1-B)": {
     "file": "Battle Trial_ round 4 (Class 1-B).json",
     "name": "Battle Trial: round 4 (Class 1-B)",
-    "sha": "1bca0a210368eb29464bc93fb2155e5d9c8e741b32bfd9ed5e8402384a9ed46f"
+    "sha": "6b3fcadf3016e945cd439790f862cf0bb761a53a10cbb22a39f59a43347fb91d"
    },
    "Battle Trial: round 4 ends (Class 1-B)": {
     "file": "Battle Trial_ round 4 ends (Class 1-B).json",
     "name": "Battle Trial: round 4 ends (Class 1-B)",
-    "sha": "f10b7cf696d04c95e6942ac7a417f619340212b7baeb4156e097d69cc509c53c"
+    "sha": "67f4f15a3e124645a66e24b6ecdee9f473dd197dc76aed8594d81e2269be4b86"
    },
    "Battle Trial: round 5 (Class 1-B)": {
     "file": "Battle Trial_ round 5 (Class 1-B).json",
     "name": "Battle Trial: round 5 (Class 1-B)",
-    "sha": "18f63e3df498bf83ea09b2c27b580919bf09827cf76ea4aaeec9d44167471c35"
+    "sha": "bcea911d715d702e4fa2f974c5ce6e9d66f59d8dca1570fd5db3491eff4b4e03"
    },
    "Battle Trial: round 5 ends (Class 1-B)": {
     "file": "Battle Trial_ round 5 ends (Class 1-B).json",
     "name": "Battle Trial: round 5 ends (Class 1-B)",
-    "sha": "d6ce3e1e9dda14d7fffb1dca482c9e3dfcd104d81963b44bdfc0270df0b8e957"
+    "sha": "54c7d510894f058d5afe6847c6cbd530be59bde0954ffb4cdc9d0f27d6d21fbc"
    },
    "Battle Trial: over (Class 1-B)": {
     "file": "Battle Trial_ over (Class 1-B).json",
@@ -22139,7 +22179,7 @@
    "Day Plan: day 3 [1-A]": {
     "file": "Day Plan_ day 3 [1-A].json",
     "name": "Day Plan: day 3 [1-A]",
-    "sha": "70d7f3bc6089402a9bb51f53cb1cb2a3fa04964d4cb564b58767df33334a9751"
+    "sha": "9c2fc4433cf13768ca01caf7be85c5065efa2d543d2201c505525bbc02edc02a"
    },
    "Day Plan: day 3 [Faculty]": {
     "file": "Day Plan_ day 3 [Faculty].json",
@@ -22149,7 +22189,7 @@
    "Day Plan: day 3 [1-B]": {
     "file": "Day Plan_ day 3 [1-B].json",
     "name": "Day Plan: day 3 [1-B]",
-    "sha": "006d5b3c9c2f9a5ddf758620e2a9bf188686416626aa3a94385802c605a0d34e"
+    "sha": "5676bfb5c368a844ff1b9058f4c9cc37509ef930737721709574cb7f0dd061cc"
    },
    "Day Plan: day 5 [1-A]": {
     "file": "Day Plan_ day 5 [1-A].json",
@@ -22289,12 +22329,12 @@
    "Day Plan: day 27 [1-A]": {
     "file": "Day Plan_ day 27 [1-A].json",
     "name": "Day Plan: day 27 [1-A]",
-    "sha": "607fb9a6b9b7b4062b386d1e19b8f5cbc272dcb3c3325c81294faf2c99695d98"
+    "sha": "5815d00e666ef89da606a186bbebe787a2b0a1369b7a420e92733907ff3ae8d4"
    },
    "Day Plan: day 27 [Faculty]": {
     "file": "Day Plan_ day 27 [Faculty].json",
     "name": "Day Plan: day 27 [Faculty]",
-    "sha": "aae5b3969567a07b41f9a69d3c3712a363c9bfedc22d242b4fe157a9633718a9"
+    "sha": "5133ea09643caf1e7cbf37d8ced0472d3ad7b4e85b4d32e11cefac8290bc5428"
    },
    "Day Plan: day 27 [1-B]": {
     "file": "Day Plan_ day 27 [1-B].json",
@@ -22369,7 +22409,7 @@
    "Day Plan: after a skip": {
     "file": "Day Plan_ after a skip.json",
     "name": "Day Plan: after a skip",
-    "sha": "af578d2248101cf03756ea357e23cd9e6de06963a38f4ba96fcd0c90b7c4d408"
+    "sha": "01db0dc49d57ea521e74727a1c5b2ef8b95e7dd4940bfd949a0b57a49d76a62b"
    },
    "Event Arrival: All Might's first battle trial @ Ground Beta": {
     "file": "Event Arrival_ All Might's first battle trial @ Ground Beta.json",
@@ -22394,37 +22434,37 @@
    "Portrait Swap: tomura_shigaraki_plf": {
     "file": "Portrait Swap_ tomura_shigaraki_plf.json",
     "name": "Portrait Swap: tomura_shigaraki_plf",
-    "sha": "f30de97cd45ced1782fe69ff5bc189b909f2d7d359458fb6497374cf84a73066"
+    "sha": "e63b8cd292bb696693bb43e964a78618a1bc15e94184c505582750c8c7c3ded7"
    },
    "Portrait Swap: dabi_plf": {
     "file": "Portrait Swap_ dabi_plf.json",
     "name": "Portrait Swap: dabi_plf",
-    "sha": "2bd21af6df3835f7226c9c93c98e9b0211f661031c3cd4976eac8de27acfe19e"
+    "sha": "293606062c90fedb926def0c8553cedf1229815d2e6f0eda85072d2c65a21ec4"
    },
    "Portrait Swap: himiko_toga_plf": {
     "file": "Portrait Swap_ himiko_toga_plf.json",
     "name": "Portrait Swap: himiko_toga_plf",
-    "sha": "5656ad2002ebffbca11d4e52946a96c2b30e7dc0f84aeddc65bb6239c1b14770"
+    "sha": "b3cf4fe5a2060274e22093210624551b963df60c1fd37802b4f0990db6a348e3"
    },
    "Portrait Swap: twice_plf": {
     "file": "Portrait Swap_ twice_plf.json",
     "name": "Portrait Swap: twice_plf",
-    "sha": "c87b9425ee65916839cdd581fe76272df7ac6b3bdacb0b26de097bf3d658ece2"
+    "sha": "cc76cbe182e16a01790d9060c11f36e8373aae4dc4e188ca1a0224739cb8bdc9"
    },
    "Portrait Swap: spinner_plf": {
     "file": "Portrait Swap_ spinner_plf.json",
     "name": "Portrait Swap: spinner_plf",
-    "sha": "466f012b50e19a222d6643b62bc28429f8694f4db14b052ca669e7279b23fcd2"
+    "sha": "8e022c7f43e3b2ce11c88938ccfe1f4443bd97fd902918a0fe3401548f6cbb23"
    },
    "Portrait Swap: mr_compress_plf": {
     "file": "Portrait Swap_ mr_compress_plf.json",
     "name": "Portrait Swap: mr_compress_plf",
-    "sha": "e093652e9e5273072eea7c948c5ff1f4c69d5db080c86af4f891167daf76aa79"
+    "sha": "8017aae67dbeea2dfd25af94e7a3e34892bcbd55b3bde3ac5c971418f9438d2b"
    },
    "Portrait Swap: magne_plf": {
     "file": "Portrait Swap_ magne_plf.json",
     "name": "Portrait Swap: magne_plf",
-    "sha": "43e739282cf92d5076931d9a56afb42b433ce3e9789b4991e51e0fde9bbcb685"
+    "sha": "b09e6a516922c5f8a4baa58f4cb8386b8c48df698986e1151c7244da70b1f8b9"
    },
    "Room King: tour count": {
     "file": "Room King_ tour count.json",
@@ -22949,7 +22989,7 @@
    "Event Outfit: all_might_usj_shirt ends": {
     "file": "Event Outfit_ all_might_usj_shirt ends.json",
     "name": "Event Outfit: all_might_usj_shirt ends",
-    "sha": "d0bb979ba68fda16f61445e9f7a179070158ba0e616334a377c6c6563478977b"
+    "sha": "ad3cc73f8e291f70ecd7208b0fffeaace69877a25089602f04ee3840c040d29c"
    },
    "League: booth to the counter (any Path)": {
     "file": "League_ booth to the counter (any Path).json",
@@ -23296,6 +23336,11 @@
     "name": "Mechanics: Canon Drawback Cement Quirk",
     "sha": "2f47ad8d21b2a2a6814eedfb1388cc5853612cc31d41d2ca6a9e708f9ec7a315"
    },
+   "Mechanics: Canon Drawback Black Hole Quirk": {
+    "file": "Mechanics_ Canon Drawback Black Hole Quirk.json",
+    "name": "Mechanics: Canon Drawback Black Hole Quirk",
+    "sha": "a7c139f11097454f88bfa01a72b2584d5e41f5d079e0e2ae774a2680cb29d6c6"
+   },
    "Clock: native follow": {
     "file": "Clock_ native follow.json",
     "name": "Clock: native follow",
@@ -23474,7 +23519,7 @@
    "Canon Beat: USJ climax clock": {
     "file": "Canon Beat_ USJ climax clock.json",
     "name": "Canon Beat: USJ climax clock",
-    "sha": "e07c423bf532b2e7f612290c56e30d8f62fe3ec4378c97eb4b26dfdb01de4bb9"
+    "sha": "deec3671da20d74c78dc44c8e8ea59353f509c2c7d39e6e350e5b6bf172172ba"
    },
    "Travel: my homeroom (General Studies)": {
     "file": "Travel_ my homeroom (General Studies).json",
@@ -23585,6 +23630,11 @@
     "file": "One For All_ on the road.json",
     "name": "One For All: on the road",
     "sha": "f847aa4171fbc9cc693a99ac6d84c1f690072f602c1fc7d55624078231b46142"
+   },
+   "One For All: in the hospital": {
+    "file": "One For All_ in the hospital.json",
+    "name": "One For All: in the hospital",
+    "sha": "51ba8068394fa805f7d48eda92a33f1e616735bf84024d198a2d04c1a685d053"
    },
    "One For All: left the hospital": {
     "file": "One For All_ left the hospital.json",
@@ -23755,6 +23805,81 @@
     "file": "Place Light_ dorm unpacked (day 3).json",
     "name": "Place Light: dorm unpacked (day 3)",
     "sha": "c54beb0aebaffb935b1c31e918f8ac567618b8b4d6613fd86115c64959006a5c"
+   },
+   "Quirk: transformation state": {
+    "file": "Quirk_ transformation state.json",
+    "name": "Quirk: transformation state",
+    "sha": "232c7b194b6b2c80cfe5eaae6d573b5aa77f3a970c2c81c0980493adfdf19fbb"
+   },
+   "Quirk: transformation ends": {
+    "file": "Quirk_ transformation ends.json",
+    "name": "Quirk: transformation ends",
+    "sha": "6699d079d5da8e36cc1b62d5b574977d23ff92ac20a20831fcaf0e634454a48a"
+   },
+   "Quirk: transformation card on": {
+    "file": "Quirk_ transformation card on.json",
+    "name": "Quirk: transformation card on",
+    "sha": "6cb394e40402cfb80935e16863c8caa77a6770b4dc92ec86e92327b0019e9efb"
+   },
+   "Quirk: transformation card off": {
+    "file": "Quirk_ transformation card off.json",
+    "name": "Quirk: transformation card off",
+    "sha": "6e398967da8f46c5c224f5833b647cf3f6e6e18da64216c39f4cb9f83b82aa0d"
+   },
+   "Scene: Living Cast": {
+    "file": "Scene_ Living Cast.json",
+    "name": "Scene: Living Cast",
+    "sha": "0f4ffae96bd95cb6fbfcc71a357584b14704deaa73501abc0fb4d3edbb815177"
+   },
+   "Internship Week: classmates away": {
+    "file": "Internship Week_ classmates away.json",
+    "name": "Internship Week: classmates away",
+    "sha": "8d7f9310077415a206b55ead8c4ba4b1daf492ab91754c89c80ca9ed00448cc4"
+   },
+   "Internship Week: classmates away (2)": {
+    "file": "Internship Week_ classmates away (2).json",
+    "name": "Internship Week: classmates away (2)",
+    "sha": "f48aba48f4cb35f31ad545202789ddd126fb50cf760ab0948ea6dc899ccc7265"
+   },
+   "Internship Week: classmates away (3)": {
+    "file": "Internship Week_ classmates away (3).json",
+    "name": "Internship Week: classmates away (3)",
+    "sha": "eeba2120f66430423974dd6b83daea5907a11c437c3507dc85b49878effa21f5"
+   },
+   "Internship Week: classmates away (4)": {
+    "file": "Internship Week_ classmates away (4).json",
+    "name": "Internship Week: classmates away (4)",
+    "sha": "d15c19d5d63d90eac23443430c602bad6ba1b142bc66eec646e79306d10055cc"
+   },
+   "Internship Week: classmates away (note)": {
+    "file": "Internship Week_ classmates away (note).json",
+    "name": "Internship Week: classmates away (note)",
+    "sha": "28def860d64cfefb710f1d30867484a38acd8a449d46f40ae12b7877791853f0"
+   },
+   "Internship Week: classmates away (note) (Hosu)": {
+    "file": "Internship Week_ classmates away (note) (Hosu).json",
+    "name": "Internship Week: classmates away (note) (Hosu)",
+    "sha": "1a67aebf53aa07b8b3690fc8061cce6b239ac451fa5c83a830fca14b00f37ddd"
+   },
+   "Combat: stage version takes the hits": {
+    "file": "Combat_ stage version takes the hits.json",
+    "name": "Combat: stage version takes the hits",
+    "sha": "7c9e1885d1befea80ea85d98974cf6f1a47052123ff92f94a024646c89d071ca"
+   },
+   "Bonds: stage version follows the relationship": {
+    "file": "Bonds_ stage version follows the relationship.json",
+    "name": "Bonds: stage version follows the relationship",
+    "sha": "57c12afd5da34afea09d0b025ad6a824c153ea8791a2f30e8453db99e6593b29"
+   },
+   "One For All: stage Full Cowl 5% (Gran Torino)": {
+    "file": "One For All_ stage Full Cowl 5% (Gran Torino).json",
+    "name": "One For All: stage Full Cowl 5% (Gran Torino)",
+    "sha": "a494ee06a544f833f5c66c3ec11bc1276f01c94aa65c3dad78a18e0ba1c46bec"
+   },
+   "Dorms: quiet own room": {
+    "file": "Dorms_ quiet own room.json",
+    "name": "Dorms: quiet own room",
+    "sha": "b0528e62d275ac8dc927c357c4b4903d440cf7c6006e76a62877b76e80a3ac86"
    },
    "Pack: load 1": {
     "file": "Pack_ load 1.json",
@@ -23999,17 +24124,17 @@
    "Pack: load 49": {
     "file": "Pack_ load 49.json",
     "name": "Pack: load 49",
-    "sha": "e6e9b5d737d9f1dcdbff83f676b6a8e8cd860b6bf63a2b51101b7502fa037637"
+    "sha": "a58ecf6a490d56c96d1e9e0f91cc5b286bdf175d49562d4e09049d21b494cf8e"
    },
    "Pack: load 50": {
     "file": "Pack_ load 50.json",
     "name": "Pack: load 50",
-    "sha": "cf8ef7270f717ff7ab2979c0d8627876a3ee4e1d3213e953754dba9192c7db90"
+    "sha": "c225e60a0e6e8acbe188368ae2512c086b47cc559060ea7334622c5c52e9a289"
    },
    "Pack: load 51": {
     "file": "Pack_ load 51.json",
     "name": "Pack: load 51",
-    "sha": "88015dd8e28ccc1041915aa3584578fa6e19067b60b215655975c85d8ecabf1d"
+    "sha": "8d8936cf8f74c86179f37907a7b5ed5404643e9a220f87f147c79a3245cb4753"
    },
    "Pack: load 52": {
     "file": "Pack_ load 52.json",
@@ -24134,17 +24259,17 @@
    "Pack: load 76": {
     "file": "Pack_ load 76.json",
     "name": "Pack: load 76",
-    "sha": "cb87de02c0c2262fb678eb6bbb6deca74eec726076cfb3f37098f1c2a0ec5f07"
+    "sha": "f68a09078948aa0949750a6ce0be9cb846e262d28666b218b150ff3b25f2a170"
    },
    "Pack: load 77": {
     "file": "Pack_ load 77.json",
     "name": "Pack: load 77",
-    "sha": "54c65dcf12ac11a7c944e5bcdc6ec428fbc429c16f423be17aba012ca610092f"
+    "sha": "ae678e481064abdf827f0b77b6e54dde0a1b4bf4d4ae5e43ac499b5832ccccd9"
    },
    "Pack: load 78": {
     "file": "Pack_ load 78.json",
     "name": "Pack: load 78",
-    "sha": "30f74544ae81df645c69579bb9179d43c94d6915b5bb717acbae8dead2af4411"
+    "sha": "d1ea42a0a4b08fb0a84edc09e4b02233c2505b3e68ad7dce1f51dbdc6deec786"
    },
    "Pack: load 79": {
     "file": "Pack_ load 79.json",
@@ -24170,6 +24295,26 @@
     "file": "Pack_ load 83.json",
     "name": "Pack: load 83",
     "sha": "7cb7ede24e4fd47a9662426ba750ee145e8fa25cd529ddefd2ee149c2fdff66d"
+   },
+   "Pack: load 84": {
+    "file": "Pack_ load 84.json",
+    "name": "Pack: load 84",
+    "sha": "c6cd1d70865b98adca42fa48cd7f3ca6f8c462bc319fc36c94160dcb3e796d3a"
+   },
+   "Pack: load 85": {
+    "file": "Pack_ load 85.json",
+    "name": "Pack: load 85",
+    "sha": "5bd0784ccdc56fe51661c1a0d329e19d7c2ab8e0e567983955258e132dc0bfea"
+   },
+   "Pack: load 86": {
+    "file": "Pack_ load 86.json",
+    "name": "Pack: load 86",
+    "sha": "e6f35091d76480f3aacc4cfe9aaee41cf683f5ffd43870814995ac08646c374f"
+   },
+   "Pack: load 87": {
+    "file": "Pack_ load 87.json",
+    "name": "Pack: load 87",
+    "sha": "744803c31c9f64aa1b070e630fa1e00ee524fb30c3481e05369e8a19cf854d6f"
    },
    "Event Lazy: load 1": {
     "file": "Event Lazy_ load 1.json",
@@ -24315,126 +24460,6 @@
     "file": "Event Lazy_ load 29.json",
     "name": "Event Lazy: load 29",
     "sha": "20d1049574193e831741e6a1c6be2fa1a510afbc65f096990d88a3ac1900b642"
-   },
-   "Class Roll: classmates in the scene": {
-    "file": "Class Roll_ classmates in the scene.json",
-    "name": "Class Roll: classmates in the scene",
-    "sha": "58bddcfe707fdf987fdedfec0197813e30b8ffaad329dece9ee439a5e050971c"
-   },
-   "Class Roll: more classmates 1": {
-    "file": "Class Roll_ more classmates 1.json",
-    "name": "Class Roll: more classmates 1",
-    "sha": "31415cdd65852a61e86a7153a28e7d502d8c99d6105b4b606a214d8ca00380c5"
-   },
-   "Class Roll: more classmates 2": {
-    "file": "Class Roll_ more classmates 2.json",
-    "name": "Class Roll: more classmates 2",
-    "sha": "4f9c8c271ae4ee0539aedf38aa413119e73f006c1d3dded28dc8cf2a9dba0612"
-   },
-   "Scene: who left": {
-    "file": "Scene_ who left.json",
-    "name": "Scene: who left",
-    "sha": "ea50f2f184e1e614b858a22be4fea19fed1a56cef082f9c3cd3cc842837a4507"
-   },
-   "Mechanics: Canon Drawback Black Hole Quirk": {
-    "file": "Mechanics_ Canon Drawback Black Hole Quirk.json",
-    "name": "Mechanics: Canon Drawback Black Hole Quirk",
-    "sha": "a7c139f11097454f88bfa01a72b2584d5e41f5d079e0e2ae774a2680cb29d6c6"
-   },
-   "Special Moves: the player's name": {
-    "file": "Special Moves_ the player's name.json",
-    "name": "Special Moves: the player's name",
-    "sha": "845fd735a70702c2a6f1228b01a3ed4e38c760382e3d315893c515d0bd6a58a2"
-   },
-   "One For All: stage Full Cowl 30%": {
-    "file": "One For All_ stage Full Cowl 30%.json",
-    "name": "One For All: stage Full Cowl 30%",
-    "sha": "9faa0c09e366987abcdf079434e7517fc99f7d20cb03ef64757bc4e1838d1199"
-   },
-   "One For All: in the hospital": {
-    "file": "One For All_ in the hospital.json",
-    "name": "One For All: in the hospital",
-    "sha": "51ba8068394fa805f7d48eda92a33f1e616735bf84024d198a2d04c1a685d053"
-   },
-   "Pack: load 84": {
-    "file": "Pack_ load 84.json",
-    "name": "Pack: load 84",
-    "sha": "c6cd1d70865b98adca42fa48cd7f3ca6f8c462bc319fc36c94160dcb3e796d3a"
-   },
-   "Pack: load 85": {
-    "file": "Pack_ load 85.json",
-    "name": "Pack: load 85",
-    "sha": "5bd0784ccdc56fe51661c1a0d329e19d7c2ab8e0e567983955258e132dc0bfea"
-   },
-   "Pack: load 86": {
-    "file": "Pack_ load 86.json",
-    "name": "Pack: load 86",
-    "sha": "e6f35091d76480f3aacc4cfe9aaee41cf683f5ffd43870814995ac08646c374f"
-   },
-   "Pack: load 87": {
-    "file": "Pack_ load 87.json",
-    "name": "Pack: load 87",
-    "sha": "744803c31c9f64aa1b070e630fa1e00ee524fb30c3481e05369e8a19cf854d6f"
-   },
-   "Quirk: transformation state": {
-    "file": "Quirk_ transformation state.json",
-    "name": "Quirk: transformation state",
-    "sha": "232c7b194b6b2c80cfe5eaae6d573b5aa77f3a970c2c81c0980493adfdf19fbb"
-   },
-   "Quirk: transformation ends": {
-    "file": "Quirk_ transformation ends.json",
-    "name": "Quirk: transformation ends",
-    "sha": "6699d079d5da8e36cc1b62d5b574977d23ff92ac20a20831fcaf0e634454a48a"
-   },
-   "Quirk: transformation card on": {
-    "file": "Quirk_ transformation card on.json",
-    "name": "Quirk: transformation card on",
-    "sha": "6cb394e40402cfb80935e16863c8caa77a6770b4dc92ec86e92327b0019e9efb"
-   },
-   "Quirk: transformation card off": {
-    "file": "Quirk_ transformation card off.json",
-    "name": "Quirk: transformation card off",
-    "sha": "6e398967da8f46c5c224f5833b647cf3f6e6e18da64216c39f4cb9f83b82aa0d"
-   },
-   "Scene: Living Cast": {
-    "file": "Scene_ Living Cast.json",
-    "name": "Scene: Living Cast",
-    "sha": "0f4ffae96bd95cb6fbfcc71a357584b14704deaa73501abc0fb4d3edbb815177"
-   },
-   "Canon: League attack before the USJ": {
-    "file": "Canon_ League attack before the USJ.json",
-    "name": "Canon: League attack before the USJ",
-    "sha": "71598ffac8c480e5bdb74c4c4a918be02891645681cc631e5886b55868957bf8"
-   },
-   "Internship Week: classmates away": {
-    "file": "Internship Week_ classmates away.json",
-    "name": "Internship Week: classmates away",
-    "sha": "8d7f9310077415a206b55ead8c4ba4b1daf492ab91754c89c80ca9ed00448cc4"
-   },
-   "Internship Week: classmates away (2)": {
-    "file": "Internship Week_ classmates away (2).json",
-    "name": "Internship Week: classmates away (2)",
-    "sha": "f48aba48f4cb35f31ad545202789ddd126fb50cf760ab0948ea6dc899ccc7265"
-   },
-   "Internship Week: classmates away (3)": {
-    "file": "Internship Week_ classmates away (3).json",
-    "name": "Internship Week: classmates away (3)",
-    "sha": "eeba2120f66430423974dd6b83daea5907a11c437c3507dc85b49878effa21f5"
-   },
-   "Internship Week: classmates away (4)": {
-    "file": "Internship Week_ classmates away (4).json",
-    "name": "Internship Week: classmates away (4)",
-    "sha": "d15c19d5d63d90eac23443430c602bad6ba1b142bc66eec646e79306d10055cc"
-   },
-   "Internship Week: classmates away (note)": {
-    "file": "Internship Week_ classmates away (note).json",
-    "name": "Internship Week: classmates away (note)",
-    "sha": "28def860d64cfefb710f1d30867484a38acd8a449d46f40ae12b7877791853f0"
-   },
-   "Internship Week: classmates away (note) (Hosu)": {
-    "file": "Internship Week_ classmates away (note) (Hosu).json",
-    "name": "Internship Week: classmates away (note) (Hosu)",
-    "sha": "1a67aebf53aa07b8b3690fc8061cce6b239ac451fa5c83a830fca14b00f37ddd"
    }
   },
   "worldLore": {
@@ -24516,7 +24541,7 @@
    "Internships and Work-Studies": {
     "file": "Internships and Work-Studies.json",
     "name": "Internships and Work-Studies",
-    "sha": "51ee45b00c7b7c1272d2f721b10de6c65b4d0d7645743b31ad4b8c9605780f92"
+    "sha": "221073fafcb568a026309f4df9f6c7e12e61183646e2571f8bec60641ccf2186"
    },
    "Underground Heroes and Vigilantes": {
     "file": "Underground Heroes and Vigilantes.json",
@@ -24561,7 +24586,7 @@
    "Heights Alliance Dorms": {
     "file": "Heights Alliance Dorms.json",
     "name": "Heights Alliance Dorms",
-    "sha": "2c6e526a91d54812fff1efc1041ab1dfaa6e3c90dc4b9ac69cf68d4f216d6d1f"
+    "sha": "356c5ebbf652454dec1c571a836425f5859923297a359451f68d2cb585558182"
    },
    "U.A. Grounds and Facilities": {
     "file": "U.A. Grounds and Facilities.json",

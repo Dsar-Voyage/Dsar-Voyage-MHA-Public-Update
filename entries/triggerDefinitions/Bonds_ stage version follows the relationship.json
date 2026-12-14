@@ -1,0 +1,16 @@
+{
+  "Bonds: stage version follows the relationship": {
+    "name": "Bonds: stage version follows the relationship",
+    "recurring": true,
+    "conditions": [
+      {
+        "type": "read-number",
+        "key": "studentStage",
+        "operator": "greaterThanOrEqual",
+        "value": 1
+      }
+    ],
+    "effects": [],
+    "script": "(function(){const sg=Math.max(0,Math.min(3,check({type:'read-number',key:'studentStage'})||0));if(!sg){skip=true;return;}if(storage.rbL)delete storage.rbL;if(storage.rbQ)delete storage.rbQ;const a=' '+String(check({type:'action-text'})||'').toLowerCase().replace(/[^a-z0-9' -]/g,' ')+' ';if(!a.trim()){skip=true;return;}const V=[\"insult\", \"mock\", \"taunt\", \"sneer\", \"belittle\", \"humiliate\", \"ridicule\", \"laugh at\", \"threaten\", \"spit on\", \"idiot\", \"moron\", \"loser\", \"fluke\", \"a joke\", \"pathetic\", \"worthless\", \"useless\", \"shut up\", \"hate you\", \"trash\", \"coward\", \"weakling\"],P=[\"slap\", \"shove\", \"punch\", \"kick\"],K=[\"thank\", \"compliment\", \"praise\", \"hug\", \"apologi\", \"sorry\", \"comfort\", \"encourage\", \"cheer for\", \"cheer on\", \"congratulat\", \"gift\", \"proud of\", \"well done\", \"great job\", \"good job\", \"help him\", \"help her\", \"help them\", \"share my\", \"defend\", \"stand up for\"];const hv=V.some(w=>a.indexOf(w)>=0),hp=P.some(w=>a.indexOf(w)>=0),k=K.some(w=>a.indexOf(w)>=0);if(!hv&&!hp&&!k){skip=true;return;}const cbt=check({type:'npc-in-combat',npc:'anySceneNPC'}),inC=cbt===true||(!!cbt&&typeof cbt==='object'&&Object.values(cbt).some(x=>x===true));const h=hv||(hp&&!inC);if(h===k){skip=true;return;}const tk=check({type:'game-tick'})||0;if(storage.rbK===tk){skip=true;return;}storage.rbK=tk;const STG=['',' (Sports Festival)',' (Summer Training)',' (Provisional License)'];const S=[\"Izuku Midoriya\", \"Ochaco Uraraka\", \"Katsuki Bakugo\", \"Eijiro Kirishima\", \"Shoto Todoroki\", \"Tenya Iida\", \"Momo Yaoyorozu\", \"Kyoka Jiro\", \"Tsuyu Asui\", \"Fumikage Tokoyami\", \"Denki Kaminari\", \"Hanta Sero\", \"Mina Ashido\", \"Toru Hagakure\", \"Mezo Shoji\", \"Koji Koda\", \"Mashirao Ojiro\", \"Rikido Sato\", \"Yuga Aoyama\", \"Minoru Mineta\", \"Itsuka Kendo\", \"Neito Monoma\", \"Tetsutetsu Tetsutetsu\", \"Ibara Shiozaki\", \"Juzo Honenuki\", \"Setsuna Tokage\", \"Togaru Kamakiri\", \"Hiryu Rin\", \"Pony Tsunotori\", \"Jurota Shishida\", \"Yosetsu Awase\", \"Sen Kaibara\", \"Shihai Kuroiro\", \"Kojiro Bondo\", \"Kinoko Komori\", \"Kosei Tsuburaba\", \"Nirengeki Shoda\", \"Yui Kodai\", \"Reiko Yanagi\", \"Manga Fukidashi\"];let n=0;for(const b of S){if(n>=2)break;const t=b.toLowerCase().split(' ');if(!t.some(x=>x.length>2&&(a.indexOf(' '+x+' ')>=0||a.indexOf(' '+x+\"'s \")>=0)))continue;n++;const v=b+STG[sg];[v,b].forEach(x=>effects.push({type:'npc-relationship',npc:x,operator:h?'subtract':'add',value:h?3:2}));log('stage bond kw: '+v+' + base '+(h?'-3':'+2'));}if(!effects.length)skip=true;})();"
+  }
+}
