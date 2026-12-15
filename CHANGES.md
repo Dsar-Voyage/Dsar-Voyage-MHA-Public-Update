@@ -6,6 +6,17 @@ save or remix (see the [README](README.md) for how). The machine-generated list 
 
 ---
 
+## 12.15 — Portraits and Quirk rules (published 2026-12-15, draft 968)
+
+A small follow-up to 12.14. Full list: [`releases/12.15.changes.md`](releases/12.15.changes.md).
+
+- **npcs (20):** new school-uniform portraits for Shoto Todoroki, Hanta Sero, Toru Hagakure, Koji Koda and Mashirao
+  Ojiro (each base record plus its Sports Festival, Summer Training and Provisional License versions).
+- **traits (10):** Fire, Ice, Electricity, Explosion, Strength Boost, Hardening, Speed Boost and Healing Quirk, and
+  Drawback: Recoil and Overheating get full rules (limits, technique costs, growth, failure, drawback stages, law).
+  Copy the trait into your save to get the new rules for a character who already has it.
+- **triggerDefinitions (6):** Pack: load 49-51 (Shoto Todoroki's new casual look) and 76-78.
+
 ## 12.14 — Internship Week (published 2026-12-14, draft 967 = TEST build 1068 + longer USJ)
 
 This release replaces the 12.11 notes (12.11 was never published) and covers everything since 12.08.
