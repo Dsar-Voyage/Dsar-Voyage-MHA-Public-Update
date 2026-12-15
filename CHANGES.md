@@ -15,7 +15,7 @@ A small follow-up to 12.14. Full list: [`releases/12.15.changes.md`](releases/12
 - **traits (10):** Fire, Ice, Electricity, Explosion, Strength Boost, Hardening, Speed Boost and Healing Quirk, and
   Drawback: Recoil and Overheating get full rules (limits, technique costs, growth, failure, drawback stages, law).
   Copy the trait into your save to get the new rules for a character who already has it.
-- **triggerDefinitions (6):** Pack: load 49-51 (Shoto Todoroki's new casual look) and 76-78.
+- **triggerDefinitions (6):** Pack: load 49-51 (the five new uniform portraits in the outfit packs) and 76-78 (unchanged content, reordered).
 
 ## 12.14 — Internship Week (published 2026-12-14, draft 967 = TEST build 1068 + longer USJ)
 
