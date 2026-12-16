@@ -1,0 +1,33 @@
+{
+  "Camp: the raid waits for the night": {
+    "name": "Camp: the raid waits for the night",
+    "recurring": true,
+    "conditions": [
+      {
+        "type": "read-number",
+        "key": "currentDay",
+        "operator": "equals",
+        "value": 126
+      },
+      {
+        "type": "read-boolean",
+        "key": "done_forest_camp_raid",
+        "operator": "equals",
+        "value": false
+      },
+      {
+        "type": "read-boolean",
+        "key": "live_forest_camp_raid",
+        "operator": "equals",
+        "value": false
+      }
+    ],
+    "effects": [
+      {
+        "type": "story",
+        "instruction": "Narrator only: today is the third day of the forest training camp. The day is Quirk drills with the Pussycats, then dinner; the Test of Courage begins only after dark (Class 1-A walks the route in pairs while Class 1-B scares). No villains, smoke, fire or attack happen today before the Test of Courage has started; nobody at the camp knows of any attack coming, and nobody mentions one."
+      }
+    ],
+    "script": ""
+  }
+}

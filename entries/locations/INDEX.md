@@ -1,4 +1,4 @@
-# locations: 62 entries (12.15)
+# locations: 63 entries (12.16)
 
 Each file holds one entry as `{"key": value}`. Copy the value into the entry with the same key.
 
@@ -45,6 +45,7 @@ Each file holds one entry as `{"key": value}`. Copy the value into the entry wit
 | Musutafu Station District | `Musutafu Station District` | [Musutafu Station District.json](<Musutafu Station District.json>) |
 | Nagoya Station | `Nagoya Station` | [Nagoya Station.json](<Nagoya Station.json>) |
 | Nomu Warehouse | `Nomu Warehouse` | [Nomu Warehouse.json](<Nomu Warehouse.json>) |
+| Offstage Hold | `Offstage Hold` | [Offstage Hold.json](<Offstage Hold.json>) |
 | Okuto Island | `Okuto Island` | [Okuto Island.json](<Okuto Island.json>) |
 | Osaka Downtown | `Osaka Downtown` | [Osaka Downtown.json](<Osaka Downtown.json>) |
 | Sannomiya Station | `Sannomiya Station` | [Sannomiya Station.json](<Sannomiya Station.json>) |

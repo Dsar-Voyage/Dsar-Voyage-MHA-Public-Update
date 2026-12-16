@@ -1,0 +1,22 @@
+{
+  "Sports Festival: results": {
+    "name": "Sports Festival: results",
+    "recurring": true,
+    "conditions": [
+      {
+        "type": "read-number",
+        "key": "currentDay",
+        "operator": "greaterThanOrEqual",
+        "value": 23
+      },
+      {
+        "type": "read-number",
+        "key": "currentDay",
+        "operator": "lessThanOrEqual",
+        "value": 27
+      }
+    ],
+    "effects": [],
+    "script": "(function(){const d=check({type:'read-number',key:'currentDay'})||0;if(d<23||d>27||storage.fsLock===true){skip=true;return;}const done=check({type:'read-boolean',key:'done_sports_festival'})===true;const tx=String(check({type:'story-text'})||'').slice(-4000);const N=[\"Denki Kaminari\", \"Eijiro Kirishima\", \"Fumikage Tokoyami\", \"Hanta Sero\", \"Hiryu Rin\", \"Ibara Shiozaki\", \"Itsuka Kendo\", \"Izuku Midoriya\", \"Jurota Shishida\", \"Juzo Honenuki\", \"Katsuki Bakugo\", \"Kinoko Komori\", \"Koji Koda\", \"Kojiro Bondo\", \"Kosei Tsuburaba\", \"Kyoka Jiro\", \"Manga Fukidashi\", \"Mashirao Ojiro\", \"Mezo Shoji\", \"Mina Ashido\", \"Minoru Mineta\", \"Momo Yaoyorozu\", \"Neito Monoma\", \"Nirengeki Shoda\", \"Ochaco Uraraka\", \"Pony Tsunotori\", \"Reiko Yanagi\", \"Rikido Sato\", \"Sen Kaibara\", \"Setsuna Tokage\", \"Shihai Kuroiro\", \"Shoto Todoroki\", \"Tenya Iida\", \"Tetsutetsu Tetsutetsu\", \"Togaru Kamakiri\", \"Toru Hagakure\", \"Tsuyu Asui\", \"Yosetsu Awase\", \"Yuga Aoyama\", \"Yui Kodai\"];const K=[[1,/\\b(wins? the (final|tournament|sports festival)|won the (final|tournament|sports festival)|first place|1st place|gold medal|the gold|champion|victor of the final)\\b/i],[2,/\\b(second place|2nd place|silver medal|the silver|runner-up)\\b/i],[3,/\\b(third place|3rd place|bronze medal|the bronze|bronzes?)\\b/i]];const P={1:[],2:[],3:[]};const S=tx.split(/(?<=[.!?])\\s+/);for(const s of S){for(const [r,re] of K){const m=s.match(re);if(!m)continue;let best=null,bd=1e9;const at=m.index;for(const n of N){const last=n.split(' ').slice(-1)[0],first=n.split(' ')[0];for(const w of [n,last,first]){let i=s.indexOf(w);while(i>=0){const dd=Math.abs(i-at);if(dd<bd&&dd<90){bd=dd;best=n;}i=s.indexOf(w,i+1);}}}const y=s.search(/\\byou(r)?\\b/i);if(y>=0&&Math.abs(y-at)<bd&&Math.abs(y-at)<60){best='the player';}if(best&&P[r].indexOf(best)<0)P[r].push(best);}}const ch=[];if(P[1].length){storage.fsF=P[1][0];ch.push(1);}if(P[2].length){storage.fsS=P[2][0];ch.push(2);}if(P[3].length){storage.fsT=P[3].slice(0,2).join(' and ');ch.push(3);}if(done){storage.fsLock=true;}if(!ch.length&&!done){skip=true;return;}log('fest results '+JSON.stringify(P));})();"
+  }
+}

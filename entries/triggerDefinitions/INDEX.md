@@ -1,4 +1,4 @@
-# triggerDefinitions: 1094 entries (12.15)
+# triggerDefinitions: 1101 entries (12.16)
 
 Each file holds one entry as `{"key": value}`. Copy the value into the entry with the same key.
 
@@ -72,6 +72,8 @@ Each file holds one entry as `{"key": value}`. Copy the value into the entry wit
 | Bonds: a close friend comes by | `Bonds: a close friend comes by` | [Bonds_ a close friend comes by.json](<Bonds_ a close friend comes by.json>) |
 | Bonds: quest rewards stay small | `Bonds: quest rewards stay small` | [Bonds_ quest rewards stay small.json](<Bonds_ quest rewards stay small.json>) |
 | Bonds: stage version follows the relationship | `Bonds: stage version follows the relationship` | [Bonds_ stage version follows the relationship.json](<Bonds_ stage version follows the relationship.json>) |
+| Camp: Test of Courage first | `Camp: Test of Courage first` | [Camp_ Test of Courage first.json](<Camp_ Test of Courage first.json>) |
+| Camp: the raid waits for the night | `Camp: the raid waits for the night` | [Camp_ the raid waits for the night.json](<Camp_ the raid waits for the night.json>) |
 | Campus Schedule: 1A-1 | `Campus Schedule: 1A-1` | [Campus Schedule_ 1A-1.json](<Campus Schedule_ 1A-1.json>) |
 | Campus Schedule: 1A-1 (after a skip) | `Campus Schedule: 1A-1 (after a skip)` | [Campus Schedule_ 1A-1 (after a skip).json](<Campus Schedule_ 1A-1 (after a skip).json>) |
 | Campus Schedule: 1A-2 | `Campus Schedule: 1A-2` | [Campus Schedule_ 1A-2.json](<Campus Schedule_ 1A-2.json>) |
@@ -440,6 +442,7 @@ Each file holds one entry as `{"key": value}`. Copy the value into the entry wit
 | Items: shop [vending machine] | `Items: shop [vending machine]` | [Items_ shop [vending machine].json](<Items_ shop [vending machine].json>) |
 | Items: shop recheck | `Items: shop recheck` | [Items_ shop recheck.json](<Items_ shop recheck.json>) |
 | Items: shop settle | `Items: shop settle` | [Items_ shop settle.json](<Items_ shop settle.json>) |
+| Kamino: All For One on screen | `Kamino: All For One on screen` | [Kamino_ All For One on screen.json](<Kamino_ All For One on screen.json>) |
 | League: booth to the counter | `League: booth to the counter` | [League_ booth to the counter.json](<League_ booth to the counter.json>) |
 | League: booth to the counter (any Path) | `League: booth to the counter (any Path)` | [League_ booth to the counter (any Path).json](<League_ booth to the counter (any Path).json>) |
 | League: briefing for any Path | `League: briefing for any Path` | [League_ briefing for any Path.json](<League_ briefing for any Path.json>) |
@@ -870,6 +873,7 @@ Each file holds one entry as `{"key": value}`. Copy the value into the entry wit
 | School Day: class at the player's spot part 1 | `School Day: class at the player's spot part 1` | [School Day_ class at the player's spot part 1.json](<School Day_ class at the player's spot part 1.json>) |
 | School Day: class at the player's spot part 2 | `School Day: class at the player's spot part 2` | [School Day_ class at the player's spot part 2.json](<School Day_ class at the player's spot part 2.json>) |
 | School Day: private session | `School Day: private session` | [School Day_ private session.json](<School Day_ private session.json>) |
+| School Festival: Gentle and La Brava | `School Festival: Gentle and La Brava` | [School Festival_ Gentle and La Brava.json](<School Festival_ Gentle and La Brava.json>) |
 | School Year: graduate [Class 1-A] | `School Year: graduate [Class 1-A]` | [School Year_ graduate [Class 1-A].json](<School Year_ graduate [Class 1-A].json>) |
 | School Year: graduate [Class 1-B] | `School Year: graduate [Class 1-B]` | [School Year_ graduate [Class 1-B].json](<School Year_ graduate [Class 1-B].json>) |
 | School Year: graduate [General Studies] | `School Year: graduate [General Studies]` | [School Year_ graduate [General Studies].json](<School Year_ graduate [General Studies].json>) |
@@ -1038,6 +1042,8 @@ Each file holds one entry as `{"key": value}`. Copy the value into the entry wit
 | Side Resume: Year-End Cleaning | `Side Resume: Year-End Cleaning` | [Side Resume_ Year-End Cleaning.json](<Side Resume_ Year-End Cleaning.json>) |
 | Side Resume: Year-End Staff Party | `Side Resume: Year-End Staff Party` | [Side Resume_ Year-End Staff Party.json](<Side Resume_ Year-End Staff Party.json>) |
 | Special Moves: the player's name | `Special Moves: the player's name` | [Special Moves_ the player's name.json](<Special Moves_ the player's name.json>) |
+| Sports Festival: result note | `Sports Festival: result note` | [Sports Festival_ result note.json](<Sports Festival_ result note.json>) |
+| Sports Festival: results | `Sports Festival: results` | [Sports Festival_ results.json](<Sports Festival_ results.json>) |
 | Stage Swap: 1 lane 1 | `Stage Swap: 1 lane 1` | [Stage Swap_ 1 lane 1.json](<Stage Swap_ 1 lane 1.json>) |
 | Stage Swap: 1 lane 2 | `Stage Swap: 1 lane 2` | [Stage Swap_ 1 lane 2.json](<Stage Swap_ 1 lane 2.json>) |
 | Stage Swap: 1 lane 3 | `Stage Swap: 1 lane 3` | [Stage Swap_ 1 lane 3.json](<Stage Swap_ 1 lane 3.json>) |
@@ -1074,6 +1080,7 @@ Each file holds one entry as `{"key": value}`. Copy the value into the entry wit
 | Travel: my room from Unforeseen Simulation Joint (USJ) | `Travel: my room from Unforeseen Simulation Joint (USJ)` | [Travel_ my room from Unforeseen Simulation Joint (USJ).json](<Travel_ my room from Unforeseen Simulation Joint (USJ).json>) |
 | Travel: named shop | `Travel: named shop` | [Travel_ named shop.json](<Travel_ named shop.json>) |
 | Travel: resolve place | `Travel: resolve place` | [Travel_ resolve place.json](<Travel_ resolve place.json>) |
+| Travel: to Foundational Hero Studies | `Travel: to Foundational Hero Studies` | [Travel_ to Foundational Hero Studies.json](<Travel_ to Foundational Hero Studies.json>) |
 | Travel: U.A. area | `Travel: U.A. area` | [Travel_ U.A. area.json](<Travel_ U.A. area.json>) |
 | Trim: collect 1 | `Trim: collect 1` | [Trim_ collect 1.json](<Trim_ collect 1.json>) |
 | Trim: notes After Note | `Trim: notes After Note` | [Trim_ notes After Note.json](<Trim_ notes After Note.json>) |

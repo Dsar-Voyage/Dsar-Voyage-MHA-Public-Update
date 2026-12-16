@@ -1,0 +1,22 @@
+{
+  "Camp: Test of Courage first": {
+    "name": "Camp: Test of Courage first",
+    "recurring": true,
+    "conditions": [
+      {
+        "type": "read-number",
+        "key": "currentDay",
+        "operator": "greaterThanOrEqual",
+        "value": 126
+      },
+      {
+        "type": "read-boolean",
+        "key": "done_forest_camp_raid",
+        "operator": "equals",
+        "value": false
+      }
+    ],
+    "effects": [],
+    "script": "(function(){if(check({type:'read-boolean',key:'live_forest_camp_raid'})!==true||check({type:'read-boolean',key:'done_forest_camp_raid'})===true){skip=true;return;}const n=(storage.tocB||0)+1;if(n>2){skip=true;return;}storage.tocB=n;const A=['Narrator only: the night of the raid opens with the Test of Courage, played on the page this turn: the pairs set off along the forest route, Class 1-B hides along it to scare them, Pixie-Bob and Mandalay wait at the start by the lodge, Ragdoll is out at the far end of the course, and Kota Izumi has gone off alone to his secret hideout on the cliff (he is not in the lodge). No attack yet this turn; it ends on the first smell of smoke.','Narrator only: the attack breaks now: smoke over the trees, blue fire spreading, and Mandalay\\'s telepathic alarm in every head. Kota is still alone at his secret hideout on the cliff, far from the lodge, and Ragdoll is still out at the far end of the course, cut off from the others; the story follows the event from here.'];effects.push({type:'story',instruction:A[n-1]});})();"
+  }
+}

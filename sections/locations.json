@@ -8029,5 +8029,25 @@
       }
     },
     "initialKnown": false
+  },
+  "Offstage Hold": {
+    "entryAreaId": "Holding Room",
+    "name": "Offstage Hold",
+    "basicInfo": "Narrator only: a holding place outside the story world for characters who are not part of this story. Nobody travels here, it is never described, and nothing that happens here is part of the story.",
+    "hiddenInfo": "",
+    "complexityType": "simple",
+    "detailType": "basic",
+    "x": 0,
+    "y": 0,
+    "radius": 0.1,
+    "region": "Offstage Wing",
+    "factions": [],
+    "areas": {
+      "Holding Room": {
+        "description": "Narrator only: a holding place outside the story world for characters who are not part of this story. Nobody travels here, it is never described, and nothing that happens here is part of the story.",
+        "paths": []
+      }
+    },
+    "initialKnown": true
   }
 }

@@ -6,6 +6,28 @@ save or remix (see the [README](README.md) for how). The machine-generated list 
 
 ---
 
+## 12.16 — Fixes from your reports (main draft 969, not yet published)
+
+Player-report fixes on top of 12.15. Full list: [`releases/12.16.changes.md`](releases/12.16.changes.md).
+
+- **One For All games keep Izuku out:** `One For All: Izuku elsewhere` now sends every Izuku record home to Midoriya
+  Residence each turn; the openings `First Day at U.A.`, `Move-In Night at Heights Alliance` and `Squad: Class 1-A
+  Together` (storyStarts) drop his beats for a One For All character. New `realms`/`regions` > `Offstage Wing`/`locations` >
+  `Offstage Hold` is an unused hidden place (no effect in play).
+- **Summer camp:** the destination stays a surprise until the buses stop (`Day Plan: day 124 [1-A]`, `[1-B]`,
+  `[Faculty]`, `Day Plan: after a skip`); the raid waits for the night and the Test of Courage comes first, with Kota at
+  his hideout and Ragdoll on the course (new `Camp: the raid waits for the night`, `Camp: Test of Courage first`).
+- **Travel:** "Go to Foundational Hero Studies" takes you to today's lesson (new `Travel: to Foundational Hero Studies`).
+- **School Festival:** Gentle Criminal and La Brava appear under their own names on the supplies run (new
+  `School Festival: Gentle and La Brava`).
+- **Sports Festival:** the story remembers who really won (new `Sports Festival: results`, `Sports Festival: result note`).
+- **Kamino:** the All For One vs All Might fight happens on screen (new `Kamino: All For One on screen`; `npcs` >
+  `Shigaraki's Sensei` is now also called All For One; `aiInstructions` > `generateNewNPC`).
+- **Abilities:** `aiInstructions` > `generateLearnedAbilities` and `generateStory` add rules against invented costs and
+  re-aimed copies of a known ability (still a known issue).
+- **Portraits (`npcs`, every stage version):** Tsuyu Asui's book hand, Shoto Todoroki's casual build, Ochaco Uraraka's gym build.
+- `Pack: load 51`, `76`-`78`: same content, reordered. `heroesVersion`/`compatibilityRevision`: Voyage v39 format.
+
 ## 12.15 — Portraits and Quirk rules (published 2026-12-15, draft 968)
 
 A small follow-up to 12.14. Full list: [`releases/12.15.changes.md`](releases/12.15.changes.md).

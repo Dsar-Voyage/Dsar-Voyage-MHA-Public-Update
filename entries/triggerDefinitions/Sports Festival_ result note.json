@@ -1,0 +1,16 @@
+{
+  "Sports Festival: result note": {
+    "name": "Sports Festival: result note",
+    "recurring": true,
+    "conditions": [
+      {
+        "type": "read-boolean",
+        "key": "done_sports_festival",
+        "operator": "equals",
+        "value": true
+      }
+    ],
+    "effects": [],
+    "script": "(function(){if(check({type:'read-boolean',key:'done_sports_festival'})!==true){skip=true;return;}const tx=String(check({type:'action-text'})||'')+' '+String(check({type:'story-text'})||'').slice(-1500);if(!/(sports festival|festival (winner|champion|final|podium|medal)|won the festival|first[- ]year champion|gold medal|podium|festival result)/i.test(tx)){skip=true;return;}const F=storage.fsF,S=storage.fsS,T=storage.fsT;let r;if(F){r='Narrator only: in this story the first-year Sports Festival ended with '+F+' in first place'+(S?', '+S+' second':'')+(T?', '+T+' third':'')+'. That is the result everyone remembers; never call anyone else the winner, and the canon result (Katsuki Bakugo winning) does not apply unless it matches.';}else{r='Narrator only: the first-year Sports Festival result is the one this story showed at the final and the medal ceremony, as the story summary and earlier turns record it. Never assume the canon result (Katsuki Bakugo winning) unless this story showed it; if the story never showed the final, nobody is called the winner.';}effects.push({type:'story',instruction:r});})();"
+  }
+}

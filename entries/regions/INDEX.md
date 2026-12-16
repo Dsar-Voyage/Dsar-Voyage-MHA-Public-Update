@@ -1,4 +1,4 @@
-# regions: 161 entries (12.15)
+# regions: 162 entries (12.16)
 
 Each file holds one entry as `{"key": value}`. Copy the value into the entry with the same key.
 
@@ -90,6 +90,7 @@ Each file holds one entry as `{"key": value}`. Copy the value into the entry wit
 | Niihama | `Niihama` | [Niihama.json](<Niihama.json>) |
 | Nikko | `Nikko` | [Nikko.json](<Nikko.json>) |
 | Noto Peninsula | `Noto Peninsula` | [Noto Peninsula.json](<Noto Peninsula.json>) |
+| Offstage Wing | `Offstage Wing` | [Offstage Wing.json](<Offstage Wing.json>) |
 | Oita | `Oita` | [Oita.json](<Oita.json>) |
 | Okayama | `Okayama` | [Okayama.json](<Okayama.json>) |
 | Oki Dogo | `Oki Dogo` | [Oki Dogo.json](<Oki Dogo.json>) |

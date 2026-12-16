@@ -1,0 +1,22 @@
+{
+  "School Festival: Gentle and La Brava": {
+    "name": "School Festival: Gentle and La Brava",
+    "recurring": true,
+    "conditions": [
+      {
+        "type": "read-number",
+        "key": "currentDay",
+        "operator": "greaterThanOrEqual",
+        "value": 218
+      },
+      {
+        "type": "read-boolean",
+        "key": "done_school_festival",
+        "operator": "equals",
+        "value": false
+      }
+    ],
+    "effects": [],
+    "script": "(function(){const d=check({type:'read-number',key:'currentDay'})||0;if(d<218||d>226||check({type:'read-boolean',key:'done_school_festival'})===true){skip=true;return;}const tx=String(check({type:'story-text'})||'').slice(-2500)+' '+String(check({type:'action-text'})||'');if(!/(gentle criminal|la brava|tailcoat|tail coat|teacup|pigtail|gentleman)/i.test(tx)){skip=true;return;}const SC=check({type:'npc-in-scene',npc:'anySceneNPC'})||{};if(SC['Gentle Criminal']&&SC['La Brava']){skip=true;return;}effects.push({type:'npc-placement',npc:'Gentle Criminal',operation:'moveHere'},{type:'npc-placement',npc:'La Brava',operation:'moveHere'},{type:'story',instruction:'Narrator only: the white-haired gentleman in the tailcoat is Gentle Criminal and the young woman with raspberry-pink pigtails and a camera is La Brava, the existing records now in this scene. Use them by these names once they are known (Gentle introduces himself with a bow); never write them as unnamed strangers or create new people for them.'});})();"
+  }
+}

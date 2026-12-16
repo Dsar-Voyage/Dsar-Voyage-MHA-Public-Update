@@ -1,0 +1,16 @@
+{
+  "Kamino: All For One on screen": {
+    "name": "Kamino: All For One on screen",
+    "recurring": true,
+    "conditions": [
+      {
+        "type": "read-boolean",
+        "key": "live_kamino_incident",
+        "operator": "equals",
+        "value": true
+      }
+    ],
+    "effects": [],
+    "script": "(function(){if(check({type:'read-boolean',key:'live_kamino_incident'})!==true||check({type:'read-boolean',key:'done_kamino_incident'})===true){skip=true;return;}const b=check({type:'read-number',key:'currentBandIndex'})||0,tx=String(check({type:'story-text'})||'').slice(-2000);const d=storage.kmD||0;if(d===0&&b<6&&!/(warehouse|all for one|masked man|helicopter|broadcast)/i.test(tx)){skip=true;return;}if(d>=4){skip=true;return;}const B=[\"the masked man in a black suit, his head hidden in a tube-fitted mask, levels the Nomu Warehouse block, forcibly brings the League and Katsuki Bakugo to the ruins, and names himself All For One; All Might arrives from the bar\", \"All Might and All For One clash: combined stolen Quirks (air cannon, spikes, rivet arms) against All Might's blows while he shields the people behind him; by default this is the rescue window, the ice ramp and Eijiro Kirishima's leap for Katsuki\", \"All For One taunts All Might that Tomura Shigaraki is Nana Shimura's grandson (only those within earshot hear it); All Might's thin, wounded true form shows on the live broadcast\", \"All Might gathers the last of his strength into United States of Smash, unless the player changed the fight; he points at the camera: \\\"Next, it's your turn.\\\" Police take All For One into custody\"];storage.kmD=d+1;const L=String(check({type:'party-location'})||'');if(L==='Kamino Ward')effects.push({type:'npc-placement',npc:\"Shigaraki's Sensei\",operation:'moveHere'},{type:'npc-placement',npc:'All Might',operation:'moveHere'});effects.push({type:'story',instruction:'Narrator only (The Kamino Incident, the duel, beat '+(d+1)+' of 4): this turn '+B[d]+'. Show it as it happens, in view from where the player is, or on the live helicopter broadcast if they are away from Kamino; never only distant smoke, never a summary after the fact. He is All For One (the record Shigaraki\\'s Sensei). '+(d<3?'The fight does not end this turn. ':'')+'Anything the player already changed (a rescue, a warning, joining the fight) stands and changes this beat accordingly.'});})();"
+  }
+}
