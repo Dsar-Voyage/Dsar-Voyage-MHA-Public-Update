@@ -6,7 +6,7 @@ save or remix (see the [README](README.md) for how). The machine-generated list 
 
 ---
 
-## 12.16 — Fixes from your reports (main draft 969, not yet published)
+## 12.16 — Fixes from your reports (published 2026-12-16, draft 969)
 
 Player-report fixes on top of 12.15. Full list: [`releases/12.16.changes.md`](releases/12.16.changes.md).
 
