@@ -1,0 +1,52 @@
+{
+  "License Exam: the disguise breaks": {
+    "name": "License Exam: the disguise breaks",
+    "recurring": false,
+    "conditions": [
+      {
+        "type": "read-boolean",
+        "key": "live_provisional_license_exam",
+        "operator": "equals",
+        "value": true
+      },
+      {
+        "type": "read-boolean",
+        "key": "done_provisional_license_exam",
+        "operator": "equals",
+        "value": false
+      },
+      {
+        "type": "read-boolean",
+        "key": "tgSw",
+        "operator": "equals",
+        "value": true
+      },
+      {
+        "type": "story",
+        "query": "In this turn's story the girl posing as Camie Utsushimi at the Provisional License Exam is revealed or recognized as Himiko Toga (her disguise melts away, she is named Toga, or she drops the act)"
+      }
+    ],
+    "effects": [
+      {
+        "type": "write-boolean",
+        "key": "tgRev",
+        "operator": "set",
+        "value": true
+      },
+      {
+        "type": "npc-placement",
+        "npc": "Camie Utsushimi",
+        "operation": "moveTo",
+        "location": "Osaka Downtown",
+        "area": "Covered Arcade"
+      },
+      {
+        "type": "npc-placement",
+        "npc": "Himiko Toga",
+        "operation": "moveTo",
+        "location": "Takoba Municipal Stadium",
+        "area": "Exam Arena"
+      }
+    ]
+  }
+}

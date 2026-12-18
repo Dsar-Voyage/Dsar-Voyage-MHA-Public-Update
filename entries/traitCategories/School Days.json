@@ -1,8 +1,6 @@
 {
   "School Days": {
-    "name": "School Days",
     "maxSelections": 1,
-    "description": "📓 Your high school years: the routine and habits that shaped what you are good at.",
     "traits": [
       "Sports Club Regular",
       "Gym Rat",
@@ -17,6 +15,8 @@
       "Volunteer",
       "Hero Otaku",
       "Early-Bird Cook"
-    ]
+    ],
+    "name": "School Days",
+    "description": "📓 Your high school years: the routine and habits that shaped what you are good at."
   }
 }

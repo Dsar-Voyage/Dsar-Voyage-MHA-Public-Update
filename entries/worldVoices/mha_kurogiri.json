@@ -1,6 +1,5 @@
 {
   "mha_kurogiri": {
-    "label": "Kurogiri",
     "voiceTag": "male deep controlled",
     "instructions": "A deep, smooth, resonant voice, faintly hollow. Polite and formal like a refined butler or bartender: measured, precise and courteous. Quietly stern when correcting Tomura Shigaraki; never raises his voice.",
     "speed": 0.92,
@@ -15,6 +14,7 @@
         "space": "hall",
         "mix": 0.18
       }
-    }
+    },
+    "label": "Kurogiri"
   }
 }

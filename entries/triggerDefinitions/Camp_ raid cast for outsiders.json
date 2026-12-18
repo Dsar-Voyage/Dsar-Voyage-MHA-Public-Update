@@ -1,0 +1,22 @@
+{
+  "Camp: raid cast for outsiders": {
+    "name": "Camp: raid cast for outsiders",
+    "recurring": true,
+    "conditions": [
+      {
+        "type": "read-number",
+        "key": "currentDay",
+        "operator": "greaterThanOrEqual",
+        "value": 126
+      },
+      {
+        "type": "read-number",
+        "key": "currentDay",
+        "operator": "lessThanOrEqual",
+        "value": 140
+      }
+    ],
+    "effects": [],
+    "script": "(function(){const S=[\"Izuku Midoriya\", \"Ochaco Uraraka\", \"Katsuki Bakugo\", \"Eijiro Kirishima\", \"Shoto Todoroki\", \"Tenya Iida\", \"Momo Yaoyorozu\", \"Kyoka Jiro\", \"Tsuyu Asui\", \"Fumikage Tokoyami\", \"Denki Kaminari\", \"Hanta Sero\", \"Mina Ashido\", \"Toru Hagakure\", \"Mezo Shoji\", \"Koji Koda\", \"Mashirao Ojiro\", \"Rikido Sato\", \"Yuga Aoyama\", \"Minoru Mineta\", \"Itsuka Kendo\", \"Neito Monoma\", \"Tetsutetsu Tetsutetsu\", \"Ibara Shiozaki\", \"Juzo Honenuki\", \"Setsuna Tokage\", \"Togaru Kamakiri\", \"Hiryu Rin\", \"Pony Tsunotori\", \"Jurota Shishida\", \"Yosetsu Awase\", \"Sen Kaibara\", \"Shihai Kuroiro\", \"Kojiro Bondo\", \"Kinoko Komori\", \"Kosei Tsuburaba\", \"Nirengeki Shoda\", \"Yui Kodai\", \"Reiko Yanagi\", \"Manga Fukidashi\"],STG=['',' (Sports Festival)',' (Summer Training)',' (Provisional License)'];const R=storage.rcOut||(storage.rcOut={});const raid=check({type:'read-boolean',key:'live_forest_camp_raid'})===true&&check({type:'read-boolean',key:'done_forest_camp_raid'})!==true;const back=check({type:'read-boolean',key:'done_forest_camp_raid'})===true||(check({type:'read-number',key:'currentDay'})||0)>=128;if(!raid&&!back){skip=true;return;}if(raid&&/Hero Course \\(Class 1-[AB]\\)|U\\.A\\. Faculty/.test(JSON.stringify(check({type:'player-traits'})||''))){skip=true;return;}const CAMP=['Wild Wild Pussycats Lodge',\"Beast's Forest\",\"Kota's Secret Hideout\"];const sg=Math.max(0,Math.min(3,check({type:'read-number',key:'studentStage'})||0));if(raid){if(storage.rcIn===true){skip=true;return;}let n=0;for(const b of S){if(n>=9)break;let v='',l='';for(let j=sg;j>=0;j--){const q=check({type:'npc-location',npc:b+STG[j]});if(typeof q==='string'&&q){v=b+STG[j];l=q;break;}}if(!v||CAMP.indexOf(l)>=0||R[v])continue;const hp=check({type:'npc-health',npc:v});if(typeof hp==='number'&&hp<=0)continue;R[v]=[l,String(check({type:'npc-area',npc:v})||'')];effects.push({type:'npc-placement',npc:v,operation:'moveTo',location:\"Beast's Forest\",area:'Deep Forest'});n++;}if(!n){storage.rcIn=true;skip=true;return;}log('raid cast: '+n+' students placed in the forest for an outsider player');return;}let n=0;for(const v in R){if(n>=9)break;const q=check({type:'npc-location',npc:v});if(CAMP.indexOf(q)>=0)effects.push({type:'npc-placement',npc:v,operation:'moveTo',location:R[v][0],area:R[v][1]});delete R[v];n++;}if(!n){skip=true;return;}log('raid cast: '+n+' students sent home');})();"
+  }
+}

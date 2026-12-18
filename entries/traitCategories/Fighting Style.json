@@ -1,6 +1,5 @@
 {
   "Fighting Style": {
-    "name": "Fighting Style",
     "maxSelections": 1,
     "traits": [
       "Brawler",
@@ -14,6 +13,7 @@
       "Quirk-Centered Fighter",
       "Non-Combatant"
     ],
+    "name": "Fighting Style",
     "description": "🥋 How you fight, or how you stay out of fights."
   }
 }

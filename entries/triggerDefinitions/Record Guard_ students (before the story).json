@@ -13,12 +13,6 @@
         "type": "action-text",
         "operator": "notContains",
         "value": "kip"
-      },
-      {
-        "type": "read-boolean",
-        "key": "offCampus",
-        "operator": "equals",
-        "value": false
       }
     ],
     "effects": [],

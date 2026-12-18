@@ -6,6 +6,26 @@ save or remix (see the [README](README.md) for how). The machine-generated list 
 
 ---
 
+## 12.18 — Rivals (published 2026-12-18, draft 1099)
+
+Player-report fixes and the aged-up cast on top of 12.16. Full list: [`releases/12.18.changes.md`](releases/12.18.changes.md).
+
+- **Portraits (`npcs` 174, every stage version; `premadeCharacters`):** 373 aged-up portraits for Class 1-A and 1-B,
+  the Big Three, the rival-school students, Shinso, Hatsume, Toga, the Nomu and the premade characters. The outfit and
+  event portraits change through `Pack: load 49`-`51` and the `Portrait Swap: ...` triggers (`triggerDefinitions`).
+- **Relationships:** `Bonds: stage version follows the relationship` lets relationships grow from day one and carry over
+  to the Sports Festival, Summer Training and Provisional License versions.
+- **Quirk Assessment:** `parties.quests` > `The First-Day Quirk Assessment` and `Canon Beat: The First-Day Quirk
+  Assessment` (+ One For All) let a player whose results clearly beat Momo's take first place.
+- **Combat:** `Combat: stage version takes the hits` keeps damage on the student in the scene; `Record Guard: students
+  (before/after the story)` now swap old versions out everywhere, not just on campus; `Combat: turning points` ends the
+  fight for a knocked-out foe and takes knocked-out villains away.
+- **Forest camp raid:** new `Camp: raid cast for outsiders` puts the students in Beast's Forest and the Deep Forest for
+  villain and outsider players.
+- **Battle Trial:** new `Battle Trial: grudge round [random]` plays the canon Izuku vs. Bakugo clash; `Day Plan: day 3 [random]`.
+- **License Exam:** new `License Exam: Toga as Camie`, `License Exam: the disguise breaks`, `License Exam: Camie goes home`.
+- `compatibilityRevision`: Voyage v39.14 format.
+
 ## 12.16 — Fixes from your reports (published 2026-12-16, draft 969)
 
 Player-report fixes on top of 12.15. Full list: [`releases/12.16.changes.md`](releases/12.16.changes.md).

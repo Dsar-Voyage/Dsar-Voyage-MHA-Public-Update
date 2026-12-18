@@ -1,6 +1,5 @@
 {
   "Quirk Family": {
-    "name": "Quirk Family",
     "maxSelections": 1,
     "traits": [
       "Fire Quirk",
@@ -119,7 +118,6 @@
       "Black Hole Quirk",
       "No Quirk"
     ],
-    "description": "🔥 What your Quirk does. Each family gives Quirk skills, two starting techniques and a path of nine techniques to learn.\n\nPick a family that fits your Quirk Type; if they disagree, the family's own type wins.",
     "subcategories": [
       {
         "name": "Emitter Quirks",
@@ -274,6 +272,8 @@
           "No Quirk"
         ]
       }
-    ]
+    ],
+    "name": "Quirk Family",
+    "description": "🔥 What your Quirk does. Each family gives Quirk skills, two starting techniques and a path of nine techniques to learn.\n\nPick a family that fits your Quirk Type; if they disagree, the family's own type wins."
   }
 }

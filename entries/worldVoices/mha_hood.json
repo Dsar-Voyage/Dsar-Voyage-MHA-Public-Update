@@ -1,6 +1,5 @@
 {
   "mha_hood": {
-    "label": "Hood",
     "voiceTag": "male monster growly",
     "instructions": "A deep, guttural, rasping creature voice forcing out broken words one at a time: a name, a short demand to fight. Heavy strained breathing and wet growls between words; slurred and rough, hungrier and louder as he fights.",
     "speed": 0.9,
@@ -19,6 +18,7 @@
         "enabled": true,
         "drive": 0.12
       }
-    }
+    },
+    "label": "Hood"
   }
 }

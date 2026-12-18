@@ -21305,127 +21305,6 @@
     "excludedBy": [],
     "requirements": []
   },
-  "U.A. Faculty": {
-    "name": "U.A. Faculty",
-    "description": "🍎 You are a licensed pro hero on Principal Nezu's teaching staff, shaping the next generation in the year All Might joins U.A.\n\n⚖️ Fully licensed from the first scene. You may use your Quirk in hero work, in emergencies and to stop dangerous fights between students.\n🏫 Lesson plans, grading, supervised exercises and exams, staff meetings and school-event duty. The story start sets what you teach.\n🤝 Colleagues include Aizawa, Vlad King, Present Mic, Nemuri Kayama, Recovery Girl and All Might. Students, parents, the press and villains watch too.\n🔓 Learnable later: Live Correction, Security Lockdown.\n\n📈 Grants: Cooperativeness +1, Teaching +10, Leadership +10, Capture +5\n⚡ Starting technique: Halt Order\n🎒 Starts with: Business suit, Agency hero costume, U.A. faculty ID, ¥50,000, Shoulder bag, Casual clothes",
-    "traitNarrativeEffects": "Legal status: licensed pro hero teaching for Principal Nezu from scene one (story start adds Hero License). Quirk use: hero work, emergencies, stopping dangerous student fights, under Commission and U.A. rules. Story start sets the post (Hero Course, training, academics or homeroom assistant).\nAccess: whole campus: staff room, offices, security office/lockdown controls, training-ground control rooms, student records; Nezu by appointment.\nObligations: teaching, grading, drills, meetings, reports, student safety, events, hero work. Timetable: the PC's stated plan (what, day, hour) is the schedule; nobody adds or moves a class.\nWho notices: students, Nezu, colleagues (Aizawa/Eraser Head, Vlad King, Present Mic, Nemuri Kayama, Cementoss, Ectoplasm, Snipe, Thirteen, Hound Dog, Power Loader, Lunch Rush, Recovery Girl, All Might (new)), parents, press, Commission, villains.\nStanding pressures: press trail All Might; Nezu's high bar; every injury and security lapse is blamed on them.",
-    "attributes": [
-      {
-        "attribute": "cooperativeness",
-        "modifier": 1
-      }
-    ],
-    "skills": [
-      {
-        "skill": "Teaching",
-        "modifier": 10
-      },
-      {
-        "skill": "Leadership",
-        "modifier": 10
-      },
-      {
-        "skill": "Capture",
-        "modifier": 5
-      }
-    ],
-    "resources": [],
-    "abilities": [
-      "Halt Order"
-    ],
-    "startingItems": [
-      {
-        "item": "Business suit",
-        "quantity": 1
-      },
-      {
-        "item": "Agency hero costume",
-        "quantity": 1
-      },
-      {
-        "item": "U.A. faculty ID",
-        "quantity": 1
-      },
-      {
-        "item": "Yen",
-        "quantity": 50000
-      },
-      {
-        "item": "Shoulder bag",
-        "quantity": 1
-      },
-      {
-        "item": "Casual clothes",
-        "quantity": 1
-      },
-      {
-        "item": "Hero license",
-        "quantity": 1
-      }
-    ],
-    "unlockedBy": [],
-    "excludedBy": [],
-    "requirements": []
-  },
-  "Black Hole Quirk": {
-    "name": "Black Hole Quirk",
-    "description": "🕳️ You open a black hole at your fingertips that pulls matter in and grinds it to dust.\n\n🌱 At the start one or two fingertips pull within five meters: debris, smoke, or an unbraced person dragged off their feet.\n📈 With training: pinning, projectile catching, rubble rescue, a five-finger vortex, a full-power pull.\n⚠️ The pull takes allies in its cone too, can't bend around cover or pull light and heat, and a living body that touches the opening is gravely hurt, so you close it in time.\n🔗 Canon Drawback, built in: Loss of Control, as a strong pull drags in more than you aim at.\n🎬 Canon Quirk: Thirteen's Black Hole. You are not related to them; people who know Thirteen's Quirk notice the resemblance.\n\n📈 Grants: Technique +1, Quirk Control +10, Quirk Output +10, Search and Rescue +5\n⚡ Starting techniques: Fingertip Debris Pull, Black Hole Tug",
-    "traitNarrativeEffects": "Anchor: it never moves, launches or drags the user, never pushes or throws anything; dashes, jumps and throws happen without it.\nScale: each opened fingertip is a black hole: matter in a cone in front of the hand flies INTO it and turns to dust. Start: 1-2 fingertips, 5 m: debris, smoke, an unbraced person. Five fingers, longer reach, fine control need training.\nLimits: matter only (gas, smoke yes; light, heat, sound no); straight cone, not around cover; allies in it are pulled too. A living body touching the opening is gravely hurt: close it before contact. Braced targets resist; a warp can turn it on the user.\nQuirk Strain: light: one-finger pull, debris; moderate: pinning, smoke; heavy: five-finger vortex, rubble rescue; severe: full power, two-handed wall.\nDrawback: Loss of Control: a strong pull takes more than aimed, never the user.\nCanon: Thirteen's Quirk; user unrelated unless the story says so.\nLaw: lethal; public use only in emergencies or licensed duty.",
-    "attributes": [
-      {
-        "attribute": "technique",
-        "modifier": 1
-      }
-    ],
-    "skills": [
-      {
-        "skill": "Quirk Control",
-        "modifier": 10
-      },
-      {
-        "skill": "Quirk Output",
-        "modifier": 10
-      },
-      {
-        "skill": "Search and Rescue",
-        "modifier": 5
-      }
-    ],
-    "resources": [],
-    "abilities": [
-      "Fingertip Debris Pull",
-      "Black Hole Tug"
-    ],
-    "startingItems": [],
-    "unlockedBy": [
-      "Emitter"
-    ],
-    "excludedBy": [
-      "Quirkless",
-      "One For All Quirk"
-    ],
-    "requirements": []
-  },
-  "One For All: Full Cowl 30%": {
-    "name": "One For All: Full Cowl 30%",
-    "description": "🔥 In the war against the Paranormal Liberation Front your body holds 30%.",
-    "traitNarrativeEffects": "Rules: the PC's safe Full Cowl limit is 30%. A single 100% burst still breaks the limb that throws it.",
-    "attributes": [],
-    "skills": [
-      {
-        "skill": "Quirk Control",
-        "modifier": 5
-      }
-    ],
-    "resources": [],
-    "abilities": [
-      "Full Cowl 30%"
-    ],
-    "startingItems": [],
-    "unlockedBy": [],
-    "excludedBy": [],
-    "requirements": []
-  },
   "Gifted: Fire": {
     "name": "Gifted: Fire",
     "description": "🧬 Fire, as an extra Quirk put into your body.\n\n🌱 At the start you throw flame jets and bursts out to about five meters, raise a fire screen between you and danger, and give light and heat on demand.\n📈 With training: flame lances, signal flares, thrust leaps, fire lanes that stop a spreading blaze, steel-melting white heat, and flame shaped to spare a hostage.\n⚠️ Holding back is the real skill: every burn you cause is yours to answer for.\n🔗 Common drawback pairing: Overheating, as heat builds inside your own body.\n🎬 Similar canon Quirks: Endeavor (Hellflame), Dabi (Cremation).\n\n⚠️ Less practiced than your main Quirk: no technique cards of its own; the story plays it from its rules.",
@@ -23711,6 +23590,127 @@
     "unlockedBy": [
       "Vigilante"
     ],
+    "excludedBy": [],
+    "requirements": []
+  },
+  "U.A. Faculty": {
+    "name": "U.A. Faculty",
+    "description": "🍎 You are a licensed pro hero on Principal Nezu's teaching staff, shaping the next generation in the year All Might joins U.A.\n\n⚖️ Fully licensed from the first scene. You may use your Quirk in hero work, in emergencies and to stop dangerous fights between students.\n🏫 Lesson plans, grading, supervised exercises and exams, staff meetings and school-event duty. The story start sets what you teach.\n🤝 Colleagues include Aizawa, Vlad King, Present Mic, Nemuri Kayama, Recovery Girl and All Might. Students, parents, the press and villains watch too.\n🔓 Learnable later: Live Correction, Security Lockdown.\n\n📈 Grants: Cooperativeness +1, Teaching +10, Leadership +10, Capture +5\n⚡ Starting technique: Halt Order\n🎒 Starts with: Business suit, Agency hero costume, U.A. faculty ID, ¥50,000, Shoulder bag, Casual clothes",
+    "traitNarrativeEffects": "Legal status: licensed pro hero teaching for Principal Nezu from scene one (story start adds Hero License). Quirk use: hero work, emergencies, stopping dangerous student fights, under Commission and U.A. rules. Story start sets the post (Hero Course, training, academics or homeroom assistant).\nAccess: whole campus: staff room, offices, security office/lockdown controls, training-ground control rooms, student records; Nezu by appointment.\nObligations: teaching, grading, drills, meetings, reports, student safety, events, hero work. Timetable: the PC's stated plan (what, day, hour) is the schedule; nobody adds or moves a class.\nWho notices: students, Nezu, colleagues (Aizawa/Eraser Head, Vlad King, Present Mic, Nemuri Kayama, Cementoss, Ectoplasm, Snipe, Thirteen, Hound Dog, Power Loader, Lunch Rush, Recovery Girl, All Might (new)), parents, press, Commission, villains.\nStanding pressures: press trail All Might; Nezu's high bar; every injury and security lapse is blamed on them.",
+    "attributes": [
+      {
+        "attribute": "cooperativeness",
+        "modifier": 1
+      }
+    ],
+    "skills": [
+      {
+        "skill": "Teaching",
+        "modifier": 10
+      },
+      {
+        "skill": "Leadership",
+        "modifier": 10
+      },
+      {
+        "skill": "Capture",
+        "modifier": 5
+      }
+    ],
+    "resources": [],
+    "abilities": [
+      "Halt Order"
+    ],
+    "startingItems": [
+      {
+        "item": "Business suit",
+        "quantity": 1
+      },
+      {
+        "item": "Agency hero costume",
+        "quantity": 1
+      },
+      {
+        "item": "U.A. faculty ID",
+        "quantity": 1
+      },
+      {
+        "item": "Yen",
+        "quantity": 50000
+      },
+      {
+        "item": "Shoulder bag",
+        "quantity": 1
+      },
+      {
+        "item": "Casual clothes",
+        "quantity": 1
+      },
+      {
+        "item": "Hero license",
+        "quantity": 1
+      }
+    ],
+    "unlockedBy": [],
+    "excludedBy": [],
+    "requirements": []
+  },
+  "Black Hole Quirk": {
+    "name": "Black Hole Quirk",
+    "description": "🕳️ You open a black hole at your fingertips that pulls matter in and grinds it to dust.\n\n🌱 At the start one or two fingertips pull within five meters: debris, smoke, or an unbraced person dragged off their feet.\n📈 With training: pinning, projectile catching, rubble rescue, a five-finger vortex, a full-power pull.\n⚠️ The pull takes allies in its cone too, can't bend around cover or pull light and heat, and a living body that touches the opening is gravely hurt, so you close it in time.\n🔗 Canon Drawback, built in: Loss of Control, as a strong pull drags in more than you aim at.\n🎬 Canon Quirk: Thirteen's Black Hole. You are not related to them; people who know Thirteen's Quirk notice the resemblance.\n\n📈 Grants: Technique +1, Quirk Control +10, Quirk Output +10, Search and Rescue +5\n⚡ Starting techniques: Fingertip Debris Pull, Black Hole Tug",
+    "traitNarrativeEffects": "Anchor: it never moves, launches or drags the user, never pushes or throws anything; dashes, jumps and throws happen without it.\nScale: each opened fingertip is a black hole: matter in a cone in front of the hand flies INTO it and turns to dust. Start: 1-2 fingertips, 5 m: debris, smoke, an unbraced person. Five fingers, longer reach, fine control need training.\nLimits: matter only (gas, smoke yes; light, heat, sound no); straight cone, not around cover; allies in it are pulled too. A living body touching the opening is gravely hurt: close it before contact. Braced targets resist; a warp can turn it on the user.\nQuirk Strain: light: one-finger pull, debris; moderate: pinning, smoke; heavy: five-finger vortex, rubble rescue; severe: full power, two-handed wall.\nDrawback: Loss of Control: a strong pull takes more than aimed, never the user.\nCanon: Thirteen's Quirk; user unrelated unless the story says so.\nLaw: lethal; public use only in emergencies or licensed duty.",
+    "attributes": [
+      {
+        "attribute": "technique",
+        "modifier": 1
+      }
+    ],
+    "skills": [
+      {
+        "skill": "Quirk Control",
+        "modifier": 10
+      },
+      {
+        "skill": "Quirk Output",
+        "modifier": 10
+      },
+      {
+        "skill": "Search and Rescue",
+        "modifier": 5
+      }
+    ],
+    "resources": [],
+    "abilities": [
+      "Fingertip Debris Pull",
+      "Black Hole Tug"
+    ],
+    "startingItems": [],
+    "unlockedBy": [
+      "Emitter"
+    ],
+    "excludedBy": [
+      "Quirkless",
+      "One For All Quirk"
+    ],
+    "requirements": []
+  },
+  "One For All: Full Cowl 30%": {
+    "name": "One For All: Full Cowl 30%",
+    "description": "🔥 In the war against the Paranormal Liberation Front your body holds 30%.",
+    "traitNarrativeEffects": "Rules: the PC's safe Full Cowl limit is 30%. A single 100% burst still breaks the limb that throws it.",
+    "attributes": [],
+    "skills": [
+      {
+        "skill": "Quirk Control",
+        "modifier": 5
+      }
+    ],
+    "resources": [],
+    "abilities": [
+      "Full Cowl 30%"
+    ],
+    "startingItems": [],
+    "unlockedBy": [],
     "excludedBy": [],
     "requirements": []
   },

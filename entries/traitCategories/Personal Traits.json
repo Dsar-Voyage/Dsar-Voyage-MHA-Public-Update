@@ -1,6 +1,5 @@
 {
   "Personal Traits": {
-    "name": "Personal Traits",
     "maxSelections": 2,
     "traits": [
       "Hot-Blooded",
@@ -47,7 +46,6 @@
       "Silver-Tongued",
       "Nihilistic"
     ],
-    "description": "💬 Two sides of your personality, each with a small edge.",
     "subcategories": [
       {
         "name": "Everyday",
@@ -110,6 +108,8 @@
           "Nihilistic"
         ]
       }
-    ]
+    ],
+    "name": "Personal Traits",
+    "description": "💬 Two sides of your personality, each with a small edge."
   }
 }

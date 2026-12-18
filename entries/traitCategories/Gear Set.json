@@ -1,6 +1,5 @@
 {
   "Gear Set": {
-    "name": "Gear Set",
     "maxSelections": 1,
     "traits": [
       "Rescue Kit",
@@ -14,6 +13,7 @@
       "Media Kit",
       "No Gear Set"
     ],
+    "name": "Gear Set",
     "description": "🎒 Extra things you carry, or none. Your path already gives your uniform or outfit."
   }
 }

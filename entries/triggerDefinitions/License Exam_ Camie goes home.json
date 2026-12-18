@@ -1,0 +1,35 @@
+{
+  "License Exam: Camie goes home": {
+    "name": "License Exam: Camie goes home",
+    "recurring": false,
+    "conditions": [
+      {
+        "type": "read-boolean",
+        "key": "done_provisional_license_exam",
+        "operator": "equals",
+        "value": true
+      },
+      {
+        "type": "read-boolean",
+        "key": "tgSw",
+        "operator": "equals",
+        "value": true
+      },
+      {
+        "type": "read-boolean",
+        "key": "tgRev",
+        "operator": "equals",
+        "value": false
+      }
+    ],
+    "effects": [
+      {
+        "type": "npc-placement",
+        "npc": "Camie Utsushimi",
+        "operation": "moveTo",
+        "location": "Osaka Downtown",
+        "area": "Covered Arcade"
+      }
+    ]
+  }
+}

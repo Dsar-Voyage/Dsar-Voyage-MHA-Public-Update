@@ -1,6 +1,5 @@
 {
   "Path": {
-    "name": "Path",
     "maxSelections": 1,
     "traits": [
       "U.A. Hero Course (Class 1-A)",
@@ -16,7 +15,6 @@
       "Vigilante",
       "Civilian Life"
     ],
-    "description": "🧭 Who are you this year? Your Path decides your life at the start: school, a faculty post, an agency, the streets or the League. Every later step adjusts to it.",
     "subcategories": [
       {
         "name": "U.A. students",
@@ -54,18 +52,19 @@
           "Civilian Life"
         ]
       }
-    ]
+    ],
+    "name": "Path",
+    "description": "🧭 Who are you this year? Your Path decides your life at the start: school, a faculty post, an agency, the streets or the League. Every later step adjusts to it."
   },
   "One For All Successor": {
-    "name": "One For All Successor",
     "maxSelections": 1,
-    "description": "⚠️ SINGLE PLAYER ONLY: in a multiplayer game One For All is removed and you play Quirkless, with no other Quirk.\n\n💪 One For All mode (Class 1-A): pick this to be All Might's successor instead of Izuku, then pick the story start \"One For All: Successor\". Leave it empty for a normal game.\n\n🔒 One For All is your only Quirk and all of it is built in: its type, its power, its stages and its cost (your body). That is why the Quirk Type, Quirk Family, Drawback, Strength and Inheritance steps disappear once you pick it.",
     "traits": [
       "One For All Quirk"
-    ]
+    ],
+    "name": "One For All Successor",
+    "description": "⚠️ SINGLE PLAYER ONLY: in a multiplayer game One For All is removed and you play Quirkless, with no other Quirk.\n\n💪 One For All mode (Class 1-A): pick this to be All Might's successor instead of Izuku, then pick the story start \"One For All: Successor\". Leave it empty for a normal game.\n\n🔒 One For All is your only Quirk and all of it is built in: its type, its power, its stages and its cost (your body). That is why the Quirk Type, Quirk Family, Drawback, Strength and Inheritance steps disappear once you pick it."
   },
   "Quirk Type": {
-    "name": "Quirk Type",
     "maxSelections": 1,
     "traits": [
       "Emitter",
@@ -73,10 +72,10 @@
       "Mutant",
       "Quirkless"
     ],
+    "name": "Quirk Type",
     "description": "⚡ How your Quirk shows: Emitter (you put something out), Transformation (your body changes when you activate it), Mutant (your body is always different) or Quirkless (about one person in five).\n\nQuirkless? Pick \"No Quirk\", \"No Drawback (Quirkless)\" and \"No Quirk Strength (Quirkless)\" in the next three groups."
   },
   "Quirk Family": {
-    "name": "Quirk Family",
     "maxSelections": 1,
     "traits": [
       "Fire Quirk",
@@ -195,7 +194,6 @@
       "Black Hole Quirk",
       "No Quirk"
     ],
-    "description": "🔥 What your Quirk does. Each family gives Quirk skills, two starting techniques and a path of nine techniques to learn.\n\nPick a family that fits your Quirk Type; if they disagree, the family's own type wins.",
     "subcategories": [
       {
         "name": "Emitter Quirks",
@@ -350,10 +348,11 @@
           "No Quirk"
         ]
       }
-    ]
+    ],
+    "name": "Quirk Family",
+    "description": "🔥 What your Quirk does. Each family gives Quirk skills, two starting techniques and a path of nine techniques to learn.\n\nPick a family that fits your Quirk Type; if they disagree, the family's own type wins."
   },
   "Quirk Drawback": {
-    "name": "Quirk Drawback",
     "maxSelections": 1,
     "traits": [
       "Drawback: Recoil",
@@ -372,10 +371,10 @@
       "Drawback: Custom",
       "No Drawback (Quirkless)"
     ],
+    "name": "Quirk Drawback",
     "description": "⚠️ What your Quirk costs you when you push it. Quirk Strain rises as you use your Quirk: the drawback shows at 60 (50 for an Exceptional Quirk), bites at 80 and stops your Quirk at 100.\n\n🎬 Canon Quirks come with their canon Drawback built in, so they skip this step.\n\n🧭 Not every drawback hurts: Cooldown, Time Limit, Activation Condition and Visible Tell limit when, how long or how openly you can use your Quirk; they are not injuries."
   },
   "Quirk Strength": {
-    "name": "Quirk Strength",
     "maxSelections": 1,
     "traits": [
       "Developing Quirk",
@@ -384,19 +383,19 @@
       "Unstable Quirk",
       "No Quirk Strength (Quirkless)"
     ],
+    "name": "Quirk Strength",
     "description": "📈 How strong your Quirk is right now. Stronger Quirks hit harder and strain faster."
   },
   "Quirk Inheritance": {
-    "name": "Quirk Inheritance",
     "maxSelections": 1,
     "traits": [
       "Single Quirk",
       "All For One's Gift"
     ],
+    "name": "Quirk Inheritance",
     "description": "🧬 One Quirk, or more? Most people have one (a Fusion Quirk, from the Fusion Quirks section of Quirk Family, is still one Quirk). All For One's Gift means extra Quirks forced into your body (villains and vigilantes)."
   },
   "Gifted Quirks": {
-    "name": "Gifted Quirks",
     "maxSelections": 2,
     "traits": [
       "Gifted: Fire",
@@ -471,20 +470,20 @@
       "Gifted: Ricochet",
       "Gifted: Draconic"
     ],
+    "name": "Gifted Quirks",
     "description": "💀 One or two extra Quirks in your body. Only with All For One's Gift. Each one you use at the same time raises your Quirk Strain."
   },
   "Vigilante Past": {
-    "name": "Vigilante Past",
     "maxSelections": 1,
     "traits": [
       "Self-Made Vigilante",
       "Reformed Villain",
       "Tartarus Escapee"
     ],
+    "name": "Vigilante Past",
     "description": "🌙 How you came to the streets. Vigilantes only."
   },
   "Origin": {
-    "name": "Origin",
     "maxSelections": 1,
     "traits": [
       "From Musutafu",
@@ -495,10 +494,10 @@
       "From the Countryside",
       "From Overseas"
     ],
+    "name": "Origin",
     "description": "🗾 Where you grew up: your accent, your local knowledge and who you know there."
   },
   "Upbringing": {
-    "name": "Upbringing",
     "maxSelections": 1,
     "traits": [
       "Hero Family",
@@ -511,12 +510,11 @@
       "Grew Up Facing Prejudice",
       "Family Business"
     ],
+    "name": "Upbringing",
     "description": "🏠 The household that raised you."
   },
   "School Days": {
-    "name": "School Days",
     "maxSelections": 1,
-    "description": "📓 Your high school years: the routine and habits that shaped what you are good at.",
     "traits": [
       "Sports Club Regular",
       "Gym Rat",
@@ -531,10 +529,11 @@
       "Volunteer",
       "Hero Otaku",
       "Early-Bird Cook"
-    ]
+    ],
+    "name": "School Days",
+    "description": "📓 Your high school years: the routine and habits that shaped what you are good at."
   },
   "Fighting Style": {
-    "name": "Fighting Style",
     "maxSelections": 1,
     "traits": [
       "Brawler",
@@ -548,10 +547,10 @@
       "Quirk-Centered Fighter",
       "Non-Combatant"
     ],
+    "name": "Fighting Style",
     "description": "🥋 How you fight, or how you stay out of fights."
   },
   "Skills Studied": {
-    "name": "Skills Studied",
     "maxSelections": 2,
     "traits": [
       "Studied: Academics",
@@ -590,10 +589,10 @@
       "Studied: Survival",
       "Studied: Swimming"
     ],
+    "name": "Skills Studied",
     "description": "📚 Two things you studied before the story begins. Each gives +15 to that skill."
   },
   "Personal Traits": {
-    "name": "Personal Traits",
     "maxSelections": 2,
     "traits": [
       "Hot-Blooded",
@@ -640,7 +639,6 @@
       "Silver-Tongued",
       "Nihilistic"
     ],
-    "description": "💬 Two sides of your personality, each with a small edge.",
     "subcategories": [
       {
         "name": "Everyday",
@@ -703,10 +701,11 @@
           "Nihilistic"
         ]
       }
-    ]
+    ],
+    "name": "Personal Traits",
+    "description": "💬 Two sides of your personality, each with a small edge."
   },
   "Motivation": {
-    "name": "Motivation",
     "maxSelections": 1,
     "traits": [
       "Become Number One",
@@ -720,10 +719,10 @@
       "Be Seen",
       "Fix the System"
     ],
+    "name": "Motivation",
     "description": "🎯 What you want. It shapes the chances the story offers you; it never decides for you."
   },
   "Gear Set": {
-    "name": "Gear Set",
     "maxSelections": 1,
     "traits": [
       "Rescue Kit",
@@ -737,10 +736,10 @@
       "Media Kit",
       "No Gear Set"
     ],
+    "name": "Gear Set",
     "description": "🎒 Extra things you carry, or none. Your path already gives your uniform or outfit."
   },
   "Appearance Builder": {
-    "name": "Appearance Builder",
     "maxSelections": 19,
     "traits": [
       "Portrait Style - Hero Academy Anime",
@@ -1502,7 +1501,6 @@
       "Expression - Irritated",
       "Expression - Blank Stare"
     ],
-    "description": "🎨 Your portrait. Pick up to 19 details across style, body, hair, eyes, outfit, scene, pose and expression; leave any group empty. Visual only: these never change your Quirk or your stats.\n\nSkipping it gives a Hero Academy Anime waist-up portrait.",
     "subcategories": [
       {
         "name": "Image Style — recommended: 1",
@@ -2354,15 +2352,17 @@
           "Expression - Blank Stare"
         ]
       }
-    ]
+    ],
+    "name": "Appearance Builder",
+    "description": "🎨 Your portrait. Pick up to 19 details across style, body, hair, eyes, outfit, scene, pose and expression; leave any group empty. Visual only: these never change your Quirk or your stats.\n\nSkipping it gives a Hero Academy Anime waist-up portrait."
   },
   "Challenge": {
-    "name": "Challenge",
     "maxSelections": 1,
-    "description": "🎚️ Optional: how hard fights are (fights only). Leave it empty for the standard game.",
     "traits": [
       "Challenge: Story",
       "Challenge: Plus Ultra"
-    ]
+    ],
+    "name": "Challenge",
+    "description": "🎚️ Optional: how hard fights are (fights only). Leave it empty for the standard game."
   }
 }

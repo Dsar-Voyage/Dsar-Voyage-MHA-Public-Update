@@ -1,6 +1,5 @@
 {
   "Quirk Strength": {
-    "name": "Quirk Strength",
     "maxSelections": 1,
     "traits": [
       "Developing Quirk",
@@ -9,6 +8,7 @@
       "Unstable Quirk",
       "No Quirk Strength (Quirkless)"
     ],
+    "name": "Quirk Strength",
     "description": "📈 How strong your Quirk is right now. Stronger Quirks hit harder and strain faster."
   }
 }

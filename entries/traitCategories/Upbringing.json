@@ -1,6 +1,5 @@
 {
   "Upbringing": {
-    "name": "Upbringing",
     "maxSelections": 1,
     "traits": [
       "Hero Family",
@@ -13,6 +12,7 @@
       "Grew Up Facing Prejudice",
       "Family Business"
     ],
+    "name": "Upbringing",
     "description": "🏠 The household that raised you."
   }
 }

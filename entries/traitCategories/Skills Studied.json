@@ -1,6 +1,5 @@
 {
   "Skills Studied": {
-    "name": "Skills Studied",
     "maxSelections": 2,
     "traits": [
       "Studied: Academics",
@@ -39,6 +38,7 @@
       "Studied: Survival",
       "Studied: Swimming"
     ],
+    "name": "Skills Studied",
     "description": "📚 Two things you studied before the story begins. Each gives +15 to that skill."
   }
 }

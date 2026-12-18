@@ -1,6 +1,5 @@
 {
   "mha_hosu_winged_nomu": {
-    "label": "Hosu Winged Nomu",
     "voiceTag": "male monster growly",
     "instructions": "No words at all: a high, piercing, rasping screech, clicking hisses and harsh breathing through a mask-like mouth plate. Short shrieks when diving, ragged panting when grounded. Inhuman and animal, never speech.",
     "speed": 1,
@@ -19,6 +18,7 @@
         "enabled": true,
         "drive": 0.1
       }
-    }
+    },
+    "label": "Hosu Winged Nomu"
   }
 }

@@ -1,4 +1,4 @@
-# triggerDefinitions: 1101 entries (12.16)
+# triggerDefinitions: 1106 entries (12.18)
 
 Each file holds one entry as `{"key": value}`. Copy the value into the entry with the same key.
 
@@ -6,6 +6,7 @@ Each file holds one entry as `{"key": value}`. Copy the value into the entry wit
 |---|---|---|
 | Battle Trial: done (Class 1-A) | `Battle Trial: done (Class 1-A)` | [Battle Trial_ done (Class 1-A).json](<Battle Trial_ done (Class 1-A).json>) |
 | Battle Trial: done (Class 1-B) | `Battle Trial: done (Class 1-B)` | [Battle Trial_ done (Class 1-B).json](<Battle Trial_ done (Class 1-B).json>) |
+| Battle Trial: grudge round [random] | `Battle Trial: grudge round [random]` | [Battle Trial_ grudge round [random].json](<Battle Trial_ grudge round [random].json>) |
 | Battle Trial: lottery | `Battle Trial: lottery` | [Battle Trial_ lottery.json](<Battle Trial_ lottery.json>) |
 | Battle Trial: missed (Class 1-A) | `Battle Trial: missed (Class 1-A)` | [Battle Trial_ missed (Class 1-A).json](<Battle Trial_ missed (Class 1-A).json>) |
 | Battle Trial: missed (Class 1-B) | `Battle Trial: missed (Class 1-B)` | [Battle Trial_ missed (Class 1-B).json](<Battle Trial_ missed (Class 1-B).json>) |
@@ -72,6 +73,7 @@ Each file holds one entry as `{"key": value}`. Copy the value into the entry wit
 | Bonds: a close friend comes by | `Bonds: a close friend comes by` | [Bonds_ a close friend comes by.json](<Bonds_ a close friend comes by.json>) |
 | Bonds: quest rewards stay small | `Bonds: quest rewards stay small` | [Bonds_ quest rewards stay small.json](<Bonds_ quest rewards stay small.json>) |
 | Bonds: stage version follows the relationship | `Bonds: stage version follows the relationship` | [Bonds_ stage version follows the relationship.json](<Bonds_ stage version follows the relationship.json>) |
+| Camp: raid cast for outsiders | `Camp: raid cast for outsiders` | [Camp_ raid cast for outsiders.json](<Camp_ raid cast for outsiders.json>) |
 | Camp: Test of Courage first | `Camp: Test of Courage first` | [Camp_ Test of Courage first.json](<Camp_ Test of Courage first.json>) |
 | Camp: the raid waits for the night | `Camp: the raid waits for the night` | [Camp_ the raid waits for the night.json](<Camp_ the raid waits for the night.json>) |
 | Campus Schedule: 1A-1 | `Campus Schedule: 1A-1` | [Campus Schedule_ 1A-1.json](<Campus Schedule_ 1A-1.json>) |
@@ -456,6 +458,9 @@ Each file holds one entry as `{"key": value}`. Copy the value into the entry wit
 | League: raid countdown 125 | `League: raid countdown 125` | [League_ raid countdown 125.json](<League_ raid countdown 125.json>) |
 | League: the newcomers arrive | `League: the newcomers arrive` | [League_ the newcomers arrive.json](<League_ the newcomers arrive.json>) |
 | League: the newcomers arrive (any Path) | `League: the newcomers arrive (any Path)` | [League_ the newcomers arrive (any Path).json](<League_ the newcomers arrive (any Path).json>) |
+| License Exam: Camie goes home | `License Exam: Camie goes home` | [License Exam_ Camie goes home.json](<License Exam_ Camie goes home.json>) |
+| License Exam: the disguise breaks | `License Exam: the disguise breaks` | [License Exam_ the disguise breaks.json](<License Exam_ the disguise breaks.json>) |
+| License Exam: Toga as Camie | `License Exam: Toga as Camie` | [License Exam_ Toga as Camie.json](<License Exam_ Toga as Camie.json>) |
 | Mechanics: Canon Drawback Big Fist Quirk | `Mechanics: Canon Drawback Big Fist Quirk` | [Mechanics_ Canon Drawback Big Fist Quirk.json](<Mechanics_ Canon Drawback Big Fist Quirk.json>) |
 | Mechanics: Canon Drawback Black Hole Quirk | `Mechanics: Canon Drawback Black Hole Quirk` | [Mechanics_ Canon Drawback Black Hole Quirk.json](<Mechanics_ Canon Drawback Black Hole Quirk.json>) |
 | Mechanics: Canon Drawback Cement Quirk | `Mechanics: Canon Drawback Cement Quirk` | [Mechanics_ Canon Drawback Cement Quirk.json](<Mechanics_ Canon Drawback Cement Quirk.json>) |

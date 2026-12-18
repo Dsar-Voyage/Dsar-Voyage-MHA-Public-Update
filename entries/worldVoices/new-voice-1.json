@@ -1,6 +1,5 @@
 {
   "new-voice-1": {
-    "label": "",
     "voiceTag": "Male Voice actor - Anime Dub",
     "effects": {
       "pitch": {
@@ -61,6 +60,7 @@
         "compressor": true
       }
     },
-    "instructions": "Anime voice actor from MHA, English Dub anime"
+    "instructions": "Anime voice actor from MHA, English Dub anime",
+    "label": ""
   }
 }

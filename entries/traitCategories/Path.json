@@ -1,6 +1,5 @@
 {
   "Path": {
-    "name": "Path",
     "maxSelections": 1,
     "traits": [
       "U.A. Hero Course (Class 1-A)",
@@ -16,7 +15,6 @@
       "Vigilante",
       "Civilian Life"
     ],
-    "description": "🧭 Who are you this year? Your Path decides your life at the start: school, a faculty post, an agency, the streets or the League. Every later step adjusts to it.",
     "subcategories": [
       {
         "name": "U.A. students",
@@ -54,6 +52,8 @@
           "Civilian Life"
         ]
       }
-    ]
+    ],
+    "name": "Path",
+    "description": "🧭 Who are you this year? Your Path decides your life at the start: school, a faculty post, an agency, the streets or the League. Every later step adjusts to it."
   }
 }

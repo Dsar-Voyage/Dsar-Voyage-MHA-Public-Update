@@ -1,0 +1,33 @@
+{
+  "Battle Trial: grudge round [random]": {
+    "name": "Battle Trial: grudge round [random]",
+    "recurring": true,
+    "conditions": [
+      {
+        "type": "read-number",
+        "key": "currentDay",
+        "operator": "equals",
+        "value": 3
+      },
+      {
+        "type": "read-number",
+        "key": "btMode",
+        "operator": "equals",
+        "value": 0
+      },
+      {
+        "type": "party-location",
+        "operator": "equals",
+        "value": "Ground Beta"
+      },
+      {
+        "type": "read-number",
+        "key": "btRound",
+        "operator": "lessThan",
+        "value": 5
+      }
+    ],
+    "effects": [],
+    "script": "(function(){storage.btGh=false;const Z=storage.btS;if(!Z||Z[0]!=='A'){skip=true;return;}const k=Math.max(0,Math.min(4,check({type:'read-number',key:'btRound'})||0));const t={};'ABCDEFGHIJ'.split('').forEach((L,i)=>{t[L]=[Z.charCodeAt(12+2*i)-48,Z.charCodeAt(13+2*i)-48];});const h=Z[2+2*k],v=Z[3+2*k],iz=t[h].indexOf(0)>=0?h:(t[v].indexOf(0)>=0?v:null),kb=t[h].indexOf(2)>=0?h:(t[v].indexOf(2)>=0?v:null);if(!iz||!kb||iz===kb||storage.btG!==1){skip=true;return;}if(Z[1]===h||Z[1]===v){const tk=check({type:'game-tick'})||0;if(storage.btPt!==tk){storage.btPt=tk;storage.btPn=(storage.btPn||0)+1;}const n=Math.min(storage.btPn,3);const P=['THIS turn: Bakugo breaks from his side to hunt Izuku alone and their first exchange begins.','THIS turn: Izuku refuses to use his Quirk on Bakugo; Bakugo\\'s gauntlet blast tears a floor of the building apart.','THIS turn: Izuku answers with a smash '+(iz===h?'straight up through the floors, breaking his arm, to open the way to the bomb':'aimed at Bakugo, breaking his arm')+'; after the match he is carried to Recovery Girl.'];effects.push({type:'story',instruction:'Narrator only: Izuku Midoriya and Katsuki Bakugo are on opposite sides of the player\\'s own Battle Trial match, and their grudge plays out inside it over three turns (this is part '+n+' of 3). '+P[n-1]+(n<3?' Until Izuku\\'s smash, no classmate captures, tapes or knocks out Bakugo or Izuku and nobody reaches the bomb; Izuku never slips out through a window; only the player\\'s own action may end the match sooner.':'')});log('bt grudge player match part '+n);return;}const tk=check({type:'game-tick'})||0;if(storage.btGt!==tk){storage.btGt=tk;storage.btGn=(storage.btGn||0)+1;}const n=storage.btGn;const B='Narrator only: Izuku Midoriya and Katsuki Bakugo are on opposite teams in this Battle Trial round, and their grudge is its heart. The round runs over three turns and is never cut short (no quick capture, no window exit, no summary). ';const S=['THIS turn plays only the opening: the start signal, Bakugo abandoning his partner to hunt Izuku alone, their first exchange in the corridors. End the turn mid-fight: no winner, no capture, no result.','THIS turn is the escalation: Izuku refuses to use his Quirk on Bakugo; Bakugo fires his gauntlet and the blast tears a floor of the Training Building apart; All Might nearly stops the match. End the turn mid-fight: no winner yet.','THIS turn is the climax and the end of the round: Izuku '+(iz===h?'smashes straight up through the floors, breaking his arm, so his partner can reach the bomb':'throws everything into one last clash with Bakugo')+'; All Might calls the result, and Izuku is carried to Recovery Girl.'];storage.btGh=n<3;effects.push({type:'story',instruction:B+S[Math.min(n,3)-1]});log('bt grudge round '+(k+1)+' part '+Math.min(n,3));})();"
+  }
+}
