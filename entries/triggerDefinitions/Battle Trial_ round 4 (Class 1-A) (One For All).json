@@ -35,7 +35,11 @@
     "effects": [
       {
         "type": "story",
-        "instruction": "Narrator only: Battle Trial round 4 of 5 is on now: Team H (Fumikage Tokoyami and Tsuyu Asui) as heroes against Team C (Momo Yaoyorozu and Minoru Mineta) as villains. Only Momo Yaoyorozu and Minoru Mineta are villains; nobody else joins them. Already fought, never again: Teams A, D, J, E, B, I. Announce and play only this matchup. When it ends, the next round is Team G (Kyoka Jiro and Denki Kaminari) against Team F (Koji Koda and Rikido Sato); Teams A, D, J, E, B, I, H, C are then done and never drawn again. The exercise is NOT over after this round: 1 more round remains. If the story sums up the rest of the trial in one turn, the remaining rounds are exactly: 5. Jiro/Kaminari vs Koda/Sato. Nobody else fights. When this round ends, close the turn with its result and a short review; announce the next round only on the following turn."
+        "instruction": "Narrator only: Battle Trial round 4 of 5 is on now: Team H (Fumikage Tokoyami and Tsuyu Asui) as heroes against Team C (Momo Yaoyorozu and Minoru Mineta) as villains. Only Momo Yaoyorozu and Minoru Mineta are villains; nobody else joins them. Already fought, never again: Teams A, D, J, E, B, I. Announce and play only this matchup. When it ends, the next round is Team G (Kyoka Jiro and Denki Kaminari) against Team F (Koji Koda and Rikido Sato); Teams A, D, J, E, B, I, H, C are then done and never drawn again. The exercise is NOT over after this round: 1 more round remains. When this round ends, close the turn with its result and a short review; announce the next round only on the following turn."
+      },
+      {
+        "type": "story",
+        "instruction": "Narrator only, Battle Trial pacing: If the player only watches this round and it has not been shown yet, this turn shows only its start and the first clash and stops before the result; the finish, winner and short review come on the next turn."
       }
     ]
   }

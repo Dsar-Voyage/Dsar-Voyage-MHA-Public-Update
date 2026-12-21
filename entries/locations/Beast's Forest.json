@@ -3,15 +3,6 @@
     "name": "Beast's Forest",
     "basicInfo": "Beast's Forest is the dense mountain forest northwest of the Pussycats' lodge, part of the team's private land: steep slopes of cedar, beech and oak, mossy ravines, fast streams and almost no trails. Pixie-Bob uses her Quirk, Earth Flow, to raise beasts of soil and rock that stalk and attack anyone crossing, which makes it one of the hardest training courses in the country. The team runs survival and rescue training here and sends camp guests through on foot, and nobody enters without the team's say; signs at the road and at the lodge's edge mark it as private training land. From the lookout on the mountain road at the forest's far edge, the lodge is a speck across the valley; the team crosses in about three hours, most visitors take all day. In April the streams run high with snowmelt, old snow lies in the shaded gullies, and Pixie-Bob is out most mornings rebuilding the trails and slopes the winter washed out. Camp guests who cross it carry a radio and a whistle, and the team checks every group out at the edge and back in at the far side. A player can train here with the team's permission, cross it as a test, help Pixie-Bob rebuild a washed-out slope, or go in after someone who should not be there; anyone caught inside without permission is walked out and warned. Under the trees the light is green and dim even at noon, the ground is soft with needles and moss, and the only warning a beast gives is the sound of earth shifting where no one is walking.",
     "hiddenInfo": "The beasts are only soil and rock moving under Pixie-Bob's control: break one and it collapses into dirt, and she can raise another as fast as it falls. She cannot make earth, so a beast raised on wet ground is soft and a beast raised on rock is hard. The beasts are meant to chase and pin, not to maim, and she pulls them back the moment someone is hurt. The real dangers are the terrain and the weather: ravines hidden by undergrowth, a stream crossing that floods after rain, and freezing April nights. A group of video streamers has been sneaking in from the road lookout to film the beasts, and one of them has not come back out. The two Ragdoll registered when she warned them off are back in the valley town, editing footage and telling no one; the third, the one behind the camera, went in alone two days ago to get the shot they missed and is now somewhere in the lower ravines with a twisted ankle, a dead phone and no food. Their car still sits at the lookout. Ragdoll never saw the third, so her Search cannot find them; only boots, a careful eye and the streamers' footage will.",
-    "x": -15.53,
-    "y": 7.13,
-    "radius": 3,
-    "region": "Mountain Training Lands",
-    "complexityType": "complex",
-    "detailType": "detailed",
-    "factions": [
-      "Wild Wild Pussycats"
-    ],
     "images": {
       "establishingShot": {
         "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/f583cc4b-9add-4c10-9549-308959dc26fd.png",
@@ -24,6 +15,15 @@
         }
       }
     },
+    "complexityType": "complex",
+    "detailType": "detailed",
+    "x": -15.53,
+    "y": 7.13,
+    "radius": 3,
+    "factions": [
+      "Wild Wild Pussycats"
+    ],
+    "region": "Mountain Training Lands",
     "areas": {
       "Forest Trailhead": {
         "description": "The edge of the forest on the lodge's side, where a cut meadow of rough grass stops at a wall of cedar and beech. A weathered wooden board, painted with the team's cat-ear logo, states the rules in plain words: private training land, no entry without the Wild Wild Pussycats' permission, earth beasts active, carry a radio and a whistle, check out here and back in at the far side. Under a little roof beside it hang a clipboard log, spare whistles, a first-aid bag and a bear bell on a cord,. One muddy track leads in and narrows to nothing within a few hundred steps. Most mornings Pixie-Bob strides out from here at first light with a thermos and comes back filthy at lunch, loudly reporting which slopes the winter took; during camps, groups of U.A. students gather here in the morning chill for a team pose and a briefing before the beasts are let loose. In April the meadow is soggy with snowmelt, old snow lies gray in the shade, and the first gust from the trees carries the cold smell of wet earth and cedar. From here the track runs into the Deep Forest, and a side path drops toward the Forest Ravine.",

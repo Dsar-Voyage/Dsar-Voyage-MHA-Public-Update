@@ -1,0 +1,48 @@
+{
+  "Battle Trial: team draw (Class 1-B)": {
+    "name": "Battle Trial: team draw (Class 1-B)",
+    "recurring": true,
+    "conditions": [
+      {
+        "type": "read-number",
+        "key": "currentDay",
+        "operator": "equals",
+        "value": 3
+      },
+      {
+        "type": "party-location",
+        "operator": "equals",
+        "value": "Ground Beta"
+      },
+      {
+        "type": "player-traits",
+        "operator": "contains",
+        "value": "U.A. Hero Course (Class 1-B)"
+      },
+      {
+        "type": "read-number",
+        "key": "btMode",
+        "operator": "equals",
+        "value": 0
+      },
+      {
+        "type": "read-number",
+        "key": "btPick",
+        "operator": "equals",
+        "value": 0
+      }
+    ],
+    "effects": [
+      {
+        "type": "write-number",
+        "key": "btAsk",
+        "operator": "set",
+        "value": 1
+      },
+      {
+        "type": "story",
+        "instruction": "Narrator only, first rule this turn, overriding any other note and anything said earlier: the Battle Trial team draw. once the class stands in costume at the start line, Vlad King draws the ten pairs by lot and reads each aloud: Team A (Itsuka Kendo and Kinoko Komori); Team B (Tetsutetsu Tetsutetsu and Ibara Shiozaki); Team C (Neito Monoma and Sen Kaibara); Team D (Yosetsu Awase and Kojiro Bondo); Team E (Setsuna Tokage and Reiko Yanagi); Team F (Pony Tsunotori and Togaru Kamakiri); Team G (Juzo Honenuki and Jurota Shishida); Team H (Hiryu Rin and Yui Kodai); Team I (Nirengeki Shoda and Kosei Tsuburaba); Team J (Shihai Kuroiro and Manga Fukidashi). Then Vlad King counts aloud and says it in words: twenty-one students, only twenty slips, so the player has none. Vlad King apologizes to the player in plain words and asks which team they want to join as its third member; the teams and matchups stay as drawn. No round starts until the player names a team: end the turn on the question."
+      }
+    ]
+  }
+}

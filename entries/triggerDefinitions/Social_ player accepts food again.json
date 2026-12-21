@@ -1,0 +1,27 @@
+{
+  "Social: player accepts food again": {
+    "name": "Social: player accepts food again",
+    "recurring": true,
+    "conditions": [
+      {
+        "type": "read-boolean",
+        "key": "foodNo",
+        "operator": "equals",
+        "value": true
+      },
+      {
+        "type": "action-text",
+        "operator": "regex",
+        "value": "\\b(?:I'll (?:have|take|try)|[Cc]an I (?:have|try)|I (?:take|accept|eat) (?:a|one|some))\\b"
+      }
+    ],
+    "effects": [
+      {
+        "type": "write-boolean",
+        "key": "foodNo",
+        "operator": "set",
+        "value": false
+      }
+    ]
+  }
+}

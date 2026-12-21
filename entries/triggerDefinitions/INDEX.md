@@ -1,4 +1,4 @@
-# triggerDefinitions: 1106 entries (12.18)
+# triggerDefinitions: 1163 entries (12.21)
 
 Each file holds one entry as `{"key": value}`. Copy the value into the entry with the same key.
 
@@ -6,7 +6,6 @@ Each file holds one entry as `{"key": value}`. Copy the value into the entry wit
 |---|---|---|
 | Battle Trial: done (Class 1-A) | `Battle Trial: done (Class 1-A)` | [Battle Trial_ done (Class 1-A).json](<Battle Trial_ done (Class 1-A).json>) |
 | Battle Trial: done (Class 1-B) | `Battle Trial: done (Class 1-B)` | [Battle Trial_ done (Class 1-B).json](<Battle Trial_ done (Class 1-B).json>) |
-| Battle Trial: grudge round [random] | `Battle Trial: grudge round [random]` | [Battle Trial_ grudge round [random].json](<Battle Trial_ grudge round [random].json>) |
 | Battle Trial: lottery | `Battle Trial: lottery` | [Battle Trial_ lottery.json](<Battle Trial_ lottery.json>) |
 | Battle Trial: missed (Class 1-A) | `Battle Trial: missed (Class 1-A)` | [Battle Trial_ missed (Class 1-A).json](<Battle Trial_ missed (Class 1-A).json>) |
 | Battle Trial: missed (Class 1-B) | `Battle Trial: missed (Class 1-B)` | [Battle Trial_ missed (Class 1-B).json](<Battle Trial_ missed (Class 1-B).json>) |
@@ -19,6 +18,26 @@ Each file holds one entry as `{"key": value}`. Copy the value into the entry wit
 | Battle Trial: one round each (Class 1-B) [2v2 Yanagi] | `Battle Trial: one round each (Class 1-B) [2v2 Yanagi]` | [Battle Trial_ one round each (Class 1-B) [2v2 Yanagi].json](<Battle Trial_ one round each (Class 1-B) [2v2 Yanagi].json>) |
 | Battle Trial: over (Class 1-A) | `Battle Trial: over (Class 1-A)` | [Battle Trial_ over (Class 1-A).json](<Battle Trial_ over (Class 1-A).json>) |
 | Battle Trial: over (Class 1-B) | `Battle Trial: over (Class 1-B)` | [Battle Trial_ over (Class 1-B).json](<Battle Trial_ over (Class 1-B).json>) |
+| Battle Trial: pick Team A (Class 1-A) | `Battle Trial: pick Team A (Class 1-A)` | [Battle Trial_ pick Team A (Class 1-A).json](<Battle Trial_ pick Team A (Class 1-A).json>) |
+| Battle Trial: pick Team A (Class 1-B) | `Battle Trial: pick Team A (Class 1-B)` | [Battle Trial_ pick Team A (Class 1-B).json](<Battle Trial_ pick Team A (Class 1-B).json>) |
+| Battle Trial: pick Team B (Class 1-A) | `Battle Trial: pick Team B (Class 1-A)` | [Battle Trial_ pick Team B (Class 1-A).json](<Battle Trial_ pick Team B (Class 1-A).json>) |
+| Battle Trial: pick Team B (Class 1-B) | `Battle Trial: pick Team B (Class 1-B)` | [Battle Trial_ pick Team B (Class 1-B).json](<Battle Trial_ pick Team B (Class 1-B).json>) |
+| Battle Trial: pick Team C (Class 1-A) | `Battle Trial: pick Team C (Class 1-A)` | [Battle Trial_ pick Team C (Class 1-A).json](<Battle Trial_ pick Team C (Class 1-A).json>) |
+| Battle Trial: pick Team C (Class 1-B) | `Battle Trial: pick Team C (Class 1-B)` | [Battle Trial_ pick Team C (Class 1-B).json](<Battle Trial_ pick Team C (Class 1-B).json>) |
+| Battle Trial: pick Team D (Class 1-A) | `Battle Trial: pick Team D (Class 1-A)` | [Battle Trial_ pick Team D (Class 1-A).json](<Battle Trial_ pick Team D (Class 1-A).json>) |
+| Battle Trial: pick Team D (Class 1-B) | `Battle Trial: pick Team D (Class 1-B)` | [Battle Trial_ pick Team D (Class 1-B).json](<Battle Trial_ pick Team D (Class 1-B).json>) |
+| Battle Trial: pick Team E (Class 1-A) | `Battle Trial: pick Team E (Class 1-A)` | [Battle Trial_ pick Team E (Class 1-A).json](<Battle Trial_ pick Team E (Class 1-A).json>) |
+| Battle Trial: pick Team E (Class 1-B) | `Battle Trial: pick Team E (Class 1-B)` | [Battle Trial_ pick Team E (Class 1-B).json](<Battle Trial_ pick Team E (Class 1-B).json>) |
+| Battle Trial: pick Team F (Class 1-A) | `Battle Trial: pick Team F (Class 1-A)` | [Battle Trial_ pick Team F (Class 1-A).json](<Battle Trial_ pick Team F (Class 1-A).json>) |
+| Battle Trial: pick Team F (Class 1-B) | `Battle Trial: pick Team F (Class 1-B)` | [Battle Trial_ pick Team F (Class 1-B).json](<Battle Trial_ pick Team F (Class 1-B).json>) |
+| Battle Trial: pick Team G (Class 1-A) | `Battle Trial: pick Team G (Class 1-A)` | [Battle Trial_ pick Team G (Class 1-A).json](<Battle Trial_ pick Team G (Class 1-A).json>) |
+| Battle Trial: pick Team G (Class 1-B) | `Battle Trial: pick Team G (Class 1-B)` | [Battle Trial_ pick Team G (Class 1-B).json](<Battle Trial_ pick Team G (Class 1-B).json>) |
+| Battle Trial: pick Team H (Class 1-A) | `Battle Trial: pick Team H (Class 1-A)` | [Battle Trial_ pick Team H (Class 1-A).json](<Battle Trial_ pick Team H (Class 1-A).json>) |
+| Battle Trial: pick Team H (Class 1-B) | `Battle Trial: pick Team H (Class 1-B)` | [Battle Trial_ pick Team H (Class 1-B).json](<Battle Trial_ pick Team H (Class 1-B).json>) |
+| Battle Trial: pick Team I (Class 1-A) | `Battle Trial: pick Team I (Class 1-A)` | [Battle Trial_ pick Team I (Class 1-A).json](<Battle Trial_ pick Team I (Class 1-A).json>) |
+| Battle Trial: pick Team I (Class 1-B) | `Battle Trial: pick Team I (Class 1-B)` | [Battle Trial_ pick Team I (Class 1-B).json](<Battle Trial_ pick Team I (Class 1-B).json>) |
+| Battle Trial: pick Team J (Class 1-A) | `Battle Trial: pick Team J (Class 1-A)` | [Battle Trial_ pick Team J (Class 1-A).json](<Battle Trial_ pick Team J (Class 1-A).json>) |
+| Battle Trial: pick Team J (Class 1-B) | `Battle Trial: pick Team J (Class 1-B)` | [Battle Trial_ pick Team J (Class 1-B).json](<Battle Trial_ pick Team J (Class 1-B).json>) |
 | Battle Trial: round 1 (Class 1-A) | `Battle Trial: round 1 (Class 1-A)` | [Battle Trial_ round 1 (Class 1-A).json](<Battle Trial_ round 1 (Class 1-A).json>) |
 | Battle Trial: round 1 (Class 1-A) (One For All) | `Battle Trial: round 1 (Class 1-A) (One For All)` | [Battle Trial_ round 1 (Class 1-A) (One For All).json](<Battle Trial_ round 1 (Class 1-A) (One For All).json>) |
 | Battle Trial: round 1 (Class 1-A) [2v2 Kirishima] | `Battle Trial: round 1 (Class 1-A) [2v2 Kirishima]` | [Battle Trial_ round 1 (Class 1-A) [2v2 Kirishima].json](<Battle Trial_ round 1 (Class 1-A) [2v2 Kirishima].json>) |
@@ -28,6 +47,12 @@ Each file holds one entry as `{"key": value}`. Copy the value into the entry wit
 | Battle Trial: round 1 (Class 1-B) [2v2 Yanagi] | `Battle Trial: round 1 (Class 1-B) [2v2 Yanagi]` | [Battle Trial_ round 1 (Class 1-B) [2v2 Yanagi].json](<Battle Trial_ round 1 (Class 1-B) [2v2 Yanagi].json>) |
 | Battle Trial: round 1 ends (Class 1-A) | `Battle Trial: round 1 ends (Class 1-A)` | [Battle Trial_ round 1 ends (Class 1-A).json](<Battle Trial_ round 1 ends (Class 1-A).json>) |
 | Battle Trial: round 1 ends (Class 1-B) | `Battle Trial: round 1 ends (Class 1-B)` | [Battle Trial_ round 1 ends (Class 1-B).json](<Battle Trial_ round 1 ends (Class 1-B).json>) |
+| Battle Trial: round 1 note (Class 1-A) | `Battle Trial: round 1 note (Class 1-A)` | [Battle Trial_ round 1 note (Class 1-A).json](<Battle Trial_ round 1 note (Class 1-A).json>) |
+| Battle Trial: round 1 note (Class 1-B) | `Battle Trial: round 1 note (Class 1-B)` | [Battle Trial_ round 1 note (Class 1-B).json](<Battle Trial_ round 1 note (Class 1-B).json>) |
+| Battle Trial: round 1 own match Team A (Class 1-A) | `Battle Trial: round 1 own match Team A (Class 1-A)` | [Battle Trial_ round 1 own match Team A (Class 1-A).json](<Battle Trial_ round 1 own match Team A (Class 1-A).json>) |
+| Battle Trial: round 1 own match Team D (Class 1-A) | `Battle Trial: round 1 own match Team D (Class 1-A)` | [Battle Trial_ round 1 own match Team D (Class 1-A).json](<Battle Trial_ round 1 own match Team D (Class 1-A).json>) |
+| Battle Trial: round 1 own match Team E (Class 1-B) | `Battle Trial: round 1 own match Team E (Class 1-B)` | [Battle Trial_ round 1 own match Team E (Class 1-B).json](<Battle Trial_ round 1 own match Team E (Class 1-B).json>) |
+| Battle Trial: round 1 own match Team F (Class 1-B) | `Battle Trial: round 1 own match Team F (Class 1-B)` | [Battle Trial_ round 1 own match Team F (Class 1-B).json](<Battle Trial_ round 1 own match Team F (Class 1-B).json>) |
 | Battle Trial: round 2 (Class 1-A) | `Battle Trial: round 2 (Class 1-A)` | [Battle Trial_ round 2 (Class 1-A).json](<Battle Trial_ round 2 (Class 1-A).json>) |
 | Battle Trial: round 2 (Class 1-A) (One For All) | `Battle Trial: round 2 (Class 1-A) (One For All)` | [Battle Trial_ round 2 (Class 1-A) (One For All).json](<Battle Trial_ round 2 (Class 1-A) (One For All).json>) |
 | Battle Trial: round 2 (Class 1-A) [2v2 Kirishima] | `Battle Trial: round 2 (Class 1-A) [2v2 Kirishima]` | [Battle Trial_ round 2 (Class 1-A) [2v2 Kirishima].json](<Battle Trial_ round 2 (Class 1-A) [2v2 Kirishima].json>) |
@@ -37,6 +62,12 @@ Each file holds one entry as `{"key": value}`. Copy the value into the entry wit
 | Battle Trial: round 2 (Class 1-B) [2v2 Yanagi] | `Battle Trial: round 2 (Class 1-B) [2v2 Yanagi]` | [Battle Trial_ round 2 (Class 1-B) [2v2 Yanagi].json](<Battle Trial_ round 2 (Class 1-B) [2v2 Yanagi].json>) |
 | Battle Trial: round 2 ends (Class 1-A) | `Battle Trial: round 2 ends (Class 1-A)` | [Battle Trial_ round 2 ends (Class 1-A).json](<Battle Trial_ round 2 ends (Class 1-A).json>) |
 | Battle Trial: round 2 ends (Class 1-B) | `Battle Trial: round 2 ends (Class 1-B)` | [Battle Trial_ round 2 ends (Class 1-B).json](<Battle Trial_ round 2 ends (Class 1-B).json>) |
+| Battle Trial: round 2 note (Class 1-A) | `Battle Trial: round 2 note (Class 1-A)` | [Battle Trial_ round 2 note (Class 1-A).json](<Battle Trial_ round 2 note (Class 1-A).json>) |
+| Battle Trial: round 2 note (Class 1-B) | `Battle Trial: round 2 note (Class 1-B)` | [Battle Trial_ round 2 note (Class 1-B).json](<Battle Trial_ round 2 note (Class 1-B).json>) |
+| Battle Trial: round 2 own match Team A (Class 1-B) | `Battle Trial: round 2 own match Team A (Class 1-B)` | [Battle Trial_ round 2 own match Team A (Class 1-B).json](<Battle Trial_ round 2 own match Team A (Class 1-B).json>) |
+| Battle Trial: round 2 own match Team B (Class 1-B) | `Battle Trial: round 2 own match Team B (Class 1-B)` | [Battle Trial_ round 2 own match Team B (Class 1-B).json](<Battle Trial_ round 2 own match Team B (Class 1-B).json>) |
+| Battle Trial: round 2 own match Team E (Class 1-A) | `Battle Trial: round 2 own match Team E (Class 1-A)` | [Battle Trial_ round 2 own match Team E (Class 1-A).json](<Battle Trial_ round 2 own match Team E (Class 1-A).json>) |
+| Battle Trial: round 2 own match Team J (Class 1-A) | `Battle Trial: round 2 own match Team J (Class 1-A)` | [Battle Trial_ round 2 own match Team J (Class 1-A).json](<Battle Trial_ round 2 own match Team J (Class 1-A).json>) |
 | Battle Trial: round 3 (Class 1-A) | `Battle Trial: round 3 (Class 1-A)` | [Battle Trial_ round 3 (Class 1-A).json](<Battle Trial_ round 3 (Class 1-A).json>) |
 | Battle Trial: round 3 (Class 1-A) (One For All) | `Battle Trial: round 3 (Class 1-A) (One For All)` | [Battle Trial_ round 3 (Class 1-A) (One For All).json](<Battle Trial_ round 3 (Class 1-A) (One For All).json>) |
 | Battle Trial: round 3 (Class 1-A) [2v2 Kirishima] | `Battle Trial: round 3 (Class 1-A) [2v2 Kirishima]` | [Battle Trial_ round 3 (Class 1-A) [2v2 Kirishima].json](<Battle Trial_ round 3 (Class 1-A) [2v2 Kirishima].json>) |
@@ -46,6 +77,12 @@ Each file holds one entry as `{"key": value}`. Copy the value into the entry wit
 | Battle Trial: round 3 (Class 1-B) [2v2 Yanagi] | `Battle Trial: round 3 (Class 1-B) [2v2 Yanagi]` | [Battle Trial_ round 3 (Class 1-B) [2v2 Yanagi].json](<Battle Trial_ round 3 (Class 1-B) [2v2 Yanagi].json>) |
 | Battle Trial: round 3 ends (Class 1-A) | `Battle Trial: round 3 ends (Class 1-A)` | [Battle Trial_ round 3 ends (Class 1-A).json](<Battle Trial_ round 3 ends (Class 1-A).json>) |
 | Battle Trial: round 3 ends (Class 1-B) | `Battle Trial: round 3 ends (Class 1-B)` | [Battle Trial_ round 3 ends (Class 1-B).json](<Battle Trial_ round 3 ends (Class 1-B).json>) |
+| Battle Trial: round 3 note (Class 1-A) | `Battle Trial: round 3 note (Class 1-A)` | [Battle Trial_ round 3 note (Class 1-A).json](<Battle Trial_ round 3 note (Class 1-A).json>) |
+| Battle Trial: round 3 note (Class 1-B) | `Battle Trial: round 3 note (Class 1-B)` | [Battle Trial_ round 3 note (Class 1-B).json](<Battle Trial_ round 3 note (Class 1-B).json>) |
+| Battle Trial: round 3 own match Team B (Class 1-A) | `Battle Trial: round 3 own match Team B (Class 1-A)` | [Battle Trial_ round 3 own match Team B (Class 1-A).json](<Battle Trial_ round 3 own match Team B (Class 1-A).json>) |
+| Battle Trial: round 3 own match Team C (Class 1-B) | `Battle Trial: round 3 own match Team C (Class 1-B)` | [Battle Trial_ round 3 own match Team C (Class 1-B).json](<Battle Trial_ round 3 own match Team C (Class 1-B).json>) |
+| Battle Trial: round 3 own match Team D (Class 1-B) | `Battle Trial: round 3 own match Team D (Class 1-B)` | [Battle Trial_ round 3 own match Team D (Class 1-B).json](<Battle Trial_ round 3 own match Team D (Class 1-B).json>) |
+| Battle Trial: round 3 own match Team I (Class 1-A) | `Battle Trial: round 3 own match Team I (Class 1-A)` | [Battle Trial_ round 3 own match Team I (Class 1-A).json](<Battle Trial_ round 3 own match Team I (Class 1-A).json>) |
 | Battle Trial: round 4 (Class 1-A) | `Battle Trial: round 4 (Class 1-A)` | [Battle Trial_ round 4 (Class 1-A).json](<Battle Trial_ round 4 (Class 1-A).json>) |
 | Battle Trial: round 4 (Class 1-A) (One For All) | `Battle Trial: round 4 (Class 1-A) (One For All)` | [Battle Trial_ round 4 (Class 1-A) (One For All).json](<Battle Trial_ round 4 (Class 1-A) (One For All).json>) |
 | Battle Trial: round 4 (Class 1-A) [2v2 Kirishima] | `Battle Trial: round 4 (Class 1-A) [2v2 Kirishima]` | [Battle Trial_ round 4 (Class 1-A) [2v2 Kirishima].json](<Battle Trial_ round 4 (Class 1-A) [2v2 Kirishima].json>) |
@@ -55,6 +92,12 @@ Each file holds one entry as `{"key": value}`. Copy the value into the entry wit
 | Battle Trial: round 4 (Class 1-B) [2v2 Yanagi] | `Battle Trial: round 4 (Class 1-B) [2v2 Yanagi]` | [Battle Trial_ round 4 (Class 1-B) [2v2 Yanagi].json](<Battle Trial_ round 4 (Class 1-B) [2v2 Yanagi].json>) |
 | Battle Trial: round 4 ends (Class 1-A) | `Battle Trial: round 4 ends (Class 1-A)` | [Battle Trial_ round 4 ends (Class 1-A).json](<Battle Trial_ round 4 ends (Class 1-A).json>) |
 | Battle Trial: round 4 ends (Class 1-B) | `Battle Trial: round 4 ends (Class 1-B)` | [Battle Trial_ round 4 ends (Class 1-B).json](<Battle Trial_ round 4 ends (Class 1-B).json>) |
+| Battle Trial: round 4 note (Class 1-A) | `Battle Trial: round 4 note (Class 1-A)` | [Battle Trial_ round 4 note (Class 1-A).json](<Battle Trial_ round 4 note (Class 1-A).json>) |
+| Battle Trial: round 4 note (Class 1-B) | `Battle Trial: round 4 note (Class 1-B)` | [Battle Trial_ round 4 note (Class 1-B).json](<Battle Trial_ round 4 note (Class 1-B).json>) |
+| Battle Trial: round 4 own match Team C (Class 1-A) | `Battle Trial: round 4 own match Team C (Class 1-A)` | [Battle Trial_ round 4 own match Team C (Class 1-A).json](<Battle Trial_ round 4 own match Team C (Class 1-A).json>) |
+| Battle Trial: round 4 own match Team G (Class 1-B) | `Battle Trial: round 4 own match Team G (Class 1-B)` | [Battle Trial_ round 4 own match Team G (Class 1-B).json](<Battle Trial_ round 4 own match Team G (Class 1-B).json>) |
+| Battle Trial: round 4 own match Team H (Class 1-A) | `Battle Trial: round 4 own match Team H (Class 1-A)` | [Battle Trial_ round 4 own match Team H (Class 1-A).json](<Battle Trial_ round 4 own match Team H (Class 1-A).json>) |
+| Battle Trial: round 4 own match Team H (Class 1-B) | `Battle Trial: round 4 own match Team H (Class 1-B)` | [Battle Trial_ round 4 own match Team H (Class 1-B).json](<Battle Trial_ round 4 own match Team H (Class 1-B).json>) |
 | Battle Trial: round 5 (Class 1-A) | `Battle Trial: round 5 (Class 1-A)` | [Battle Trial_ round 5 (Class 1-A).json](<Battle Trial_ round 5 (Class 1-A).json>) |
 | Battle Trial: round 5 (Class 1-A) (One For All) | `Battle Trial: round 5 (Class 1-A) (One For All)` | [Battle Trial_ round 5 (Class 1-A) (One For All).json](<Battle Trial_ round 5 (Class 1-A) (One For All).json>) |
 | Battle Trial: round 5 (Class 1-A) [2v2 Kirishima] | `Battle Trial: round 5 (Class 1-A) [2v2 Kirishima]` | [Battle Trial_ round 5 (Class 1-A) [2v2 Kirishima].json](<Battle Trial_ round 5 (Class 1-A) [2v2 Kirishima].json>) |
@@ -64,6 +107,14 @@ Each file holds one entry as `{"key": value}`. Copy the value into the entry wit
 | Battle Trial: round 5 (Class 1-B) [2v2 Yanagi] | `Battle Trial: round 5 (Class 1-B) [2v2 Yanagi]` | [Battle Trial_ round 5 (Class 1-B) [2v2 Yanagi].json](<Battle Trial_ round 5 (Class 1-B) [2v2 Yanagi].json>) |
 | Battle Trial: round 5 ends (Class 1-A) | `Battle Trial: round 5 ends (Class 1-A)` | [Battle Trial_ round 5 ends (Class 1-A).json](<Battle Trial_ round 5 ends (Class 1-A).json>) |
 | Battle Trial: round 5 ends (Class 1-B) | `Battle Trial: round 5 ends (Class 1-B)` | [Battle Trial_ round 5 ends (Class 1-B).json](<Battle Trial_ round 5 ends (Class 1-B).json>) |
+| Battle Trial: round 5 note (Class 1-A) | `Battle Trial: round 5 note (Class 1-A)` | [Battle Trial_ round 5 note (Class 1-A).json](<Battle Trial_ round 5 note (Class 1-A).json>) |
+| Battle Trial: round 5 note (Class 1-B) | `Battle Trial: round 5 note (Class 1-B)` | [Battle Trial_ round 5 note (Class 1-B).json](<Battle Trial_ round 5 note (Class 1-B).json>) |
+| Battle Trial: round 5 own match Team F (Class 1-A) | `Battle Trial: round 5 own match Team F (Class 1-A)` | [Battle Trial_ round 5 own match Team F (Class 1-A).json](<Battle Trial_ round 5 own match Team F (Class 1-A).json>) |
+| Battle Trial: round 5 own match Team G (Class 1-A) | `Battle Trial: round 5 own match Team G (Class 1-A)` | [Battle Trial_ round 5 own match Team G (Class 1-A).json](<Battle Trial_ round 5 own match Team G (Class 1-A).json>) |
+| Battle Trial: round 5 own match Team I (Class 1-B) | `Battle Trial: round 5 own match Team I (Class 1-B)` | [Battle Trial_ round 5 own match Team I (Class 1-B).json](<Battle Trial_ round 5 own match Team I (Class 1-B).json>) |
+| Battle Trial: round 5 own match Team J (Class 1-B) | `Battle Trial: round 5 own match Team J (Class 1-B)` | [Battle Trial_ round 5 own match Team J (Class 1-B).json](<Battle Trial_ round 5 own match Team J (Class 1-B).json>) |
+| Battle Trial: team draw (Class 1-A) | `Battle Trial: team draw (Class 1-A)` | [Battle Trial_ team draw (Class 1-A).json](<Battle Trial_ team draw (Class 1-A).json>) |
+| Battle Trial: team draw (Class 1-B) | `Battle Trial: team draw (Class 1-B)` | [Battle Trial_ team draw (Class 1-B).json](<Battle Trial_ team draw (Class 1-B).json>) |
 | Battle Trial: the player's match (Class 1-A) | `Battle Trial: the player's match (Class 1-A)` | [Battle Trial_ the player's match (Class 1-A).json](<Battle Trial_ the player's match (Class 1-A).json>) |
 | Battle Trial: the player's match (Class 1-A) [2v2 Kirishima] | `Battle Trial: the player's match (Class 1-A) [2v2 Kirishima]` | [Battle Trial_ the player's match (Class 1-A) [2v2 Kirishima].json](<Battle Trial_ the player's match (Class 1-A) [2v2 Kirishima].json>) |
 | Battle Trial: the player's match (Class 1-A) [2v2 Sero] | `Battle Trial: the player's match (Class 1-A) [2v2 Sero]` | [Battle Trial_ the player's match (Class 1-A) [2v2 Sero].json](<Battle Trial_ the player's match (Class 1-A) [2v2 Sero].json>) |
@@ -93,6 +144,8 @@ Each file holds one entry as `{"key": value}`. Copy the value into the entry wit
 | Campus: back after the war | `Campus: back after the war` | [Campus_ back after the war.json](<Campus_ back after the war.json>) |
 | Campus: off after graduation | `Campus: off after graduation` | [Campus_ off after graduation.json](<Campus_ off after graduation.json>) |
 | Campus: off for the war | `Campus: off for the war` | [Campus_ off for the war.json](<Campus_ off for the war.json>) |
+| Campus: rules stay light (Gym Gamma) | `Campus: rules stay light (Gym Gamma)` | [Campus_ rules stay light (Gym Gamma).json](<Campus_ rules stay light (Gym Gamma).json>) |
+| Campus: rules stay light (U.A. Academy) | `Campus: rules stay light (U.A. Academy)` | [Campus_ rules stay light (U.A. Academy).json](<Campus_ rules stay light (U.A. Academy).json>) |
 | Canon Beat: Battle Trial: Heroes and Villains | `Canon Beat: Battle Trial: Heroes and Villains` | [Canon Beat_ Battle Trial_ Heroes and Villains.json](<Canon Beat_ Battle Trial_ Heroes and Villains.json>) |
 | Canon Beat: Battle Trial: Heroes and Villains (One For All) | `Canon Beat: Battle Trial: Heroes and Villains (One For All)` | [Canon Beat_ Battle Trial_ Heroes and Villains (One For All).json](<Canon Beat_ Battle Trial_ Heroes and Villains (One For All).json>) |
 | Canon Beat: The First-Day Quirk Assessment | `Canon Beat: The First-Day Quirk Assessment` | [Canon Beat_ The First-Day Quirk Assessment.json](<Canon Beat_ The First-Day Quirk Assessment.json>) |
@@ -212,11 +265,12 @@ Each file holds one entry as `{"key": value}`. Copy the value into the entry wit
 | Day Plan: day 3 [1-A] (One For All) | `Day Plan: day 3 [1-A] (One For All)` | [Day Plan_ day 3 [1-A] (One For All).json](<Day Plan_ day 3 [1-A] (One For All).json>) |
 | Day Plan: day 3 [1-A] [2v2 Kirishima] | `Day Plan: day 3 [1-A] [2v2 Kirishima]` | [Day Plan_ day 3 [1-A] [2v2 Kirishima].json](<Day Plan_ day 3 [1-A] [2v2 Kirishima].json>) |
 | Day Plan: day 3 [1-A] [2v2 Sero] | `Day Plan: day 3 [1-A] [2v2 Sero]` | [Day Plan_ day 3 [1-A] [2v2 Sero].json](<Day Plan_ day 3 [1-A] [2v2 Sero].json>) |
+| Day Plan: day 3 [1-A] [choice] | `Day Plan: day 3 [1-A] [choice]` | [Day Plan_ day 3 [1-A] [choice].json](<Day Plan_ day 3 [1-A] [choice].json>) |
 | Day Plan: day 3 [1-B] | `Day Plan: day 3 [1-B]` | [Day Plan_ day 3 [1-B].json](<Day Plan_ day 3 [1-B].json>) |
 | Day Plan: day 3 [1-B] [2v2 Tokage] | `Day Plan: day 3 [1-B] [2v2 Tokage]` | [Day Plan_ day 3 [1-B] [2v2 Tokage].json](<Day Plan_ day 3 [1-B] [2v2 Tokage].json>) |
 | Day Plan: day 3 [1-B] [2v2 Yanagi] | `Day Plan: day 3 [1-B] [2v2 Yanagi]` | [Day Plan_ day 3 [1-B] [2v2 Yanagi].json](<Day Plan_ day 3 [1-B] [2v2 Yanagi].json>) |
+| Day Plan: day 3 [1-B] [choice] | `Day Plan: day 3 [1-B] [choice]` | [Day Plan_ day 3 [1-B] [choice].json](<Day Plan_ day 3 [1-B] [choice].json>) |
 | Day Plan: day 3 [Faculty] | `Day Plan: day 3 [Faculty]` | [Day Plan_ day 3 [Faculty].json](<Day Plan_ day 3 [Faculty].json>) |
-| Day Plan: day 3 [random] | `Day Plan: day 3 [random]` | [Day Plan_ day 3 [random].json](<Day Plan_ day 3 [random].json>) |
 | Day Plan: day 363 [1-A] | `Day Plan: day 363 [1-A]` | [Day Plan_ day 363 [1-A].json](<Day Plan_ day 363 [1-A].json>) |
 | Day Plan: day 363 [1-B] | `Day Plan: day 363 [1-B]` | [Day Plan_ day 363 [1-B].json](<Day Plan_ day 363 [1-B].json>) |
 | Day Plan: day 363 [Faculty] | `Day Plan: day 363 [Faculty]` | [Day Plan_ day 363 [Faculty].json](<Day Plan_ day 363 [Faculty].json>) |
@@ -1046,6 +1100,9 @@ Each file holds one entry as `{"key": value}`. Copy the value into the entry wit
 | Side Resume: Yaoyorozu's Study Group | `Side Resume: Yaoyorozu's Study Group` | [Side Resume_ Yaoyorozu's Study Group.json](<Side Resume_ Yaoyorozu's Study Group.json>) |
 | Side Resume: Year-End Cleaning | `Side Resume: Year-End Cleaning` | [Side Resume_ Year-End Cleaning.json](<Side Resume_ Year-End Cleaning.json>) |
 | Side Resume: Year-End Staff Party | `Side Resume: Year-End Staff Party` | [Side Resume_ Year-End Staff Party.json](<Side Resume_ Year-End Staff Party.json>) |
+| Social: no food offers | `Social: no food offers` | [Social_ no food offers.json](<Social_ no food offers.json>) |
+| Social: player accepts food again | `Social: player accepts food again` | [Social_ player accepts food again.json](<Social_ player accepts food again.json>) |
+| Social: player turns down food | `Social: player turns down food` | [Social_ player turns down food.json](<Social_ player turns down food.json>) |
 | Special Moves: the player's name | `Special Moves: the player's name` | [Special Moves_ the player's name.json](<Special Moves_ the player's name.json>) |
 | Sports Festival: result note | `Sports Festival: result note` | [Sports Festival_ result note.json](<Sports Festival_ result note.json>) |
 | Sports Festival: results | `Sports Festival: results` | [Sports Festival_ results.json](<Sports Festival_ results.json>) |

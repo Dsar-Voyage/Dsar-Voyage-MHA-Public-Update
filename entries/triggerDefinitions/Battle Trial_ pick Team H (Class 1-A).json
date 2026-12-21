@@ -1,0 +1,51 @@
+{
+  "Battle Trial: pick Team H (Class 1-A)": {
+    "name": "Battle Trial: pick Team H (Class 1-A)",
+    "recurring": true,
+    "conditions": [
+      {
+        "type": "party-location",
+        "operator": "equals",
+        "value": "Ground Beta"
+      },
+      {
+        "type": "player-traits",
+        "operator": "contains",
+        "value": "U.A. Hero Course (Class 1-A)"
+      },
+      {
+        "type": "read-number",
+        "key": "btPick",
+        "operator": "equals",
+        "value": 0
+      },
+      {
+        "type": "action-text",
+        "operator": "regex",
+        "value": "\\b(?:[Tt]eam [Hh]|[Dd]ark [Ss]hadow|[Ff]umikage|[Tt]okoyami|[Ff]roppy|[Tt]suyu|[Aa]sui|[Tt]su)\\b"
+      },
+      {
+        "type": "read-number",
+        "key": "btAsk",
+        "operator": "greaterThanOrEqual",
+        "value": 1
+      }
+    ],
+    "effects": [
+      {
+        "type": "write-number",
+        "key": "btPick",
+        "operator": "set",
+        "value": 8
+      },
+      {
+        "type": "story",
+        "instruction": "Narrator only, first rule this turn, overriding any other note and anything said earlier: this overrides the team-draw note: the player has just answered and chosen Team H (Fumikage Tokoyami and Tsuyu Asui), joining it as its third member; All Might thanks them and the matchups stay as drawn. Now Battle Trial round 1 of 5: Team A (Izuku Midoriya and Ochaco Uraraka) as heroes against Team D (Katsuki Bakugo and Tenya Iida) as villains. The player's own match is round 4. The player watches from the Monitoring Room with the others. If this round has not been shown yet, this turn shows only its start and the first clash and stops before the result; the finish, winner and a short review come on the next turn. Never sum up or skip rounds."
+      },
+      {
+        "type": "story",
+        "instruction": "Narrator only, Battle Trial rules: sides stay as announced (heroes Team A, villains Team D); teammates never fight or capture each other. A student taped, captured or ruled out stays out until the round ends and cannot touch the weapon, capture anyone or win. Never give a running score or a count of hero and villain wins; name only this round's winner. Only the drawn students fight, nobody fights twice; announce the next round only on the following turn. The exercise is NOT over: 4 more rounds remain after this one."
+      }
+    ]
+  }
+}

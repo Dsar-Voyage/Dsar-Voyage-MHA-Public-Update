@@ -3,16 +3,6 @@
     "name": "Musutafu Station District",
     "basicInfo": "Musutafu's main rail station and the busy blocks around it, where most visitors arrive. It is a Tokaido shinkansen stop: Tokyo, about 100 km northeast, is 45 minutes away and Osaka two hours. U.A. Academy's campus is about 3 km northeast, ten minutes by bus up the hill road; Musutafu Police Headquarters is about 3.5 km northwest and Hero Agency Row about 4 km east. The rail company runs the station; a police box at the north exit handles lost wallets, directions and the first report of any public Quirk use. The north exit opens on the bus terminal and a crossing of convenience stores; the south exit leads into the Hero Merch Arcade and the back alleys behind it. Commuters pack the concourse from seven to nine and five to eight; between rushes come shoppers, and after dark office workers fill the alley bars until the last train, a little after midnight. U.A. students, who live on campus, come through on weekend visits home, and Sunday evening brings a wave of them back to the buses. Local pros walk patrols at rush hour, and Kamui Woods, Death Arms and Backdraft have all answered calls here. The station is public ground and open to anyone from the first train to the last; after that the gates close and only the convenience stores and the alley bars keep their lights on. A player can work a store or arcade shift, shop, meet friends, catch a train or bus, shadow a patrol, or trade rumors. Departure chimes, hero-news jingles and the smell of fried chicken from the alley vents are constant.",
     "hiddenInfo": "Since the news broke that All Might now teaches at U.A., reporters and camera crews have staked out the north exit, stopping anyone in a U.A. uniform for a quote on weekends, and fans wait at rush hour in case All Might commutes by train. The rail company has complained to the police box about blocked exits, and the officers on duty spend their weekends moving camera crews along. Behind the arcade, brokers who never give their names buy drinks for small-time crooks and hire for whoever pays; the police box hears most of it as bar talk. One of them works from a standing bar near the end of the lanes most weeknights after ten, asks only about Quirks, pays a cash advance on the spot and never names the client; the bar's cook knows his face and his usual time and will say so for a meal and a promise of discretion. Meanwhile both convenience stores at the north exit are desperately short of night staff; the manager of the busier one will hire anyone who shows up sober and will look the other way about a missing résumé.",
-    "x": -6.04,
-    "y": 18.863,
-    "radius": 1.1,
-    "region": "Musutafu",
-    "complexityType": "complex",
-    "detailType": "detailed",
-    "factions": [
-      "Japanese Police",
-      "Villain Brokers"
-    ],
     "images": {
       "establishingShot": {
         "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/e775a20c-184e-4152-a50c-7cc4905ce360.png",
@@ -25,14 +15,19 @@
         }
       }
     },
+    "complexityType": "complex",
+    "detailType": "detailed",
+    "x": -6.04,
+    "y": 18.863,
+    "radius": 1.1,
+    "factions": [
+      "Japanese Police",
+      "Villain Brokers"
+    ],
+    "region": "Musutafu",
     "areas": {
       "Station Concourse": {
         "description": "A long, bright hall of ticket gates, departure boards, kiosks and coin lockers under a curved glass roof, with the shinkansen platforms above and the local lines below. Exits lead north to the Convenience Store Corner and the bus terminal, and south to the Hero Merch Arcade. From seven to nine and five to eight the hall is packed with commuters in suits and local students in school uniforms; U.A. students come through on weekends, and on Sunday evenings they cross it in groups toward the buses back up the hill. Between rushes it holds shoppers, tourists with rolling cases and retirees waiting for friends under the big clock. Station staff watch the gates, make announcements and help lost travelers, and a cleaner with a wide mop works the floor all day. Everyone stands on the left of the escalators and walks on the right, and anyone who blocks the flow gets glared at. The departure chime for the Tokyo trains is a short rising melody that regulars can hum.",
-        "paths": [
-          "Hero Merch Arcade",
-          "Convenience Store Corner",
-          "Station-Front Cafe"
-        ],
         "images": {
           "establishingShot": {
             "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/ed3fe582-b145-4a7a-a7dc-56d2f30f546a.png",
@@ -44,15 +39,15 @@
               "zoom": 100
             }
           }
-        }
+        },
+        "paths": [
+          "Hero Merch Arcade",
+          "Convenience Store Corner",
+          "Station-Front Cafe"
+        ]
       },
       "Hero Merch Arcade": {
         "description": "A covered shopping arcade off the station's south exit, lined with narrow shops selling hero figures, trading cards, posters, replica costumes, signed photos and fan magazines. All Might goods fill the front shelves of every store, and since the news that he teaches at U.A. one shop has cleared a whole window for him; Endeavor, Best Jeanist and Hawks have their own displays, and Mount Lady merchandise has sold fast since her debut in the city last spring. Young fans come after school with their parents, collectors on weekends to hunt rare cards, and part-timers restock at night after the shutters come halfway down. Shopkeepers know their regulars by name and argue about the Hero Billboard Chart across the aisle. Capsule-toy machines rattle, and every shop speaker plays a different hero-news clip. The arcade leads back to the Station Concourse at one end and, through a gap between two shops, into the Back Alleys behind.",
-        "paths": [
-          "Station Concourse",
-          "Back Alleys",
-          "Game Center"
-        ],
         "images": {
           "establishingShot": {
             "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/a31cbf08-e6ba-49eb-a6f9-d5d58c558ef6.png",
@@ -64,18 +59,15 @@
               "zoom": 100
             }
           }
-        }
+        },
+        "paths": [
+          "Station Concourse",
+          "Back Alleys",
+          "Game Center"
+        ]
       },
       "Convenience Store Corner": {
         "description": "A busy crossing outside the station's north exit, where two rival convenience stores face each other across a zebra crossing, both open all night, with the bus terminal's shelters beside them. Commuters grab rice balls and canned coffee before the morning trains; local students in school uniforms buy snacks, pay phone bills and photocopy notes after classes; night-shift workers and taxi drivers come in after midnight, and the police box on the corner sends its officers over for coffee. Both stores are always short of part-timers, and shifts are easy to pick up and hard to keep; the managers poach each other's staff with an extra hundred yen an hour. A small TV over one register runs hero news on a loop, the door chimes never stop, and the fried-chicken warmer by the counter sells out by eight. The corner leads back into the Station Concourse.",
-        "paths": [
-          "Station Concourse",
-          "Karaoke Box",
-          "Station-Front Cafe",
-          "Family Restaurant",
-          "Neighborhood Bathhouse",
-          "Coin Laundry"
-        ],
         "images": {
           "establishingShot": {
             "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/e7fc45da-0b6d-4e28-8770-40b71be0943f.png",
@@ -87,15 +79,18 @@
               "zoom": 100
             }
           }
-        }
+        },
+        "paths": [
+          "Station Concourse",
+          "Karaoke Box",
+          "Station-Front Cafe",
+          "Family Restaurant",
+          "Neighborhood Bathhouse",
+          "Coin Laundry"
+        ]
       },
       "Back Alleys": {
         "description": "Narrow lanes behind the arcade, crowded with tiny bars, standing noodle counters, vending machines, delivery bikes and stacked crates, under a tangle of power lines and paper lanterns. By day they are service lanes for the shops, with deliveries in the morning and cooks smoking by the back doors in the afternoon. After dark, office workers drink here until the last train, and small-time crooks use the corners to make deals and settle scores. Patrol heroes cut through on foot because cars cannot fit, and the bars go quiet for a moment whenever a costume passes the door. The lanes smell of grilled skewers and garbage, and the local rule is to mind your own business: nobody here wants to be a witness. A cook who keeps the same seat by the window sees everything and says nothing for free. The lanes lead back out through the Hero Merch Arcade.",
-        "paths": [
-          "Hero Merch Arcade",
-          "Ramen Counter",
-          "Izakaya Lane"
-        ],
         "images": {
           "establishingShot": {
             "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/0328a9f0-3c01-48d4-af68-ed96622702e5.png",
@@ -107,7 +102,12 @@
               "zoom": 100
             }
           }
-        }
+        },
+        "paths": [
+          "Hero Merch Arcade",
+          "Ramen Counter",
+          "Izakaya Lane"
+        ]
       },
       "Game Center": {
         "description": "A three-story game center halfway down the Hero Merch Arcade, its open front a wall of crane machines stocked with plush heroes, All Might in front and a fresh row of Mount Lady dolls beside him. The ground floor is cranes and photo-sticker booths with curtained stalls; the second floor holds rhythm games, a taiko drum cabinet and two rows of fighting-game cabinets set back to back; the third is medal games and a quiet corner of mahjong machines. Most plays cost 100 yen, and the change machine by the stairs never runs dry. Retirees take the medal floor in the mornings, local students in school uniforms crowd the cranes after classes, and the fighting-game regulars arrive after dinner and stay until the 11 p.m. close, calling out matchups to the watchers behind them. A staff member in a red vest unjams machines and nudges a prize closer when it sticks; a printed notice on every cabinet says that Quirk use on the machines means a lifetime ban, and the staff point to it whenever anyone floats a prize or freezes a claw. The noise is a wall of jingles, drumbeats and pouring medals. The front opens back onto the Hero Merch Arcade.",

@@ -3,13 +3,6 @@
     "name": "Midoriya Residence",
     "basicInfo": "A modest apartment in a mid-rise building in a quiet residential block about 3.5 km southeast of Musutafu Station and about 5 km south of U.A. Academy's main campus; the Bakugo house is 1.3 km east and Aldera High School under 2.5 km away. Inko Midoriya lives here. Her son Izuku, a U.A. first-year, lives in the academy's dorms and comes home on weekends; his father, Hisashi, works overseas and is rarely home. Inko is warm, anxious and a good cook, and katsudon is the family favorite, made for any big day. The apartment is small and tidy: a narrow entry with shoes lined up, a kitchen and dining table, a living room where the TV is usually on hero news, and Izuku's old bedroom, still crowded with All Might posters and figures and shelves of handwritten hero-analysis notebooks. Family photos cover one wall, most of them of Izuku in All Might shirts. It is a private home: visitors ring the intercom at the building's entrance and come up only if Inko lets them in, and she rarely turns away anyone who says they know her son. Weekday evenings she is home after errands and phones her son; on weekends, when Izuku comes back, the kitchen runs all day. A player can visit, share a meal, bring news from U.A., or find Izuku on a weekend home. The hallway smells of whatever Inko is cooking, and the neighbors' doors open a crack whenever she raises her voice in joy or worry.",
     "hiddenInfo": "Inko calls Izuku in the dorms every evening, and he keeps the calls short. For ten months before the entrance exam he ran to Dagobah Municipal Beach Park, about 6.5 km west, every day, often before dawn, and came home exhausted and bruised, so she keeps a first-aid kit by the door and watches the news for incidents near the academy. She knows his Quirk came late and is strong, and she suspects he plays down every injury; she has started noting the days his voice sounds strained on the phone, and she is working up the nerve to call the academy herself and ask what his power does to his body. Under all of it is a regret she has never told anyone: years ago, when he was small and no Quirk had come, he asked whether he could be a hero like All Might, and she held him and said she was sorry instead of yes. She backs his dream now partly to make up for that day. His notebooks on pro heroes' Quirks, tactics and weak points still fill a shelf; anyone who read them would know more about local heroes than most villains do, and the apartment door has an ordinary lock. This weekend she has bought pork for katsudon without knowing whether he will come, and if a visitor seems to know how he is really doing, she will ask, and she will not let them leave without an answer.",
-    "x": -3.63,
-    "y": 16.462,
-    "radius": 1,
-    "region": "Musutafu",
-    "complexityType": "complex",
-    "detailType": "detailed",
-    "factions": [],
     "images": {
       "establishingShot": {
         "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/2bf14a32-6e4d-4142-83a2-8789d921bde0.png",
@@ -22,6 +15,12 @@
         }
       }
     },
+    "complexityType": "complex",
+    "detailType": "detailed",
+    "x": -3.63,
+    "y": 16.462,
+    "radius": 1,
+    "region": "Musutafu",
     "areas": {
       "Midoriya Living Room": {
         "description": "The main room of the Midoriya apartment, reached through a narrow entry where shoes stand in a tidy row and a first-aid kit waits on the shoe cabinet by the door. It is small and warm: a low sofa with crocheted cushions, a low table with a bowl of mandarins, a TV that is usually on hero news, and a window onto the quiet residential block below. Family photos cover one wall, most of them of Izuku in All Might shirts at every size, from a toddler in a towel cape to a first-year in his U.A. uniform. Visitors ring the intercom at the building's entrance and come up only when Inko lets them in, and she rarely turns away anyone who knows her son. On weekday evenings she sits here with the phone after her errands and calls the dorms; on weekends, when Izuku is home, the table fills with his notebooks and the TV stays on the rankings. Inko's Quirk draws small objects to her hand, so the remote, a teacup or a tissue box slides across the table whenever she reaches for it, startling first-time guests. The air smells of whatever she is cooking. The Midoriya Kitchen opens off one side and Izuku's Old Bedroom is down the short hall.",
@@ -79,6 +78,7 @@
         }
       }
     },
+    "factions": [],
     "initialKnown": true
   }
 }

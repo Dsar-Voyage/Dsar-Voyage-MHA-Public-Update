@@ -3,15 +3,6 @@
     "name": "Wild Wild Pussycats Lodge",
     "basicInfo": "The lodge is a large two-story timber building in a mountain valley, deep in the private forest land owned and patrolled by the Wild Wild Pussycats, a four-hero mountain rescue team that has worked together for well over a decade: Mandalay (Telepath), the calm leader who speaks into many minds at once; Pixie-Bob (Earth Flow), loud and theatrical, who reshapes whole hillsides; Ragdoll (Search), bubbly and exact, who tracks up to a hundred people she has seen; and Tiger (Pliabody), the massive drill instructor who bends his body at impossible angles. They wear matching cat-themed costumes and strike their team pose for every introduction. It is their office, bunkhouse and training base, and Kota Izumi, the small boy in Mandalay's care, lives here with them, scowling under a horned cap. In summer the lodge hosts U.A. Academy's training camp and sleeps about forty guests; the rest of the year the team answers search-and-rescue calls across a wide stretch of mountains. Their day starts at dawn with drills and radio checks, and calls come at any hour; in April, snowmelt, mudslides and lost hikers keep them busy. A player can train here with the team's permission, volunteer as rescue support, help run the lodge, or recover in the hot spring; the land is private, and anyone who arrives uninvited is greeted kindly and asked their business. One mountain road climbs to the lodge from the highway, about 130 km northwest of U.A. Academy, three to four hours by chartered bus; there is no rail line, and the nearest town is far down the valley. Beast's Forest lies to the northwest, about three hours across on foot for the team. The lodge smells of woodsmoke, curry and cedar, and the radio is never off.",
     "hiddenInfo": "The team is busier and poorer than its cheerful act suggests. Four heroes cover hundreds of square kilometers, rescue work pays little, and summer camp fees and merchandise keep the agency afloat. Mandalay's Telepath only sends: she can speak into many minds at once but hears nothing back, so the team relies on radios and on Ragdoll's Search, which tracks the position and weaknesses of up to a hundred people at once, but only people she has seen. Kota disappears for hours most afternoons; Mandalay has never found where he goes, and his contempt for heroes is getting worse. Ragdoll keeps him registered, and Mandalay has asked her not to say where he is unless he is in danger; that is the arrangement between them, and Kota does not know it exists. Pixie-Bob spends her mornings in the forest reshaping trails the winter washed out. Right now a group of video streamers keeps sneaking into Beast's Forest to film the earth beasts; the team has warned them twice. Ragdoll registered the two who argued with her at the road lookout, but the third stayed behind the camera, and she never saw that one. Their car has been parked at the lookout for two nights, and nobody at the lodge has checked it yet; the radio log shows no call. When the team finds out, Mandalay will want every pair of hands on the slopes before dark.",
-    "x": -10.68,
-    "y": 3.9,
-    "radius": 1,
-    "region": "Mountain Training Lands",
-    "complexityType": "complex",
-    "detailType": "detailed",
-    "factions": [
-      "Wild Wild Pussycats"
-    ],
     "images": {
       "establishingShot": {
         "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/567918da-805d-4d0a-831f-0d8a8ef8acaf.png",
@@ -24,16 +15,18 @@
         }
       }
     },
+    "complexityType": "complex",
+    "detailType": "detailed",
+    "x": -10.68,
+    "y": 3.9,
+    "radius": 1,
+    "factions": [
+      "Wild Wild Pussycats"
+    ],
+    "region": "Mountain Training Lands",
     "areas": {
       "Lodge Hall": {
         "description": "The main building: an entry hall racked with boots, ropes and rescue packs, a long dining hall with low tables for forty, a map and radio room the team uses as its office, and guest rooms upstairs. Breakfast is at seven and dinner at half past six; at night the team gathers around the map table to plan the next day's searches, and Pixie-Bob complains about her love life until Mandalay cuts her off. Framed team photos line the stairs, decades of the same pose in the same cat ears. Kota eats fast and leaves early. The radio scanner crackles all day, and at mealtimes Mandalay calls everyone in by speaking straight into their heads. Doors lead out to the Outdoor Kitchen behind the lodge, the Hot Spring Bath and the Training Clearing beside it.",
-        "paths": [
-          "Outdoor Kitchen",
-          "Hot Spring Bath",
-          "Training Clearing",
-          "Men's Bunk Room",
-          "Women's Bunk Room"
-        ],
         "images": {
           "establishingShot": {
             "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/05273044-7e76-486d-b5ff-dd5e49bea820.png",
@@ -45,13 +38,17 @@
               "zoom": 100
             }
           }
-        }
+        },
+        "paths": [
+          "Outdoor Kitchen",
+          "Hot Spring Bath",
+          "Training Clearing",
+          "Men's Bunk Room",
+          "Women's Bunk Room"
+        ]
       },
       "Outdoor Kitchen": {
         "description": "A roofed cooking area behind the lodge: wood-fired stoves, giant rice cookers, long prep tables and stacks of pots big enough to feed forty. During camps the guests cook their own meals here; the rest of the year the team takes turns, cooking curry and stew in bulk for the week, and Kota is often put to work peeling vegetables, which he does in silence and badly on purpose. Ragdoll hums while she chops and greets anyone new at full volume. A woodpile and a chopping block stand at one end, and a hose bib by the sink is the only water. The air smells of woodsmoke and curry, and the house rule is that whoever burns the rice washes every pot. The back door leads into the Lodge Hall.",
-        "paths": [
-          "Lodge Hall"
-        ],
         "images": {
           "establishingShot": {
             "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/f41deb51-c327-4bdd-85d6-4f5bf0c9dd7a.png",
@@ -63,13 +60,13 @@
               "zoom": 100
             }
           }
-        }
+        },
+        "paths": [
+          "Lodge Hall"
+        ]
       },
       "Hot Spring Bath": {
         "description": "Outdoor rock pools fed by a natural hot spring, split into men's and women's sides by a tall wooden wall, with a changing house and a covered rinsing area of low stools and wooden buckets. Guests can bathe from four in the afternoon until eleven at night; the team uses the pools after night searches to thaw out, and the morning soak belongs to whoever came back from the latest call. A hand-painted sign asks bathers to rinse first and keep their voices down, and Pixie-Bob ignores the second half. Steam rises into the cold air, the water smells faintly of sulfur, and a mountain stream runs loud just beyond the fence, swollen with snowmelt in April. A stone path leads back to the Lodge Hall.",
-        "paths": [
-          "Lodge Hall"
-        ],
         "images": {
           "establishingShot": {
             "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/ce25d518-2074-41f2-9453-bc317218a20e.png",
@@ -81,13 +78,13 @@
               "zoom": 100
             }
           }
-        }
+        },
+        "paths": [
+          "Lodge Hall"
+        ]
       },
       "Training Clearing": {
         "description": "A wide stretch of packed earth and rock beside the lodge, ringed by forest and a low cliff, which Pixie-Bob reshapes on request into slopes, pits and walls. Tiger runs body-conditioning drills here at dawn, barking short orders and demonstrating rather than explaining; Mandalay and Ragdoll run search exercises in the afternoon; during camps, dozens of students push their Quirks here from morning to dusk under the team's supervision. A rack of stretchers and climbing gear stands at the edge for rescue carries. The ground never stays the same from one day to the next, and yesterday's footprints end at walls that were not there. The lodge's side door leads back into the Lodge Hall.",
-        "paths": [
-          "Lodge Hall"
-        ],
         "images": {
           "establishingShot": {
             "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/46a5ef95-a948-44d6-a76e-a49a6cccd0da.png",
@@ -99,7 +96,10 @@
               "zoom": 100
             }
           }
-        }
+        },
+        "paths": [
+          "Lodge Hall"
+        ]
       },
       "Men's Bunk Room": {
         "description": "The larger of the two guest rooms upstairs in the lodge: one long tatami room under the slope of the roof, with sliding paper doors onto the landing, a row of small windows facing the forest, and futons for twenty-some guests stacked in a wall cupboard by day and rolled out edge to edge at night. A low table sits by the window under a single paper lamp; bags, boots and drying towels collect along the walls no matter how often Tiger orders them tidied. During U.A.'s summer camp the Hero Course men sleep here, falling onto their futons after twelve hours in the Training Clearing, too sore to talk, or else talking far too long: pillow fights, a card game on the low table, someone snoring in a way that sounds like a Quirk, and Tenya Iida announcing lights-out at ten and enforcing it alone. The windows stay open for the cold mountain air, the wooden floor creaks on the stairs, and the smell is cedar, liniment and the curry from dinner below. The rest of the year it holds rescue volunteers and the odd stranded hiker. The stairs lead down to the Lodge Hall.",

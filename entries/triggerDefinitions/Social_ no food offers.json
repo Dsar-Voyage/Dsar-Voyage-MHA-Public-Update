@@ -1,0 +1,20 @@
+{
+  "Social: no food offers": {
+    "name": "Social: no food offers",
+    "recurring": true,
+    "conditions": [
+      {
+        "type": "read-boolean",
+        "key": "foodNo",
+        "operator": "equals",
+        "value": true
+      }
+    ],
+    "effects": [
+      {
+        "type": "story",
+        "instruction": "Narrator only, first rule: the player has said they do not eat other people's food. Nobody offers them food or drink of any kind, by word, gesture, a plate pushed their way or a call to the room that includes them (no 'help yourselves, everyone'), unless the player asks first; people still cook and eat around them."
+      }
+    ]
+  }
+}

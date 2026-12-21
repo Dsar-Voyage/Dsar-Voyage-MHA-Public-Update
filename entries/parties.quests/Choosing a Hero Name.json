@@ -1,5 +1,6 @@
 {
   "Choosing a Hero Name": {
+    "name": "Choosing a Hero Name",
     "questSource": "Nemuri Kayama",
     "questStatement": "The Sports Festival is over and the agencies have spoken: the internship offers are pinned to the homeroom board, some names stacked with offers and some with none. Before anyone chooses an agency, Nemuri Kayama takes the class. Every Hero Course student writes a hero name on a board and presents it to the room, and she approves it or sends it back. The name goes on the internship paperwork, and perhaps on a whole career.",
     "mainObjective": "Choose a hero name, present it to Nemuri Kayama and the class, and get it approved.",
@@ -11,7 +12,6 @@
     "questLocation": "U.A. Academy",
     "questDesignBrief": "Light, personal and loud. Nemuri Kayama squeals at ambition and rejects a sloppy or troubling name in one crisp sentence; Shota Aizawa naps in a corner of the room. Canon defaults for NPCs as pressure: Katsuki Bakugo's furious names are rejected twice, Ochaco Uraraka becomes Uravity, Tenya Iida and Shoto Todoroki keep their own names, and Izuku Midoriya takes Deku and turns the insult around. Class 1-B runs the same lesson; Itsuka Kendo becomes Battle Fist. Offers on the board follow the Festival as it was actually played. A rejected name means a rewrite before the bell; a name the class laughs at can still be approved.",
     "conclusive": false,
-    "status": "hidden",
-    "name": "Choosing a Hero Name"
+    "status": "hidden"
   }
 }

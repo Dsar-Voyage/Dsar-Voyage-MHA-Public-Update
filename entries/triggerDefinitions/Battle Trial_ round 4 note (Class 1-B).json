@@ -1,0 +1,46 @@
+{
+  "Battle Trial: round 4 note (Class 1-B)": {
+    "name": "Battle Trial: round 4 note (Class 1-B)",
+    "recurring": true,
+    "conditions": [
+      {
+        "type": "read-number",
+        "key": "currentDay",
+        "operator": "equals",
+        "value": 3
+      },
+      {
+        "type": "party-location",
+        "operator": "equals",
+        "value": "Ground Beta"
+      },
+      {
+        "type": "player-traits",
+        "operator": "contains",
+        "value": "U.A. Hero Course (Class 1-B)"
+      },
+      {
+        "type": "read-number",
+        "key": "btPick",
+        "operator": "greaterThanOrEqual",
+        "value": 1
+      },
+      {
+        "type": "read-number",
+        "key": "btRound",
+        "operator": "equals",
+        "value": 3
+      }
+    ],
+    "effects": [
+      {
+        "type": "story",
+        "instruction": "Narrator only, first rule this turn, overriding any other note and anything said earlier: Battle Trial round 4 of 5: Team G (Juzo Honenuki and Jurota Shishida) as heroes against Team H (Hiryu Rin and Yui Kodai) as villains. The teacher announces exactly these four by name; only they fight this round. The exercise is NOT over: 1 more rounds follow this one, even after the player's own round. Already fought, never again: Teams E, F, A, B, C, D. The player watches from the Monitoring Room with the others. If this round has not been shown yet, this turn shows only its start and the first clash and stops before the result; the finish, winner and a short review come on the next turn. Never sum up or skip rounds."
+      },
+      {
+        "type": "story",
+        "instruction": "Narrator only, Battle Trial rules: sides stay as announced (heroes Team G, villains Team H); the heroes attack and the villains defend the weapon; teammates never fight or capture each other. Never cover a round in a line like 'teams cycle through' or 'the rounds run on'. A student taped, captured or ruled out stays out until the round ends and cannot touch the weapon, capture anyone or win. Time out with the weapon untouched and a villain free is a villain win. Never give a running score or a count of hero and villain wins; name only this round's winner. Only the drawn students fight, nobody fights twice; announce the next round only on the following turn. The fixed schedule, exactly five rounds and never a sixth, the player joining their chosen team: 1 Tokage/Yanagi v Tsunotori/Kamakiri; 2 Kendo/Komori v Tetsutetsu/Shiozaki; 3 Monoma/Kaibara v Awase/Bondo; 4 Honenuki/Shishida v Rin/Kodai; 5 Shoda/Tsuburaba v Kuroiro/Fukidashi. Even a recap uses only these pairs."
+      }
+    ]
+  }
+}

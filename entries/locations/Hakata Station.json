@@ -3,13 +3,6 @@
     "name": "Hakata Station",
     "basicInfo": "Hakata Station is Kyushu's main rail hub: a huge station building with a department store, a shopping concourse, restaurant floors and a rooftop garden. The shinkansen line from Tokyo and Osaka ends here, and local lines, the subway and long-distance buses fan out across Kyushu; the subway also runs two stops to the airport and on to Tenjin. Railway staff run the gates and platforms, and a police box by the main exit takes lost-property and pickpocket reports. Commuter rush runs from seven to nine and five to seven, and the gates stay busy until the last trains near midnight; after that the bus terminal next door takes over with night buses to the rest of Kyushu and back east toward Osaka. The restaurant floors are packed at lunch and dinner with ramen counters, motsunabe pots and mentaiko set meals, and the rooftop garden is a quiet place to eat a bento above the traffic. Access is open: the concourse, shops and rooftop are public during business hours, and the platforms are reached only through the ticket gates. A player can arrive in or leave Kyushu here, work in the shops and ramen counters, or meet anyone passing through. Downtown Fukuoka is about 4 km to the west; the Hawks Hero Agency lies to the north. Osaka is 2.5 hours east, Musutafu about 4.5 hours and Tokyo about 5. Travelers look up when a shadow crosses the glass roof, and locals tell them it is only a crow, usually. The feeling is a gateway that never stops moving, with the smell of pork-bone broth drifting through every passage.",
     "hiddenInfo": "The station police box has orders to watch for couriers carrying Trigger west from Osaka on the shinkansen. Officers check bags at random and have found nothing so far, because the couriers ride the night buses instead. Right now one courier arrives on the overnight bus from Osaka every other Saturday morning just before six, a quiet young woman in a nurse's cardigan with a small cool bag, and walks from the bus terminal through the empty concourse to the subway before the police box changes shift. Her doses go to a bar in Nakasu and from there into the port. The bus terminal's cleaners have seen her often enough to nod hello. A pickpocket crew works the concourse at rush hour; station staff know them by sight but have never caught them in the act. There are three of them: one bumps, one lifts, one walks off with the wallet within seconds, and they work the shinkansen exits on Friday evenings, when tired business travelers come off the trains from Osaka and Tokyo. The police box officers are good at lost umbrellas and slow at everything else, and they quietly expect Hawks to deal with anything serious. The station's lost-property office holds a growing box of items found on the night buses, among them an empty injector ampoule nobody has thought to report upward.",
-    "x": 15.22,
-    "y": 1.62,
-    "radius": 1,
-    "region": "Kyushu",
-    "complexityType": "complex",
-    "detailType": "detailed",
-    "factions": [],
     "images": {
       "establishingShot": {
         "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/5c20afae-112d-4ab5-addf-f2dd5aa4a1f8.png",
@@ -22,6 +15,12 @@
         }
       }
     },
+    "complexityType": "complex",
+    "detailType": "detailed",
+    "x": 15.22,
+    "y": 1.62,
+    "radius": 1,
+    "region": "Kyushu",
     "areas": {
       "Hakata Station Concourse": {
         "description": "The main concourse runs straight through the station building from the Hakata exit on the city side to the Chikushi exit on the shinkansen side: a broad, bright hall under a glass roof, with JR gates in the middle, shinkansen gates toward the east end and subway stairs going down toward Tenjin and the airport. Shops sell boxed mentaiko, Hakata dolls and sweets, and pork-bone broth drifts down from the restaurant floors. The police box by the Hakata exit handles lost umbrellas, wallets and travelers. At rush hour commuters cross shoulder to shoulder; on Friday evenings tired business travelers stream off the trains from Osaka and Tokyo, and the police box has taped up a hand-lettered warning about pickpockets at the shinkansen exits. Near midnight the shops close and the hall empties, and in the first hour of the morning it is so quiet that a lone traveler crossing from the bus terminal to the subway echoes. Now and then a shadow slides across the glass roof and everyone looks up; locals say it is a crow, usually. Escalators climb to the Station Rooftop Garden, and the Hakata exit opens toward the Hakata Exit Bus Terminal.",
@@ -79,6 +78,7 @@
         }
       }
     },
+    "factions": [],
     "initialKnown": true
   }
 }

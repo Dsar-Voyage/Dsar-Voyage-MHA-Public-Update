@@ -3,13 +3,6 @@
     "name": "Central Tokyo Streets",
     "basicInfo": "The capital's busiest shopping and entertainment district, about 7 km west-southwest of Tokyo Station by subway and about 3 km from both the Endeavor Hero Agency and the Commission Headquarters: a scramble crossing under giant screens, an avenue of hero billboards and a row of flagship department stores, with side streets of cafes, karaoke boxes, ramen counters, game centers and hero goods shops around them. It is public ground, patrolled by the Tokyo Metropolitan Police from a corner police box and by the agencies that work the area, and heroes treat it as a stage: an arrest here can reach the evening news within the hour. Top pros pass through often; Mirko lands on Billboard Avenue whenever a fight draws her, and Edgeshot and the armored veteran Yoroi Musha are regular sights along the department-store row. Office workers and shoppers fill it from morning until the last trains; tourists, students and hero fans come on weekends, and the side streets stay busy late into the night. The stores open at 10 a.m. and close at 8 p.m.; the bars and the screens run long after. Using a Quirk in public without a license is illegal here, as everywhere, and street cameras cover every corner. Players can shop, eat, meet contacts, take part-time work in shops and cafes, hand out flyers, patrol as a licensed hero, sell footage of heroes, or chase pickpockets through the crowd. The district's subway station opens straight onto the crossing. The noise never drops: crossing chimes, advertising jingles, shop announcements and thousands of footsteps.",
     "hiddenInfo": "A fan account posts live sightings of famous heroes around the crossing, and a pickpocket crew uses it to work wherever the heroes are not: three or four of them, one with a Quirk that dulls the feel of a hand in a pocket, working the crowds whenever the account puts a hero at the far end of Billboard Avenue. Rookie heroes pay informants for early tips on incidents near the big screens, and at least one informant has started causing small incidents so they have something to sell: a car alarm here, a staged shoplifting there, and lately a trash-can fire that got closer to a crowd than intended. The ward office wants crowd-control rules after two agencies scuffled over who made an arrest in front of the cameras, and the police blame heroes who play to the crowd. Mirko ignores all of it and goes where the fight is; Edgeshot has noticed the staged incidents and is quietly noting who arrives first at each one. The news that All Might now teaches at U.A. Academy has set off a buying craze: vans selling unlicensed All Might teacher goods park near the crossing and move every hour to stay ahead of the police, and the department stores' licensed counters are losing sales to them. Yoroi Musha's event appearances draw an older crowd who have followed him for decades; the stores pay well for them, and he never takes the helmet off.",
-    "x": 11.8,
-    "y": -13.68,
-    "radius": 1.5,
-    "region": "Greater Tokyo",
-    "complexityType": "complex",
-    "detailType": "detailed",
-    "factions": [],
     "images": {
       "establishingShot": {
         "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/8c3bc5d3-3d32-48eb-90d4-238b5a93405e.png",
@@ -22,16 +15,15 @@
         }
       }
     },
+    "complexityType": "complex",
+    "detailType": "detailed",
+    "x": 11.8,
+    "y": -13.68,
+    "radius": 1.5,
+    "region": "Greater Tokyo",
     "areas": {
       "Scramble Crossing": {
         "description": "A huge intersection where every crosswalk opens at once when the lights change, about every two minutes, and thousands cross in all directions. Giant screens on four buildings show news, hero clips and ads, and the subway exits pour more people onto every corner. Commuters own it at rush hour, tourists and fans at midday, and night crowds after dark; police watch from a corner box, and licensed heroes stand on the corners to be seen and photographed. When an incident starts, the crowd turns and raises its phones before anyone runs. A chime sounds each time the signal changes, and street performers and flyer handers fight for the same patch of sidewalk until the police move them on. People meet under the biggest screen, and the line on the stairs of the coffee shop overlooking the crossing never ends. One side opens onto Billboard Avenue, lit by hero faces ten floors high; the other leads to the row of Department Stores.",
-        "paths": [
-          "Billboard Avenue",
-          "Department Stores",
-          "Rooftop Bar",
-          "Twenty-Four-Hour Manga Cafe",
-          "Ramen Alley"
-        ],
         "images": {
           "establishingShot": {
             "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/1c8e1999-2e19-462d-9005-c10e6ac31f55.png",
@@ -43,15 +35,17 @@
               "zoom": 100
             }
           }
-        }
+        },
+        "paths": [
+          "Billboard Avenue",
+          "Department Stores",
+          "Rooftop Bar",
+          "Twenty-Four-Hour Manga Cafe",
+          "Ramen Alley"
+        ]
       },
       "Billboard Avenue": {
         "description": "A wide avenue of high-rises covered in hero advertising: All Might's grin across the tallest tower, Endeavor's flames ten floors high, Best Jeanist in denim, Hawks with his crimson wings spread over a sports-drink ad, and newer faces such as Mount Lady and Kamui Woods on fresh boards. Agencies rent the boards by the month, and fans photograph each change. Hero goods shops fill the ground floors, selling figures, trading cards and replica capes, and are busiest on weekends and after classes let out. Mirko is a frequent sight here, dropping onto the median from a rooftop when a fight draws her and leaving the same way. The boards stay lit all night, so the avenue never gets dark, and people waiting at the lights argue about the rankings out loud. Street sweepers come through at dawn, the only hour the sidewalks are empty. The avenue runs back to the Scramble Crossing.",
-        "paths": [
-          "Scramble Crossing",
-          "Underground Nightclub",
-          "Hero Theme Cafe"
-        ],
         "images": {
           "establishingShot": {
             "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/125ac9b4-800c-447d-8955-e08a55306239.png",
@@ -63,14 +57,15 @@
               "zoom": 100
             }
           }
-        }
+        },
+        "paths": [
+          "Scramble Crossing",
+          "Underground Nightclub",
+          "Hero Theme Cafe"
+        ]
       },
       "Department Stores": {
         "description": "A row of flagship department stores, eight to ten floors each, with basement food halls, fashion floors and rooftop gardens. Hero collaboration counters sell licensed goods, and agencies hold signings and promotional events on the event floors on weekends; Edgeshot and the armored veteran Yoroi Musha are often seen here, on patrol along the row or as guests at events. Office workers buy lunch in the basements at noon, and families shop on Sundays. Staff bow to the first customers at 10 a.m., the basement halls mark down boxed meals in the last hour, and a closing melody plays fifteen minutes before the doors shut at 8 p.m. Guards in white gloves watch the jewelry floors, and store detectives work the crowds in plain clothes. The rooftop gardens are quiet, with benches and a small shrine. The basements smell of grilled eel, fresh bread and sweets, and the row's main doors open back onto the Scramble Crossing.",
-        "paths": [
-          "Scramble Crossing",
-          "Theater Row"
-        ],
         "images": {
           "establishingShot": {
             "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/a157d98c-495b-4844-8718-2d76bad1051d.png",
@@ -82,7 +77,11 @@
               "zoom": 100
             }
           }
-        }
+        },
+        "paths": [
+          "Scramble Crossing",
+          "Theater Row"
+        ]
       },
       "Underground Nightclub": {
         "description": "A basement club under an office building off Billboard Avenue, reached by a steep stairway papered with flyers, past a door where two broad bouncers check IDs and stamp hands. Below is one long black room: a bar of backlit bottles, a sunken dance floor, a DJ booth on a riser, curtained booths at the back and a sound system that pushes bass through the floor into the ribs. Entry is about 3,000 yen with a drink ticket on weekends, less on weeknights; it opens at ten and runs until five, so most people who come stay for the first trains. Office workers, students and tourists fill it on weekend nights, and the odd rookie pro comes in street clothes, hoping to be recognized. Touts on the street steer people toward it on commission, and closing time brings shoving matches on the stairs that the bouncers end fast. The house rule, printed above the door, is no Quirk effects on the floor however good they would look, and one bouncer has hands large enough to carry a grown man up the stairs by the collar. The air is sweet with fog fluid and spilled cocktails. The stairway climbs to Billboard Avenue, and a back exit opens into the Ramen Alley.",
@@ -195,6 +194,7 @@
         }
       }
     },
+    "factions": [],
     "initialKnown": true
   }
 }

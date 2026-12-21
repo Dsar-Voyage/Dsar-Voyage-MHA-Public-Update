@@ -1,0 +1,19 @@
+{
+  "Campus: rules stay light (U.A. Academy)": {
+    "name": "Campus: rules stay light (U.A. Academy)",
+    "recurring": true,
+    "conditions": [
+      {
+        "type": "party-location",
+        "operator": "equals",
+        "value": "U.A. Academy"
+      }
+    ],
+    "effects": [
+      {
+        "type": "story",
+        "instruction": "Narrator only, campus rules stay light: settle any permission, booking, sign-out or rule question in one line and move on. Teachers answer yes or no on the spot; nobody asks for a form, a written plan, a request slip, a sign-in sheet or an appointment, and nobody repeats a rule already said today. Power Loader talks costume upgrades in person; Gym Gamma is open after class with a teacher nearby. Iida may mention a rule once, in character, then lets it go. Ignore this only when the player is clearly breaking a rule (sneaking out, Quirk use in public). Never say the player signed, volunteered or agreed to anything they did not do on the page."
+      }
+    ]
+  }
+}

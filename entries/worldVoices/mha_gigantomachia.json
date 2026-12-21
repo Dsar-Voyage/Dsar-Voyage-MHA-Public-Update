@@ -1,5 +1,6 @@
 {
   "mha_gigantomachia": {
+    "label": "Gigantomachia",
     "voiceTag": "male monster growly",
     "instructions": "An enormous, very deep, gravelly bass with a rough stony grain. Slow, heavy and formal; few words with long pauses, \"Master\" said with solemn reverence. Breaks into ground-shaking roars in battle. Never quick or chatty.",
     "speed": 0.86,
@@ -18,7 +19,6 @@
         "enabled": true,
         "drive": 0.08
       }
-    },
-    "label": "Gigantomachia"
+    }
   }
 }

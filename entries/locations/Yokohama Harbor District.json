@@ -3,15 +3,6 @@
     "name": "Yokohama Harbor District",
     "basicInfo": "Yokohama Harbor District is the old port center of Yokohama, about 30 km southwest of central Tokyo and some 70 km east-northeast of U.A. Academy: a waterfront park and seawall promenade, passenger piers, the container docks on reclaimed land, and the painted gates of Chinatown a few blocks inland. Kamino Ward lies about 11 km to the northwest and Takoba Municipal Stadium about 12 km to the west-southwest. The port authority runs the piers and docks, customs officers and the prefectural police watch the cargo, and local hero agencies patrol the promenade and Chinatown. Heroes are a common sight: Gang Orca, the longtime top-ten orca heteromorph whom strangers take for a villain, works the docks with his armored sidekicks; Crust, a rescue-first hero who grows shields from his own body, walks the promenade; and Selkie captains his own patrol ship off the coast on sea-rescue and smuggling cases. Dockworkers keep the container terminal running in shifts around the clock; tourists, couples and school trips crowd the promenade and Chinatown from late morning until late evening. A player can find dock or restaurant work, shop, eat, take a harbor cruise, meet contacts in a crowd, or watch the cargo trade. The promenade and Chinatown are open to anyone; the container terminal needs a port pass at its gate. The nearest station is a short walk from the promenade, with express lines to Tokyo Station. Ship horns, gulls and the smell of salt and diesel carry across the district, and at night the lit cranes and bridges make the whole harbor glow.",
     "hiddenInfo": "Unlicensed support gear moves through the container docks. Crates declared as machine parts hold grappling launchers, weighted gauntlets and stun batons bound for small-time villains and would-be vigilantes. A customs inspector on the night shift waves certain containers through for cash, usually on the two nights a week when one feeder ship ties up, and the crates leave the terminal through the gap in the seaward fence before dawn. The broker who meets buyers in the private room of a Chinatown restaurant is Giran, the best-known broker in Japan's underworld, who sells introductions, muscle, hideouts and gear to anyone and keeps his records far from that room. One of his steadier clients is a polite man made of mist who buys muscle and pays well for a small group with big talk, and Giran is happy not to ask. Mr. Compress, a masked villain and stage magician who makes people and things vanish into marbles, picks up jobs from Giran and studies the promenade crowds like an audience. Gang Orca suspects something comes off the night ships unseen by customs and has his sidekicks logging which containers leave after midnight; Selkie knows the smugglers' habits on the water and would share them with anyone serious. Hero coverage thins after midnight, when the promenade empties and the docks run on skeleton crews. Chinatown's merchant association pays a local agency for extra patrols during festivals and resents the police for ignoring its complaints the rest of the year.",
-    "x": 8.02,
-    "y": 6.62,
-    "radius": 1.5,
-    "region": "Kamino and Yokohama",
-    "complexityType": "complex",
-    "detailType": "detailed",
-    "factions": [
-      "Villain Brokers"
-    ],
     "images": {
       "establishingShot": {
         "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/828cff01-fc0a-4336-83bb-95ec681fb6c8.png",
@@ -24,15 +15,18 @@
         }
       }
     },
+    "complexityType": "complex",
+    "detailType": "detailed",
+    "x": 8.02,
+    "y": 6.62,
+    "radius": 1.5,
+    "factions": [
+      "Villain Brokers"
+    ],
+    "region": "Kamino and Yokohama",
     "areas": {
       "Harbor Promenade": {
         "description": "A long seawall promenade and waterfront park with lawns, flower beds and benches facing the water, and passenger piers where ferries, harbor cruises and cruise ships tie up. Joggers and dog walkers use it at dawn, tourists and school groups by day, and couples at night when the cranes and bridges across the water are lit. Street musicians and performers set up near the piers on weekends, and heroes on patrol walk the seawall at regular hours; Crust is the one people stop to thank, and he thanks them back with feeling. The salt wind never stops, gulls work the benches for crumbs, and ships' horns sound across the harbor. Along the waterfront the path runs past fenced lots to the gate of the Container Docks; inland, a few blocks of streets lead to the painted gates of the Chinatown Streets. After midnight the lawns empty and the lamps light only the seawall.",
-        "paths": [
-          "Container Docks",
-          "Chinatown Streets",
-          "Harbor Jazz Bar",
-          "Waterfront Amusement Pier"
-        ],
         "images": {
           "establishingShot": {
             "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/e422850c-4c92-4292-97f4-6c1f9208d566.png",
@@ -44,14 +38,16 @@
               "zoom": 100
             }
           }
-        }
+        },
+        "paths": [
+          "Container Docks",
+          "Chinatown Streets",
+          "Harbor Jazz Bar",
+          "Waterfront Amusement Pier"
+        ]
       },
       "Container Docks": {
         "description": "A terminal of stacked shipping containers, gantry cranes and straddle carriers on reclaimed land, fenced and gated, with a customs inspection shed by the main gate. Trucks line up at the gate from early morning, and dockworkers, crane operators and customs officers work in shifts around the clock. Entry needs a port pass, shown at the gate booth, though the night crews know a gap in the fence on the seaward side. Gang Orca and his armored sidekicks, who carry cement guns and water for him, are a regular sight on the quay, and Selkie's patrol ship ties up at the terminal between runs. Floodlights keep the yard bright all night, the beeping of reversing trucks never stops, and the container rows form steel canyons where a person can vanish in a few steps. Workers eat at a canteen truck by the gate. The only public way out is back through the gate to the Harbor Promenade.",
-        "paths": [
-          "Harbor Promenade",
-          "Dockside Safehouse"
-        ],
         "images": {
           "establishingShot": {
             "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/f04bd92c-b915-4117-a2ad-965d6afcbf1c.png",
@@ -63,15 +59,14 @@
               "zoom": 100
             }
           }
-        }
+        },
+        "paths": [
+          "Harbor Promenade",
+          "Dockside Safehouse"
+        ]
       },
       "Chinatown Streets": {
         "description": "A grid of narrow streets behind ornate painted gates, packed with restaurants, steamed-bun stalls, tea shops, souvenir stores, fortune tellers and a temple heavy with incense. Crowds peak at lunch and in the evening; shopkeepers call out to passersby, and families who have run the same restaurants for generations know every face on their block. Delivery bikes weave through the crowds, and during festivals lion dancers and drums fill the main street. Upstairs rooms over the restaurants are rented for banquets and private meetings, and the staff who serve them are known for never remembering who sat there. Steam from the bun stalls and the smell of roast pork hang in the air, and red lanterns light the streets after dark. The gates on the waterfront side lead back to the Harbor Promenade.",
-        "paths": [
-          "Harbor Promenade",
-          "Harbor Jazz Bar",
-          "Giran's Chinatown Office"
-        ],
         "images": {
           "establishingShot": {
             "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/85541b44-c0cf-45c9-b325-dc2fcba1d9a2.png",
@@ -83,7 +78,12 @@
               "zoom": 100
             }
           }
-        }
+        },
+        "paths": [
+          "Harbor Promenade",
+          "Harbor Jazz Bar",
+          "Giran's Chinatown Office"
+        ]
       },
       "Harbor Jazz Bar": {
         "description": "A basement jazz bar under an old brick trading house on the street between the seawall and the Chinatown gates, down a flight of worn stairs lined with signed photos of musicians. The room seats forty at small round tables and a long walnut bar, with a baby grand, a drum kit and an upright bass on a low stage under one warm spotlight, and records shelved floor to ceiling behind the bartender. Sets start at seven, nine and half past ten; the cover is 2,500 yen with one drink, and the house rule is no talking during solos. Early sets draw older couples and harbor cruise passengers; later ones bring musicians from other clubs, office workers loosening their ties and the odd sailor off a cargo ship. On Sunday afternoons the stage is open to anyone who signs the sheet, and the only thing the bartender asks musicians to leave at the door is a sound-amplifying Quirk. Off-duty heroes sometimes catch the last set. The room smells of old wood, whiskey and coffee, and a ship's horn now and then lands right on the beat. The stairs climb back to the Harbor Promenade, and the street outside runs inland to the Chinatown Streets.",

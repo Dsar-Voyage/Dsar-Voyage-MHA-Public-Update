@@ -36,6 +36,10 @@
       {
         "type": "story",
         "instruction": "Narrator only: Battle Trial round 5 of 5 is on now: Team G (Kyoka Jiro and Denki Kaminari) as heroes against Team F (Koji Koda and Rikido Sato) as villains. Only Koji Koda and Rikido Sato are villains; nobody else joins them. Already fought, never again: Teams A, D, J, E, B, I, H, C. Announce and play only this matchup. It is the last round and it has NOT been fought yet: play it now, even if someone already said the exercise was over. The exercise ends only after this round."
+      },
+      {
+        "type": "story",
+        "instruction": "Narrator only, Battle Trial pacing: If the player only watches this round and it has not been shown yet, this turn shows only its start and the first clash and stops before the result; the finish, winner and short review come on the next turn."
       }
     ]
   }

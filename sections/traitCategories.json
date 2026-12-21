@@ -57,12 +57,12 @@
     "description": "🧭 Who are you this year? Your Path decides your life at the start: school, a faculty post, an agency, the streets or the League. Every later step adjusts to it."
   },
   "One For All Successor": {
+    "name": "One For All Successor",
     "maxSelections": 1,
+    "description": "⚠️ SINGLE PLAYER ONLY: in a multiplayer game One For All is removed and you play Quirkless, with no other Quirk.\n\n💪 One For All mode (Class 1-A): pick this to be All Might's successor instead of Izuku, then pick the story start \"One For All: Successor\". Leave it empty for a normal game.\n\n🔒 One For All is your only Quirk and all of it is built in: its type, its power, its stages and its cost (your body). That is why the Quirk Type, Quirk Family, Drawback, Strength and Inheritance steps disappear once you pick it.",
     "traits": [
       "One For All Quirk"
-    ],
-    "name": "One For All Successor",
-    "description": "⚠️ SINGLE PLAYER ONLY: in a multiplayer game One For All is removed and you play Quirkless, with no other Quirk.\n\n💪 One For All mode (Class 1-A): pick this to be All Might's successor instead of Izuku, then pick the story start \"One For All: Successor\". Leave it empty for a normal game.\n\n🔒 One For All is your only Quirk and all of it is built in: its type, its power, its stages and its cost (your body). That is why the Quirk Type, Quirk Family, Drawback, Strength and Inheritance steps disappear once you pick it."
+    ]
   },
   "Quirk Type": {
     "maxSelections": 1,
@@ -387,15 +387,16 @@
     "description": "📈 How strong your Quirk is right now. Stronger Quirks hit harder and strain faster."
   },
   "Quirk Inheritance": {
+    "name": "Quirk Inheritance",
     "maxSelections": 1,
     "traits": [
       "Single Quirk",
       "All For One's Gift"
     ],
-    "name": "Quirk Inheritance",
     "description": "🧬 One Quirk, or more? Most people have one (a Fusion Quirk, from the Fusion Quirks section of Quirk Family, is still one Quirk). All For One's Gift means extra Quirks forced into your body (villains and vigilantes)."
   },
   "Gifted Quirks": {
+    "name": "Gifted Quirks",
     "maxSelections": 2,
     "traits": [
       "Gifted: Fire",
@@ -470,17 +471,16 @@
       "Gifted: Ricochet",
       "Gifted: Draconic"
     ],
-    "name": "Gifted Quirks",
     "description": "💀 One or two extra Quirks in your body. Only with All For One's Gift. Each one you use at the same time raises your Quirk Strain."
   },
   "Vigilante Past": {
+    "name": "Vigilante Past",
     "maxSelections": 1,
     "traits": [
       "Self-Made Vigilante",
       "Reformed Villain",
       "Tartarus Escapee"
     ],
-    "name": "Vigilante Past",
     "description": "🌙 How you came to the streets. Vigilantes only."
   },
   "Origin": {
@@ -514,7 +514,9 @@
     "description": "🏠 The household that raised you."
   },
   "School Days": {
+    "name": "School Days",
     "maxSelections": 1,
+    "description": "📓 Your high school years: the routine and habits that shaped what you are good at.",
     "traits": [
       "Sports Club Regular",
       "Gym Rat",
@@ -529,9 +531,7 @@
       "Volunteer",
       "Hero Otaku",
       "Early-Bird Cook"
-    ],
-    "name": "School Days",
-    "description": "📓 Your high school years: the routine and habits that shaped what you are good at."
+    ]
   },
   "Fighting Style": {
     "maxSelections": 1,

@@ -23,7 +23,7 @@
         "type": "read-number",
         "key": "btMode",
         "operator": "equals",
-        "value": 5
+        "value": 90
       },
       {
         "type": "read-number",
@@ -40,6 +40,10 @@
       {
         "type": "story",
         "instruction": "Narrator only: \"After the lesson\" or \"after class\" while the PC's own Battle Trial round is still ahead or under way means after that round ends: the PC stays, the lesson runs on to their round's call, the player plays the round to its end (bomb touched, villains taped or time up), and only then do they leave; they walk out early only if they plainly quit now."
+      },
+      {
+        "type": "story",
+        "instruction": "Narrator only, Battle Trial pacing: a round the player only watches plays over at least two turns (the start and the clash, then the finish and All Might's short review of it); never sum up, skip or rush through rounds, never run two rounds in one turn and never say the remaining rounds \"run out\" unless the player plainly skips ahead. Every round shows who fought and who won, and the final tally matches the rounds shown."
       }
     ]
   }

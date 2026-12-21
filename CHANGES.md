@@ -6,6 +6,28 @@ save or remix (see the [README](README.md) for how). The machine-generated list 
 
 ---
 
+## 12.21 — Your Team, Your Call (main draft 1117g, published 2026-12-21)
+
+Player-report fixes on top of 12.18. Full list: [`releases/12.21.changes.md`](releases/12.21.changes.md).
+
+- **Battle Trial (`triggerDefinitions`):** the random lottery and `Battle Trial: grudge round [random]` / `Day Plan: day 3
+  [random]` are removed. New `Battle Trial: team draw`, `Battle Trial: pick Team A`-`J`, `Battle Trial: round 1`-`5 note`
+  and `Battle Trial: round N own match Team X` (each for Class 1-A and 1-B) give canon teams, the 21-students/20-slips
+  scene and the player's choice of team (3 vs 2). `Day Plan: day 3 ... [choice]` and `Canon Beat: Battle Trial: Heroes
+  and Villains` no longer fix teams or foreshadow the draw. `parties.narrativeEvents` > `Bakugo at the Gate` follows the
+  real result, and `Side Event: starts 1` no longer starts it at Ground Beta mid-trial.
+- **School life (`aiInstructions` generateStory, generateDialogue, generateEncounters, generateNpcChatSummary,
+  generateNewNPC; `gameModes` > `Heights Alliance`; `locations` Ground Beta, Gym Gamma, Training Ground Gamma, U.A.
+  Academy, U.A. Stadium, USJ; `worldLore` > `U.A. Grounds and Facilities`):** permissions in one line, no bookings,
+  forms or invented clerks; new `Campus: rules stay light (U.A. Academy|Gym Gamma)` triggers.
+- **Refusals:** new `Social: player turns down food`, `Social: no food offers`, `Social: player accepts food again`;
+  generateStory > `MHA Bonds and Social Life`: a refusal stands, no invented promises, sign-ups, plans or chores.
+- **Transformations:** `Quirk: transformation state` / `Quirk: transformation ends` react to changing, not to the noun.
+- **Room King:** `Side Event: starts 1` starts the Dorm Room King Contest for Class 1-A only.
+- **Portraits (`npcs` 143, `premadeCharacters`):** back to the 12.16 portraits, except the aged-up looks players liked:
+  Mineta, Izuku, Dark Shadow, Kendo, Monoma, Shiozaki, Tetsutetsu, Shoda, Toga, Hood and the Nomu. A portrait vote
+  will decide the future set.
+
 ## 12.18 — Rivals (published 2026-12-18, draft 1099)
 
 Player-report fixes and the aged-up cast on top of 12.16. Full list: [`releases/12.18.changes.md`](releases/12.18.changes.md).

@@ -1,0 +1,21 @@
+{
+  "Social: player turns down food": {
+    "name": "Social: player turns down food",
+    "recurring": true,
+    "conditions": [
+      {
+        "type": "action-text",
+        "operator": "regex",
+        "value": "\\b(?:[Dd]on'?t|[Dd]o not|[Ww]on'?t|[Nn]ever) eat\\b|\\b[Nn]o (?:food|cake|snacks?|sweets)\\b"
+      }
+    ],
+    "effects": [
+      {
+        "type": "write-boolean",
+        "key": "foodNo",
+        "operator": "set",
+        "value": true
+      }
+    ]
+  }
+}

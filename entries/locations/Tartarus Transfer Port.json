@@ -3,15 +3,6 @@
     "name": "Tartarus Transfer Port",
     "basicInfo": "A walled harbor on a headland at the Izu Peninsula's southern tip, 50 km south of Musutafu Station, under two hours by road or rail, where prisoners bound for Tartarus board armored transfer boats. The Tartarus guard force runs it, with prefectural police on the gate. Inside the fence are a helipad, two piers, holding cells, a guardhouse, a fuel depot and a low operations building with a radio mast. One gated road leads in, open only to staff, escorts and approved visitors; everyone else is turned back at the outer barrier, and even cleared visitors are searched and logged before they reach the piers. Transfers run at set hours, usually at night, and stop in rough seas. Tartarus lies 55 km south-southeast: about two hours by boat, twenty minutes by helicopter. Prisoners arrive in armored vans under police escort, are checked against the manifest, held if the boat is not ready, then walked to the pier in full restraints. By day the port is quiet: crews maintain the boats, guards drill on the piers, and supply crates go out on the morning boat. A player can escort a prisoner, wait for a transfer, check a manifest, or report for a guard rotation on the island. Floodlights stay on all night over idling boat engines, the wind off the open sea never stops, and the fishing harbor's lights twinkle on the far side of the bay.",
     "hiddenInfo": "Spring storms have delayed several transfers this month, and prisoners are waiting in the port's holding cells longer than intended; the cells were built for a night, not a week, with no proper restraint rigs for long stays and only the guardhouse crew to watch them. The night crew has started skipping the second manifest check to keep the backlog moving, so a prisoner's identity is now confirmed once at the van and not again at the pier. A fishing boat has been seen idling offshore during transfers more than once; the crew suspects a reporter with a long lens, but nobody has checked, and the patrol boats are kept busy escorting the transfers themselves. The boat is local, and someone in the nearest fishing town rented it out for cash. Two prisoners currently waiting in the holding cells are scheduled for the next calm night, and the duty officer has asked the police for an extra escort that has not yet arrived. The port's staff are tired, proud of a record of no escapes, and quietly convinced that the backlog will be fine as long as the weather turns soon.",
-    "x": -3.47,
-    "y": 18.843,
-    "radius": 1,
-    "region": "Tartarus Coast",
-    "complexityType": "complex",
-    "detailType": "detailed",
-    "factions": [
-      "Japanese Police"
-    ],
     "images": {
       "establishingShot": {
         "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/819f40f6-7c7c-49c1-8961-9a6df093ac6b.png",
@@ -24,6 +15,15 @@
         }
       }
     },
+    "complexityType": "complex",
+    "detailType": "detailed",
+    "x": -3.47,
+    "y": 18.843,
+    "radius": 1,
+    "factions": [
+      "Japanese Police"
+    ],
+    "region": "Tartarus Coast",
     "areas": {
       "Port Security Gate": {
         "description": "The only way into the port: the single gated road ends here at an outer barrier of striped steel arms, concrete blocks and a tall fence topped with wire, with a guardhouse beside it and watchtowers on the headland behind. Prefectural police officers in body armor run the gate around the clock, checking every vehicle against the day's list; anyone not on it is turned back, and cleared visitors are searched, scanned and logged by name and time before they go any farther. A mirror on a pole is run under every car, and phones and bags go into numbered trays while the officers phone the operations building to confirm. Armored prisoner vans come down the coast road under escort, usually after dark, and the arms rise for them without a stop; on quiet days the gate sees supply trucks in the morning, staff cars at shift change and almost nothing else. A sign in plain letters warns that Quirk use anywhere inside the fence is grounds for immediate detention. The wind off the open sea never stops, and the floodlights hum above the barrier all night. Past the gate, the road leads to the Transfer Waiting Hall and down to the Transfer Pier.",

@@ -1,0 +1,42 @@
+{
+  "Battle Trial: round 1 own match Team A (Class 1-A)": {
+    "name": "Battle Trial: round 1 own match Team A (Class 1-A)",
+    "recurring": true,
+    "conditions": [
+      {
+        "type": "read-number",
+        "key": "currentDay",
+        "operator": "equals",
+        "value": 3
+      },
+      {
+        "type": "party-location",
+        "operator": "equals",
+        "value": "Ground Beta"
+      },
+      {
+        "type": "player-traits",
+        "operator": "contains",
+        "value": "U.A. Hero Course (Class 1-A)"
+      },
+      {
+        "type": "read-number",
+        "key": "btPick",
+        "operator": "equals",
+        "value": 1
+      },
+      {
+        "type": "read-number",
+        "key": "btRound",
+        "operator": "equals",
+        "value": 0
+      }
+    ],
+    "effects": [
+      {
+        "type": "story",
+        "instruction": "Narrator only, first rule this turn, overriding any other note and anything said earlier: overriding the watching note, This is the player's own match: the player is the third member of Team A (Izuku Midoriya and Ochaco Uraraka), three against Team D's two. Play it over several turns, one stretch per turn (the plan, the approach, first contact, the fight for the weapon or the capture), end each turn on something the player must answer, and never resolve it in one turn or while the player only watches. The player's team plays heroes, attacking, against Katsuki Bakugo and Tenya Iida. The teacher calls the three of them by name, the player included, and the player walks in with their teammates; never leave the player at the monitors for this round."
+      }
+    ]
+  }
+}
