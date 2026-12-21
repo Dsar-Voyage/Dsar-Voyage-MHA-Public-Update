@@ -6,7 +6,7 @@ save or remix (see the [README](README.md) for how). The machine-generated list 
 
 ---
 
-## 12.21 — Your Team, Your Call (main draft 1117g, published 2026-12-21)
+## 12.21 — Your Team, Your Call (published 2026-12-21, main draft 1117g)
 
 Player-report fixes on top of 12.18. Full list: [`releases/12.21.changes.md`](releases/12.21.changes.md).
 
