@@ -6,6 +6,26 @@ save or remix (see the [README](README.md) for how). The machine-generated list 
 
 ---
 
+## 12.22 — You Said It, We Fixed It (published 2026-12-22, main draft 1128m)
+
+Player-report fixes on top of 12.21. Full list: [`releases/12.22.changes.md`](releases/12.22.changes.md).
+
+- **Transformed card (`triggerDefinitions`):** `Quirk: transformation state` turns the card on only for named full-form
+  abilities or a plain transformation, ends it on "human form", "deactivate quirk" or a removal request, and clears a
+  stuck card once. `Quirk: transformation ends` ignores what characters say out loud.
+- **Clubs:** `Club: join`, `Club: leave`, `Club: practice` and `Club: practice day` need the club to be named; "Kendo"
+  alone is Itsuka Kendo, and a refusal never signs the player up.
+- **Level cap:** new `Mechanics: student stage 1`-`3 late` and `repair` move a save on when the story has passed a stage
+  whose event never closed. `Mechanics: level cap stage 2` / `stage 3 (...)` stop repeating the attribute point at the cap.
+- **Quirk Assessment:** `Canon Beat: The First-Day Quirk Assessment` (also the One For All version) and
+  `Day Plan: Quirk test turns [1-A]`: the softball throw plays once, the endurance run waits for the player.
+- **Overhaul meeting:** new `Event Cast: the League meets Overhaul here` brings the cast to the player.
+- **One For All start:** `One For All: events written for Izuku 2` and `parties.quests` > `Hero Work-Study`: Izuku no
+  longer holds the work-study place at Sir Nighteye's agency.
+- **Narrator (`aiInstructions` > generateStory):** small wording edits in Turn Structure, Character Behavior and Combat
+  Narration.
+- **Portraits:** none changed.
+
 ## 12.21 — Your Team, Your Call (published 2026-12-21, main draft 1117g)
 
 Player-report fixes on top of 12.18. Full list: [`releases/12.21.changes.md`](releases/12.21.changes.md).

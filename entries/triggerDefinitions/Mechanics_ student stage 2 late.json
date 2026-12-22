@@ -1,0 +1,52 @@
+{
+  "Mechanics: student stage 2 late": {
+    "recurring": true,
+    "conditions": [
+      {
+        "type": "read-number",
+        "key": "studentStage",
+        "operator": "lessThan",
+        "value": 2
+      },
+      {
+        "type": "read-number",
+        "key": "currentDay",
+        "operator": "greaterThan",
+        "value": 131
+      },
+      {
+        "type": "read-boolean",
+        "key": "done_symbol_of_peace_retires",
+        "operator": "equals",
+        "value": false
+      },
+      {
+        "type": "narrative-event-status",
+        "eventId": "symbol_of_peace_retires",
+        "operator": "equals",
+        "value": "active"
+      },
+      {
+        "type": "party-location",
+        "operator": "notEquals",
+        "value": "U.A. Stadium"
+      }
+    ],
+    "effects": [
+      {
+        "type": "write-boolean",
+        "key": "done_symbol_of_peace_retires",
+        "operator": "set",
+        "value": true
+      },
+      {
+        "type": "write-number",
+        "key": "studentStage",
+        "operator": "set",
+        "value": 2
+      }
+    ],
+    "script": "",
+    "name": "Mechanics: student stage 2 late"
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "Mechanics: student stage 1 repair": {
+    "recurring": true,
+    "conditions": [
+      {
+        "type": "read-number",
+        "key": "studentStage",
+        "operator": "lessThan",
+        "value": 1
+      },
+      {
+        "type": "read-boolean",
+        "key": "done_sports_festival",
+        "operator": "equals",
+        "value": true
+      }
+    ],
+    "effects": [
+      {
+        "type": "write-number",
+        "key": "studentStage",
+        "operator": "set",
+        "value": 1
+      }
+    ],
+    "script": "",
+    "name": "Mechanics: student stage 1 repair"
+  }
+}

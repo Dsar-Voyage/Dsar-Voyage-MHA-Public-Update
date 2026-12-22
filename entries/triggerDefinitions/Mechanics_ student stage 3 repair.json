@@ -1,0 +1,29 @@
+{
+  "Mechanics: student stage 3 repair": {
+    "recurring": true,
+    "conditions": [
+      {
+        "type": "read-number",
+        "key": "studentStage",
+        "operator": "lessThan",
+        "value": 3
+      },
+      {
+        "type": "read-boolean",
+        "key": "done_provisional_license_exam",
+        "operator": "equals",
+        "value": true
+      }
+    ],
+    "effects": [
+      {
+        "type": "write-number",
+        "key": "studentStage",
+        "operator": "set",
+        "value": 3
+      }
+    ],
+    "script": "",
+    "name": "Mechanics: student stage 3 repair"
+  }
+}

@@ -24,14 +24,14 @@
       {
         "type": "player-level",
         "operator": "greaterThan",
-        "value": 35
+        "value": 36
       }
     ],
     "effects": [
       {
         "type": "player-level",
         "operator": "set",
-        "value": 35,
+        "value": 36,
         "target": "satisfyingPlayers"
       }
     ]

@@ -1,4 +1,4 @@
-# triggerDefinitions: 1163 entries (12.21)
+# triggerDefinitions: 1170 entries (12.22)
 
 Each file holds one entry as `{"key": value}`. Copy the value into the entry with the same key.
 
@@ -319,6 +319,7 @@ Each file holds one entry as `{"key": value}`. Copy the value into the entry wit
 | Event Cast: dispatcher 7 | `Event Cast: dispatcher 7` | [Event Cast_ dispatcher 7.json](<Event Cast_ dispatcher 7.json>) |
 | Event Cast: dispatcher 8 | `Event Cast: dispatcher 8` | [Event Cast_ dispatcher 8.json](<Event Cast_ dispatcher 8.json>) |
 | Event Cast: dispatcher 9 | `Event Cast: dispatcher 9` | [Event Cast_ dispatcher 9.json](<Event Cast_ dispatcher 9.json>) |
+| Event Cast: the League meets Overhaul here | `Event Cast: the League meets Overhaul here` | [Event Cast_ the League meets Overhaul here.json](<Event Cast_ the League meets Overhaul here.json>) |
 | Event Fold: dispatcher 1 | `Event Fold: dispatcher 1` | [Event Fold_ dispatcher 1.json](<Event Fold_ dispatcher 1.json>) |
 | Event Fold: dispatcher 10 | `Event Fold: dispatcher 10` | [Event Fold_ dispatcher 10.json](<Event Fold_ dispatcher 10.json>) |
 | Event Fold: dispatcher 11 | `Event Fold: dispatcher 11` | [Event Fold_ dispatcher 11.json](<Event Fold_ dispatcher 11.json>) |
@@ -571,6 +572,12 @@ Each file holds one entry as `{"key": value}`. Copy the value into the entry wit
 | Mechanics: provisional license [1-B] | `Mechanics: provisional license [1-B]` | [Mechanics_ provisional license [1-B].json](<Mechanics_ provisional license [1-B].json>) |
 | Mechanics: quirk awakening | `Mechanics: quirk awakening` | [Mechanics_ quirk awakening.json](<Mechanics_ quirk awakening.json>) |
 | Mechanics: Quirkless cleanup | `Mechanics: Quirkless cleanup` | [Mechanics_ Quirkless cleanup.json](<Mechanics_ Quirkless cleanup.json>) |
+| Mechanics: student stage 1 late | `Mechanics: student stage 1 late` | [Mechanics_ student stage 1 late.json](<Mechanics_ student stage 1 late.json>) |
+| Mechanics: student stage 1 repair | `Mechanics: student stage 1 repair` | [Mechanics_ student stage 1 repair.json](<Mechanics_ student stage 1 repair.json>) |
+| Mechanics: student stage 2 late | `Mechanics: student stage 2 late` | [Mechanics_ student stage 2 late.json](<Mechanics_ student stage 2 late.json>) |
+| Mechanics: student stage 2 repair | `Mechanics: student stage 2 repair` | [Mechanics_ student stage 2 repair.json](<Mechanics_ student stage 2 repair.json>) |
+| Mechanics: student stage 3 late | `Mechanics: student stage 3 late` | [Mechanics_ student stage 3 late.json](<Mechanics_ student stage 3 late.json>) |
+| Mechanics: student stage 3 repair | `Mechanics: student stage 3 repair` | [Mechanics_ student stage 3 repair.json](<Mechanics_ student stage 3 repair.json>) |
 | Mechanics: training safety net | `Mechanics: training safety net` | [Mechanics_ training safety net.json](<Mechanics_ training safety net.json>) |
 | Money: Student Allowance | `Money: Student Allowance` | [Money_ Student Allowance.json](<Money_ Student Allowance.json>) |
 | Note Dispatch: 1 | `Note Dispatch: 1` | [Note Dispatch_ 1.json](<Note Dispatch_ 1.json>) |
