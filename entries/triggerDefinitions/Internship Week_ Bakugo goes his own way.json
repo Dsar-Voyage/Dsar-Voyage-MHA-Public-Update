@@ -1,0 +1,28 @@
+{
+  "Internship Week: Bakugo goes his own way": {
+    "recurring": true,
+    "effects": [],
+    "phase": "planning",
+    "conditions": [
+      {
+        "type": "read-number",
+        "key": "currentDay",
+        "operator": "greaterThanOrEqual",
+        "value": 35
+      },
+      {
+        "type": "read-number",
+        "key": "currentDay",
+        "operator": "lessThanOrEqual",
+        "value": 37
+      },
+      {
+        "type": "party-location",
+        "operator": "equals",
+        "value": "U.A. Academy"
+      }
+    ],
+    "script": "(function(){if(storage.iwBk){skip=true;return;}const X=check({type:'action-text'})||[],a=String([].concat(X).pop()||'').toLowerCase();if(/bakugo|katsuki|kacchan/.test(a)){skip=true;return;}let h=0;for(const x of ['',' (Sports Festival)',' (Summer Training)',' (Provisional License)']){const n='Katsuki Bakugo'+x;if(check({type:'npc-in-party',npc:n})===true){effects.push({type:'npc-in-party',npc:n,operator:'set',value:false},{type:'npc-placement',npc:n,operation:'moveTo',location:'U.A. Academy',area:'Class 1-A Men\\'s Wing'});h=1;}}storage.iwBk=1;if(h)log('Bakugo leaves the party after the internship');else skip=true;})();",
+    "name": "Internship Week: Bakugo goes his own way"
+  }
+}

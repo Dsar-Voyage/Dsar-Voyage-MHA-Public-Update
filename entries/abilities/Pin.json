@@ -1,0 +1,20 @@
+{
+  "Pin": {
+    "requirements": [
+      {
+        "type": "trait",
+        "variable": "Checkmate Quirk",
+        "amount": 1
+      },
+      {
+        "type": "skill",
+        "variable": "Quirk Control",
+        "amount": 1
+      }
+    ],
+    "bonus": 6,
+    "cooldown": 1,
+    "name": "Pin",
+    "description": "The user locks one marked object in the air in front of an attack or a step. It stops one punch, thrown object or charge from that direction, or trips a running target who fails to notice it. A blow of more than about 300 kg knocks the piece loose, and it guards one side only. Strain: light."
+  }
+}

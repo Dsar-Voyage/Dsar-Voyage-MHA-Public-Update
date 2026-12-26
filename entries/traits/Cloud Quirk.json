@@ -1,0 +1,41 @@
+{
+  "Cloud Quirk": {
+    "traitNarrativeEffects": "Scale: the user makes thick, springy white cloud that carries weight. A new adult user keeps one cloud about two meters across, solid enough for one adult, within ten meters, drifting no faster than a bicycle and no higher than a second floor. The cloud can also be left loose as plain fog that blocks sight, or folded around small things to carry them. Limits: a cloud is firm or foggy, not both; strong wind drags it, high heat boils it away, a heavy blow bursts it. Fog blinds the user and allies as well. Folded things weigh what they weigh, up to about 10 kg, and drop out when the cloud bursts. Nothing living can be stored. Quirk Strain: light: ride, puff; moderate: fog bank, cushion, pocket, sling; heavy: thunderhead press, convoy, muffle; severe: signature, awakened uses. Type: Emitter. Law: riding a cloud over public streets is unlicensed Quirk use, and fogging a road endangers traffic. Origin: an ordinary family Quirk; the user is no relative of any canon hero, and nobody links the user to one. Look: round white billows with a soft edge.",
+    "attributes": [
+      {
+        "attribute": "speed",
+        "modifier": 1
+      }
+    ],
+    "skills": [
+      {
+        "skill": "Quirk Control",
+        "modifier": 10
+      },
+      {
+        "skill": "Quirk Output",
+        "modifier": 10
+      },
+      {
+        "skill": "Search and Rescue",
+        "modifier": 5
+      }
+    ],
+    "resources": [],
+    "abilities": [
+      "Puff Shot",
+      "Nimbus Ride"
+    ],
+    "unlockedBy": [
+      "Emitter"
+    ],
+    "excludedBy": [
+      "Quirkless",
+      "One For All Quirk"
+    ],
+    "requirements": [],
+    "name": "Cloud Quirk",
+    "description": "☁️ You make thick white clouds you can ride, hide in and stuff your things into.\n\n🌱 At the start you keep one cloud about two meters across. It carries one adult at bicycle speed, up to a second floor, or bursts in someone's face as a soft, blinding puff.\n📈 With training: fog banks that hide a whole team, cushions that catch falling people, pockets for your gear, several clouds at once and a sky full of platforms.\n⚠️ Strong wind drags a cloud, great heat boils it away and a heavy blow bursts it. Your fog blinds your friends too.\n🔗 Common drawback pairing: Stamina Drain, as every cloud is made from your own breath and warmth.\n🎬 Similar canon Quirks: Oboro Shirakumo's Cloud. Your character is not related to him.\n\n📈 Grants: Speed +1, Quirk Control +10, Quirk Output +10, Search and Rescue +5\n⚡ Starting techniques: Puff Shot, Nimbus Ride",
+    "startingItems": []
+  }
+}

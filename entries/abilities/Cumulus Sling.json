@@ -1,0 +1,24 @@
+{
+  "Cumulus Sling": {
+    "requirements": [
+      {
+        "type": "trait",
+        "variable": "Cloud Quirk",
+        "amount": 1
+      },
+      {
+        "type": "skill",
+        "variable": "Quirk Control",
+        "amount": 18
+      },
+      {
+        "type": "characterLevel",
+        "amount": 8
+      }
+    ],
+    "bonus": 10,
+    "cooldown": 2,
+    "name": "Cumulus Sling",
+    "description": "The user wraps a cloud around one target within ten meters and swings them off their feet. The target takes bludgeoning damage from the landing and lies prone, or is only set down gently if the user wishes. Heavy enemies of more than about 200 kg do not budge, and a hot or bladed body tears the cloud. Strain: moderate."
+  }
+}

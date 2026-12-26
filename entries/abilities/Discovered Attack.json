@@ -1,0 +1,24 @@
+{
+  "Discovered Attack": {
+    "requirements": [
+      {
+        "type": "trait",
+        "variable": "Checkmate Quirk",
+        "amount": 1
+      },
+      {
+        "type": "skill",
+        "variable": "Quirk Control",
+        "amount": 32
+      },
+      {
+        "type": "characterLevel",
+        "amount": 16
+      }
+    ],
+    "bonus": 12,
+    "cooldown": 3,
+    "name": "Discovered Attack",
+    "description": "The user releases a locked object at the exact moment something stands behind, under or in front of it. A piece hung there earlier drops or shoots forward from up to twenty meters away and deals heavy bludgeoning damage to a target who had stopped watching it. It works only with a piece locked at least one turn before. Strain: heavy."
+  }
+}

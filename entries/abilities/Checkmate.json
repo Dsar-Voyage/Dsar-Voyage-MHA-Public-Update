@@ -1,0 +1,29 @@
+{
+  "Checkmate": {
+    "requirements": [
+      {
+        "type": "trait",
+        "variable": "Checkmate Quirk",
+        "amount": 1
+      },
+      {
+        "type": "trait",
+        "variable": "Quirk Breakthrough",
+        "amount": 1
+      },
+      {
+        "type": "skill",
+        "variable": "Quirk Control",
+        "amount": 10
+      },
+      {
+        "type": "characterLevel",
+        "amount": 20
+      }
+    ],
+    "bonus": 13,
+    "cooldown": 6,
+    "name": "Checkmate",
+    "description": "The user's signature move: every marked piece on the field slides at once, closing off each way out around one enemy within fifteen meters, and the last one strikes. The enemy takes massive bludgeoning damage and is locked in place until the end of their next turn. It needs at least four marked pieces; afterward all marks are gone and the Quirk rests until the end of the user's next turn. Strain: severe."
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "Media Break-In: who the intruder is": {
+    "recurring": true,
+    "phase": "planning",
+    "conditions": [
+      {
+        "type": "read-boolean",
+        "key": "live_media_break_in",
+        "operator": "equals",
+        "value": true
+      },
+      {
+        "type": "read-number",
+        "key": "currentDay",
+        "operator": "greaterThanOrEqual",
+        "value": 5
+      },
+      {
+        "type": "read-number",
+        "key": "currentDay",
+        "operator": "lessThanOrEqual",
+        "value": 5
+      },
+      {
+        "type": "party-location",
+        "operator": "equals",
+        "value": "U.A. Academy"
+      }
+    ],
+    "effects": [],
+    "script": "(function(){const tk=check({type:'game-tick'})||0,IS=check({type:'npc-in-scene',npc:'anySceneNPC'})||{},SH=['Tomura Shigaraki','Kurogiri'],ax=String([].concat(check({type:'action-text'})||[]).pop()||''),ar=check({type:'party-area'})||'';for(const n of Object.keys(IS))if(IS[n]===true&&SH.indexOf(n)<0&&/\\b(hood\\w*|mist\\w*|cloaked|intruders?)\\b/i.test(n))effects.push({type:'npc-placement',npc:n,operation:'moveAway'});if(!storage.mbIn&&(effects.length||(/\\b(gate|dust|barrier|follow\\w*|chase|track|trail|intruders?|hooded|broke in|leave the crowd|investigat\\w*|faculty office|staff room|suspicious)\\b/i.test(ax)&&!/Main Gate|Cafeteria/.test(ar)))||!storage.mbIn&&/\\b(who|what|how)\\b[^.!?]{0,30}\\b(broke|gate|barrier|dust)\\b|\\b(chase|follow)\\w*\\b[^.!?]{0,40}\\b(hood\\w*|intruder\\w*|trail|dust|figure|stranger)/i.test(ax)){storage.mbIn=tk;for(const n of SH)effects.push({type:'npc-placement',npc:n,operation:'moveHere'});log('break-in: the real intruders are here');}effects.push({type:'story',instruction:\"Narrator only: the intruder at U.A. today, the hooded man with a severed hand over his face, IS the existing record Tomura Shigaraki, and the man of dark mist IS the existing record Kurogiri. The scene list and every Character line use exactly Tomura Shigaraki and Kurogiri, never 'hooded man', 'mist figure', a new person or a made-up name; only the narration and what people say describe them, since nobody at U.A. knows their names. He came for the rescue-training timetable, not a fight. If he is seen, chased, cornered, losing or about to kill, Kurogiri's gate swallows him that same turn: nobody is killed and he is not captured today. A PC who saw or chased him is believed: the teachers learn an intruder used the press as cover and which pages are gone, thank the PC and raise the guard. Principal Nezu still holds the rescue training at the USJ, with more teachers on call. If the PC never leaves the crowd, never show the intruders.\"+(storage.mbOut?' They are gone now, through the gate: never here again today.':'')});})();",
+    "name": "Media Break-In: who the intruder is"
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "Travel: never offstage": {
+    "recurring": true,
+    "phase": "state",
+    "conditions": [
+      {
+        "type": "party-location",
+        "operator": "equals",
+        "value": "Offstage Hold"
+      }
+    ],
+    "effects": [
+      {
+        "type": "party-location",
+        "operator": "set",
+        "value": "Musutafu Police Headquarters"
+      },
+      {
+        "type": "party-area",
+        "operator": "set",
+        "value": "Holding Cells"
+      }
+    ],
+    "script": "",
+    "name": "Travel: never offstage"
+  }
+}

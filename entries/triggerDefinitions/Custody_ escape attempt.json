@@ -1,0 +1,27 @@
+{
+  "Custody: escape attempt": {
+    "recurring": true,
+    "phase": "planning",
+    "conditions": [
+      {
+        "type": "read-boolean",
+        "key": "inCustody",
+        "operator": "equals",
+        "value": true
+      },
+      {
+        "type": "action-text",
+        "operator": "regex",
+        "value": "\\b(escap|break [oflt]|blast|melt|smash|fight|sprint|twist|throw|burn|run [ofa])"
+      }
+    ],
+    "effects": [
+      {
+        "type": "story",
+        "instruction": "Narrator only: the player is trying to escape custody this turn and the dice decide it. If the roll fails they are still held and it costs them something. The police do not release them this turn."
+      }
+    ],
+    "script": "(function(){const tk=check({type:'game-tick'})||0;storage.custE=tk;storage.custL=tk;log('custody escape try');})();",
+    "name": "Custody: escape attempt"
+  }
+}

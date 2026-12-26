@@ -1,0 +1,22 @@
+{
+  "Place Guard: after the story": {
+    "conditions": [
+      {
+        "type": "read-number",
+        "key": "currentDay",
+        "operator": "greaterThanOrEqual",
+        "value": 1
+      },
+      {
+        "type": "party-location",
+        "operator": "notEquals",
+        "value": "U.A. Academy"
+      }
+    ],
+    "effects": [],
+    "recurring": true,
+    "script": "(function(){const P=storage.pgL,tk=check({type:'game-tick'})||0;if(!P||tk-P[0]>1||!P[1]||P[1]==='Offstage Hold'){skip=true;return;}const l=check({type:'party-location'})||'',r=check({type:'party-region'})||'',d=check({type:'read-number',key:'currentDay'})||1;if(d>=30&&d<=35&&storage.agY&&!storage.agHome&&r==='Musutafu'){skip=true;return;}if(!l||l===P[1]||!r||r===P[3]||/^(U\\.A\\. Campus|Mountain Training Lands|Offstage Wing)$/.test(r)||(r==='Musutafu'&&(d<29||d>35))){skip=true;return;}const X=check({type:'action-text'}),at=String(Array.isArray(X)?(X[X.length-1]||''):(X||'')).toLowerCase();if(/\\b(travel\\w*|train|bus|taxi|fly|flight|rid(e|ing)|driv\\w+|head(s|ing)? (to|for|back|home|toward)|go(es|ing)? (to|back|home)|leave for|return\\w*|skip\\w*|jump\\w*|fast[- ]?forward)\\b/.test(at)&&!/\\btrain (with|hard|more|my|against|together)\\b/.test(at)){skip=true;return;}const tx=String(check({type:'story-text'})||'').slice(-6000).toLowerCase();const GN=/^(ward|city|downtown|station|district|streets?|center|central|general|hospital|headquarters|hero|agency|arena|tower|residence|estate|house|home|port|harbor|greater|north|south|east|west|the|and|hall|bar|mall|school|high|park|beach|museum|office|offices|row|police|villa|mountain|public|safety)$/;const W=(l+' '+r).toLowerCase().split(/[^a-z]+/).filter(w=>w.length>3&&!GN.test(w));if(!W.length||W.some(w=>tx.indexOf(w)>=0||at.indexOf(w)>=0)||/\\b(warp|portal|teleport\\w*|black mist|blindfold\\w*|kidnap\\w*|abduct\\w*|dragged into|train doors|platform|expressway|highway)\\b/.test(tx)){skip=true;return;}effects.push({type:'party-location',operator:'set',value:P[1]});if(P[2])effects.push({type:'party-area',operator:'set',value:P[2]});log('place guard: '+l+' never named in the story, back to '+P[1]+' / '+P[2]);})();",
+    "phase": "state",
+    "name": "Place Guard: after the story"
+  }
+}

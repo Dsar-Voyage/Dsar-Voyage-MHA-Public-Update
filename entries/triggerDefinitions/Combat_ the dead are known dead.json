@@ -1,0 +1,23 @@
+{
+  "Combat: the dead are known dead": {
+    "recurring": true,
+    "phase": "planning",
+    "conditions": [
+      {
+        "type": "read-boolean",
+        "key": "villainPath",
+        "operator": "equals",
+        "value": true
+      },
+      {
+        "type": "read-number",
+        "key": "currentDay",
+        "operator": "greaterThanOrEqual",
+        "value": 1
+      }
+    ],
+    "effects": [],
+    "script": "(function(){const KD=storage.killed||{},N=Object.keys(KD);if(!N.length){skip=true;return;}const d=check({type:'read-number',key:'currentDay'})||1,at=String([].concat(check({type:'action-text'})||[]).pop()||''),st=d+'|'+(check({type:'party-location'})||'');const R=N.filter(b=>d-(KD[b].d||d)<=3||b.split(' ').some(w=>w.length>2&&at.includes(w)));if(!R.length&&storage.deadStamp===st&&!/\\b(news|rumou?rs?|headlines?|broker|paper|tv|phone|police|hero(es)?|agency|funeral|dead|died|killed|murder\\w*)\\b/i.test(at)){skip=true;return;}storage.deadStamp=st;const L=(R.length?R:N).slice(-10);effects.push({type:'story',instruction:('First rule, narrator only: '+L.map(b=>b+' (day '+(KD[b].d||d)+')').join(', ')+(L.length>1?' are':' is')+' DEAD, killed on the spot by the player character; a label such as Near Death or Dying is wrong. A body in view is a dead body: no breath, no groan, and medics only confirm the death. Any news report, rumor, broker, agency, hero or police officer who brings it up says killed or found dead; nobody ever says injured, unconscious, stable, resting, in hospital or missing. Never in a scene, call or class again, never healed or doubled. Others take over the work, people who knew them grieve, and police know only what witnesses or evidence show, not who did it unless someone saw.').slice(0,990)});log('dead known '+L.join(', '));})();",
+    "name": "Combat: the dead are known dead"
+  }
+}

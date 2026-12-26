@@ -1,0 +1,16 @@
+{
+  "Record Guard: heard through the wall (after the story)": {
+    "recurring": true,
+    "phase": "state",
+    "conditions": [
+      {
+        "type": "party-area",
+        "operator": "equals",
+        "value": "Your Dorm Room"
+      }
+    ],
+    "effects": [],
+    "script": "(function(){const SC=check({type:'npc-in-scene',npc:'anySceneNPC'})||{},P=Object.keys(SC).filter(k=>SC[k]===true);if(!P.length||P.length>3){skip=true;return;}const tx=String(check({type:'story-text'})||'').slice(-2500),S=tx.split(/(?<=[.!?\"”])\\s+|\\n+/);for(const n of P){const b=n.replace(/ \\([^)]*\\)$/,''),W=b.split(' ').filter(w=>w.length>2),M=S.filter(s=>W.some(w=>s.toLowerCase().indexOf(w.toLowerCase())>=0));if(!M.length||tx.indexOf(b.toUpperCase())>=0||check({type:'npc-in-party',npc:n})===true)continue;if(M.every(s=>/through the (wall|floor|ceiling|door)|next door|next room|down the (hall|corridor)|(floor|room) (above|below)|upstairs|downstairs|\\b(text|message|chat|phone)\\w*\\b/i.test(s))){effects.push({type:'npc-placement',npc:n,operation:'moveAway'});log('only heard, not here: '+n);}}if(!effects.length)skip=true;})();",
+    "name": "Record Guard: heard through the wall (after the story)"
+  }
+}

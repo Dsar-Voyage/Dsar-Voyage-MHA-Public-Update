@@ -1,0 +1,24 @@
+{
+  "Armory Ring": {
+    "requirements": [
+      {
+        "type": "trait",
+        "variable": "Arsenal Quirk",
+        "amount": 1
+      },
+      {
+        "type": "skill",
+        "variable": "Quirk Control",
+        "amount": 18
+      },
+      {
+        "type": "characterLevel",
+        "amount": 8
+      }
+    ],
+    "bonus": 10,
+    "cooldown": 2,
+    "name": "Armory Ring",
+    "description": "For the rest of the scene the user keeps up to six miniatures circling them, ready to grow. Once each turn one piece can add a swing or a jab to the user's own attack for bludgeoning damage, and drawing gear takes no time. A hard hit on the user scatters the ring and ends it. Strain: moderate."
+  }
+}

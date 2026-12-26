@@ -1,0 +1,24 @@
+{
+  "Fork": {
+    "requirements": [
+      {
+        "type": "trait",
+        "variable": "Checkmate Quirk",
+        "amount": 1
+      },
+      {
+        "type": "skill",
+        "variable": "Quirk Control",
+        "amount": 12
+      },
+      {
+        "type": "characterLevel",
+        "amount": 6
+      }
+    ],
+    "bonus": 10,
+    "cooldown": 2,
+    "name": "Fork",
+    "description": "The user slides two marked objects at two targets within ten meters, or at one target from two sides. Each hit deals bludgeoning damage, and a target attacked from both sides has only one direction left to dodge, which gives the next ally attacking them the advantage. Both pieces must already be marked. Strain: moderate."
+  }
+}

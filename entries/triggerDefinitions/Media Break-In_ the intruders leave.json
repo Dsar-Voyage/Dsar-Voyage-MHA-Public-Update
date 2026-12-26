@@ -1,0 +1,29 @@
+{
+  "Media Break-In: the intruders leave": {
+    "recurring": true,
+    "phase": "state",
+    "conditions": [
+      {
+        "type": "read-boolean",
+        "key": "live_media_break_in",
+        "operator": "equals",
+        "value": true
+      },
+      {
+        "type": "read-number",
+        "key": "currentDay",
+        "operator": "greaterThanOrEqual",
+        "value": 5
+      },
+      {
+        "type": "read-number",
+        "key": "currentDay",
+        "operator": "lessThanOrEqual",
+        "value": 6
+      }
+    ],
+    "effects": [],
+    "script": "(function(){if(!storage.mbIn||storage.mbOut){skip=true;return;}const tk=check({type:'game-tick'})||0,tx=[].concat(check({type:'story-text'})||[]).join(' ');const gone=/\\b(gate|portal|mist|void|darkness)\\b[^.!?]{0,60}\\b(clos\\w+|clamp\\w*|snap\\w* shut|fold\\w* (shut|in)|vanish\\w*|swallow\\w*|collaps\\w*|disappear\\w*)\\b|\\b(step\\w*|slip\\w*|vanish\\w*|disappear\\w*)\\b[^.!?]{0,30}\\b(into|through)\\b[^.!?]{0,20}\\b(gate|portal|mist|dark\\w*)\\b/i.test(tx);if((!gone||tk===storage.mbIn&&!/Shigaraki|hood|hand/i.test(tx))&&tk-storage.mbIn<5&&check({type:'party-location'})==='U.A. Academy'){skip=true;return;}storage.mbOut=tk;for(const n of ['Tomura Shigaraki','Kurogiri'])effects.push({type:'npc-placement',npc:n,operation:'moveTo',location:'League Hideout Bar',area:'Bar Counter'});log('break-in: intruders gone');})();",
+    "name": "Media Break-In: the intruders leave"
+  }
+}

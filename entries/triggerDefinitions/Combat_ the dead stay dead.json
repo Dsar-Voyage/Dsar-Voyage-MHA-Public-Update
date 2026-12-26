@@ -1,0 +1,23 @@
+{
+  "Combat: the dead stay dead": {
+    "recurring": true,
+    "phase": "state",
+    "conditions": [
+      {
+        "type": "read-boolean",
+        "key": "villainPath",
+        "operator": "equals",
+        "value": true
+      },
+      {
+        "type": "read-number",
+        "key": "currentDay",
+        "operator": "greaterThanOrEqual",
+        "value": 1
+      }
+    ],
+    "effects": [],
+    "script": "(function(){const KD=storage.killed||{},N=Object.keys(KD);if(!N.length){skip=true;return;}const BN=n=>n.replace(/ \\([^)]*\\)$/,''),tk=check({type:'game-tick'})||0,d=check({type:'read-number',key:'currentDay'})||1,IS=check({type:'npc-in-scene',npc:'anySceneNPC'})||{},D=storage.deadStu||(storage.deadStu={});let nw=0;const NEW=N.filter(b=>!KD[b].d&&KD[b].t===tk);if(NEW.length){const tx=String(check({type:'story-text'})||'').slice(-3000).replace(/\\bdead (weight|end|silen\\w+|air|cent\\w+|stop|quiet|ahead|on)\\b|\\b(not|isn't|isn’t|never|almost|nearly|half|left for) dead\\b/gi,' ');const gone=/\\b(dead|dies|died|killed|corpse|lifeless|deceased|no pulse|not breathing|stops? breathing|stopped breathing|no (\\w+ )?breath|breath(ing)? (stops|stopped|ends|is gone)|heart (stops|stopped))\\b/i.test(tx),live=/\\b(still breathing|breathing('s|’s| is| comes)? (\\w+ )?(slow|shallow|heavy|ragged|steady|even)|breaths? (is |still |keeps? )?(comes?|coming)|chest (\\w+ )?(barely |still |keeps )?(mov|ris|lift)\\w*|he's breathing|she's breathing|out cold|unconscious|stirs|groans|coughs|still alive|has a pulse|finds? a pulse)\\b/i.test(tx);if(!gone&&live)for(const b of NEW){delete KD[b];delete D[b];N.splice(N.indexOf(b),1);for(const n of Object.keys(IS))if(IS[n]===true&&BN(n)===b){effects.push({type:'npc-health',npc:n,operator:'set',value:1});const Z=storage.cbTP||(storage.cbTP={});Z[n]={s:3,t:tk,r:1};}log('kill undone '+b);}}for(const b of N){D[b]=true;if(b==='All Might')D['Toshinori Yagi']=true;if(!KD[b].d){KD[b].d=d;nw++;}}for(const n of Object.keys(IS)){const k=KD[BN(n)];if(IS[n]===true&&k&&tk-k.t>=3&&effects.length<6){effects.push({type:'npc-placement',npc:n,operation:'moveAway'});log('dead removed '+n);}}storage.killed=KD;storage.deadStu=D;if(nw)effects.push({type:'write-number',key:'heat',operator:'add',value:25});if(!effects.length)skip=true;})();",
+    "name": "Combat: the dead stay dead"
+  }
+}

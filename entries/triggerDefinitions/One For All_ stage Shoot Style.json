@@ -13,6 +13,11 @@
         "key": "done_provisional_license_exam",
         "operator": "equals",
         "value": true
+      },
+      {
+        "type": "player-traits",
+        "operator": "notContains",
+        "value": "One For All: Shoot Style"
       }
     ],
     "effects": [

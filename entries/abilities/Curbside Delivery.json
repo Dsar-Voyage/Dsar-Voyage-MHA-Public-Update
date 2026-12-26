@@ -1,0 +1,24 @@
+{
+  "Curbside Delivery": {
+    "requirements": [
+      {
+        "type": "trait",
+        "variable": "Arsenal Quirk",
+        "amount": 1
+      },
+      {
+        "type": "skill",
+        "variable": "Quirk Output",
+        "amount": 28
+      },
+      {
+        "type": "characterLevel",
+        "amount": 12
+      }
+    ],
+    "bonus": 12,
+    "cooldown": 3,
+    "name": "Curbside Delivery",
+    "description": "The user throws a shrunk car or small van, packed beforehand, and lets it grow in the air above a spot within ten meters. Everyone under it takes heavy bludgeoning damage unless they get clear in the second it takes to grow; it then stays as cover. One vehicle of up to about 1,500 kg can be carried this way, and never near bystanders without endangering them. Strain: heavy."
+  }
+}

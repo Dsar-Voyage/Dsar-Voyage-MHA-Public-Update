@@ -1,0 +1,22 @@
+{
+  "Place Guard: before the story": {
+    "conditions": [
+      {
+        "type": "read-number",
+        "key": "currentDay",
+        "operator": "greaterThanOrEqual",
+        "value": 1
+      },
+      {
+        "type": "action-text",
+        "operator": "regex",
+        "value": "[\\s\\S]*"
+      }
+    ],
+    "effects": [],
+    "recurring": true,
+    "script": "storage.pgL=[check({type:'game-tick'})||0,check({type:'party-location'})||'',check({type:'party-area'})||'',check({type:'party-region'})||''];skip=true;",
+    "phase": "planning",
+    "name": "Place Guard: before the story"
+  }
+}

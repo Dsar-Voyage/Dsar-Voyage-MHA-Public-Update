@@ -1,0 +1,38 @@
+{
+  "Clock: sleep until morning is granted": {
+    "recurring": true,
+    "phase": "planning",
+    "effects": [
+      {
+        "type": "story",
+        "instruction": "Narrator only: the player character goes to bed now, early or not, and sleeps through to the next morning: nobody keeps them up or calls them back. Close the current scene in a sentence, then play the next early morning where they slept."
+      }
+    ],
+    "conditions": [
+      {
+        "type": "read-number",
+        "key": "currentDay",
+        "operator": "greaterThanOrEqual",
+        "value": 4
+      },
+      {
+        "type": "action-text",
+        "operator": "regex",
+        "value": "\\b[Ss]leep[^.!?]{0,40}(until|till) ?(the )?(next )?morning"
+      },
+      {
+        "type": "read-boolean",
+        "key": "inCustody",
+        "operator": "equals",
+        "value": false
+      },
+      {
+        "type": "narrative-event-status",
+        "eventId": "sports_festival",
+        "operator": "notEquals",
+        "value": "active"
+      }
+    ],
+    "name": "Clock: sleep until morning is granted"
+  }
+}

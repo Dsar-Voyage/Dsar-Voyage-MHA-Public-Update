@@ -1,0 +1,16 @@
+{
+  "Record Guard: students (after the story) 3": {
+    "recurring": true,
+    "phase": "state",
+    "conditions": [
+      {
+        "type": "game-tick",
+        "operator": "greaterThanOrEqual",
+        "value": 0
+      }
+    ],
+    "effects": [],
+    "script": "(function(){if(!storage.rgQ){skip=true;return;}const sg=Math.max(0,Math.min(3,check({type:'read-number',key:'studentStage'})||0));const G=[\"\", \" (Sports Festival)\", \" (Summer Training)\", \" (Provisional License)\"];const SC=check({type:'npc-in-scene',npc:'anySceneNPC'});const IN=(SC&&typeof SC==='object')?SC:{};const hit=storage.rgQ;storage.rgQ=null;if(!hit||!hit.length){skip=true;return;}const done={};let q=0;for(;q<hit.length;q++){const [b,i]=hit[q];const W=b+G[i],R=b+G[sg];const l=check({type:'npc-location',npc:W});if(typeof l!=='string'||!l)continue;const a=check({type:'npc-area',npc:W})||'';const wp=check({type:'npc-in-party',npc:W})===true;if(effects.length+(wp?4:2)>10)break;effects.push({type:'npc-placement',npc:W,operation:'moveAway'});if(wp)effects.push({type:'npc-in-party',npc:W,operator:'set',value:false});if(!IN[R]&&!done[b]){{/*in_scene*/effects.push({type:'npc-placement',npc:R,operation:'moveTo',location:l,area:a});if(wp)effects.push({type:'npc-in-party',npc:R,operator:'set',value:true});}}done[b]=1;}if(q<hit.length)storage.rgQ=hit.slice(q);log('record guard after story, more: '+hit.map(x=>x[0]+G[x[1]]).join(', '));if(!effects.length)skip=true;})();;if(effects.some(e=>e&&e.type==='npc-placement'&&/^Izuku Midoriya/.test(e.npc||'')&&e.location!=='Midoriya Residence'&&e.operation!=='moveAway')&&JSON.stringify(check({type:'player-traits'})||{}).indexOf(\"One For All Quirk\")>=0){for(let i=effects.length-1;i>=0;i--){const e=effects[i];if(e&&e.type==='npc-placement'&&/^Izuku Midoriya/.test(e.npc||'')&&e.location!=='Midoriya Residence'&&e.operation!=='moveAway')effects.splice(i,1);}log('ofa izuku placement dropped');}",
+    "name": "Record Guard: students (after the story) 3"
+  }
+}

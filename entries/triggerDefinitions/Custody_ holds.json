@@ -1,0 +1,33 @@
+{
+  "Custody: holds": {
+    "conditions": [
+      {
+        "type": "read-boolean",
+        "key": "inCustody",
+        "operator": "equals",
+        "value": true
+      },
+      {
+        "type": "read-boolean",
+        "key": "custDue",
+        "operator": "equals",
+        "value": false
+      },
+      {
+        "type": "action-text",
+        "operator": "regex",
+        "value": "^(?![\\s\\S]*\\b(escap|break [oflt]|blast|melt|smash|fight|sprint|twist|throw|burn|run [ofa]))"
+      }
+    ],
+    "effects": [
+      {
+        "type": "story",
+        "instruction": "First rule this turn, narrator only: the player character is under arrest and stays held. What the player wrote is not an escape attempt. Walking off, traveling, going home, shopping or sleeping somewhere else simply does not happen: an officer says no, or the cuffs or the locked door end it, in one or two lines, and the scene stays where they are held. No cuff, lock or door breaks, and the player character does not fight, run or slip out. Sleep or a time skip passes in the cell. The player character signs, admits or agrees to nothing the player did not write. Allies may break them out. The police do not let them go either: no complaint is withdrawn, no charge dropped, no bail, no 'you are free to go', and time does not jump ahead to a release."
+      }
+    ],
+    "recurring": true,
+    "script": "(function(){const tk=check({type:'game-tick'})||0;if(storage.custL===undefined||tk-storage.custL>4||tk<storage.custL){storage.custT=tk;storage.custE=-99;}storage.custL=tk;const n=tk-storage.custT,A=check({type:'action-text'})||[],t=String([].concat(A).pop()||'').toLowerCase();if(n>=7&&tk-(storage.custE||-99)>2)effects.push({type:'write-boolean',key:'custDue',operator:'set',value:true});effects.push({type:'story',instruction:'Narrator only: the police move the case on this turn (search, booking, questions, a call to a lawyer), never the same beat twice; no release this turn. Legal belongings such as phone, money and clothes are only stored for them and come back at the release.'});log('custody holds '+n);})();",
+    "phase": "planning",
+    "name": "Custody: holds"
+  }
+}

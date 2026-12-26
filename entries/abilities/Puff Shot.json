@@ -1,0 +1,20 @@
+{
+  "Puff Shot": {
+    "requirements": [
+      {
+        "type": "trait",
+        "variable": "Cloud Quirk",
+        "amount": 1
+      },
+      {
+        "type": "skill",
+        "variable": "Quirk Output",
+        "amount": 1
+      }
+    ],
+    "bonus": 5,
+    "cooldown": 0,
+    "name": "Puff Shot",
+    "description": "The user throws a fist-sized knot of packed cloud at a target within ten meters. It bursts on contact, deals light bludgeoning damage and covers the target's face, so their next attack is harder to land. Goggles, a visor or a strong gust clears it at once. Strain: light."
+  }
+}

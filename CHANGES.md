@@ -6,6 +6,31 @@ save or remix (see the [README](README.md) for how). The machine-generated list 
 
 ---
 
+## 12.25 — Holiday Update (published 2026-12-26 UTC, main draft 1164m)
+
+Three new Quirks and a large round of player-report fixes on top of 12.22. Full list:
+[`releases/12.25.changes.md`](releases/12.25.changes.md).
+
+- **New Quirks (`traits`, `traitCategories` > `Quirk Family`, `abilities`):** Arsenal and Checkmate (ideas by Mega) and
+  Cloud (idea by Arcanum), with 39 abilities.
+- **Transformations:** `Combat: Quirk form upkeep` and the `Quirk Form: Active` trait give extra Power while a form or
+  Full Cowl is active in a fight, for a little Stamina each turn.
+- **Skips and time:** the `Clock:` triggers (new: `Skip lands (next turn)`, `Skip Band told (after the story)`,
+  `Skip Band lands (next turn)`, `hold the day (after the story)`) make skips land, keep the header date in step with
+  the story and stop bedtime from skipping an extra day.
+- **Sports Festival and internships:** skips go to the end of the festival and to the agency the player picked; the
+  `Place Guard:` triggers keep the player in the right city. `Record Guard: students (after the story)` 1-4 stop
+  classmates from appearing twice.
+- **Hero name:** `Choosing a Hero Name` completes only when the player has given a name (or chosen to keep their own).
+- **All Might and faculty:** U.A. teachers' records and the `U.A. Faculty` trait know his true form. One For All stays
+  secret.
+- **Arrests and villains:** new custody triggers hold an arrest until release or escape. A clearly worded kill on a
+  downed character is final, with children, a few family members and the player's party protected.
+- **Learning moves (`abilities` > `Special Move Training`, `aiInstructions` > `generateLearnedAbilities`):** training
+  teaches the move the player named; warm-ups and travel teach nothing.
+- **Narrator (`aiInstructions`):** also `generateStory`, `generateActionInfo`, `generateNPCUpdates` and `generateNewNPC`.
+- **Portraits:** none changed.
+
 ## 12.22 — You Said It, We Fixed It (published 2026-12-22, main draft 1128m)
 
 Player-report fixes on top of 12.21. Full list: [`releases/12.22.changes.md`](releases/12.22.changes.md).

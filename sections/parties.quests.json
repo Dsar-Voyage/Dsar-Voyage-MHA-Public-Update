@@ -66,7 +66,7 @@
     "mainObjective": "Choose a hero name, present it to Nemuri Kayama and the class, and get it approved.",
     "completionCondition": {
       "type": "story",
-      "query": "The PC has presented a hero name to the class and Nemuri Kayama has approved it, or the PC has deliberately kept their own name and Nemuri Kayama has accepted that."
+      "query": "The PC has given a hero name of their own and Nemuri Kayama, another U.A. teacher or the pro hero they intern with has accepted it, or the PC has said they keep their own name and one of them has accepted that. A name nobody has heard from the PC does not count."
     },
     "detailType": "detailed",
     "questLocation": "U.A. Academy",

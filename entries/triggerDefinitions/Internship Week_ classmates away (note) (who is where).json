@@ -1,0 +1,32 @@
+{
+  "Internship Week: classmates away (note) (who is where)": {
+    "recurring": true,
+    "conditions": [
+      {
+        "type": "read-number",
+        "key": "currentDay",
+        "operator": "greaterThanOrEqual",
+        "value": 29
+      },
+      {
+        "type": "read-number",
+        "key": "currentDay",
+        "operator": "lessThanOrEqual",
+        "value": 35
+      },
+      {
+        "type": "read-boolean",
+        "key": "done_sports_festival",
+        "operator": "equals",
+        "value": true
+      }
+    ],
+    "effects": [
+      {
+        "type": "story",
+        "instruction": "Narrator only, internship week, who is where (in texts and talk too): Katsuki Bakugo is with Best Jeanist in Tokyo; Shoto Todoroki with Endeavor; Ochaco Uraraka with Gunhead; Eijiro Kirishima and Tetsutetsu Tetsutetsu with Fourth Kind; Momo Yaoyorozu and Itsuka Kendo with Uwabami; Tsuyu Asui with Selkie; Fumikage Tokoyami with Hawks; Tenya Iida with Manual in Hosu. Never swap them. Katsuki Bakugo is at the player's side only when the player interns with Best Jeanist. The scene stays in the player's own agency's city unless the player travels."
+      }
+    ],
+    "name": "Internship Week: classmates away (note) (who is where)"
+  }
+}

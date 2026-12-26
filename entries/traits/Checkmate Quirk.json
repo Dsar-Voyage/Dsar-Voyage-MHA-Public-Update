@@ -1,0 +1,41 @@
+{
+  "Checkmate Quirk": {
+    "traitNarrativeEffects": "Scale: the user marks non-living objects by touch, slides them through the air like pieces on a board and locks them in space, where they stay as if bolted there. A new adult user marks up to four objects of at most 20 kg each, moves one at a time within eight meters at about jogging speed, and holds a lock for one minute. Limits: touch first; never living things, never clothes or gear someone is wearing or holding. A locked object holds about 300 kg before it slips free. It cannot be moved until unlocked, and it does not cut or crush by itself. Quirk Strain: light: advance, pin; moderate: stairway, rook wall, fork, castling; heavy: file closed, bridge, discovered attack; severe: signature mate, awakened uses. Fusion: moving objects plus locking them in place, each at about half scale. Type: Emitter. Law: locking a door, a car or a road shut without need is obstruction. Look: a thin square of pale light under each marked piece, a flat click as it locks.",
+    "attributes": [
+      {
+        "attribute": "intelligence",
+        "modifier": 1
+      }
+    ],
+    "skills": [
+      {
+        "skill": "Quirk Control",
+        "modifier": 10
+      },
+      {
+        "skill": "Quirk Output",
+        "modifier": 10
+      },
+      {
+        "skill": "Combat Tactics",
+        "modifier": 5
+      }
+    ],
+    "resources": [],
+    "abilities": [
+      "Pawn Advance",
+      "Pin"
+    ],
+    "unlockedBy": [
+      "Emitter"
+    ],
+    "excludedBy": [
+      "Quirkless",
+      "One For All Quirk"
+    ],
+    "requirements": [],
+    "name": "Checkmate Quirk",
+    "description": "♟️ You touch small objects, slide them through the air like chess pieces and lock them in place so firmly that a person can stand on them.\n\n🧬 A Fusion Quirk of moving objects and locking them in space: each side at about half a single Quirk's reach, plus moves only the fusion can do.\n🌱 At the start you mark four objects of up to 20 kg, slide one into an enemy and lock another in the air as a step or a stop.\n📈 With training: floating stairs, a wall of locked shields, pieces that box an enemy in, a bridge over a broken road and a finishing trap set up moves ahead.\n⚠️ You must touch each piece first, and never people or anything they wear or hold. A lock slips at about 300 kg at first and lasts a minute.\n🔗 Common drawback pairing: Cognitive Fade, as every piece on the board takes a share of your attention.\n🎬 Similar canon Quirks: Reiko Yanagi's Poltergeist and Rock Lock's Lockdown.\n\n📈 Grants: Intelligence +1, Quirk Control +10, Quirk Output +10, Combat Tactics +5\n⚡ Starting techniques: Pawn Advance, Pin",
+    "startingItems": []
+  }
+}

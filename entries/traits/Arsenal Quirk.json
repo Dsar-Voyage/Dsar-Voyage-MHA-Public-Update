@@ -1,0 +1,41 @@
+{
+  "Arsenal Quirk": {
+    "traitNarrativeEffects": "Scale: the user shrinks non-living things they touch to charm size and moves those miniatures in the air near them, then lets them spring back to true size. A new adult user keeps up to six miniatures, each no heavier than about 40 kg at true size, and steers one at a time within five meters. Six are already packed when the story starts and hang on a ring at the belt: a wooden crate, a car tire, an empty steel drum, a steel lid, a toolbox and a cinder block. Use these first and say which one it is; more come only from things the user touches. Limits: nothing living, nothing worn or held by someone else, nothing fixed in place; a thing must be touched to shrink it and keeps its true sharpness, charge and fuel. Growing back takes a full second and is loud, so a watchful target can move; a miniature hits like the small thing it is until it grows. The user owns only what they brought: the Quirk creates nothing. Quirk Strain: light: pop, palm orbit; moderate: riot wall, relay, snare drop, armory ring; heavy: vehicle drop, shelter kit, quick draw; severe: signature volley, awakened uses. Fusion: shrinking plus moving objects, each at about half scale. Type: Emitter. Law: carrying real weapons shrunk is still carrying weapons; shrinking someone's property is theft. Look: tiny gear circling the hands, a brassy click as each piece grows.",
+    "attributes": [
+      {
+        "attribute": "intelligence",
+        "modifier": 1
+      }
+    ],
+    "skills": [
+      {
+        "skill": "Quirk Control",
+        "modifier": 10
+      },
+      {
+        "skill": "Quirk Output",
+        "modifier": 10
+      },
+      {
+        "skill": "Support Engineering",
+        "modifier": 5
+      }
+    ],
+    "resources": [],
+    "abilities": [
+      "Pocket Pop",
+      "Palm Orbit"
+    ],
+    "unlockedBy": [
+      "Emitter"
+    ],
+    "excludedBy": [
+      "Quirkless",
+      "One For All Quirk"
+    ],
+    "requirements": [],
+    "name": "Arsenal Quirk",
+    "description": "🧰 You shrink gear to the size of a charm, float it around your hands and let it spring back to full size where you need it.\n\n🧬 A Fusion Quirk of shrinking and moving objects: each side at about half a single Quirk's reach, plus moves only the fusion can do.\n🌱 At the start you carry six miniatures of up to 40 kg each, pop one back to size in someone's path and float another beside you as a shield.\n📈 With training: a riot wall from your pocket, a ring of ready gear, rescue kits dropped where they are needed, a parked van out of nowhere and a volley of everything you packed.\n⚠️ Non-living things only, and only what you touched and brought. Growing back takes a loud second, so fast enemies can step aside.\n🔗 Common drawback pairing: Finite Fuel, as every piece you pack has to come from somewhere.\n🎬 Similar canon Quirks: Yui Kodai's Size and Reiko Yanagi's Poltergeist.\n\n📈 Grants: Intelligence +1, Quirk Control +10, Quirk Output +10, Support Engineering +5\n⚡ Starting techniques: Pocket Pop, Palm Orbit",
+    "startingItems": []
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "Palm Orbit": {
+    "requirements": [
+      {
+        "type": "trait",
+        "variable": "Arsenal Quirk",
+        "amount": 1
+      },
+      {
+        "type": "skill",
+        "variable": "Quirk Control",
+        "amount": 1
+      }
+    ],
+    "bonus": 6,
+    "cooldown": 1,
+    "name": "Palm Orbit",
+    "description": "The user floats one shrunk shield, lid or plate around their hand and grows it in the path of an attack. It blocks one blow, blade or thrown object aimed at the user or someone within arm's reach, then drops to the ground. Gunfire and heavy Quirk attacks punch through anything thinner than steel. Strain: light."
+  }
+}

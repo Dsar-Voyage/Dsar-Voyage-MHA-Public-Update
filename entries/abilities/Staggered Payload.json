@@ -1,0 +1,24 @@
+{
+  "Staggered Payload": {
+    "requirements": [
+      {
+        "type": "trait",
+        "variable": "Arsenal Quirk",
+        "amount": 1
+      },
+      {
+        "type": "skill",
+        "variable": "Quirk Output",
+        "amount": 12
+      },
+      {
+        "type": "characterLevel",
+        "amount": 20
+      }
+    ],
+    "bonus": 12,
+    "cooldown": 3,
+    "name": "Staggered Payload",
+    "description": "The user sends four miniatures at up to four targets within ten meters and grows them one after another, so each dodge leads into the next. Each target takes heavy bludgeoning damage, or is only knocked off their feet if the user holds back. The gear lies scattered and must be touched to be packed again. Strain: heavy."
+  }
+}

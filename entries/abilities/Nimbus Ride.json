@@ -1,0 +1,20 @@
+{
+  "Nimbus Ride": {
+    "requirements": [
+      {
+        "type": "trait",
+        "variable": "Cloud Quirk",
+        "amount": 1
+      },
+      {
+        "type": "skill",
+        "variable": "Quirk Control",
+        "amount": 1
+      }
+    ],
+    "bonus": 6,
+    "cooldown": 1,
+    "name": "Nimbus Ride",
+    "description": "The user steps onto a cloud and rides it for up to a minute, no faster than a bicycle and no higher than a second floor. It crosses gaps, water and rubble, and lets the user get clear of one attack at ground level. A heavy blow or strong wind bursts it and drops the rider. Strain: light."
+  }
+}

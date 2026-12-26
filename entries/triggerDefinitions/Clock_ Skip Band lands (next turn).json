@@ -1,0 +1,22 @@
+{
+  "Clock: Skip Band lands (next turn)": {
+    "recurring": true,
+    "phase": "planning",
+    "conditions": [
+      {
+        "type": "action-text",
+        "operator": "regex",
+        "value": "[\\s\\S]*"
+      },
+      {
+        "type": "read-boolean",
+        "key": "inCustody",
+        "operator": "equals",
+        "value": false
+      }
+    ],
+    "effects": [],
+    "script": "(function(){const L=storage.bdL,tk=check({type:'game-tick'})||0;if(!L||tk-L[0]!==1){skip=true;return;}const X=check({type:'action-text'})||[],t=String([].concat(X).pop()||''),d=check({type:'read-number',key:'currentDay'})||1;if(d!==L[2]||/\\b(skip\\w*|sleep\\w*|bed)\\b/i.test(t)){skip=true;return;}const BN=['Early Morning','Mid Morning','Late Morning','Early Afternoon','Mid Afternoon','Late Afternoon','Early Evening','Late Evening','Night','Late Night'];storage.currentBandIndex=L[1];effects.push({type:'write-number',key:'currentBandIndex',operator:'set',value:L[1]},{type:'story',instruction:'This skip goes through. The clock has moved on: it is now '+BN[L[1]]+' of the same day, and the last scene ended hours ago. Do not go back to it. Open with the words \"It is '+BN[L[1]].toLowerCase()+'.\", then play what the player does now.'});log('late band skip lands: '+BN[L[1]]);})();",
+    "name": "Clock: Skip Band lands (next turn)"
+  }
+}

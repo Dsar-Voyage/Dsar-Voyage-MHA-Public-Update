@@ -1,0 +1,25 @@
+{
+  "Overcast": {
+    "requirements": [
+      {
+        "type": "trait",
+        "variable": "Cloud Quirk",
+        "amount": 1
+      },
+      {
+        "type": "trait",
+        "variable": "Quirk Awakening",
+        "amount": 1
+      },
+      {
+        "type": "skill",
+        "variable": "Quirk Output",
+        "amount": 35
+      }
+    ],
+    "bonus": 14,
+    "cooldown": 4,
+    "name": "Overcast",
+    "description": "For the rest of the scene the user fills a space the size of a city block with clouds under their control. On any turn they can lift an ally onto a platform, catch someone falling, hide a street in fog or slam one enemy for heavy bludgeoning damage. Strong wind Quirks tear holes in it, and people without a cloud under them see little. Strain: severe."
+  }
+}

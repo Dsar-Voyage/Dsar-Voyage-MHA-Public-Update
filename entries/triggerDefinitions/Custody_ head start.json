@@ -1,0 +1,32 @@
+{
+  "Custody: head start": {
+    "recurring": true,
+    "phase": "planning",
+    "conditions": [
+      {
+        "type": "read-boolean",
+        "key": "custFree",
+        "operator": "equals",
+        "value": true
+      },
+      {
+        "type": "action-text",
+        "operator": "regex",
+        "value": "[\\s\\S]*"
+      }
+    ],
+    "effects": [
+      {
+        "type": "write-boolean",
+        "key": "custFree",
+        "operator": "set",
+        "value": false
+      },
+      {
+        "type": "story",
+        "instruction": "Narrator only: the player character escaped custody a moment ago and has a real head start. This turn nobody catches, grabs or subdues them unless a roll they make fails; pursuit is heard or seen behind them, and running or hiding works."
+      }
+    ],
+    "name": "Custody: head start"
+  }
+}

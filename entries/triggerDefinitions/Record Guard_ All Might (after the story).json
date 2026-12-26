@@ -1,0 +1,22 @@
+{
+  "Record Guard: All Might (after the story)": {
+    "recurring": true,
+    "phase": "state",
+    "effects": [],
+    "conditions": [
+      {
+        "type": "game-tick",
+        "operator": "greaterThanOrEqual",
+        "value": 0
+      },
+      {
+        "type": "read-boolean",
+        "key": "done_symbol_of_peace_retires",
+        "operator": "equals",
+        "value": false
+      }
+    ],
+    "script": "(function(){const SC=check({type:'npc-in-scene',npc:'anySceneNPC'})||{},A='All Might',Y='Toshinori Yagi';if(SC[A]!==true||SC[Y]!==true){skip=true;return;}const t=String(check({type:'story-text'})||'').slice(-1500).toLowerCase(),L=r=>{let m,i=-1;while((m=r.exec(t)))i=m.index;return i;},big=L(/i am here|muscular|muscled|bulging|swell|hero form|towering/g),thin=L(/\\bthin\\b|gaunt|frail|bony|shrink|shrunk|deflat|cough|baggy|sunken/g),W=big>thin?Y:A;effects.push({type:'npc-placement',npc:W,operation:'moveAway'});if(check({type:'npc-in-party',npc:W})===true)effects.push({type:'npc-in-party',npc:W,operator:'set',value:false});log('record guard after story: one man, '+W+' leaves the strip');})();",
+    "name": "Record Guard: All Might (after the story)"
+  }
+}

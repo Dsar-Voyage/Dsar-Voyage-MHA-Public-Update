@@ -1,0 +1,32 @@
+{
+  "Internship Week: everyone is back": {
+    "recurring": true,
+    "phase": "planning",
+    "conditions": [
+      {
+        "type": "read-number",
+        "key": "currentDay",
+        "operator": "greaterThanOrEqual",
+        "value": 35
+      },
+      {
+        "type": "read-number",
+        "key": "currentDay",
+        "operator": "lessThanOrEqual",
+        "value": 36
+      },
+      {
+        "type": "party-location",
+        "operator": "equals",
+        "value": "U.A. Academy"
+      }
+    ],
+    "effects": [
+      {
+        "type": "story",
+        "instruction": "Narrator only: internship week ended on Saturday, May 4. The Hero Course students come back to the dorms from Saturday afternoon on, all of them by that evening, and on Sunday, May 5 they are home: nobody is still away at an agency, apart from someone the story put in the hospital. Sunday has no classes, so the classrooms are empty and classmates are in the dorms or around campus."
+      }
+    ],
+    "name": "Internship Week: everyone is back"
+  }
+}

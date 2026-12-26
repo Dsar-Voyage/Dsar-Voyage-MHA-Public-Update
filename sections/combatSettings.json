@@ -68,14 +68,14 @@
       "name": "Special Move",
       "cooldown": 2,
       "bonus": 10,
-      "guidance": "Every learned move: a move taught by Special Move Training, or a sharper use of the character's own Quirk, training or gear earned on the page. Strain moderate or heavy (Stamina demanding or heavy for trained moves)."
+      "guidance": "A move the player's own actions practiced on at least three turns (STEP 1, B). Never for a warm-up, better balance or smoother power flow: those teach nothing. Strain moderate or heavy (Stamina demanding or heavy for trained moves)."
     },
     {
       "id": "special",
       "name": "Special Move ★",
       "cooldown": 2,
       "bonus": 10,
-      "guidance": "ALWAYS the tier of a move taught by Special Move Training (the first full success of the attempt), named \"Special Move: <name>\", and of any learned move that states an exact impact. Strain moderate or heavy."
+      "guidance": "ALWAYS the tier of a move taught by Special Move Training (the first successful roll of the attempt), named \"Special Move: <name>\", and of any learned move that states an exact impact. Strain moderate or heavy."
     },
     {
       "id": "ultimate",
@@ -86,7 +86,7 @@
     }
   ],
   "defaultTierId": "technique",
-  "abilityLearningInterval": 6,
+  "abilityLearningInterval": 3,
   "tierXPRewards": {
     "trivial": 10,
     "weak": 50,

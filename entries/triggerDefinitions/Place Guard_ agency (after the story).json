@@ -1,0 +1,23 @@
+{
+  "Place Guard: agency (after the story)": {
+    "recurring": true,
+    "effects": [],
+    "phase": "state",
+    "conditions": [
+      {
+        "type": "read-number",
+        "key": "currentDay",
+        "operator": "greaterThanOrEqual",
+        "value": 29
+      },
+      {
+        "type": "read-number",
+        "key": "currentDay",
+        "operator": "lessThanOrEqual",
+        "value": 35
+      }
+    ],
+    "script": "(function(){const G={'Endeavor Hero Agency':['endeavor','Lobby'],'Best Jeanist Hero Agency':['jeanist','Agency Lobby'],'Manual Hero Agency':['manual','Manual Agency Front Office'],'Fat Gum Hero Agency':['fat gum','Fat Gum Agency Front Office'],'Sir Nighteye Hero Agency':['nighteye','Agency Office'],'Hawks Hero Agency':['hawks','Hawks Agency Lobby']};const l=check({type:'party-location'})||'',X=check({type:'action-text'})||[],t=String([].concat(X).pop()||'').toLowerCase(),tx=String(check({type:'story-text'})||'').slice(-2600).toLowerCase();const R=check({type:'party-region'})||'',P=storage.pgL||[],GO=/\\b(musutafu|u\\.?a\\b|home|dorm\\w*|train (back|home|to)|travel\\w*|leave|return\\w*|skip\\w*)/.test(t),UA=l==='U.A. Academy'||R==='U.A. Campus',D=check({type:'read-number',key:'currentDay'})||1;if(UA){if(storage.agY&&(D>=35||(GO&&!/\\bskip/.test(t))))storage.agHome=1;return;}if(storage.agHome&&G[l]&&(t.indexOf(G[l][0])>=0||/\\b(agency|internship)\\b/.test(t)))storage.agHome=0;if(storage.agHome){if(G[l]&&!GO&&t.indexOf(G[l][0])<0&&P[1]&&P[1]!==l&&!/agency|patrol/.test(t)){effects.push({type:'party-location',operator:'set',value:P[1]});if(P[2])effects.push({type:'party-area',operator:'set',value:P[2]});log('agency guard: already home, back to '+P[1]);}return;}const H=storage.agY,K=H&&G[H]?G[H][0]:'';if(R&&R!=='Musutafu'){if(!G[l]||l===H)storage.agP=[l,check({type:'party-area'})||''];}else if(H&&R==='Musutafu'&&storage.agP&&!GO&&!G[l]){const inA=/\\b(sleep\\w*|bed)\\b/.test(t)||/\\b(guest room|agency floor|agency lobby|office|briefing room|meeting room|training floor)\\b/.test(tx.slice(-1500)),Q=inA?[H,G[H][1]]:storage.agP;effects.push({type:'party-location',operator:'set',value:Q[0]});if(Q[1])effects.push({type:'party-area',operator:'set',value:Q[1]});log('agency guard: '+l+' is in Musutafu, back to '+Q[0]);return;}if(G[l]){if(l===H)return;if(tx.indexOf(G[l][0])>=0||t.indexOf(G[l][0])>=0){storage.agY=l;return;}if(K&&tx.indexOf(K)>=0){effects.push({type:'party-location',operator:'set',value:H},{type:'party-area',operator:'set',value:G[H][1]});log('agency guard: '+l+' never named, back to '+H);}return;}if(K&&tx.indexOf(K)>=0&&/\\b(sleep\\w*|bed|rest until|turn in|guest room)\\b/.test(t)&&/\\b(guest room|agency|staff room|bunk)\\b/.test(tx)&&!/\\b(home|my room|dorm\\w*|u\\.?a\\.?)\\b/.test(t)&&l!=='U.A. Academy'){effects.push({type:'party-location',operator:'set',value:H},{type:'party-area',operator:'set',value:G[H][1]});log('agency guard: night at '+H);}})();",
+    "name": "Place Guard: agency (after the story)"
+  }
+}

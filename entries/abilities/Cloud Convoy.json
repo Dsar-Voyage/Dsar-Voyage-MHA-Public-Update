@@ -1,0 +1,24 @@
+{
+  "Cloud Convoy": {
+    "requirements": [
+      {
+        "type": "trait",
+        "variable": "Cloud Quirk",
+        "amount": 1
+      },
+      {
+        "type": "skill",
+        "variable": "Quirk Control",
+        "amount": 28
+      },
+      {
+        "type": "characterLevel",
+        "amount": 12
+      }
+    ],
+    "bonus": 12,
+    "cooldown": 3,
+    "name": "Cloud Convoy",
+    "description": "The user makes up to four clouds that carry one adult each and follow the leading one for the rest of the scene. They bring the injured out of a building or a team across a river at bicycle speed. The user must keep all of them in sight, and a hit on one bursts only that one. Strain: heavy."
+  }
+}

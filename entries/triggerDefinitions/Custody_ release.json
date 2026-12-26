@@ -1,0 +1,44 @@
+{
+  "Custody: release": {
+    "recurring": true,
+    "phase": "planning",
+    "conditions": [
+      {
+        "type": "read-boolean",
+        "key": "inCustody",
+        "operator": "equals",
+        "value": true
+      },
+      {
+        "type": "read-boolean",
+        "key": "custDue",
+        "operator": "equals",
+        "value": true
+      },
+      {
+        "type": "action-text",
+        "operator": "regex",
+        "value": "^(?![\\s\\S]*\\b(escap|break [oflt]|blast|melt|smash|fight|sprint|twist|throw|burn|run [ofa]))"
+      }
+    ],
+    "effects": [
+      {
+        "type": "write-boolean",
+        "key": "inCustody",
+        "operator": "set",
+        "value": false
+      },
+      {
+        "type": "write-boolean",
+        "key": "custDue",
+        "operator": "set",
+        "value": false
+      },
+      {
+        "type": "story",
+        "instruction": "First rule this turn, narrator only: the police release the player character NOW, pending a hearing, and the story says so clearly before anything else. At the desk an officer hands back everything legal that was taken: every phone, the transit card, all their money, bags, all clothes and costume pieces, masks, bracers and other gear that is not a weapon; name each one that was taken, and the player has them all again. Weapons and illegal gear stay as evidence. After that they are free, nobody follows them, and what the player wrote this turn happens."
+      }
+    ],
+    "name": "Custody: release"
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "Full Inventory": {
+    "requirements": [
+      {
+        "type": "trait",
+        "variable": "Arsenal Quirk",
+        "amount": 1
+      },
+      {
+        "type": "trait",
+        "variable": "Quirk Breakthrough",
+        "amount": 1
+      },
+      {
+        "type": "skill",
+        "variable": "Quirk Control",
+        "amount": 10
+      },
+      {
+        "type": "characterLevel",
+        "amount": 20
+      }
+    ],
+    "bonus": 13,
+    "cooldown": 6,
+    "name": "Full Inventory",
+    "description": "The user's signature move: every miniature they carry rises at once, spreads around one target or a small group within fifteen meters and grows inward together. Each enemy takes massive bludgeoning damage and is pinned under the gear until the end of their next turn. Afterward the user has nothing packed and cannot use the Quirk until the end of their next turn. Strain: severe."
+  }
+}

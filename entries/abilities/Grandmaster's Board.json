@@ -1,0 +1,25 @@
+{
+  "Grandmaster's Board": {
+    "requirements": [
+      {
+        "type": "trait",
+        "variable": "Checkmate Quirk",
+        "amount": 1
+      },
+      {
+        "type": "trait",
+        "variable": "Quirk Awakening",
+        "amount": 1
+      },
+      {
+        "type": "skill",
+        "variable": "Quirk Output",
+        "amount": 35
+      }
+    ],
+    "bonus": 14,
+    "cooldown": 4,
+    "name": "Grandmaster's Board",
+    "description": "For the rest of the scene the user commands up to sixteen marked objects of 200 kg each within forty meters, and each lock holds about three tons. On any turn they can raise cover or a stair for an ally, bar a doorway, or strike one enemy for heavy bludgeoning damage. Every piece still has to be touched first, and people can never be moved. Strain: severe."
+  }
+}

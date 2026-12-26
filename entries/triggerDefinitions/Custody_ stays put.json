@@ -1,0 +1,17 @@
+{
+  "Custody: stays put": {
+    "recurring": true,
+    "phase": "state",
+    "conditions": [
+      {
+        "type": "read-boolean",
+        "key": "inCustody",
+        "operator": "equals",
+        "value": true
+      }
+    ],
+    "effects": [],
+    "script": "(function(){const tk=check({type:'game-tick'})||0,l=check({type:'party-location'})||'',a=check({type:'party-area'})||'',P=storage.custP;const X=check({type:'action-text'})||[],t=String([].concat(X).pop()||'').toLowerCase();if(P&&tk-P[2]===1&&l&&(l!==P[0]||a!==P[1])&&storage.custGo!==tk&&storage.custE!==tk&&!/police|precinct|prison|cell|court|detention|tartarus/i.test(l+' '+a)&&/\\b(go(es|ing)?|walk\\w*|head\\w*|travel\\w*|return\\w*|ride|train|bus|taxi|fly|drive|visit\\w*|leave)\\b/.test(t)){const tx=String(check({type:'story-text'})||'').slice(-5000).toLowerCase();if(P[0]==='Musutafu Station District'&&/police box|holding cell|\\bthe cell\\b|interview room/.test(tx))P[1]='Police Box';effects.push({type:'party-location',operator:'set',value:P[0]});if(P[1])effects.push({type:'party-area',operator:'set',value:P[1]});log('custody: header back to '+P[0]+' / '+P[1]);storage.custP=[P[0],P[1],tk];return;}storage.custP=[l,a,tk];})();",
+    "name": "Custody: stays put"
+  }
+}

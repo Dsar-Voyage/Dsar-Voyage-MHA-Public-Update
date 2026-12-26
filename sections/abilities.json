@@ -20737,10 +20737,10 @@
   },
   "Special Move Training": {
     "name": "Special Move Training",
-    "description": "The user tries to create a new Special Move: a use of their Quirk (or, with no Quirk, of their body, gear or fighting style) that they have drilled, had a teacher correct, or improvised under real pressure, aimed at one clear result. +10 on the attempt. On full success they learn it as a new Special Move, under the name the player gives it in their action; a failed or mixed attempt teaches nothing yet.New moves come at most every 6 turns: a success right after another new move is learned when that window opens. Cost: as the move attempted.",
+    "description": "The user tries to create a new Special Move: a use of their Quirk (or, with no Quirk, of their body, gear or fighting style) that they have drilled, had a teacher correct, or improvised under real pressure, aimed at one clear result. +10 on the attempt. On any successful roll (\"Pushed Through\" or better) they learn it as a new Special Move, under the name the player gives it in their action; a failed attempt teaches nothing yet. New moves come at most every 3 turns: a success right after another new move is learned when that window opens. Cost: as the move attempted.",
     "requirements": [],
     "bonus": 10,
-    "cooldown": 6
+    "cooldown": 3
   },
   "Tailwind Burst": {
     "name": "Tailwind Burst",
@@ -28643,5 +28643,872 @@
     ],
     "bonus": 18,
     "cooldown": 6
+  },
+  "Pocket Pop": {
+    "requirements": [
+      {
+        "type": "trait",
+        "variable": "Arsenal Quirk",
+        "amount": 1
+      },
+      {
+        "type": "skill",
+        "variable": "Quirk Output",
+        "amount": 1
+      }
+    ],
+    "bonus": 5,
+    "cooldown": 0,
+    "name": "Pocket Pop",
+    "description": "The user flicks a miniature at a target within five meters and lets it spring back to true size on contact: a crate, a tire, a steel drum. It deals bludgeoning damage and shoves the target back a step. The piece takes a loud second to grow, so a target who sees it coming can try to dodge, and it lies there at full size afterward until touched again. Strain: light."
+  },
+  "Palm Orbit": {
+    "requirements": [
+      {
+        "type": "trait",
+        "variable": "Arsenal Quirk",
+        "amount": 1
+      },
+      {
+        "type": "skill",
+        "variable": "Quirk Control",
+        "amount": 1
+      }
+    ],
+    "bonus": 6,
+    "cooldown": 1,
+    "name": "Palm Orbit",
+    "description": "The user floats one shrunk shield, lid or plate around their hand and grows it in the path of an attack. It blocks one blow, blade or thrown object aimed at the user or someone within arm's reach, then drops to the ground. Gunfire and heavy Quirk attacks punch through anything thinner than steel. Strain: light."
+  },
+  "Riot Wall": {
+    "requirements": [
+      {
+        "type": "trait",
+        "variable": "Arsenal Quirk",
+        "amount": 1
+      },
+      {
+        "type": "skill",
+        "variable": "Quirk Control",
+        "amount": 12
+      },
+      {
+        "type": "characterLevel",
+        "amount": 4
+      }
+    ],
+    "bonus": 8,
+    "cooldown": 1,
+    "name": "Riot Wall",
+    "description": "The user tosses a line of miniature barricades that grow into a wall about four meters long and chest high. It gives cover to everyone behind it for the rest of the scene and slows anyone climbing over it; a strong charge or explosion knocks a section down. The user must have packed the barricades beforehand. Strain: moderate."
+  },
+  "Snare Drop": {
+    "requirements": [
+      {
+        "type": "trait",
+        "variable": "Arsenal Quirk",
+        "amount": 1
+      },
+      {
+        "type": "skill",
+        "variable": "Quirk Output",
+        "amount": 12
+      },
+      {
+        "type": "characterLevel",
+        "amount": 4
+      }
+    ],
+    "bonus": 8,
+    "cooldown": 1,
+    "name": "Snare Drop",
+    "description": "The user floats a shrunk cargo net or chain above a target within eight meters and lets it grow as it falls. The target is tangled and cannot move away until they break free with a hard effort or the end of their next turn; very strong or bladed enemies tear out at once. It deals no damage. Strain: moderate."
+  },
+  "Toolbelt Relay": {
+    "requirements": [
+      {
+        "type": "trait",
+        "variable": "Arsenal Quirk",
+        "amount": 1
+      },
+      {
+        "type": "skill",
+        "variable": "Quirk Control",
+        "amount": 12
+      },
+      {
+        "type": "characterLevel",
+        "amount": 6
+      }
+    ],
+    "bonus": 10,
+    "cooldown": 2,
+    "name": "Toolbelt Relay",
+    "description": "The user sends one miniature through the air to an ally they can see within fifteen meters and grows it in their hands: a fire extinguisher, a rope, a medical kit, a spare support item. The ally can use it at once. It must be something the user really carries, and only one piece flies at a time. Strain: moderate."
+  },
+  "Armory Ring": {
+    "requirements": [
+      {
+        "type": "trait",
+        "variable": "Arsenal Quirk",
+        "amount": 1
+      },
+      {
+        "type": "skill",
+        "variable": "Quirk Control",
+        "amount": 18
+      },
+      {
+        "type": "characterLevel",
+        "amount": 8
+      }
+    ],
+    "bonus": 10,
+    "cooldown": 2,
+    "name": "Armory Ring",
+    "description": "For the rest of the scene the user keeps up to six miniatures circling them, ready to grow. Once each turn one piece can add a swing or a jab to the user's own attack for bludgeoning damage, and drawing gear takes no time. A hard hit on the user scatters the ring and ends it. Strain: moderate."
+  },
+  "Curbside Delivery": {
+    "requirements": [
+      {
+        "type": "trait",
+        "variable": "Arsenal Quirk",
+        "amount": 1
+      },
+      {
+        "type": "skill",
+        "variable": "Quirk Output",
+        "amount": 28
+      },
+      {
+        "type": "characterLevel",
+        "amount": 12
+      }
+    ],
+    "bonus": 12,
+    "cooldown": 3,
+    "name": "Curbside Delivery",
+    "description": "The user throws a shrunk car or small van, packed beforehand, and lets it grow in the air above a spot within ten meters. Everyone under it takes heavy bludgeoning damage unless they get clear in the second it takes to grow; it then stays as cover. One vehicle of up to about 1,500 kg can be carried this way, and never near bystanders without endangering them. Strain: heavy."
+  },
+  "Shelter Kit": {
+    "requirements": [
+      {
+        "type": "trait",
+        "variable": "Arsenal Quirk",
+        "amount": 1
+      },
+      {
+        "type": "skill",
+        "variable": "Quirk Control",
+        "amount": 28
+      },
+      {
+        "type": "characterLevel",
+        "amount": 12
+      }
+    ],
+    "bonus": 12,
+    "cooldown": 3,
+    "name": "Shelter Kit",
+    "description": "The user scatters steel props, tarps, stretchers and lamps that grow into a braced shelter for up to ten people within a minute. It holds back falling rubble and rain for the rest of the scene and gives medics a clean place to work. It will not carry a whole collapsing building, and the kit must have been packed. Strain: heavy."
+  },
+  "Quick Draw Swap": {
+    "requirements": [
+      {
+        "type": "trait",
+        "variable": "Arsenal Quirk",
+        "amount": 1
+      },
+      {
+        "type": "skill",
+        "variable": "Quirk Control",
+        "amount": 32
+      },
+      {
+        "type": "characterLevel",
+        "amount": 16
+      }
+    ],
+    "bonus": 12,
+    "cooldown": 3,
+    "name": "Quick Draw Swap",
+    "description": "The user touches an object of up to 200 kg in the same instant it is used against them or stands in their way, such as a thrown desk, a locked steel door off its hinges or a dropped weapon, and shrinks it into their palm. It joins their miniatures until released. Nothing living, held or fixed in place can be taken. Strain: heavy."
+  },
+  "Staggered Payload": {
+    "requirements": [
+      {
+        "type": "trait",
+        "variable": "Arsenal Quirk",
+        "amount": 1
+      },
+      {
+        "type": "skill",
+        "variable": "Quirk Output",
+        "amount": 12
+      },
+      {
+        "type": "characterLevel",
+        "amount": 20
+      }
+    ],
+    "bonus": 12,
+    "cooldown": 3,
+    "name": "Staggered Payload",
+    "description": "The user sends four miniatures at up to four targets within ten meters and grows them one after another, so each dodge leads into the next. Each target takes heavy bludgeoning damage, or is only knocked off their feet if the user holds back. The gear lies scattered and must be touched to be packed again. Strain: heavy."
+  },
+  "Full Inventory": {
+    "requirements": [
+      {
+        "type": "trait",
+        "variable": "Arsenal Quirk",
+        "amount": 1
+      },
+      {
+        "type": "trait",
+        "variable": "Quirk Breakthrough",
+        "amount": 1
+      },
+      {
+        "type": "skill",
+        "variable": "Quirk Control",
+        "amount": 10
+      },
+      {
+        "type": "characterLevel",
+        "amount": 20
+      }
+    ],
+    "bonus": 13,
+    "cooldown": 6,
+    "name": "Full Inventory",
+    "description": "The user's signature move: every miniature they carry rises at once, spreads around one target or a small group within fifteen meters and grows inward together. Each enemy takes massive bludgeoning damage and is pinned under the gear until the end of their next turn. Afterward the user has nothing packed and cannot use the Quirk until the end of their next turn. Strain: severe."
+  },
+  "Depot Unfolded": {
+    "requirements": [
+      {
+        "type": "trait",
+        "variable": "Arsenal Quirk",
+        "amount": 1
+      },
+      {
+        "type": "trait",
+        "variable": "Quirk Awakening",
+        "amount": 1
+      },
+      {
+        "type": "skill",
+        "variable": "Quirk Output",
+        "amount": 35
+      }
+    ],
+    "bonus": 14,
+    "cooldown": 4,
+    "name": "Depot Unfolded",
+    "description": "For the rest of the scene the user can shrink and steer up to twenty packed pieces across an area the size of a schoolyard, each up to 3,000 kg at true size. On any turn they can raise cover for an ally, drop a heavy piece on one enemy for heavy bludgeoning damage, or clear a wrecked vehicle from a road. The rule stands: nothing living, nothing in someone else's hands. Strain: severe."
+  },
+  "Field Headquarters": {
+    "requirements": [
+      {
+        "type": "trait",
+        "variable": "Arsenal Quirk",
+        "amount": 1
+      },
+      {
+        "type": "trait",
+        "variable": "Quirk Awakening",
+        "amount": 1
+      },
+      {
+        "type": "skill",
+        "variable": "Quirk Analysis",
+        "amount": 45
+      },
+      {
+        "type": "characterLevel",
+        "amount": 30
+      }
+    ],
+    "bonus": 18,
+    "cooldown": 6,
+    "name": "Field Headquarters",
+    "description": "The user unpacks a prepared base in one breath: walls, lights, stretchers, ladders and a watch post filling a plot of about twenty meters. For the rest of the scene allies inside have solid cover and any tool the user packed, and each turn the user can move one wall or drop one heavy piece on an enemy at the edge for heavy bludgeoning damage. It takes days to pack again once lost. Strain: severe."
+  },
+  "Pawn Advance": {
+    "requirements": [
+      {
+        "type": "trait",
+        "variable": "Checkmate Quirk",
+        "amount": 1
+      },
+      {
+        "type": "skill",
+        "variable": "Quirk Output",
+        "amount": 1
+      }
+    ],
+    "bonus": 5,
+    "cooldown": 0,
+    "name": "Pawn Advance",
+    "description": "The user slides one marked object through the air in a straight line at a target within eight meters: a brick, a trash can lid, a street sign. It deals bludgeoning damage and stops where it hits. It moves no faster than a thrown ball and cannot turn on the way, so an alert target can sidestep it. Strain: light."
+  },
+  "Pin": {
+    "requirements": [
+      {
+        "type": "trait",
+        "variable": "Checkmate Quirk",
+        "amount": 1
+      },
+      {
+        "type": "skill",
+        "variable": "Quirk Control",
+        "amount": 1
+      }
+    ],
+    "bonus": 6,
+    "cooldown": 1,
+    "name": "Pin",
+    "description": "The user locks one marked object in the air in front of an attack or a step. It stops one punch, thrown object or charge from that direction, or trips a running target who fails to notice it. A blow of more than about 300 kg knocks the piece loose, and it guards one side only. Strain: light."
+  },
+  "Stairway of Ranks": {
+    "requirements": [
+      {
+        "type": "trait",
+        "variable": "Checkmate Quirk",
+        "amount": 1
+      },
+      {
+        "type": "skill",
+        "variable": "Quirk Control",
+        "amount": 12
+      },
+      {
+        "type": "characterLevel",
+        "amount": 4
+      }
+    ],
+    "bonus": 8,
+    "cooldown": 1,
+    "name": "Stairway of Ranks",
+    "description": "The user sends marked objects up one after another and locks each one as a step, making a stair up to three floors high. Allies and rescued people can climb it for the rest of the scene, one person on each step. It needs flat objects such as books, trays or signs, and a hard hit can knock out a step. Strain: moderate."
+  },
+  "Rook's Wall": {
+    "requirements": [
+      {
+        "type": "trait",
+        "variable": "Checkmate Quirk",
+        "amount": 1
+      },
+      {
+        "type": "skill",
+        "variable": "Quirk Output",
+        "amount": 12
+      },
+      {
+        "type": "characterLevel",
+        "amount": 4
+      }
+    ],
+    "bonus": 8,
+    "cooldown": 1,
+    "name": "Rook's Wall",
+    "description": "The user lines up marked objects and locks them edge to edge into a wall about three meters wide. It gives full cover from fists, blades and thrown objects until the end of the user's next turn, and half cover from bullets. It stands or falls with its pieces: flimsy ones leave gaps. Strain: moderate."
+  },
+  "Fork": {
+    "requirements": [
+      {
+        "type": "trait",
+        "variable": "Checkmate Quirk",
+        "amount": 1
+      },
+      {
+        "type": "skill",
+        "variable": "Quirk Control",
+        "amount": 12
+      },
+      {
+        "type": "characterLevel",
+        "amount": 6
+      }
+    ],
+    "bonus": 10,
+    "cooldown": 2,
+    "name": "Fork",
+    "description": "The user slides two marked objects at two targets within ten meters, or at one target from two sides. Each hit deals bludgeoning damage, and a target attacked from both sides has only one direction left to dodge, which gives the next ally attacking them the advantage. Both pieces must already be marked. Strain: moderate."
+  },
+  "Castling": {
+    "requirements": [
+      {
+        "type": "trait",
+        "variable": "Checkmate Quirk",
+        "amount": 1
+      },
+      {
+        "type": "skill",
+        "variable": "Quirk Control",
+        "amount": 18
+      },
+      {
+        "type": "characterLevel",
+        "amount": 8
+      }
+    ],
+    "bonus": 10,
+    "cooldown": 2,
+    "name": "Castling",
+    "description": "The user locks a sturdy marked object under their own feet and another under an ally within eight meters, then slides the two past each other so they trade places. It takes either of them out of an attack or off a falling floor. Each piece carries one adult, and both must agree to go. Strain: moderate."
+  },
+  "Closed File": {
+    "requirements": [
+      {
+        "type": "trait",
+        "variable": "Checkmate Quirk",
+        "amount": 1
+      },
+      {
+        "type": "skill",
+        "variable": "Quirk Output",
+        "amount": 28
+      },
+      {
+        "type": "characterLevel",
+        "amount": 12
+      }
+    ],
+    "bonus": 12,
+    "cooldown": 3,
+    "name": "Closed File",
+    "description": "The user slides marked objects around one target within ten meters and locks them against shoulders, knees and back like the bars of a cage. The target is held in place until the end of their next turn, or until they break out with a very hard effort; those with great strength or the power to destroy objects break out faster. It deals no damage. Strain: heavy."
+  },
+  "Bridgehead": {
+    "requirements": [
+      {
+        "type": "trait",
+        "variable": "Checkmate Quirk",
+        "amount": 1
+      },
+      {
+        "type": "skill",
+        "variable": "Quirk Control",
+        "amount": 28
+      },
+      {
+        "type": "characterLevel",
+        "amount": 12
+      }
+    ],
+    "bonus": 12,
+    "cooldown": 3,
+    "name": "Bridgehead",
+    "description": "The user locks marked beams, doors and road plates across a gap of up to fifteen meters and holds them there for the rest of the scene. Ten people at a time can cross, or a cracked ceiling of the same size stays up while others work. The user can hold no other lock while the bridge stands. Strain: heavy."
+  },
+  "Discovered Attack": {
+    "requirements": [
+      {
+        "type": "trait",
+        "variable": "Checkmate Quirk",
+        "amount": 1
+      },
+      {
+        "type": "skill",
+        "variable": "Quirk Control",
+        "amount": 32
+      },
+      {
+        "type": "characterLevel",
+        "amount": 16
+      }
+    ],
+    "bonus": 12,
+    "cooldown": 3,
+    "name": "Discovered Attack",
+    "description": "The user releases a locked object at the exact moment something stands behind, under or in front of it. A piece hung there earlier drops or shoots forward from up to twenty meters away and deals heavy bludgeoning damage to a target who had stopped watching it. It works only with a piece locked at least one turn before. Strain: heavy."
+  },
+  "Queen's Sweep": {
+    "requirements": [
+      {
+        "type": "trait",
+        "variable": "Checkmate Quirk",
+        "amount": 1
+      },
+      {
+        "type": "skill",
+        "variable": "Quirk Output",
+        "amount": 12
+      },
+      {
+        "type": "characterLevel",
+        "amount": 20
+      }
+    ],
+    "bonus": 12,
+    "cooldown": 3,
+    "name": "Queen's Sweep",
+    "description": "The user drives one heavy marked object of up to 150 kg around them in a wide circle and locks it dead at the end. Every enemy within six meters takes heavy bludgeoning damage, or is pushed back unhurt if the user holds back. Allies in the circle are in just as much danger, so they must stand clear. Strain: heavy."
+  },
+  "Checkmate": {
+    "requirements": [
+      {
+        "type": "trait",
+        "variable": "Checkmate Quirk",
+        "amount": 1
+      },
+      {
+        "type": "trait",
+        "variable": "Quirk Breakthrough",
+        "amount": 1
+      },
+      {
+        "type": "skill",
+        "variable": "Quirk Control",
+        "amount": 10
+      },
+      {
+        "type": "characterLevel",
+        "amount": 20
+      }
+    ],
+    "bonus": 13,
+    "cooldown": 6,
+    "name": "Checkmate",
+    "description": "The user's signature move: every marked piece on the field slides at once, closing off each way out around one enemy within fifteen meters, and the last one strikes. The enemy takes massive bludgeoning damage and is locked in place until the end of their next turn. It needs at least four marked pieces; afterward all marks are gone and the Quirk rests until the end of the user's next turn. Strain: severe."
+  },
+  "Grandmaster's Board": {
+    "requirements": [
+      {
+        "type": "trait",
+        "variable": "Checkmate Quirk",
+        "amount": 1
+      },
+      {
+        "type": "trait",
+        "variable": "Quirk Awakening",
+        "amount": 1
+      },
+      {
+        "type": "skill",
+        "variable": "Quirk Output",
+        "amount": 35
+      }
+    ],
+    "bonus": 14,
+    "cooldown": 4,
+    "name": "Grandmaster's Board",
+    "description": "For the rest of the scene the user commands up to sixteen marked objects of 200 kg each within forty meters, and each lock holds about three tons. On any turn they can raise cover or a stair for an ally, bar a doorway, or strike one enemy for heavy bludgeoning damage. Every piece still has to be touched first, and people can never be moved. Strain: severe."
+  },
+  "Zugzwang": {
+    "requirements": [
+      {
+        "type": "trait",
+        "variable": "Checkmate Quirk",
+        "amount": 1
+      },
+      {
+        "type": "trait",
+        "variable": "Quirk Awakening",
+        "amount": 1
+      },
+      {
+        "type": "skill",
+        "variable": "Quirk Analysis",
+        "amount": 45
+      },
+      {
+        "type": "characterLevel",
+        "amount": 30
+      }
+    ],
+    "bonus": 18,
+    "cooldown": 6,
+    "name": "Zugzwang",
+    "description": "The user reads the field and locks pieces along every line one group of enemies could take within twenty meters. For the rest of the scene each of those enemies who moves away from their spot takes heavy bludgeoning damage from a waiting piece and is stopped there, and those who hold still are left unharmed. Attacks from range still work, and breaking a piece opens its line. Strain: severe."
+  },
+  "Puff Shot": {
+    "requirements": [
+      {
+        "type": "trait",
+        "variable": "Cloud Quirk",
+        "amount": 1
+      },
+      {
+        "type": "skill",
+        "variable": "Quirk Output",
+        "amount": 1
+      }
+    ],
+    "bonus": 5,
+    "cooldown": 0,
+    "name": "Puff Shot",
+    "description": "The user throws a fist-sized knot of packed cloud at a target within ten meters. It bursts on contact, deals light bludgeoning damage and covers the target's face, so their next attack is harder to land. Goggles, a visor or a strong gust clears it at once. Strain: light."
+  },
+  "Nimbus Ride": {
+    "requirements": [
+      {
+        "type": "trait",
+        "variable": "Cloud Quirk",
+        "amount": 1
+      },
+      {
+        "type": "skill",
+        "variable": "Quirk Control",
+        "amount": 1
+      }
+    ],
+    "bonus": 6,
+    "cooldown": 1,
+    "name": "Nimbus Ride",
+    "description": "The user steps onto a cloud and rides it for up to a minute, no faster than a bicycle and no higher than a second floor. It crosses gaps, water and rubble, and lets the user get clear of one attack at ground level. A heavy blow or strong wind bursts it and drops the rider. Strain: light."
+  },
+  "Fog Bank": {
+    "requirements": [
+      {
+        "type": "trait",
+        "variable": "Cloud Quirk",
+        "amount": 1
+      },
+      {
+        "type": "skill",
+        "variable": "Quirk Control",
+        "amount": 12
+      },
+      {
+        "type": "characterLevel",
+        "amount": 4
+      }
+    ],
+    "bonus": 8,
+    "cooldown": 1,
+    "name": "Fog Bank",
+    "description": "The user lets a cloud loose as thick fog over a space about ten meters across until the end of their next turn. Nobody inside can see past arm's reach, which hides allies, breaks aim and hampers any Quirk that needs a clear look at its target. The user is as blind in it as everyone else, and wind thins it quickly. Strain: moderate."
+  },
+  "Cloudbreak Cushion": {
+    "requirements": [
+      {
+        "type": "trait",
+        "variable": "Cloud Quirk",
+        "amount": 1
+      },
+      {
+        "type": "skill",
+        "variable": "Quirk Output",
+        "amount": 12
+      },
+      {
+        "type": "characterLevel",
+        "amount": 4
+      }
+    ],
+    "bonus": 8,
+    "cooldown": 1,
+    "name": "Cloudbreak Cushion",
+    "description": "The user throws a wide bed of cloud under someone falling or thrown within fifteen meters. Up to three people land without injury from as high as a five-story building, and a charging enemy who runs into it is stopped for a moment. It bursts after one use. Strain: moderate."
+  },
+  "Pocket of Sky": {
+    "requirements": [
+      {
+        "type": "trait",
+        "variable": "Cloud Quirk",
+        "amount": 1
+      },
+      {
+        "type": "skill",
+        "variable": "Quirk Control",
+        "amount": 12
+      },
+      {
+        "type": "characterLevel",
+        "amount": 6
+      }
+    ],
+    "bonus": 10,
+    "cooldown": 2,
+    "name": "Pocket of Sky",
+    "description": "The user folds a small cloud around gear and keeps it floating at their shoulder for the rest of the scene. It holds up to 10 kg, such as rope, a medical kit or a spare costume part, and hands any piece over at once. Nothing living fits inside, and a burst cloud drops everything. Strain: moderate."
+  },
+  "Cumulus Sling": {
+    "requirements": [
+      {
+        "type": "trait",
+        "variable": "Cloud Quirk",
+        "amount": 1
+      },
+      {
+        "type": "skill",
+        "variable": "Quirk Control",
+        "amount": 18
+      },
+      {
+        "type": "characterLevel",
+        "amount": 8
+      }
+    ],
+    "bonus": 10,
+    "cooldown": 2,
+    "name": "Cumulus Sling",
+    "description": "The user wraps a cloud around one target within ten meters and swings them off their feet. The target takes bludgeoning damage from the landing and lies prone, or is only set down gently if the user wishes. Heavy enemies of more than about 200 kg do not budge, and a hot or bladed body tears the cloud. Strain: moderate."
+  },
+  "Thunderhead Press": {
+    "requirements": [
+      {
+        "type": "trait",
+        "variable": "Cloud Quirk",
+        "amount": 1
+      },
+      {
+        "type": "skill",
+        "variable": "Quirk Output",
+        "amount": 28
+      },
+      {
+        "type": "characterLevel",
+        "amount": 12
+      }
+    ],
+    "bonus": 12,
+    "cooldown": 3,
+    "name": "Thunderhead Press",
+    "description": "The user packs a cloud until it is dense and gray and brings it down on everyone in a circle five meters across. Each target takes heavy bludgeoning damage and is pressed to the ground until the end of their next turn, unless they force their way up with a hard effort. No lightning comes from it. Strain: heavy."
+  },
+  "Cloud Convoy": {
+    "requirements": [
+      {
+        "type": "trait",
+        "variable": "Cloud Quirk",
+        "amount": 1
+      },
+      {
+        "type": "skill",
+        "variable": "Quirk Control",
+        "amount": 28
+      },
+      {
+        "type": "characterLevel",
+        "amount": 12
+      }
+    ],
+    "bonus": 12,
+    "cooldown": 3,
+    "name": "Cloud Convoy",
+    "description": "The user makes up to four clouds that carry one adult each and follow the leading one for the rest of the scene. They bring the injured out of a building or a team across a river at bicycle speed. The user must keep all of them in sight, and a hit on one bursts only that one. Strain: heavy."
+  },
+  "Muffled Room": {
+    "requirements": [
+      {
+        "type": "trait",
+        "variable": "Cloud Quirk",
+        "amount": 1
+      },
+      {
+        "type": "skill",
+        "variable": "Quirk Control",
+        "amount": 32
+      },
+      {
+        "type": "characterLevel",
+        "amount": 16
+      }
+    ],
+    "bonus": 12,
+    "cooldown": 3,
+    "name": "Muffled Room",
+    "description": "The user lines a room or street corner with thick cloud for the rest of the scene. Footsteps and voices inside cannot be heard outside, falling debris is slowed, and an explosion or loud Quirk loses about half its force. The cloud holds no weight like this, and fire burns through it in moments. Strain: heavy."
+  },
+  "Squall Line": {
+    "requirements": [
+      {
+        "type": "trait",
+        "variable": "Cloud Quirk",
+        "amount": 1
+      },
+      {
+        "type": "skill",
+        "variable": "Quirk Output",
+        "amount": 12
+      },
+      {
+        "type": "characterLevel",
+        "amount": 20
+      }
+    ],
+    "bonus": 12,
+    "cooldown": 3,
+    "name": "Squall Line",
+    "description": "The user drives a rolling wall of packed cloud ten meters wide straight ahead for fifteen meters. Every enemy in the way takes heavy bludgeoning damage and is swept back, or is only pushed back unhurt if the user holds back. It breaks on solid walls and cannot turn. Strain: heavy."
+  },
+  "Cloud Nine": {
+    "requirements": [
+      {
+        "type": "trait",
+        "variable": "Cloud Quirk",
+        "amount": 1
+      },
+      {
+        "type": "trait",
+        "variable": "Quirk Breakthrough",
+        "amount": 1
+      },
+      {
+        "type": "skill",
+        "variable": "Quirk Control",
+        "amount": 10
+      },
+      {
+        "type": "characterLevel",
+        "amount": 20
+      }
+    ],
+    "bonus": 13,
+    "cooldown": 6,
+    "name": "Cloud Nine",
+    "description": "The user's signature move: nine small clouds rise around one enemy within twenty meters and the user leaps from one to the next, striking from every side before the last cloud slams down. The enemy takes massive bludgeoning damage and loses sight of the user until the end of their next turn. Afterward the user is out of breath and cannot use the Quirk until the end of their next turn. Strain: severe."
+  },
+  "Overcast": {
+    "requirements": [
+      {
+        "type": "trait",
+        "variable": "Cloud Quirk",
+        "amount": 1
+      },
+      {
+        "type": "trait",
+        "variable": "Quirk Awakening",
+        "amount": 1
+      },
+      {
+        "type": "skill",
+        "variable": "Quirk Output",
+        "amount": 35
+      }
+    ],
+    "bonus": 14,
+    "cooldown": 4,
+    "name": "Overcast",
+    "description": "For the rest of the scene the user fills a space the size of a city block with clouds under their control. On any turn they can lift an ally onto a platform, catch someone falling, hide a street in fog or slam one enemy for heavy bludgeoning damage. Strong wind Quirks tear holes in it, and people without a cloud under them see little. Strain: severe."
+  },
+  "Silver Lining": {
+    "requirements": [
+      {
+        "type": "trait",
+        "variable": "Cloud Quirk",
+        "amount": 1
+      },
+      {
+        "type": "trait",
+        "variable": "Quirk Awakening",
+        "amount": 1
+      },
+      {
+        "type": "skill",
+        "variable": "Quirk Analysis",
+        "amount": 45
+      },
+      {
+        "type": "characterLevel",
+        "amount": 30
+      }
+    ],
+    "bonus": 18,
+    "cooldown": 6,
+    "name": "Silver Lining",
+    "description": "The user sends a layer of soft cloud through a disaster area up to a hundred meters across. For the rest of the scene they feel by touch where each person in it stands or lies, falling debris there does no more than light harm, and each turn the user can carry two people to safety or wrap one enemy so they cannot move until the end of their next turn. Great heat burns the layer away. Strain: severe."
   }
 }

@@ -1,0 +1,25 @@
+{
+  "One For All: his teacher knows him": {
+    "recurring": true,
+    "conditions": [
+      {
+        "type": "player-traits",
+        "operator": "contains",
+        "value": "One For All Quirk"
+      },
+      {
+        "type": "action-text",
+        "operator": "regex",
+        "value": "[\\s\\S]*"
+      }
+    ],
+    "script": "",
+    "effects": [
+      {
+        "type": "story",
+        "instruction": "Narrator only, One For All story: the thin blond man Toshinori Yagi IS All Might, and the player character is the successor he chose, trained for ten months and passed One For All to, so they know each other well, secret included. He is never a stranger to them and never needs reminding who they are. When nobody else can hear, he drops the cover story at once and says I, me and my about All Might, his fights and his time limit, never he, him or \"All Might\" as if that were another man. When others can hear, both keep the cover: he is polite and vague, but greets them by name as a student he knows. The time limit comes from his old wound, not from One For All."
+      }
+    ],
+    "name": "One For All: his teacher knows him"
+  }
+}

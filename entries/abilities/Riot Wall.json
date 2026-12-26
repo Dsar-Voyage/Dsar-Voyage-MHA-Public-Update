@@ -1,0 +1,24 @@
+{
+  "Riot Wall": {
+    "requirements": [
+      {
+        "type": "trait",
+        "variable": "Arsenal Quirk",
+        "amount": 1
+      },
+      {
+        "type": "skill",
+        "variable": "Quirk Control",
+        "amount": 12
+      },
+      {
+        "type": "characterLevel",
+        "amount": 4
+      }
+    ],
+    "bonus": 8,
+    "cooldown": 1,
+    "name": "Riot Wall",
+    "description": "The user tosses a line of miniature barricades that grow into a wall about four meters long and chest high. It gives cover to everyone behind it for the rest of the scene and slows anyone climbing over it; a strong charge or explosion knocks a section down. The user must have packed the barricades beforehand. Strain: moderate."
+  }
+}

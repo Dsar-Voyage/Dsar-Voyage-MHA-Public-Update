@@ -1,0 +1,20 @@
+{
+  "Pawn Advance": {
+    "requirements": [
+      {
+        "type": "trait",
+        "variable": "Checkmate Quirk",
+        "amount": 1
+      },
+      {
+        "type": "skill",
+        "variable": "Quirk Output",
+        "amount": 1
+      }
+    ],
+    "bonus": 5,
+    "cooldown": 0,
+    "name": "Pawn Advance",
+    "description": "The user slides one marked object through the air in a straight line at a target within eight meters: a brick, a trash can lid, a street sign. It deals bludgeoning damage and stops where it hits. It moves no faster than a thrown ball and cannot turn on the way, so an alert target can sidestep it. Strain: light."
+  }
+}

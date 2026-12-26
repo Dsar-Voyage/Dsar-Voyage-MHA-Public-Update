@@ -1,0 +1,45 @@
+{
+  "Custody: taken": {
+    "conditions": [
+      {
+        "type": "read-boolean",
+        "key": "villainPath",
+        "operator": "equals",
+        "value": true
+      },
+      {
+        "type": "read-boolean",
+        "key": "inCustody",
+        "operator": "equals",
+        "value": false
+      },
+      {
+        "type": "read-boolean",
+        "key": "custFree",
+        "operator": "equals",
+        "value": false
+      },
+      {
+        "type": "story",
+        "query": "At the end of this scene police or heroes have the player character in their hands: arrested, cuffed, tied up or restrained, led to a police car or van, or locked up, and they have not let go and the player character has not got away"
+      }
+    ],
+    "effects": [
+      {
+        "type": "write-boolean",
+        "key": "inCustody",
+        "operator": "set",
+        "value": true
+      },
+      {
+        "type": "write-boolean",
+        "key": "custDue",
+        "operator": "set",
+        "value": false
+      }
+    ],
+    "recurring": true,
+    "script": "",
+    "name": "Custody: taken"
+  }
+}

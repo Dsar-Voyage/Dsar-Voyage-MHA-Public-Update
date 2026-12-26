@@ -1,0 +1,53 @@
+{
+  "Custody: escape works": {
+    "recurring": true,
+    "conditions": [
+      {
+        "type": "read-boolean",
+        "key": "inCustody",
+        "operator": "equals",
+        "value": true
+      },
+      {
+        "type": "action-text",
+        "operator": "regex",
+        "value": "\\b(escap|break [oflt]|blast|melt|smash|fight|sprint|twist|throw|burn|run [ofa])"
+      },
+      {
+        "type": "action-text",
+        "operator": "regex",
+        "value": "^(?![\\s\\S]*\\b([Aa]sk|[Bb]eg|[Pp]lead))"
+      },
+      {
+        "type": "action-success-level",
+        "operator": "greaterThanOrEqual",
+        "value": "Pushed Through"
+      }
+    ],
+    "effects": [
+      {
+        "type": "write-boolean",
+        "key": "inCustody",
+        "operator": "set",
+        "value": false
+      },
+      {
+        "type": "write-boolean",
+        "key": "custFree",
+        "operator": "set",
+        "value": true
+      },
+      {
+        "type": "story",
+        "instruction": "First rule this turn, narrator only: the escape roll SUCCEEDED, so the escape has worked and this is settled. By the end of this turn the player character is out of the cuffs, out of the building and clear of every officer and hero there: free, hunted, with a real head start. Cuffs, doors and locks give way. Nobody catches, tackles, pins or cuffs them again this turn. A narrow success may cost a bruise, noise or something left behind, never their freedom."
+      },
+      {
+        "type": "write-boolean",
+        "key": "custDue",
+        "operator": "set",
+        "value": false
+      }
+    ],
+    "name": "Custody: escape works"
+  }
+}

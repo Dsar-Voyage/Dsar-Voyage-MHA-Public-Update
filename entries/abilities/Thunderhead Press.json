@@ -1,0 +1,24 @@
+{
+  "Thunderhead Press": {
+    "requirements": [
+      {
+        "type": "trait",
+        "variable": "Cloud Quirk",
+        "amount": 1
+      },
+      {
+        "type": "skill",
+        "variable": "Quirk Output",
+        "amount": 28
+      },
+      {
+        "type": "characterLevel",
+        "amount": 12
+      }
+    ],
+    "bonus": 12,
+    "cooldown": 3,
+    "name": "Thunderhead Press",
+    "description": "The user packs a cloud until it is dense and gray and brings it down on everyone in a circle five meters across. Each target takes heavy bludgeoning damage and is pressed to the ground until the end of their next turn, unless they force their way up with a hard effort. No lightning comes from it. Strain: heavy."
+  }
+}

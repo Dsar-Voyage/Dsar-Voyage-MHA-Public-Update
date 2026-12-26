@@ -1,0 +1,17 @@
+{
+  "Combat: turning point lines": {
+    "recurring": true,
+    "phase": "state",
+    "conditions": [
+      {
+        "type": "read-number",
+        "key": "currentDay",
+        "operator": "greaterThanOrEqual",
+        "value": 1
+      }
+    ],
+    "effects": [],
+    "script": "if(storage.tpNv===1){skip=true;}else{storage.tpN={\"s\": [\"{n} is pressed: they stop testing and commit to their best move from their own record, the cost showing on their body; in a school bout they fight for the objective, never to maim.\", \"{n} goes Plus Ultra: a visible change of plan and one all-out push past their limit, as their record's Under Pressure line says, the drawback showing at once; in an exercise the teacher watches for the stop.\", \"{n} is down and out of this fight: show the moment they drop. No second wind; in an exercise the teacher calls it and medics take them.\"], \"p\": [\"{n} stops holding back: one decisive professional answer with their own Quirk, the pro they are; against students they end the exercise instead of hurting anyone.\", \"{n} puts people first: shields civilians or students, calls for backup or moves to better ground, as their record's Under Pressure line says.\", \"{n} is down and out of this fight: show what that costs the people watching; nobody takes their place unless already on the page.\"], \"v\": [\"{n} fights dirty: terrain, a feint, a hostage or an ally, only with powers their record lists.\", \"{n} changes the plan in front of everyone, as their record's Under Pressure line says: a retreat through smoke, a hostage, or one desperate all-out attack that costs them. No new power, healing or second phase.\", \"{n} is down: show the fall, then the silence. Out of the fight, but free until someone restrains them (Capture).\"], \"n\": [\"{n} feels nothing and keeps coming; only abilities on its record change how it takes hits.\", \"{n} is battered but relentless; it stops only for a decisive blow or its handler's order.\", \"{n} is down and stays down unless its record lets it regenerate.\"], \"t\": [\"{n}'s nerve cracks the way their personality says, not like the last one who broke: a step back, a shout for help, a bargain, a wild swing or a glance at the exit.\", \"{n} runs, grabs a hostage or a bag on the way, drops the weapon or surrenders, unless cornered; never the same exit as the last one.\", \"{n} is down and out of the fight; they stay a threat until restrained (Capture).\"], \"c\": [\"{n} starts to fail: it cracks, flickers or slows, and still follows its maker's last order without fear.\", \"{n} is breaking apart: one last order-driven move, then it falls back or its maker dismisses it.\", \"{n} crumbles or dissolves: it was never a person and leaves no body.\"]};storage.tpNv=1;}",
+    "name": "Combat: turning point lines"
+  }
+}

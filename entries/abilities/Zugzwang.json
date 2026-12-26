@@ -1,0 +1,29 @@
+{
+  "Zugzwang": {
+    "requirements": [
+      {
+        "type": "trait",
+        "variable": "Checkmate Quirk",
+        "amount": 1
+      },
+      {
+        "type": "trait",
+        "variable": "Quirk Awakening",
+        "amount": 1
+      },
+      {
+        "type": "skill",
+        "variable": "Quirk Analysis",
+        "amount": 45
+      },
+      {
+        "type": "characterLevel",
+        "amount": 30
+      }
+    ],
+    "bonus": 18,
+    "cooldown": 6,
+    "name": "Zugzwang",
+    "description": "The user reads the field and locks pieces along every line one group of enemies could take within twenty meters. For the rest of the scene each of those enemies who moves away from their spot takes heavy bludgeoning damage from a waiting piece and is stopped there, and those who hold still are left unharmed. Attacks from range still work, and breaking a piece opens its line. Strain: severe."
+  }
+}

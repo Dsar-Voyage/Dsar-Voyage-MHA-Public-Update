@@ -1,0 +1,24 @@
+{
+  "Queen's Sweep": {
+    "requirements": [
+      {
+        "type": "trait",
+        "variable": "Checkmate Quirk",
+        "amount": 1
+      },
+      {
+        "type": "skill",
+        "variable": "Quirk Output",
+        "amount": 12
+      },
+      {
+        "type": "characterLevel",
+        "amount": 20
+      }
+    ],
+    "bonus": 12,
+    "cooldown": 3,
+    "name": "Queen's Sweep",
+    "description": "The user drives one heavy marked object of up to 150 kg around them in a wide circle and locks it dead at the end. Every enemy within six meters takes heavy bludgeoning damage, or is pushed back unhurt if the user holds back. Allies in the circle are in just as much danger, so they must stand clear. Strain: heavy."
+  }
+}

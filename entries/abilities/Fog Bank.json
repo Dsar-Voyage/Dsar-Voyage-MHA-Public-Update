@@ -1,0 +1,24 @@
+{
+  "Fog Bank": {
+    "requirements": [
+      {
+        "type": "trait",
+        "variable": "Cloud Quirk",
+        "amount": 1
+      },
+      {
+        "type": "skill",
+        "variable": "Quirk Control",
+        "amount": 12
+      },
+      {
+        "type": "characterLevel",
+        "amount": 4
+      }
+    ],
+    "bonus": 8,
+    "cooldown": 1,
+    "name": "Fog Bank",
+    "description": "The user lets a cloud loose as thick fog over a space about ten meters across until the end of their next turn. Nobody inside can see past arm's reach, which hides allies, breaks aim and hampers any Quirk that needs a clear look at its target. The user is as blind in it as everyone else, and wind thins it quickly. Strain: moderate."
+  }
+}

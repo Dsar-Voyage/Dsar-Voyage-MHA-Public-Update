@@ -1,0 +1,29 @@
+{
+  "Cloud Nine": {
+    "requirements": [
+      {
+        "type": "trait",
+        "variable": "Cloud Quirk",
+        "amount": 1
+      },
+      {
+        "type": "trait",
+        "variable": "Quirk Breakthrough",
+        "amount": 1
+      },
+      {
+        "type": "skill",
+        "variable": "Quirk Control",
+        "amount": 10
+      },
+      {
+        "type": "characterLevel",
+        "amount": 20
+      }
+    ],
+    "bonus": 13,
+    "cooldown": 6,
+    "name": "Cloud Nine",
+    "description": "The user's signature move: nine small clouds rise around one enemy within twenty meters and the user leaps from one to the next, striking from every side before the last cloud slams down. The enemy takes massive bludgeoning damage and loses sight of the user until the end of their next turn. Afterward the user is out of breath and cannot use the Quirk until the end of their next turn. Strain: severe."
+  }
+}

@@ -19,6 +19,12 @@
         "npc": "anySceneNPC",
         "operator": "lessThanOrEqual",
         "value": 0
+      },
+      {
+        "type": "read-boolean",
+        "key": "villainPath",
+        "operator": "equals",
+        "value": false
       }
     ],
     "effects": [

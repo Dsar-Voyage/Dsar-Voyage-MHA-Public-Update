@@ -7,6 +7,12 @@
         "type": "action-text",
         "operator": "regex",
         "value": "\\b(go|head|walk|travel|ride|train|bus|fly|run|re(turn|port)|arriv|visit|driv|way to|take|bring)"
+      },
+      {
+        "type": "read-boolean",
+        "key": "inCustody",
+        "operator": "equals",
+        "value": false
       }
     ],
     "effects": [],

@@ -1,0 +1,25 @@
+{
+  "Depot Unfolded": {
+    "requirements": [
+      {
+        "type": "trait",
+        "variable": "Arsenal Quirk",
+        "amount": 1
+      },
+      {
+        "type": "trait",
+        "variable": "Quirk Awakening",
+        "amount": 1
+      },
+      {
+        "type": "skill",
+        "variable": "Quirk Output",
+        "amount": 35
+      }
+    ],
+    "bonus": 14,
+    "cooldown": 4,
+    "name": "Depot Unfolded",
+    "description": "For the rest of the scene the user can shrink and steer up to twenty packed pieces across an area the size of a schoolyard, each up to 3,000 kg at true size. On any turn they can raise cover for an ally, drop a heavy piece on one enemy for heavy bludgeoning damage, or clear a wrecked vehicle from a road. The rule stands: nothing living, nothing in someone else's hands. Strain: severe."
+  }
+}

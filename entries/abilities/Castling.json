@@ -1,0 +1,24 @@
+{
+  "Castling": {
+    "requirements": [
+      {
+        "type": "trait",
+        "variable": "Checkmate Quirk",
+        "amount": 1
+      },
+      {
+        "type": "skill",
+        "variable": "Quirk Control",
+        "amount": 18
+      },
+      {
+        "type": "characterLevel",
+        "amount": 8
+      }
+    ],
+    "bonus": 10,
+    "cooldown": 2,
+    "name": "Castling",
+    "description": "The user locks a sturdy marked object under their own feet and another under an ally within eight meters, then slides the two past each other so they trade places. It takes either of them out of an attack or off a falling floor. Each piece carries one adult, and both must agree to go. Strain: moderate."
+  }
+}

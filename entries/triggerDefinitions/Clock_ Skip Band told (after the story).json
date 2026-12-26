@@ -1,0 +1,16 @@
+{
+  "Clock: Skip Band told (after the story)": {
+    "recurring": true,
+    "phase": "state",
+    "conditions": [
+      {
+        "type": "game-tick",
+        "operator": "greaterThanOrEqual",
+        "value": 0
+      }
+    ],
+    "effects": [],
+    "script": "(function(){const F=storage.bdF,tk=check({type:'game-tick'})||0;if(!F||F[0]!==tk){skip=true;return;}const BN=['Early Morning','Mid Morning','Late Morning','Early Afternoon','Mid Afternoon','Late Afternoon','Early Evening','Late Evening','Night','Late Night'];const tx=String(check({type:'story-text'})||'').slice(-3500).toLowerCase();if(tx.indexOf(BN[F[1]].toLowerCase())>=0){skip=true;return;}storage.bdL=[tk,F[1],F[2]];log('band skip not told, lands next turn');})();",
+    "name": "Clock: Skip Band told (after the story)"
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "Pocket Pop": {
+    "requirements": [
+      {
+        "type": "trait",
+        "variable": "Arsenal Quirk",
+        "amount": 1
+      },
+      {
+        "type": "skill",
+        "variable": "Quirk Output",
+        "amount": 1
+      }
+    ],
+    "bonus": 5,
+    "cooldown": 0,
+    "name": "Pocket Pop",
+    "description": "The user flicks a miniature at a target within five meters and lets it spring back to true size on contact: a crate, a tire, a steel drum. It deals bludgeoning damage and shoves the target back a step. The piece takes a loud second to grow, so a target who sees it coming can try to dodge, and it lies there at full size afterward until touched again. Strain: light."
+  }
+}

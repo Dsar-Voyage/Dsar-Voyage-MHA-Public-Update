@@ -1,0 +1,22 @@
+{
+  "Clock: Skip lands (next turn)": {
+    "recurring": true,
+    "phase": "planning",
+    "conditions": [
+      {
+        "type": "read-number",
+        "key": "currentDay",
+        "operator": "greaterThanOrEqual",
+        "value": 29
+      },
+      {
+        "type": "action-text",
+        "operator": "regex",
+        "value": "[\\s\\S]*"
+      }
+    ],
+    "effects": [],
+    "script": "(function(){const tk=check({type:'game-tick'})||0;if(typeof storage.skLate!=='number'||tk-storage.skLate!==1){skip=true;return;}const d=check({type:'read-number',key:'currentDay'})||1,ML=[['March',31],['April',30],['May',31],['June',30],['July',31],['August',31],['September',30],['October',31],['November',30],['December',31],['January',31],['February',28]];let r=(d+29)%365,i=0;while(r>=ML[i][1]){r-=ML[i][1];i++;}const D=['Sunday','Monday','Tuesday','Wednesday','Thursday','Friday','Saturday'][(d-1)%7]+', '+ML[i][0]+' '+(r+1);effects.push({type:'story',instruction:'This skip goes through. The calendar has moved on: it is now '+D+', Early Morning, and the last scene ended days ago. Do not go back to it. Open with the words \"It is '+D+'.\", then play this morning and what the player does in it.'});log('late skip lands: day '+d);})();",
+    "name": "Clock: Skip lands (next turn)"
+  }
+}

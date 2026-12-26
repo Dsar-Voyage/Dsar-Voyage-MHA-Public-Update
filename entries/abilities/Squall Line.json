@@ -1,0 +1,24 @@
+{
+  "Squall Line": {
+    "requirements": [
+      {
+        "type": "trait",
+        "variable": "Cloud Quirk",
+        "amount": 1
+      },
+      {
+        "type": "skill",
+        "variable": "Quirk Output",
+        "amount": 12
+      },
+      {
+        "type": "characterLevel",
+        "amount": 20
+      }
+    ],
+    "bonus": 12,
+    "cooldown": 3,
+    "name": "Squall Line",
+    "description": "The user drives a rolling wall of packed cloud ten meters wide straight ahead for fifteen meters. Every enemy in the way takes heavy bludgeoning damage and is swept back, or is only pushed back unhurt if the user holds back. It breaks on solid walls and cannot turn. Strain: heavy."
+  }
+}

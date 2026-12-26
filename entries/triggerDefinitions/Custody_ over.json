@@ -1,0 +1,37 @@
+{
+  "Custody: over": {
+    "conditions": [
+      {
+        "type": "read-boolean",
+        "key": "inCustody",
+        "operator": "equals",
+        "value": true
+      },
+      {
+        "type": "story",
+        "query": "At the end of this scene the player character is no longer held by the police: they were released, or they escaped or were broken out and got clear"
+      }
+    ],
+    "effects": [
+      {
+        "type": "write-boolean",
+        "key": "inCustody",
+        "operator": "set",
+        "value": false
+      },
+      {
+        "type": "story",
+        "instruction": "Narrator only: the player character is no longer held. If they escaped, they have a real head start: this turn nobody catches, grabs or subdues them unless a roll they make fails; pursuit is heard or seen behind them, and running or hiding works. If the police released them, nobody follows them."
+      },
+      {
+        "type": "write-boolean",
+        "key": "custDue",
+        "operator": "set",
+        "value": false
+      }
+    ],
+    "recurring": true,
+    "script": "",
+    "name": "Custody: over"
+  }
+}

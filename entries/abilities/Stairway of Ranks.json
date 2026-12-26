@@ -1,0 +1,24 @@
+{
+  "Stairway of Ranks": {
+    "requirements": [
+      {
+        "type": "trait",
+        "variable": "Checkmate Quirk",
+        "amount": 1
+      },
+      {
+        "type": "skill",
+        "variable": "Quirk Control",
+        "amount": 12
+      },
+      {
+        "type": "characterLevel",
+        "amount": 4
+      }
+    ],
+    "bonus": 8,
+    "cooldown": 1,
+    "name": "Stairway of Ranks",
+    "description": "The user sends marked objects up one after another and locks each one as a step, making a stair up to three floors high. Allies and rescued people can climb it for the rest of the scene, one person on each step. It needs flat objects such as books, trays or signs, and a hard hit can knock out a step. Strain: moderate."
+  }
+}

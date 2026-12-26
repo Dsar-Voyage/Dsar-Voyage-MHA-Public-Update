@@ -1,0 +1,24 @@
+{
+  "Rook's Wall": {
+    "requirements": [
+      {
+        "type": "trait",
+        "variable": "Checkmate Quirk",
+        "amount": 1
+      },
+      {
+        "type": "skill",
+        "variable": "Quirk Output",
+        "amount": 12
+      },
+      {
+        "type": "characterLevel",
+        "amount": 4
+      }
+    ],
+    "bonus": 8,
+    "cooldown": 1,
+    "name": "Rook's Wall",
+    "description": "The user lines up marked objects and locks them edge to edge into a wall about three meters wide. It gives full cover from fists, blades and thrown objects until the end of the user's next turn, and half cover from bullets. It stands or falls with its pieces: flimsy ones leave gaps. Strain: moderate."
+  }
+}

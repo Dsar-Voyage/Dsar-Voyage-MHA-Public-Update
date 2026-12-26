@@ -1,0 +1,34 @@
+{
+  "Travel: my room (faculty)": {
+    "recurring": true,
+    "effects": [
+      {
+        "type": "party-area",
+        "operator": "set",
+        "value": "Faculty Residence"
+      },
+      {
+        "type": "story",
+        "instruction": "Narrator only: the player character is a U.A. teacher and lives in the Faculty Residence, in a room of their own there, never in a student dorm. They go there now."
+      }
+    ],
+    "conditions": [
+      {
+        "type": "party-location",
+        "operator": "equals",
+        "value": "U.A. Academy"
+      },
+      {
+        "type": "player-traits",
+        "operator": "contains",
+        "value": "U.A. Faculty"
+      },
+      {
+        "type": "action-text",
+        "operator": "regex",
+        "value": "\\b([Mm]y (own |dorm )?room|[Gg]o home|[Ss]leep (until|till|for)|[Gg]o to (bed|sleep))\\b"
+      }
+    ],
+    "name": "Travel: my room (faculty)"
+  }
+}

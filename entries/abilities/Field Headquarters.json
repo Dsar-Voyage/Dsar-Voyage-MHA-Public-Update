@@ -1,0 +1,29 @@
+{
+  "Field Headquarters": {
+    "requirements": [
+      {
+        "type": "trait",
+        "variable": "Arsenal Quirk",
+        "amount": 1
+      },
+      {
+        "type": "trait",
+        "variable": "Quirk Awakening",
+        "amount": 1
+      },
+      {
+        "type": "skill",
+        "variable": "Quirk Analysis",
+        "amount": 45
+      },
+      {
+        "type": "characterLevel",
+        "amount": 30
+      }
+    ],
+    "bonus": 18,
+    "cooldown": 6,
+    "name": "Field Headquarters",
+    "description": "The user unpacks a prepared base in one breath: walls, lights, stretchers, ladders and a watch post filling a plot of about twenty meters. For the rest of the scene allies inside have solid cover and any tool the user packed, and each turn the user can move one wall or drop one heavy piece on an enemy at the edge for heavy bludgeoning damage. It takes days to pack again once lost. Strain: severe."
+  }
+}

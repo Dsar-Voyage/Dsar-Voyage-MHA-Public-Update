@@ -1,0 +1,24 @@
+{
+  "Shelter Kit": {
+    "requirements": [
+      {
+        "type": "trait",
+        "variable": "Arsenal Quirk",
+        "amount": 1
+      },
+      {
+        "type": "skill",
+        "variable": "Quirk Control",
+        "amount": 28
+      },
+      {
+        "type": "characterLevel",
+        "amount": 12
+      }
+    ],
+    "bonus": 12,
+    "cooldown": 3,
+    "name": "Shelter Kit",
+    "description": "The user scatters steel props, tarps, stretchers and lamps that grow into a braced shelter for up to ten people within a minute. It holds back falling rubble and rain for the rest of the scene and gives medics a clean place to work. It will not carry a whole collapsing building, and the kit must have been packed. Strain: heavy."
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "Bridgehead": {
+    "requirements": [
+      {
+        "type": "trait",
+        "variable": "Checkmate Quirk",
+        "amount": 1
+      },
+      {
+        "type": "skill",
+        "variable": "Quirk Control",
+        "amount": 28
+      },
+      {
+        "type": "characterLevel",
+        "amount": 12
+      }
+    ],
+    "bonus": 12,
+    "cooldown": 3,
+    "name": "Bridgehead",
+    "description": "The user locks marked beams, doors and road plates across a gap of up to fifteen meters and holds them there for the rest of the scene. Ten people at a time can cross, or a cracked ceiling of the same size stays up while others work. The user can hold no other lock while the bridge stands. Strain: heavy."
+  }
+}

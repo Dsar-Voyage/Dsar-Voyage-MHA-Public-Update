@@ -1,0 +1,27 @@
+{
+  "Internship Week: the agency you picked": {
+    "recurring": true,
+    "conditions": [
+      {
+        "type": "read-number",
+        "key": "currentDay",
+        "operator": "greaterThanOrEqual",
+        "value": 24
+      },
+      {
+        "type": "read-number",
+        "key": "currentDay",
+        "operator": "lessThan",
+        "value": 30
+      },
+      {
+        "type": "action-text",
+        "operator": "regex",
+        "value": "[Jj]eanist|[Ee]ndeavor|[Mm]anual|[Ff]at ?[Gg]um|[Nn]ight ?[Ee]ye|[Hh]awks|[Tt]orino"
+      }
+    ],
+    "effects": [],
+    "script": "(function(){const L={\"best jeanist\": [\"Best Jeanist\", \"Best Jeanist Hero Agency\", \"Agency Lobby\"], \"endeavor\": [\"Endeavor\", \"Endeavor Hero Agency\", \"Lobby\"], \"manual\": [\"Manual\", \"Manual Hero Agency\", \"Manual Agency Front Office\"], \"fat ?gum\": [\"Fat Gum\", \"Fat Gum Hero Agency\", \"Fat Gum Agency Front Office\"], \"night ?eye\": [\"Sir Nighteye\", \"Sir Nighteye Hero Agency\", \"Agency Office\"], \"hawks\": [\"Hawks\", \"Hawks Hero Agency\", \"Hawks Agency Lobby\"], \"gran torino\": [\"Gran Torino\", \"Gran Torino's Apartment\", \"Gran Torino's Main Room\"]};const A=check({type:'action-text'})||[];const t=String([].concat(A).pop()||'').toLowerCase().replace(/’/g,\"'\");if(/\\?\\s*$/.test(t)||/\\b(don't|do not|not|never|decline|refuse|instead of|turn down)\\b/.test(t)){skip=true;return;}if(!/\\b(i|i'll|i'd|my|let me|skip)\\b/.test(t)||!/\\b(cho(ose|osing|se)|pick(ing|ed)?|accept(ing)?|sign(ing)? up|select|decide on|go(ing)? with|want|intern(ing|ship)?s?|apply|agency)\\b/.test(t)){skip=true;return;}let b=null,p=-1;for(const k in L){const m=t.match(new RegExp('\\\\b'+k+'\\\\b'));if(m&&(k!=='manual'||/\\bmanual('s| hero)?\\b[^.]{0,12}\\b(agency|office)|\\b(with|under|choose|pick) manual\\b/.test(t))&&(p<0||m.index<p)){b=L[k];p=m.index;}}if(!b){skip=true;return;}storage.agPick=b;log('internship pick: '+b[0]);})();",
+    "name": "Internship Week: the agency you picked"
+  }
+}

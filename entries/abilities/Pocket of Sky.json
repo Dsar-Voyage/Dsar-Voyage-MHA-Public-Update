@@ -1,0 +1,24 @@
+{
+  "Pocket of Sky": {
+    "requirements": [
+      {
+        "type": "trait",
+        "variable": "Cloud Quirk",
+        "amount": 1
+      },
+      {
+        "type": "skill",
+        "variable": "Quirk Control",
+        "amount": 12
+      },
+      {
+        "type": "characterLevel",
+        "amount": 6
+      }
+    ],
+    "bonus": 10,
+    "cooldown": 2,
+    "name": "Pocket of Sky",
+    "description": "The user folds a small cloud around gear and keeps it floating at their shoulder for the rest of the scene. It holds up to 10 kg, such as rope, a medical kit or a spare costume part, and hands any piece over at once. Nothing living fits inside, and a burst cloud drops everything. Strain: moderate."
+  }
+}

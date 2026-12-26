@@ -1,0 +1,24 @@
+{
+  "Snare Drop": {
+    "requirements": [
+      {
+        "type": "trait",
+        "variable": "Arsenal Quirk",
+        "amount": 1
+      },
+      {
+        "type": "skill",
+        "variable": "Quirk Output",
+        "amount": 12
+      },
+      {
+        "type": "characterLevel",
+        "amount": 4
+      }
+    ],
+    "bonus": 8,
+    "cooldown": 1,
+    "name": "Snare Drop",
+    "description": "The user floats a shrunk cargo net or chain above a target within eight meters and lets it grow as it falls. The target is tangled and cannot move away until they break free with a hard effort or the end of their next turn; very strong or bladed enemies tear out at once. It deals no damage. Strain: moderate."
+  }
+}

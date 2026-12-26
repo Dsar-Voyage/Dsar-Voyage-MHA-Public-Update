@@ -1,0 +1,24 @@
+{
+  "Muffled Room": {
+    "requirements": [
+      {
+        "type": "trait",
+        "variable": "Cloud Quirk",
+        "amount": 1
+      },
+      {
+        "type": "skill",
+        "variable": "Quirk Control",
+        "amount": 32
+      },
+      {
+        "type": "characterLevel",
+        "amount": 16
+      }
+    ],
+    "bonus": 12,
+    "cooldown": 3,
+    "name": "Muffled Room",
+    "description": "The user lines a room or street corner with thick cloud for the rest of the scene. Footsteps and voices inside cannot be heard outside, falling debris is slowed, and an explosion or loud Quirk loses about half its force. The cloud holds no weight like this, and fire burns through it in moments. Strain: heavy."
+  }
+}

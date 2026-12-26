@@ -1,4 +1,4 @@
-# traits: 1185 entries (12.22)
+# traits: 1188 entries (12.25)
 
 Each file holds one entry as `{"key": value}`. Copy the value into the entry with the same key.
 
@@ -29,6 +29,7 @@ Each file holds one entry as `{"key": value}`. Copy the value into the entry wit
 | Aqua Skin | `Aqua Skin` | [Aqua Skin.json](<Aqua Skin.json>) |
 | Aquatic Quirk | `Aquatic Quirk` | [Aquatic Quirk.json](<Aquatic Quirk.json>) |
 | Arm Cannon Quirk | `Arm Cannon Quirk` | [Arm Cannon Quirk.json](<Arm Cannon Quirk.json>) |
+| Arsenal Quirk | `Arsenal Quirk` | [Arsenal Quirk.json](<Arsenal Quirk.json>) |
 | Art Club | `Art Club` | [Art Club.json](<Art Club.json>) |
 | Ash Blonde Hair | `Ash Blonde Hair` | [Ash Blonde Hair.json](<Ash Blonde Hair.json>) |
 | Ash Brown Hair | `Ash Brown Hair` | [Ash Brown Hair.json](<Ash Brown Hair.json>) |
@@ -140,6 +141,7 @@ Each file holds one entry as `{"key": value}`. Copy the value into the entry wit
 | Charcoal Hair | `Charcoal Hair` | [Charcoal Hair.json](<Charcoal Hair.json>) |
 | Charcoal Skin | `Charcoal Skin` | [Charcoal Skin.json](<Charcoal Skin.json>) |
 | Chartreuse Hair | `Chartreuse Hair` | [Chartreuse Hair.json](<Chartreuse Hair.json>) |
+| Checkmate Quirk | `Checkmate Quirk` | [Checkmate Quirk.json](<Checkmate Quirk.json>) |
 | Cheerful | `Cheerful` | [Cheerful.json](<Cheerful.json>) |
 | Cherry Red Hair | `Cherry Red Hair` | [Cherry Red Hair.json](<Cherry Red Hair.json>) |
 | Chestnut Brown Hair | `Chestnut Brown Hair` | [Chestnut Brown Hair.json](<Chestnut Brown Hair.json>) |
@@ -154,6 +156,7 @@ Each file holds one entry as `{"key": value}`. Copy the value into the entry wit
 | Class Clown | `Class Clown` | [Class Clown.json](<Class Clown.json>) |
 | Clean Shaven | `Clean Shaven` | [Clean Shaven.json](<Clean Shaven.json>) |
 | Clean Technique | `Clean Technique` | [Clean Technique.json](<Clean Technique.json>) |
+| Cloud Quirk | `Cloud Quirk` | [Cloud Quirk.json](<Cloud Quirk.json>) |
 | Club: Basketball | `Club: Basketball` | [Club_ Basketball.json](<Club_ Basketball.json>) |
 | Club: Choir | `Club: Choir` | [Club_ Choir.json](<Club_ Choir.json>) |
 | Club: Cooking | `Club: Cooking` | [Club_ Cooking.json](<Club_ Cooking.json>) |

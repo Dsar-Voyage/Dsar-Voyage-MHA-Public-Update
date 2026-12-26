@@ -2857,8 +2857,8 @@
   },
   "Quirk Breakthrough": {
     "name": "Quirk Breakthrough",
-    "description": "🚀 Your Quirk has broken through to a new level: more power, and the control to hold it.\n\n🔓 It unlocks your Quirk's Ultimate technique, which still needs the matching Quirk skill at 45 to learn.\n📋 As a level-up pick it requires level 8 and Quirk Control 15. The story can also grant it at a turning point.\n➡️ It opens the way to Quirk Awakening at level 24.\n🚫 Not available to Quirkless characters.\n\n📈 Grants: Quirk Control +5, Quirk Output +5",
-    "traitNarrativeEffects": "The character's Quirk has broken through to a new level. Mark the moment with a scene in which the Quirk does something it never managed before: a longer reach, a heavier blow, a sharper shape or a cleaner stop. From then on the new level is steady and reliable. It unlocks Ultimate techniques: with enough skill, the user can now learn and use their signature move. Limits: the Quirk keeps its nature and family, it gains no new kind of power, the Drawback stays, and Ultimate techniques still cost severe Strain. Teachers, rivals, agencies and villains notice the jump, and the character's registered Quirk details may need updating. If the character chose Quirkless, this trait does not apply: they have no Quirk to break through.",
+    "description": "🚀 Your Quirk has broken through to a new level: more power, and the control to hold it.\n\n🔓 It unlocks your Quirk's Ultimate technique, which still needs the matching Quirk skill at 10 to learn (a few also need level 20).\n💪 One For All has no separate Ultimate: Detroit Smash is its all-out move, and you create your other Smashes with Special Move Training.\n📋 As a level-up pick it requires level 8 and Quirk Control 15. The story can also grant it at a turning point.\n➡️ It opens the way to Quirk Awakening at level 24.\n🚫 Not available to Quirkless characters.\n\n📈 Grants: Quirk Control +5, Quirk Output +5",
+    "traitNarrativeEffects": "The character's Quirk has broken through to a new level. Mark the moment with a scene in which the Quirk does something it never managed before: a longer reach, a heavier blow, a sharper shape or a cleaner stop. From then on the new level is steady and reliable. It unlocks Ultimate techniques: with enough skill, the user can now learn and use their signature move (One For All has none: Detroit Smash is its all-out move). Limits: the Quirk keeps its nature and family, it gains no new kind of power, the Drawback stays, and Ultimate techniques still cost severe Strain. Teachers, rivals, agencies and villains notice the jump, and the character's registered Quirk details may need updating. If the character chose Quirkless, this trait does not apply: they have no Quirk to break through.",
     "attributes": [],
     "skills": [
       {
@@ -6535,7 +6535,10 @@
       "Slipstream Quirk",
       "Blackflame Quirk",
       "Sandstorm Quirk",
-      "Ironwood Quirk"
+      "Ironwood Quirk",
+      "Arsenal Quirk",
+      "Checkmate Quirk",
+      "Cloud Quirk"
     ],
     "excludedBy": [
       "Quirkless"
@@ -6645,7 +6648,10 @@
       "Slipstream Quirk",
       "Blackflame Quirk",
       "Sandstorm Quirk",
-      "Ironwood Quirk"
+      "Ironwood Quirk",
+      "Arsenal Quirk",
+      "Checkmate Quirk",
+      "Cloud Quirk"
     ],
     "excludedBy": [
       "Quirkless"
@@ -6755,7 +6761,10 @@
       "Slipstream Quirk",
       "Blackflame Quirk",
       "Sandstorm Quirk",
-      "Ironwood Quirk"
+      "Ironwood Quirk",
+      "Arsenal Quirk",
+      "Checkmate Quirk",
+      "Cloud Quirk"
     ],
     "excludedBy": [
       "Quirkless"
@@ -6865,7 +6874,10 @@
       "Slipstream Quirk",
       "Blackflame Quirk",
       "Sandstorm Quirk",
-      "Ironwood Quirk"
+      "Ironwood Quirk",
+      "Arsenal Quirk",
+      "Checkmate Quirk",
+      "Cloud Quirk"
     ],
     "excludedBy": [
       "Quirkless"
@@ -6982,7 +6994,10 @@
       "Slipstream Quirk",
       "Blackflame Quirk",
       "Sandstorm Quirk",
-      "Ironwood Quirk"
+      "Ironwood Quirk",
+      "Arsenal Quirk",
+      "Checkmate Quirk",
+      "Cloud Quirk"
     ],
     "excludedBy": [
       "Quirkless"
@@ -7087,7 +7102,10 @@
       "Slipstream Quirk",
       "Blackflame Quirk",
       "Sandstorm Quirk",
-      "Ironwood Quirk"
+      "Ironwood Quirk",
+      "Arsenal Quirk",
+      "Checkmate Quirk",
+      "Cloud Quirk"
     ],
     "excludedBy": [
       "Quirkless"
@@ -7192,7 +7210,10 @@
       "Slipstream Quirk",
       "Blackflame Quirk",
       "Sandstorm Quirk",
-      "Ironwood Quirk"
+      "Ironwood Quirk",
+      "Arsenal Quirk",
+      "Checkmate Quirk",
+      "Cloud Quirk"
     ],
     "excludedBy": [
       "Quirkless"
@@ -7297,7 +7318,10 @@
       "Slipstream Quirk",
       "Blackflame Quirk",
       "Sandstorm Quirk",
-      "Ironwood Quirk"
+      "Ironwood Quirk",
+      "Arsenal Quirk",
+      "Checkmate Quirk",
+      "Cloud Quirk"
     ],
     "excludedBy": [
       "Quirkless"
@@ -7402,7 +7426,10 @@
       "Slipstream Quirk",
       "Blackflame Quirk",
       "Sandstorm Quirk",
-      "Ironwood Quirk"
+      "Ironwood Quirk",
+      "Arsenal Quirk",
+      "Checkmate Quirk",
+      "Cloud Quirk"
     ],
     "excludedBy": [
       "Quirkless"
@@ -7507,7 +7534,10 @@
       "Slipstream Quirk",
       "Blackflame Quirk",
       "Sandstorm Quirk",
-      "Ironwood Quirk"
+      "Ironwood Quirk",
+      "Arsenal Quirk",
+      "Checkmate Quirk",
+      "Cloud Quirk"
     ],
     "excludedBy": [
       "Quirkless"
@@ -7612,7 +7642,10 @@
       "Slipstream Quirk",
       "Blackflame Quirk",
       "Sandstorm Quirk",
-      "Ironwood Quirk"
+      "Ironwood Quirk",
+      "Arsenal Quirk",
+      "Checkmate Quirk",
+      "Cloud Quirk"
     ],
     "excludedBy": [
       "Quirkless"
@@ -7717,7 +7750,10 @@
       "Slipstream Quirk",
       "Blackflame Quirk",
       "Sandstorm Quirk",
-      "Ironwood Quirk"
+      "Ironwood Quirk",
+      "Arsenal Quirk",
+      "Checkmate Quirk",
+      "Cloud Quirk"
     ],
     "excludedBy": [
       "Quirkless"
@@ -20331,7 +20367,12 @@
     "skills": []
   },
   "Quirk Form: Active": {
-    "attributes": [],
+    "attributes": [
+      {
+        "attribute": "power",
+        "modifier": 4
+      }
+    ],
     "resources": [],
     "abilities": [],
     "startingItems": [],
@@ -20339,8 +20380,8 @@
     "excludedBy": [],
     "requirements": [],
     "name": "Quirk Form: Active",
-    "description": "🔄 Your transformation is active: your body hits and holds harder.\n\n📈 Striking +10, Blocking +10, Conditioning +10, Quirk Output +5\n⚠️ Fights only. Costs 4 Stamina a turn; drops when the fight ends, at 10 Stamina, at Quirk Strain 100%, when you go down, or when you end it.",
-    "traitNarrativeEffects": "The character's transformation is active, exactly as their Quirk card describes: the body changed, hitting and holding harder, costing stamina every turn and showing its limits and Drawback. Erasure or exhaustion ends it.",
+    "description": "🔄 Your transformation or Full Cowl is active: your body hits and holds harder.\n\n📈 Power +4, Striking +10, Blocking +10, Conditioning +10, Quirk Output +5\n⚠️ Fights only. Costs 4 Stamina a turn; drops when the fight ends, at 10 Stamina, at Quirk Strain 100%, when you go down, or when you end it.",
+    "traitNarrativeEffects": "The character's transformation (or One For All: Full Cowl) is active, exactly as their Quirk card describes: the body changed or charged, hitting and holding harder, costing stamina every turn and showing its limits and Drawback. Erasure or exhaustion ends it.",
     "skills": [
       {
         "skill": "Striking",
@@ -20548,7 +20589,10 @@
       "Slipstream Quirk",
       "Blackflame Quirk",
       "Sandstorm Quirk",
-      "Ironwood Quirk"
+      "Ironwood Quirk",
+      "Arsenal Quirk",
+      "Checkmate Quirk",
+      "Cloud Quirk"
     ],
     "excludedBy": [
       "Quirkless"
@@ -21308,7 +21352,7 @@
   "U.A. Faculty": {
     "name": "U.A. Faculty",
     "description": "🍎 You are a licensed pro hero on Principal Nezu's teaching staff, shaping the next generation in the year All Might joins U.A.\n\n⚖️ Fully licensed from the first scene. You may use your Quirk in hero work, in emergencies and to stop dangerous fights between students.\n🏫 Lesson plans, grading, supervised exercises and exams, staff meetings and school-event duty. The story start sets what you teach.\n🤝 Colleagues include Aizawa, Vlad King, Present Mic, Nemuri Kayama, Recovery Girl and All Might. Students, parents, the press and villains watch too.\n🔓 Learnable later: Live Correction, Security Lockdown.\n\n📈 Grants: Cooperativeness +1, Teaching +10, Leadership +10, Capture +5\n⚡ Starting technique: Halt Order\n🎒 Starts with: Business suit, Agency hero costume, U.A. faculty ID, ¥50,000, Shoulder bag, Casual clothes",
-    "traitNarrativeEffects": "Legal status: licensed pro hero teaching for Principal Nezu from scene one (story start adds Hero License). Quirk use: hero work, emergencies, stopping dangerous student fights, under Commission and U.A. rules. Story start sets the post (Hero Course, training, academics or homeroom assistant).\nAccess: whole campus: staff room, offices, security office/lockdown controls, training-ground control rooms, student records; Nezu by appointment.\nObligations: teaching, grading, drills, meetings, reports, student safety, events, hero work. Timetable: the PC's stated plan (what, day, hour) is the schedule; nobody adds or moves a class.\nWho notices: students, Nezu, colleagues (Aizawa/Eraser Head, Vlad King, Present Mic, Nemuri Kayama, Cementoss, Ectoplasm, Snipe, Thirteen, Hound Dog, Power Loader, Lunch Rush, Recovery Girl, All Might (new)), parents, press, Commission, villains.\nStanding pressures: press trail All Might; Nezu's high bar; every injury and security lapse is blamed on them.",
+    "traitNarrativeEffects": "Legal status: licensed pro hero teaching for Principal Nezu from scene one (story start adds Hero License). Quirk use: hero work, emergencies, stopping dangerous student fights, under Commission and U.A. rules. Story start sets the post (Hero Course, training, academics or homeroom assistant).\nAccess: whole campus: staff room, offices, security office/lockdown controls, training-ground control rooms, student records; Nezu by appointment.\nObligations: teaching, grading, drills, meetings, reports, student safety, events, hero work. Timetable: homeroom 8:30, academics in the homerooms until lunch, Foundational Hero Studies for 1-A and 1-B 13:30-15:00 on weekdays at that day's training site; never a hero class in the morning unless the PC moves it. Within that, the PC's stated plan (what, day, hour) is the schedule; nobody else adds or moves a class.\nWho notices: students, Nezu, colleagues (Aizawa/Eraser Head, Vlad King, Present Mic, Nemuri Kayama, Cementoss, Ectoplasm, Snipe, Thirteen, Hound Dog, Power Loader, Lunch Rush, Recovery Girl, All Might (new)), parents, press, Commission, villains.\nStanding pressures: press trail All Might; Nezu's high bar; every injury and security lapse is blamed on them.\nAll Might: like every U.A. teacher, the PC knows from the start that he is the thin Toshinori Yagi out of hero form, wounded years ago, with only a few hours of hero form a day. In the staff room he drops the act. Students, press and public must not know. The PC does not know about One For All.",
     "attributes": [
       {
         "attribute": "cooperativeness",
@@ -23726,5 +23770,122 @@
     "unlockedBy": [],
     "excludedBy": [],
     "requirements": []
+  },
+  "Arsenal Quirk": {
+    "traitNarrativeEffects": "Scale: the user shrinks non-living things they touch to charm size and moves those miniatures in the air near them, then lets them spring back to true size. A new adult user keeps up to six miniatures, each no heavier than about 40 kg at true size, and steers one at a time within five meters. Six are already packed when the story starts and hang on a ring at the belt: a wooden crate, a car tire, an empty steel drum, a steel lid, a toolbox and a cinder block. Use these first and say which one it is; more come only from things the user touches. Limits: nothing living, nothing worn or held by someone else, nothing fixed in place; a thing must be touched to shrink it and keeps its true sharpness, charge and fuel. Growing back takes a full second and is loud, so a watchful target can move; a miniature hits like the small thing it is until it grows. The user owns only what they brought: the Quirk creates nothing. Quirk Strain: light: pop, palm orbit; moderate: riot wall, relay, snare drop, armory ring; heavy: vehicle drop, shelter kit, quick draw; severe: signature volley, awakened uses. Fusion: shrinking plus moving objects, each at about half scale. Type: Emitter. Law: carrying real weapons shrunk is still carrying weapons; shrinking someone's property is theft. Look: tiny gear circling the hands, a brassy click as each piece grows.",
+    "attributes": [
+      {
+        "attribute": "intelligence",
+        "modifier": 1
+      }
+    ],
+    "skills": [
+      {
+        "skill": "Quirk Control",
+        "modifier": 10
+      },
+      {
+        "skill": "Quirk Output",
+        "modifier": 10
+      },
+      {
+        "skill": "Support Engineering",
+        "modifier": 5
+      }
+    ],
+    "resources": [],
+    "abilities": [
+      "Pocket Pop",
+      "Palm Orbit"
+    ],
+    "unlockedBy": [
+      "Emitter"
+    ],
+    "excludedBy": [
+      "Quirkless",
+      "One For All Quirk"
+    ],
+    "requirements": [],
+    "name": "Arsenal Quirk",
+    "description": "🧰 You shrink gear to the size of a charm, float it around your hands and let it spring back to full size where you need it.\n\n🧬 A Fusion Quirk of shrinking and moving objects: each side at about half a single Quirk's reach, plus moves only the fusion can do.\n🌱 At the start you carry six miniatures of up to 40 kg each, pop one back to size in someone's path and float another beside you as a shield.\n📈 With training: a riot wall from your pocket, a ring of ready gear, rescue kits dropped where they are needed, a parked van out of nowhere and a volley of everything you packed.\n⚠️ Non-living things only, and only what you touched and brought. Growing back takes a loud second, so fast enemies can step aside.\n🔗 Common drawback pairing: Finite Fuel, as every piece you pack has to come from somewhere.\n🎬 Similar canon Quirks: Yui Kodai's Size and Reiko Yanagi's Poltergeist.\n\n📈 Grants: Intelligence +1, Quirk Control +10, Quirk Output +10, Support Engineering +5\n⚡ Starting techniques: Pocket Pop, Palm Orbit",
+    "startingItems": []
+  },
+  "Checkmate Quirk": {
+    "traitNarrativeEffects": "Scale: the user marks non-living objects by touch, slides them through the air like pieces on a board and locks them in space, where they stay as if bolted there. A new adult user marks up to four objects of at most 20 kg each, moves one at a time within eight meters at about jogging speed, and holds a lock for one minute. Limits: touch first; never living things, never clothes or gear someone is wearing or holding. A locked object holds about 300 kg before it slips free. It cannot be moved until unlocked, and it does not cut or crush by itself. Quirk Strain: light: advance, pin; moderate: stairway, rook wall, fork, castling; heavy: file closed, bridge, discovered attack; severe: signature mate, awakened uses. Fusion: moving objects plus locking them in place, each at about half scale. Type: Emitter. Law: locking a door, a car or a road shut without need is obstruction. Look: a thin square of pale light under each marked piece, a flat click as it locks.",
+    "attributes": [
+      {
+        "attribute": "intelligence",
+        "modifier": 1
+      }
+    ],
+    "skills": [
+      {
+        "skill": "Quirk Control",
+        "modifier": 10
+      },
+      {
+        "skill": "Quirk Output",
+        "modifier": 10
+      },
+      {
+        "skill": "Combat Tactics",
+        "modifier": 5
+      }
+    ],
+    "resources": [],
+    "abilities": [
+      "Pawn Advance",
+      "Pin"
+    ],
+    "unlockedBy": [
+      "Emitter"
+    ],
+    "excludedBy": [
+      "Quirkless",
+      "One For All Quirk"
+    ],
+    "requirements": [],
+    "name": "Checkmate Quirk",
+    "description": "♟️ You touch small objects, slide them through the air like chess pieces and lock them in place so firmly that a person can stand on them.\n\n🧬 A Fusion Quirk of moving objects and locking them in space: each side at about half a single Quirk's reach, plus moves only the fusion can do.\n🌱 At the start you mark four objects of up to 20 kg, slide one into an enemy and lock another in the air as a step or a stop.\n📈 With training: floating stairs, a wall of locked shields, pieces that box an enemy in, a bridge over a broken road and a finishing trap set up moves ahead.\n⚠️ You must touch each piece first, and never people or anything they wear or hold. A lock slips at about 300 kg at first and lasts a minute.\n🔗 Common drawback pairing: Cognitive Fade, as every piece on the board takes a share of your attention.\n🎬 Similar canon Quirks: Reiko Yanagi's Poltergeist and Rock Lock's Lockdown.\n\n📈 Grants: Intelligence +1, Quirk Control +10, Quirk Output +10, Combat Tactics +5\n⚡ Starting techniques: Pawn Advance, Pin",
+    "startingItems": []
+  },
+  "Cloud Quirk": {
+    "traitNarrativeEffects": "Scale: the user makes thick, springy white cloud that carries weight. A new adult user keeps one cloud about two meters across, solid enough for one adult, within ten meters, drifting no faster than a bicycle and no higher than a second floor. The cloud can also be left loose as plain fog that blocks sight, or folded around small things to carry them. Limits: a cloud is firm or foggy, not both; strong wind drags it, high heat boils it away, a heavy blow bursts it. Fog blinds the user and allies as well. Folded things weigh what they weigh, up to about 10 kg, and drop out when the cloud bursts. Nothing living can be stored. Quirk Strain: light: ride, puff; moderate: fog bank, cushion, pocket, sling; heavy: thunderhead press, convoy, muffle; severe: signature, awakened uses. Type: Emitter. Law: riding a cloud over public streets is unlicensed Quirk use, and fogging a road endangers traffic. Origin: an ordinary family Quirk; the user is no relative of any canon hero, and nobody links the user to one. Look: round white billows with a soft edge.",
+    "attributes": [
+      {
+        "attribute": "speed",
+        "modifier": 1
+      }
+    ],
+    "skills": [
+      {
+        "skill": "Quirk Control",
+        "modifier": 10
+      },
+      {
+        "skill": "Quirk Output",
+        "modifier": 10
+      },
+      {
+        "skill": "Search and Rescue",
+        "modifier": 5
+      }
+    ],
+    "resources": [],
+    "abilities": [
+      "Puff Shot",
+      "Nimbus Ride"
+    ],
+    "unlockedBy": [
+      "Emitter"
+    ],
+    "excludedBy": [
+      "Quirkless",
+      "One For All Quirk"
+    ],
+    "requirements": [],
+    "name": "Cloud Quirk",
+    "description": "☁️ You make thick white clouds you can ride, hide in and stuff your things into.\n\n🌱 At the start you keep one cloud about two meters across. It carries one adult at bicycle speed, up to a second floor, or bursts in someone's face as a soft, blinding puff.\n📈 With training: fog banks that hide a whole team, cushions that catch falling people, pockets for your gear, several clouds at once and a sky full of platforms.\n⚠️ Strong wind drags a cloud, great heat boils it away and a heavy blow bursts it. Your fog blinds your friends too.\n🔗 Common drawback pairing: Stamina Drain, as every cloud is made from your own breath and warmth.\n🎬 Similar canon Quirks: Oboro Shirakumo's Cloud. Your character is not related to him.\n\n📈 Grants: Speed +1, Quirk Control +10, Quirk Output +10, Search and Rescue +5\n⚡ Starting techniques: Puff Shot, Nimbus Ride",
+    "startingItems": []
   }
 }
