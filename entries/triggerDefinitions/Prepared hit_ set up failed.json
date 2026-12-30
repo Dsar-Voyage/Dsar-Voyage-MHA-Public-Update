@@ -1,0 +1,20 @@
+{
+  "Prepared hit: set up failed": {
+    "recurring": true,
+    "conditions": [
+      {
+        "type": "action-text",
+        "operator": "regex",
+        "value": "[Ss]tud|[Oo]bserv|[Aa]naly|[Ww]eak|[Hh]id|[Tt]rap|[Ss]neak|[Cc]limb|[Ss]cout|[Bb]ait|[Ss]et up"
+      },
+      {
+        "type": "action-success-level",
+        "operator": "lessThan",
+        "value": "Pushed Through"
+      }
+    ],
+    "effects": [],
+    "script": "(function(){const p=storage.prep;const X=check({type:'action-text'}),t=String(Array.isArray(X)?(X[X.length-1]||''):(X||'')).replace(/[\"“][^\"”]*[\"”]/g,' ');if(p&&p.t>=(check({type:'game-tick'})||0)-1&&!/\\b(?:I|and|then)\\s+(?:\\w+ly\\s+)?(?:blast|burn|scorch|punch|kick|strike|hit|attack|ambush|slam|smash|tackle|throw|hurl|fire|shoot|launch|unleash|swing|stab|slash|drop|jump|leap|lunge|charge|grab|execute|use|release|trigger|spring|detonate)\\w*\\b/i.test(t)){storage.prep=null;log('preparation failed');}skip=true;})();",
+    "name": "Prepared hit: set up failed"
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "Festival: you reached the cavalry": {
+    "recurring": true,
+    "conditions": [
+      {
+        "type": "read-number",
+        "key": "currentDay",
+        "operator": "greaterThanOrEqual",
+        "value": 24
+      },
+      {
+        "type": "read-number",
+        "key": "currentDay",
+        "operator": "lessThanOrEqual",
+        "value": 26
+      },
+      {
+        "type": "story",
+        "query": "The player character has qualified for the cavalry battle at the U.A. Sports Festival, or is competing in it"
+      }
+    ],
+    "effects": [],
+    "script": "(function(){const o=typeof storage.offT==='number'?storage.offT:7;if(o<=5||storage.offN){skip=true;return;}storage.offT=5;log('festival tier 5');})();",
+    "name": "Festival: you reached the cavalry"
+  }
+}

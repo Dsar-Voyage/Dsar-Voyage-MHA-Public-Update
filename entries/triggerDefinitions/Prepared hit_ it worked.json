@@ -1,0 +1,41 @@
+{
+  "Prepared hit: it worked": {
+    "recurring": true,
+    "conditions": [
+      {
+        "type": "action-text",
+        "operator": "regex",
+        "value": "^\\s*I (stud|observ|analy|scout|hid|sneak|climb|bait|set (up )?an? |look for|search|find)"
+      },
+      {
+        "type": "action-text",
+        "operator": "regex",
+        "value": "weak|mov|armo|stance|guard|pattern|opening|joint|seam|hid|sneak|trap|bait|ambush"
+      },
+      {
+        "type": "action-text",
+        "operator": "regex",
+        "value": "^(?!.*\\b(blast|burn|punch|kick|strike|hit|attack|slam|smash|tackle|throw|shoot|slash)\\b)"
+      },
+      {
+        "type": "action-success-level",
+        "operator": "greaterThanOrEqual",
+        "value": "Pushed Through"
+      }
+    ],
+    "effects": [
+      {
+        "type": "write-boolean",
+        "key": "prepReady",
+        "operator": "set",
+        "value": true
+      },
+      {
+        "type": "story",
+        "instruction": "Narrator only: if this action was preparation against an opponent, it worked: a weak point looked for is found, a hiding place holds and the player character isn't spotted in it this turn, a trap is set and not noticed. It stays ready for the player's next attack. If it was something else, ignore this note."
+      }
+    ],
+    "script": "",
+    "name": "Prepared hit: it worked"
+  }
+}

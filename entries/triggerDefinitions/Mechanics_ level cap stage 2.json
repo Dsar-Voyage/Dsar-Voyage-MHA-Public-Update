@@ -40,6 +40,10 @@
         "operator": "set",
         "value": 20,
         "target": "satisfyingPlayers"
+      },
+      {
+        "type": "story",
+        "instruction": "Narrator only, first rule: whatever else happens, the last line of this turn is this out-of-character line, word for word: (Level cap: 20 until the Provisional License Exam. The XP bar starts over, but you keep the ability point. This is normal, not a bug.) The story itself never mentions levels."
       }
     ]
   }

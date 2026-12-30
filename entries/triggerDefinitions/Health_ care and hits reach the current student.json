@@ -1,0 +1,17 @@
+{
+  "Health: care and hits reach the current student": {
+    "recurring": true,
+    "phase": "state",
+    "conditions": [
+      {
+        "type": "read-number",
+        "key": "studentStage",
+        "operator": "greaterThanOrEqual",
+        "value": 1
+      }
+    ],
+    "effects": [],
+    "script": "(function(){const c=storage.care,tk=check({type:'game-tick'})||0;if(!c||c.t!==tk){skip=true;return;}storage.care=null;const out=[];for(const [R,h0,mx,,b,b0] of c.p){const h=check({type:'npc-health',npc:R});if(typeof h!=='number'||h>h0||h<=0)continue;const f=check({type:'npc-health',npc:b}),d=typeof f==='number'&&typeof b0==='number'&&R!==b?f-b0:0;const add=Math.max(d>0?d:0,Math.max(10,Math.round(mx*0.055))),n=Math.min(mx,h+add);effects.push({type:'npc-health',npc:R,operator:'set',value:n});out.push(b+' '+h+'>'+n+(d>0?' (first record +'+d+')':''));}if(out.length)log('care reaches current version: '+out.join(', '));else skip=true;})();",
+    "name": "Health: care and hits reach the current student"
+  }
+}

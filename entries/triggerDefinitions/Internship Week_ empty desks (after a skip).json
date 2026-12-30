@@ -1,0 +1,16 @@
+{
+  "Internship Week: empty desks (after a skip)": {
+    "recurring": true,
+    "phase": "planning",
+    "conditions": [
+      {
+        "type": "action-text",
+        "operator": "contains",
+        "value": "kip"
+      }
+    ],
+    "effects": [],
+    "script": "(function(){const tk=check({type:'game-tick'})||0,d=+storage.currentDay||0;if(storage.skipTick!==tk||d<29||d>35||!/Hero Course/.test(JSON.stringify(check({type:'player-traits'})||''))){skip=true;return;}effects.push({type:'story',instruction:'First rule for the new scene, narrator only: Internship Week. Every other Class 1-A and 1-B student is in another part of town or another city, at an agency, also whoever stood in the last scene. None stayed behind, none is on campus: their desks and the lounge are empty, and only teachers or students of other courses are there to talk to. A classmate can only send a message.'});log('internship week: empty desks');})();",
+    "name": "Internship Week: empty desks (after a skip)"
+  }
+}

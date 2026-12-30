@@ -1,0 +1,26 @@
+{
+  "Festival: you reached the won a match": {
+    "recurring": true,
+    "conditions": [
+      {
+        "type": "read-number",
+        "key": "currentDay",
+        "operator": "greaterThanOrEqual",
+        "value": 24
+      },
+      {
+        "type": "read-number",
+        "key": "currentDay",
+        "operator": "lessThanOrEqual",
+        "value": 26
+      },
+      {
+        "type": "story",
+        "query": "The player character has just won a one-on-one tournament match at the U.A. Sports Festival"
+      }
+    ],
+    "effects": [],
+    "script": "(function(){const o=typeof storage.offT==='number'?storage.offT:7;if(o<=3||storage.offN){skip=true;return;}storage.offT=3;log('festival tier 3');})();",
+    "name": "Festival: you reached the won a match"
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "Festival: you won": {
+    "recurring": true,
+    "conditions": [
+      {
+        "type": "read-number",
+        "key": "currentDay",
+        "operator": "greaterThanOrEqual",
+        "value": 24
+      },
+      {
+        "type": "read-number",
+        "key": "currentDay",
+        "operator": "lessThanOrEqual",
+        "value": 26
+      },
+      {
+        "type": "story",
+        "query": "The player character has won the final of the U.A. Sports Festival tournament and is the first-year champion"
+      }
+    ],
+    "effects": [],
+    "script": "(function(){const o=typeof storage.offT==='number'?storage.offT:7;if(o<=0||storage.offN){skip=true;return;}storage.offT=0;storage.fsF='the player character';if(storage.fsS==='the player character')storage.fsS='';log('festival tier 0');})();",
+    "name": "Festival: you won"
+  }
+}

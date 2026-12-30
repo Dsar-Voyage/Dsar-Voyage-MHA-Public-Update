@@ -1,0 +1,16 @@
+{
+  "Prepared hit: set up": {
+    "recurring": true,
+    "phase": "planning",
+    "conditions": [
+      {
+        "type": "action-text",
+        "operator": "regex",
+        "value": "[Ss]tud|[Oo]bserv|[Aa]naly|[Ww]eak|[Hh]id|[Tt]rap|[Ss]neak|[Cc]limb|[Ss]cout|[Bb]ait|[Ss]et up"
+      }
+    ],
+    "effects": [],
+    "script": "(function(){const X=check({type:'action-text'}),t=String(Array.isArray(X)?(X[X.length-1]||''):(X||'')).replace(/[\"“][^\"”]*[\"”]/g,' ');if(/\\b(?:I|and|then)\\s+(?:\\w+ly\\s+)?(?:blast|burn|scorch|punch|kick|strike|hit|attack|ambush|slam|smash|tackle|throw|hurl|fire|shoot|launch|unleash|swing|stab|slash|drop|jump|leap|lunge|charge|grab|execute|use|release|trigger|spring|detonate)\\w*\\b/i.test(t)||/^\\s*I (ask|tell)\\b/i.test(t)||!(/\\b(hide|hides|hiding|sneak\\w*|trap|traps|bait\\w*)\\b/i.test(t)||/\\bclimb\\w*\\b.*\\b(wait|sight|above|ambush|under)\\b/i.test(t)||(/\\b(study|studies|observ\\w*|analy\\w*|scout\\w*|look for|search for|find)\\b/i.test(t)&&/\\b(weak|mov\\w*|armou?r|stance|guard|pattern|opening|joint|seam|fights?|attacks?)\\b/i.test(t)))){skip=true;return;}const G=['',' (Sports Festival)',' (Summer Training)',' (Provisional License)'],sg=Math.max(0,Math.min(3,check({type:'read-number',key:'studentStage'})||0));const find=()=>{const H=check({type:'npc-health',npc:'anySceneNPC'});if(!H||typeof H!=='object')return null;const l=t.toLowerCase();let best=null,bs=0;for(const n of Object.keys(H)){const b=n.replace(/ \\([^)]*\\)$/,'').toLowerCase();let s=l.includes(b)?100+b.length:0;if(!s)for(const w of b.split(/[ ]+/))if(w.length>2&&new RegExp('\\\\b'+w.replace(/[^a-z0-9-]/g,'')+'s?\\\\b').test(l))s+=w.length;if(s>bs){bs=s;best=n;}}if(!best)return null;const b=best.replace(/ \\([^)]*\\)$/,''),v=b+G[sg];return typeof check({type:'npc-health',npc:v})==='number'?v:best;};storage.prep={t:check({type:'game-tick'})||0,n:find()};log('prepared: '+(storage.prep.n||'anyone'));skip=true;})();",
+    "name": "Prepared hit: set up"
+  }
+}

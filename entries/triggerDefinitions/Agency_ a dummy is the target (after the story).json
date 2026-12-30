@@ -1,0 +1,17 @@
+{
+  "Agency: a dummy is the target (after the story)": {
+    "recurring": true,
+    "phase": "state",
+    "conditions": [
+      {
+        "type": "read-number",
+        "key": "currentDay",
+        "operator": "greaterThanOrEqual",
+        "value": 1
+      }
+    ],
+    "effects": [],
+    "script": "(function(){const c=storage.dummyT;if(!c){skip=true;return;}storage.dummyT=null;if(c.t<(check({type:'game-tick'})||0)-1){skip=true;return;}const o=[];for(const k of Object.keys(c.B)){if(effects.length>7)break;const h=check({type:'npc-health',npc:k});if(typeof h==='number'&&h>0&&h<c.B[k]){effects.push({type:'npc-health',npc:k,operator:'set',value:c.B[k]});o.push(k+' '+h+'>'+c.B[k]);}}if(!o.length){skip=true;return;}log('dummy was the target, health back: '+o.join(', '));})();",
+    "name": "Agency: a dummy is the target (after the story)"
+  }
+}

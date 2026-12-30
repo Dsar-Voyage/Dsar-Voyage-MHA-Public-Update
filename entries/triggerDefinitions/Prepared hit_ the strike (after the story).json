@@ -1,0 +1,17 @@
+{
+  "Prepared hit: the strike (after the story)": {
+    "recurring": true,
+    "phase": "state",
+    "conditions": [
+      {
+        "type": "read-number",
+        "key": "currentDay",
+        "operator": "greaterThanOrEqual",
+        "value": 1
+      }
+    ],
+    "effects": [],
+    "script": "(function(){const snap=()=>{const H=check({type:'npc-health',npc:'anySceneNPC'})||{},B={};for(const k of Object.keys(H))if(typeof H[k]==='number')B[k]=H[k];for(const e of effects)if(e.type==='npc-health')B[e.npc]=e.value;storage.hpE={t:check({type:'game-tick'})||0,B:B};};try{snap();if(check({type:'read-boolean',key:'prepReady'})===true){if(!storage.prep&&!storage.prepHit){storage.prep={t:check({type:'game-tick'})||0,n:null};log('prepared: kept by the plain trigger');}effects.push({type:'write-boolean',key:'prepReady',operator:'set',value:false});}const c=storage.prepHit;if(!c){if(!effects.length)skip=true;return;}storage.prepHit=null;const tk=check({type:'game-tick'})||0;if(c.t<tk-1){if(!effects.length)skip=true;return;}const mch=k=>/^(?=.*(\\d|[a-z][A-Z]|[A-Z]{2}|[_-]))[\\w-]{8}$/.test(k)||/\\b(robots?|bots?|drones?|machines?|pointers?)\\b/i.test(k);const hitBonus=(c,late)=>{const H=check({type:'npc-health',npc:'anySceneNPC'})||{},P0=check({type:'npc-health',npc:'anyPartyNPC'}),A=P0&&typeof P0==='object'?P0:{},pc=k=>{const q=check({type:'npc-health-percent',npc:k});return typeof q==='number'?q:0;};let n=null,m=0;if(c.n&&!late)n=c.n;else for(const k of Object.keys(H)){if(typeof H[k]!=='number'||(k in A&&!mch(k))||(c.n&&k!==c.n))continue;const l=k in c.B?c.B[k]-H[k]:(pc(k)<100?1:0);if(l>m){m=l;n=k;}}if(!n){log('prepared hit saw: '+Object.keys(H).filter(k=>mch(k)||c.B[k]!==H[k]).map(k=>k+' '+c.B[k]+'>'+H[k]+(k in A?' party':'')).join(', ').slice(0,220)+' of '+Object.keys(H).length);return false;}const h=check({type:'npc-health',npc:n}),q=pc(n);if(typeof h!=='number'||h<=1||q<=0){log('prepared hit: target already down');return true;}const v=Math.max(1,h-Math.max(4,Math.round(h*5/q)));effects.push({type:'npc-health',npc:n,operator:'set',value:v});log('prepared hit lands harder: '+n+' '+h+'>'+v);return true;};if(!hitBonus(c,false))log('prepared hit: nobody lost health');if(effects.length)snap();else skip=true;}catch(e){log('prepared hit error: '+String(e).slice(0,150));skip=true;}})();",
+    "name": "Prepared hit: the strike (after the story)"
+  }
+}

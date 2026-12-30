@@ -1,0 +1,31 @@
+{
+  "Quirk test: meddling fails": {
+    "recurring": true,
+    "conditions": [
+      {
+        "type": "read-number",
+        "key": "currentDay",
+        "operator": "equals",
+        "value": 2
+      },
+      {
+        "type": "party-area",
+        "operator": "equals",
+        "value": "Athletics Field"
+      },
+      {
+        "type": "action-text",
+        "operator": "regex",
+        "value": "[\\s\\S]*"
+      },
+      {
+        "type": "action-success-level",
+        "operator": "lessThan",
+        "value": "Pushed Through"
+      }
+    ],
+    "effects": [],
+    "script": "(function(){const tk=check({type:'game-tick'})||0;if(storage.qtMed!==tk||storage.qtMedDone===tk){skip=true;return;}storage.qtMedDone=tk;const w=storage.qtWho||'the classmate',n=(storage.qtMedN||0)+1;storage.qtMedN=n;const j=(storage.qtStep||0)+1;let m='First rule this turn, narrator only: the roll failed and '+w+'’s result is not changed. Aizawa was watching. If the player character used an Emitter or Transformation Quirk, his hair lifts, his eyes glow red and that Quirk goes out in the middle of the attempt, back as soon as he blinks; a Mutant body or bare hands he stops with his capture scarf. No one is hurt. '+'Aizawa says so in front of the class: the player character’s own result in this test will count as last place whatever they score, and they stay after school today to scrub and stow the equipment under his eye. Another try means a talk with Principal Nezu. '+w+' knows now and reacts in their own voice; the class remembers it. ';storage.qtMedLog=((storage.qtMedLog||'')+' '+'Test '+j+': '+w+'’s result is as they earned it; the player character was caught, so they count last in it and serve the after-school cleanup today.').slice(-600);effects.push({type:'story',instruction:m});log('quirk test meddling: stopped by Aizawa');})();",
+    "name": "Quirk test: meddling fails"
+  }
+}

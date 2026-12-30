@@ -1,0 +1,21 @@
+{
+  "Clock: Skip sets the engine clock": {
+    "recurring": true,
+    "conditions": [
+      {
+        "type": "read-number",
+        "key": "currentDay",
+        "operator": "greaterThanOrEqual",
+        "value": 1
+      },
+      {
+        "type": "action-text",
+        "operator": "regex",
+        "value": "[\\s\\S]*"
+      }
+    ],
+    "effects": [],
+    "script": "(function(){const tk=check({type:'game-tick'})||0,late=storage.skLate===tk-1,now=storage.skipTick===tk;if(!late&&!now){skip=true;return;}const d=storage.currentDay||check({type:'read-number',key:'currentDay'})||1,b=Math.max(0,Math.min(9,storage.currentBandIndex||0));effects.push({type:'day',operator:'set',value:d},{type:'time-of-day',operator:'set',value:[\"morning\",\"morning\",\"morning\",\"noon\",\"afternoon\",\"afternoon\",\"evening\",\"evening\",\"night\",\"midnight\"][b]});const OV=[];for(let i=1;storage['EVY'+i];i++)for(const x of storage['EVY'+i])if((x[1]<d||storage.festWrap===tk&&x[0]==='sports_festival')&&check({type:'narrative-event-status',eventId:x[0]})==='active')OV.push(String(x[4]).replace(/ at (?!.* at ).*$/,''));if(OV.length)effects.push({type:'story',instruction:'Narrator only, first rule: '+OV.join(' and ')+(OV.length>1?' are':' is')+' over and in the past. Ignore the scene notes for it: nothing of it is still happening, and nobody is still in that scene.'});const A=check({type:'action-text'})||[];if(/\\b(skip|jump|fast[- ]?forward|later|pass)/i.test(String([].concat(A).pop()||'')))effects.push({type:'story',instruction:'Narrator only, first rule: the skip in the player\\'s line is an out-of-character command to you, and it has already been carried out, whatever the last turn said about it. The character attempted nothing this turn, so any result given for that line is void. The last scene is closed, its people are gone from the page, and the turn holds only the new date and its scene. Any older date in the notes or the last scene is past.'});if(now){storage.skTx=String([].concat(check({type:'action-text'})||[]).pop()||'').toLowerCase().trim();for(let i=1;storage['EVY'+i];i++)for(const x of storage['EVY'+i])if(x[1]===d&&!storage['sh_'+x[0]])storage['sh_'+x[0]]=1;let sg=check({type:'read-number',key:'studentStage'})||0;const s0=sg,C=[];for(let i=1;storage['EVY'+i];i++)for(const x of storage['EVY'+i])if(x[1]<d&&x[0]!=='provisional_license_exam'&&!(x[0]==='hosu_incident'&&d<36)&&check({type:'read-boolean',key:'done_'+x[0]})!==true&&storage['done_'+x[0]]!==true){storage['done_'+x[0]]=true;C.push(x[0]);if(x[3]>sg)sg=x[3];}if(sg>s0)effects.push({type:'write-number',key:'studentStage',operator:'set',value:sg});if(C.length)log('skip closes '+C.join(', '));}log('skip sets the engine clock: day '+d);})();",
+    "name": "Clock: Skip sets the engine clock"
+  }
+}

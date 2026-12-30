@@ -1,0 +1,26 @@
+{
+  "Festival: you reached the final": {
+    "recurring": true,
+    "conditions": [
+      {
+        "type": "read-number",
+        "key": "currentDay",
+        "operator": "greaterThanOrEqual",
+        "value": 24
+      },
+      {
+        "type": "read-number",
+        "key": "currentDay",
+        "operator": "lessThanOrEqual",
+        "value": 26
+      },
+      {
+        "type": "story",
+        "query": "The player character has reached the final of the U.A. Sports Festival tournament"
+      }
+    ],
+    "effects": [],
+    "script": "(function(){const o=typeof storage.offT==='number'?storage.offT:7;if(o<=1||storage.offN){skip=true;return;}storage.offT=1;if(storage.fsF!=='the player character')storage.fsS='the player character';log('festival tier 1');})();",
+    "name": "Festival: you reached the final"
+  }
+}

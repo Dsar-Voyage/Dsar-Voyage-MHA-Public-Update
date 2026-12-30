@@ -1,0 +1,20 @@
+{
+  "Social: a bluff that works": {
+    "recurring": true,
+    "conditions": [
+      {
+        "type": "action-text",
+        "operator": "regex",
+        "value": "([Bb]luff|I lie |[Dd]eceiv|[Ff]ib |[Pp]retend|make .+ believe)"
+      }
+    ],
+    "effects": [
+      {
+        "type": "story",
+        "instruction": "Narrator only, first rule: read this turn's Deception roll. Any success, Pushed Through included: the listener believes the lie right now, takes it as true, and says or does something that proves it (thanks the player, changes a plan, passes it on). Not Yet or Wipeout: they see through it. The player's lie is told in one plain narration sentence, with no spoken line for the player."
+      }
+    ],
+    "script": "",
+    "name": "Social: a bluff that works"
+  }
+}

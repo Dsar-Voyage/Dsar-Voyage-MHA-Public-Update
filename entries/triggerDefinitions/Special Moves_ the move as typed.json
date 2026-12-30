@@ -1,0 +1,15 @@
+{
+  "Special Moves: the move as typed": {
+    "recurring": true,
+    "conditions": [
+      {
+        "type": "action-text",
+        "operator": "regex",
+        "value": "[Ss]pecial [Mm]ove [Tt]raining"
+      }
+    ],
+    "effects": [],
+    "script": "(function(){const A=check({type:'action-text'})||[];const a=String(Array.isArray(A)?(A[A.length-1]||''):A).replace(/\\s+/g,' ').trim();if(!/special move training/i.test(a)){skip=true;return;}let d=a.replace(/^.*?special move training\\s*(?:on|for|to|with|:|,|-)?\\s*/i,'').trim();if(d.length<12){skip=true;return;}if(d.length>300)d=d.slice(0,300).replace(/\\s\\S*$/,'');effects.push({type:'story',instruction:'Narrator only: the player is training one move, in their own words: \\u201c'+d+'\\u201d. Show exactly that: same action, direction, target and purpose (a trap traps, a shield shields, a dash dashes), whatever class or test is going on. Direction and body part only as they wrote them. A target or ally in their words is never the player: with nobody there, a training post or a willing classmate takes that place (an ally stands inside the shield beside the player). If the roll succeeds, the move is learned this turn as described: one plain sentence names it and says what it did to its target.'});log('move as typed: '+d.slice(0,80));})();",
+    "name": "Special Moves: the move as typed"
+  }
+}

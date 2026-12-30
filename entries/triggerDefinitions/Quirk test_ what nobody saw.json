@@ -1,0 +1,22 @@
+{
+  "Quirk test: what nobody saw": {
+    "recurring": true,
+    "phase": "planning",
+    "conditions": [
+      {
+        "type": "read-number",
+        "key": "currentDay",
+        "operator": "equals",
+        "value": 2
+      },
+      {
+        "type": "party-area",
+        "operator": "equals",
+        "value": "Athletics Field"
+      }
+    ],
+    "effects": [],
+    "script": "(function(){const tk=check({type:'game-tick'})||0,L=(storage.qtMedLog||'').trim();let m='';if(storage.qtMedU)m+='Nobody knows that the player character meddled with these tries: '+storage.qtMedU.replace(/^, /,'')+'. Aizawa and the class never mention, hint at or count them, also when the player character is caught at another one. ';if(L&&storage.qtMed!==tk){const n=[...new Set([...L.matchAll(/Test (\\d+): [^.]*caught/g)].map(x=>x[1]))];if(n.length)m+='The last-place penalty covers only the player character’s own result in test '+n.join(', ')+' of 8. In every other test their result counts as achieved, and Aizawa says nothing of last place there. ';}if((storage.qtStep||0)>=7)m+='In the final ranking, first place is the best total, not a win in every event: each event keeps the top mark it already had (Uraraka’s infinity in the softball throw stays the top there). ';if(!m){skip=true;return;}effects.push({type:'story',instruction:'Narrator only: '+m.trim()});})();",
+    "name": "Quirk test: what nobody saw"
+  }
+}

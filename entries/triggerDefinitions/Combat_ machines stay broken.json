@@ -1,0 +1,17 @@
+{
+  "Combat: machines stay broken": {
+    "recurring": true,
+    "phase": "planning",
+    "conditions": [
+      {
+        "type": "read-number",
+        "key": "currentDay",
+        "operator": "greaterThanOrEqual",
+        "value": 1
+      }
+    ],
+    "effects": [],
+    "script": "(function(){const H=check({type:'npc-health',npc:'anySceneNPC'})||{},MX=/\\b(robots?|(?:villain|robo|sentry|training)?bots?|drones?|machines?|turrets?|dumm(?:y|ies)|(?:\\d|zero|one|two|three)[- ]?pointers?)\\b/i,IDR=/^(?=.*(\\d|[a-z][A-Z]|[A-Z]{2}|[_-]))[\\w-]{8}$/,MI=storage.mcId||(storage.mcId={}),HT=storage.mcHt||(storage.mcHt={}),S=storage.mcOut||(storage.mcOut={}),tk=check({type:'game-tick'})||0,out=[],gone=[];let up=0,NT={};try{NT=check({type:'npc-type',npc:'anySceneNPC'})||{};}catch(e){}const ids=Object.keys(H).filter(n=>IDR.test(n));if(ids.length)log('types '+ids.map(n=>n+'='+JSON.stringify(NT[n])).join(', ').slice(0,200));for(const n of Object.keys(H)){const b=n.replace(/ \\([^)]*\\)$/,'');if(typeof H[n]!=='number')continue;const mt=MX.test(b)||(z=>/machine/i.test(z)||IDR.test(z))(String(NT[n]||''));if(!mt&&!MI[n]){if(IDR.test(n)&&H[n]>1)up++;continue;}if(H[n]>1){const q=HT[n]||(HT[n]={h:H[n],m:H[n],k:0,t:tk});if(H[n]<q.h)q.k++;q.h=H[n];q.t=tk;if(q.k<(q.m>400?6:3)&&H[n]>q.m*0.25){up++;continue;}delete HT[n];}if(H[n]>0)effects.push({type:'npc-health',npc:n,operator:'set',value:0});if(S[n]===-1)continue;if(S[n]&&S[n]<tk){S[n]=-1;effects.push({type:'npc-placement',npc:n,operation:'moveAway'});gone.push(b);}else{S[n]=tk;out.push(IDR.test(n)?'the machine that just broke':b);}}for(const k of Object.keys(S))if(!(k in H))delete S[k];for(const k of Object.keys(HT))if(tk-HT[k].t>20)delete HT[k];if(!out.length&&!gone.length){skip=true;return;}if(effects.length>8)effects.length=8;if(out.length)effects.push({type:'story',instruction:'Narrator only: '+out.join(' and ')+(out.length>1?' are':' is')+' wreckage on the ground now, switched off for good and out of the fight.'+(up?'':' That was the last machine standing. In a class exercise the teacher calls time here, gives a short verdict, and the lesson moves on with no more machines, for classmates either.')});log('machine broken '+out.join(', ')+(gone.length?' | cleared '+gone.join(', '):'')+(up||!out.length?'':' | last one'));})();",
+    "name": "Combat: machines stay broken"
+  }
+}

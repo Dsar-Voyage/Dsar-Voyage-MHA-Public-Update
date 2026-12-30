@@ -1,9 +1,13 @@
-# triggerDefinitions: 1209 entries (12.25)
+# triggerDefinitions: 1254 entries (12.30)
 
 Each file holds one entry as `{"key": value}`. Copy the value into the entry with the same key.
 
 | Entry | Key | File |
 |---|---|---|
+| Agency: a drill is only set up | `Agency: a drill is only set up` | [Agency_ a drill is only set up.json](<Agency_ a drill is only set up.json>) |
+| Agency: a dummy is the target | `Agency: a dummy is the target` | [Agency_ a dummy is the target.json](<Agency_ a dummy is the target.json>) |
+| Agency: a dummy is the target (after the story) | `Agency: a dummy is the target (after the story)` | [Agency_ a dummy is the target (after the story).json](<Agency_ a dummy is the target (after the story).json>) |
+| Agency: talk stays talk | `Agency: talk stays talk` | [Agency_ talk stays talk.json](<Agency_ talk stays talk.json>) |
 | Battle Trial: done (Class 1-A) | `Battle Trial: done (Class 1-A)` | [Battle Trial_ done (Class 1-A).json](<Battle Trial_ done (Class 1-A).json>) |
 | Battle Trial: done (Class 1-B) | `Battle Trial: done (Class 1-B)` | [Battle Trial_ done (Class 1-B).json](<Battle Trial_ done (Class 1-B).json>) |
 | Battle Trial: lottery | `Battle Trial: lottery` | [Battle Trial_ lottery.json](<Battle Trial_ lottery.json>) |
@@ -122,6 +126,8 @@ Each file holds one entry as `{"key": value}`. Copy the value into the entry wit
 | Battle Trial: the player's match (Class 1-B) [2v2 Tokage] | `Battle Trial: the player's match (Class 1-B) [2v2 Tokage]` | [Battle Trial_ the player's match (Class 1-B) [2v2 Tokage].json](<Battle Trial_ the player's match (Class 1-B) [2v2 Tokage].json>) |
 | Battle Trial: the player's match (Class 1-B) [2v2 Yanagi] | `Battle Trial: the player's match (Class 1-B) [2v2 Yanagi]` | [Battle Trial_ the player's match (Class 1-B) [2v2 Yanagi].json](<Battle Trial_ the player's match (Class 1-B) [2v2 Yanagi].json>) |
 | Bonds: a close friend comes by | `Bonds: a close friend comes by` | [Bonds_ a close friend comes by.json](<Bonds_ a close friend comes by.json>) |
+| Bonds: carry over check | `Bonds: carry over check` | [Bonds_ carry over check.json](<Bonds_ carry over check.json>) |
+| Bonds: gains reach the current student | `Bonds: gains reach the current student` | [Bonds_ gains reach the current student.json](<Bonds_ gains reach the current student.json>) |
 | Bonds: quest rewards stay small | `Bonds: quest rewards stay small` | [Bonds_ quest rewards stay small.json](<Bonds_ quest rewards stay small.json>) |
 | Bonds: stage version follows the relationship | `Bonds: stage version follows the relationship` | [Bonds_ stage version follows the relationship.json](<Bonds_ stage version follows the relationship.json>) |
 | Camp: raid cast for outsiders | `Camp: raid cast for outsiders` | [Camp_ raid cast for outsiders.json](<Camp_ raid cast for outsiders.json>) |
@@ -164,6 +170,7 @@ Each file holds one entry as `{"key": value}`. Copy the value into the entry wit
 | Class Roll: more classmates 1 | `Class Roll: more classmates 1` | [Class Roll_ more classmates 1.json](<Class Roll_ more classmates 1.json>) |
 | Class Roll: more classmates 2 | `Class Roll: more classmates 2` | [Class Roll_ more classmates 2.json](<Class Roll_ more classmates 2.json>) |
 | Clock: Advance Band | `Clock: Advance Band` | [Clock_ Advance Band.json](<Clock_ Advance Band.json>) |
+| Clock: already over (after a skip) | `Clock: already over (after a skip)` | [Clock_ already over (after a skip).json](<Clock_ already over (after a skip).json>) |
 | Clock: Battle Trial release | `Clock: Battle Trial release` | [Clock_ Battle Trial release.json](<Clock_ Battle Trial release.json>) |
 | Clock: Calendar 1 | `Clock: Calendar 1` | [Clock_ Calendar 1.json](<Clock_ Calendar 1.json>) |
 | Clock: Calendar 2 | `Clock: Calendar 2` | [Clock_ Calendar 2.json](<Clock_ Calendar 2.json>) |
@@ -182,6 +189,7 @@ Each file holds one entry as `{"key": value}`. Copy the value into the entry wit
 | Clock: Skip Days | `Clock: Skip Days` | [Clock_ Skip Days.json](<Clock_ Skip Days.json>) |
 | Clock: Skip Held | `Clock: Skip Held` | [Clock_ Skip Held.json](<Clock_ Skip Held.json>) |
 | Clock: Skip lands (next turn) | `Clock: Skip lands (next turn)` | [Clock_ Skip lands (next turn).json](<Clock_ Skip lands (next turn).json>) |
+| Clock: Skip sets the engine clock | `Clock: Skip sets the engine clock` | [Clock_ Skip sets the engine clock.json](<Clock_ Skip sets the engine clock.json>) |
 | Clock: Skip unclear | `Clock: Skip unclear` | [Clock_ Skip unclear.json](<Clock_ Skip unclear.json>) |
 | Clock: Skip waits for class exercises | `Clock: Skip waits for class exercises` | [Clock_ Skip waits for class exercises.json](<Clock_ Skip waits for class exercises.json>) |
 | Clock: Sleep | `Clock: Sleep` | [Clock_ Sleep.json](<Clock_ Sleep.json>) |
@@ -191,6 +199,7 @@ Each file holds one entry as `{"key": value}`. Copy the value into the entry wit
 | Clock: Time Cue | `Clock: Time Cue` | [Clock_ Time Cue.json](<Clock_ Time Cue.json>) |
 | Clock: Time Line | `Clock: Time Line` | [Clock_ Time Line.json](<Clock_ Time Line.json>) |
 | Clock: Time Line Note | `Clock: Time Line Note` | [Clock_ Time Line Note.json](<Clock_ Time Line Note.json>) |
+| Clock: Waking gives the next date | `Clock: Waking gives the next date` | [Clock_ Waking gives the next date.json](<Clock_ Waking gives the next date.json>) |
 | Clock: Your Own Start Date | `Clock: Your Own Start Date` | [Clock_ Your Own Start Date.json](<Clock_ Your Own Start Date.json>) |
 | Club: join | `Club: join` | [Club_ join.json](<Club_ join.json>) |
 | Club: leave | `Club: leave` | [Club_ leave.json](<Club_ leave.json>) |
@@ -203,6 +212,7 @@ Each file holds one entry as `{"key": value}`. Copy the value into the entry wit
 | Combat: Full Cowl on | `Combat: Full Cowl on` | [Combat_ Full Cowl on.json](<Combat_ Full Cowl on.json>) |
 | Combat: healing scales | `Combat: healing scales` | [Combat_ healing scales.json](<Combat_ healing scales.json>) |
 | Combat: knocked-out foes taken away | `Combat: knocked-out foes taken away` | [Combat_ knocked-out foes taken away.json](<Combat_ knocked-out foes taken away.json>) |
+| Combat: machines stay broken | `Combat: machines stay broken` | [Combat_ machines stay broken.json](<Combat_ machines stay broken.json>) |
 | Combat: player badly hurt | `Combat: player badly hurt` | [Combat_ player badly hurt.json](<Combat_ player badly hurt.json>) |
 | Combat: Plus Ultra aftermath | `Combat: Plus Ultra aftermath` | [Combat_ Plus Ultra aftermath.json](<Combat_ Plus Ultra aftermath.json>) |
 | Combat: Plus Ultra surge | `Combat: Plus Ultra surge` | [Combat_ Plus Ultra surge.json](<Combat_ Plus Ultra surge.json>) |
@@ -424,6 +434,13 @@ Each file holds one entry as `{"key": value}`. Copy the value into the entry wit
 | Event Wrap: side dispatcher 9 | `Event Wrap: side dispatcher 9` | [Event Wrap_ side dispatcher 9.json](<Event Wrap_ side dispatcher 9.json>) |
 | Faculty: colleagues know All Might's secret | `Faculty: colleagues know All Might's secret` | [Faculty_ colleagues know All Might's secret.json](<Faculty_ colleagues know All Might's secret.json>) |
 | Festival: the day's schedule | `Festival: the day's schedule` | [Festival_ the day's schedule.json](<Festival_ the day's schedule.json>) |
+| Festival: you reached the cavalry | `Festival: you reached the cavalry` | [Festival_ you reached the cavalry.json](<Festival_ you reached the cavalry.json>) |
+| Festival: you reached the final | `Festival: you reached the final` | [Festival_ you reached the final.json](<Festival_ you reached the final.json>) |
+| Festival: you reached the last four | `Festival: you reached the last four` | [Festival_ you reached the last four.json](<Festival_ you reached the last four.json>) |
+| Festival: you reached the race | `Festival: you reached the race` | [Festival_ you reached the race.json](<Festival_ you reached the race.json>) |
+| Festival: you reached the tournament | `Festival: you reached the tournament` | [Festival_ you reached the tournament.json](<Festival_ you reached the tournament.json>) |
+| Festival: you reached the won a match | `Festival: you reached the won a match` | [Festival_ you reached the won a match.json](<Festival_ you reached the won a match.json>) |
+| Festival: you won | `Festival: you won` | [Festival_ you won.json](<Festival_ you won.json>) |
 | Follow: 1-A part 1 (before the story) | `Follow: 1-A part 1 (before the story)` | [Follow_ 1-A part 1 (before the story).json](<Follow_ 1-A part 1 (before the story).json>) |
 | Follow: 1-A part 2 (before the story) | `Follow: 1-A part 2 (before the story)` | [Follow_ 1-A part 2 (before the story).json](<Follow_ 1-A part 2 (before the story).json>) |
 | Follow: 1-B part 1 (before the story) | `Follow: 1-B part 1 (before the story)` | [Follow_ 1-B part 1 (before the story).json](<Follow_ 1-B part 1 (before the story).json>) |
@@ -432,6 +449,8 @@ Each file holds one entry as `{"key": value}`. Copy the value into the entry wit
 | Follow: staff part 2 (before the story) | `Follow: staff part 2 (before the story)` | [Follow_ staff part 2 (before the story).json](<Follow_ staff part 2 (before the story).json>) |
 | GC Tick | `GC Tick` | [GC Tick.json](<GC Tick.json>) |
 | Health: canon cast outside fights | `Health: canon cast outside fights` | [Health_ canon cast outside fights.json](<Health_ canon cast outside fights.json>) |
+| Health: care and hits reach the current student | `Health: care and hits reach the current student` | [Health_ care and hits reach the current student.json](<Health_ care and hits reach the current student.json>) |
+| Health: care for the current student (before the story) | `Health: care for the current student (before the story)` | [Health_ care for the current student (before the story).json](<Health_ care for the current student (before the story).json>) |
 | Health: Izuku Midoriya (Provisional License) outside fights | `Health: Izuku Midoriya (Provisional License) outside fights` | [Health_ Izuku Midoriya (Provisional License) outside fights.json](<Health_ Izuku Midoriya (Provisional License) outside fights.json>) |
 | Health: Izuku Midoriya (Sports Festival) outside fights | `Health: Izuku Midoriya (Sports Festival) outside fights` | [Health_ Izuku Midoriya (Sports Festival) outside fights.json](<Health_ Izuku Midoriya (Sports Festival) outside fights.json>) |
 | Health: Izuku Midoriya (Summer Training) outside fights | `Health: Izuku Midoriya (Summer Training) outside fights` | [Health_ Izuku Midoriya (Summer Training) outside fights.json](<Health_ Izuku Midoriya (Summer Training) outside fights.json>) |
@@ -456,6 +475,7 @@ Each file holds one entry as `{"key": value}`. Copy the value into the entry wit
 | Heat: violent crime | `Heat: violent crime` | [Heat_ violent crime.json](<Heat_ violent crime.json>) |
 | Heat: Wanted | `Heat: Wanted` | [Heat_ Wanted.json](<Heat_ Wanted.json>) |
 | Heat: Watched | `Heat: Watched` | [Heat_ Watched.json](<Heat_ Watched.json>) |
+| Hero Name Day: your offers | `Hero Name Day: your offers` | [Hero Name Day_ your offers.json](<Hero Name Day_ your offers.json>) |
 | Hero Name: note | `Hero Name: note` | [Hero Name_ note.json](<Hero Name_ note.json>) |
 | Hero Name: record [1-A] | `Hero Name: record [1-A]` | [Hero Name_ record [1-A].json](<Hero Name_ record [1-A].json>) |
 | Hero Name: record [1-B] | `Hero Name: record [1-B]` | [Hero Name_ record [1-B].json](<Hero Name_ record [1-B].json>) |
@@ -468,11 +488,16 @@ Each file holds one entry as `{"key": value}`. Copy the value into the entry wit
 | Internship Week: Bakugo goes his own way | `Internship Week: Bakugo goes his own way` | [Internship Week_ Bakugo goes his own way.json](<Internship Week_ Bakugo goes his own way.json>) |
 | Internship Week: classmates away | `Internship Week: classmates away` | [Internship Week_ classmates away.json](<Internship Week_ classmates away.json>) |
 | Internship Week: classmates away (2) | `Internship Week: classmates away (2)` | [Internship Week_ classmates away (2).json](<Internship Week_ classmates away (2).json>) |
+| Internship Week: classmates away (2) (after a skip) | `Internship Week: classmates away (2) (after a skip)` | [Internship Week_ classmates away (2) (after a skip).json](<Internship Week_ classmates away (2) (after a skip).json>) |
 | Internship Week: classmates away (3) | `Internship Week: classmates away (3)` | [Internship Week_ classmates away (3).json](<Internship Week_ classmates away (3).json>) |
+| Internship Week: classmates away (3) (after a skip) | `Internship Week: classmates away (3) (after a skip)` | [Internship Week_ classmates away (3) (after a skip).json](<Internship Week_ classmates away (3) (after a skip).json>) |
 | Internship Week: classmates away (4) | `Internship Week: classmates away (4)` | [Internship Week_ classmates away (4).json](<Internship Week_ classmates away (4).json>) |
+| Internship Week: classmates away (4) (after a skip) | `Internship Week: classmates away (4) (after a skip)` | [Internship Week_ classmates away (4) (after a skip).json](<Internship Week_ classmates away (4) (after a skip).json>) |
+| Internship Week: classmates away (after a skip) | `Internship Week: classmates away (after a skip)` | [Internship Week_ classmates away (after a skip).json](<Internship Week_ classmates away (after a skip).json>) |
 | Internship Week: classmates away (note) | `Internship Week: classmates away (note)` | [Internship Week_ classmates away (note).json](<Internship Week_ classmates away (note).json>) |
 | Internship Week: classmates away (note) (Hosu) | `Internship Week: classmates away (note) (Hosu)` | [Internship Week_ classmates away (note) (Hosu).json](<Internship Week_ classmates away (note) (Hosu).json>) |
 | Internship Week: classmates away (note) (who is where) | `Internship Week: classmates away (note) (who is where)` | [Internship Week_ classmates away (note) (who is where).json](<Internship Week_ classmates away (note) (who is where).json>) |
+| Internship Week: empty desks (after a skip) | `Internship Week: empty desks (after a skip)` | [Internship Week_ empty desks (after a skip).json](<Internship Week_ empty desks (after a skip).json>) |
 | Internship Week: everyone is back | `Internship Week: everyone is back` | [Internship Week_ everyone is back.json](<Internship Week_ everyone is back.json>) |
 | Internship Week: the agency you picked | `Internship Week: the agency you picked` | [Internship Week_ the agency you picked.json](<Internship Week_ the agency you picked.json>) |
 | Items: agency phone [Hero Work-Study] | `Items: agency phone [Hero Work-Study]` | [Items_ agency phone [Hero Work-Study].json](<Items_ agency phone [Hero Work-Study].json>) |
@@ -737,6 +762,7 @@ Each file holds one entry as `{"key": value}`. Copy the value into the entry wit
 | Pack: load 86 | `Pack: load 86` | [Pack_ load 86.json](<Pack_ load 86.json>) |
 | Pack: load 87 | `Pack: load 87` | [Pack_ load 87.json](<Pack_ load 87.json>) |
 | Pack: load 9 | `Pack: load 9` | [Pack_ load 9.json](<Pack_ load 9.json>) |
+| Party: moving together | `Party: moving together` | [Party_ moving together.json](<Party_ moving together.json>) |
 | Party: parting and quiet companions | `Party: parting and quiet companions` | [Party_ parting and quiet companions.json](<Party_ parting and quiet companions.json>) |
 | Path: off campus [Civilian Life] | `Path: off campus [Civilian Life]` | [Path_ off campus [Civilian Life].json](<Path_ off campus [Civilian Life].json>) |
 | Path: off campus [Independent Villain] | `Path: off campus [Independent Villain]` | [Path_ off campus [Independent Villain].json](<Path_ off campus [Independent Villain].json>) |
@@ -886,6 +912,12 @@ Each file holds one entry as `{"key": value}`. Copy the value into the entry wit
 | Portrait Swap: twice_plf | `Portrait Swap: twice_plf` | [Portrait Swap_ twice_plf.json](<Portrait Swap_ twice_plf.json>) |
 | Portrait Swap: yosetsu_awase_camp_injury | `Portrait Swap: yosetsu_awase_camp_injury` | [Portrait Swap_ yosetsu_awase_camp_injury.json](<Portrait Swap_ yosetsu_awase_camp_injury.json>) |
 | Portrait Swap: yuga_black_jacket | `Portrait Swap: yuga_black_jacket` | [Portrait Swap_ yuga_black_jacket.json](<Portrait Swap_ yuga_black_jacket.json>) |
+| Prepared hit: it worked | `Prepared hit: it worked` | [Prepared hit_ it worked.json](<Prepared hit_ it worked.json>) |
+| Prepared hit: set up | `Prepared hit: set up` | [Prepared hit_ set up.json](<Prepared hit_ set up.json>) |
+| Prepared hit: set up (second try) | `Prepared hit: set up (second try)` | [Prepared hit_ set up (second try).json](<Prepared hit_ set up (second try).json>) |
+| Prepared hit: set up failed | `Prepared hit: set up failed` | [Prepared hit_ set up failed.json](<Prepared hit_ set up failed.json>) |
+| Prepared hit: the strike (after the story) | `Prepared hit: the strike (after the story)` | [Prepared hit_ the strike (after the story).json](<Prepared hit_ the strike (after the story).json>) |
+| Prepared hit: the strike (before the story) | `Prepared hit: the strike (before the story)` | [Prepared hit_ the strike (before the story).json](<Prepared hit_ the strike (before the story).json>) |
 | Prune: done dispatcher 1 | `Prune: done dispatcher 1` | [Prune_ done dispatcher 1.json](<Prune_ done dispatcher 1.json>) |
 | Prune: done dispatcher 2 | `Prune: done dispatcher 2` | [Prune_ done dispatcher 2.json](<Prune_ done dispatcher 2.json>) |
 | Prune: path dispatcher 1 | `Prune: path dispatcher 1` | [Prune_ path dispatcher 1.json](<Prune_ path dispatcher 1.json>) |
@@ -930,6 +962,9 @@ Each file holds one entry as `{"key": value}`. Copy the value into the entry wit
 | Quest Offer: dispatcher 4 | `Quest Offer: dispatcher 4` | [Quest Offer_ dispatcher 4.json](<Quest Offer_ dispatcher 4.json>) |
 | Quest Offer: dispatcher 5 | `Quest Offer: dispatcher 5` | [Quest Offer_ dispatcher 5.json](<Quest Offer_ dispatcher 5.json>) |
 | Quest Offer: dispatcher 6 | `Quest Offer: dispatcher 6` | [Quest Offer_ dispatcher 6.json](<Quest Offer_ dispatcher 6.json>) |
+| Quirk test: meddling fails | `Quirk test: meddling fails` | [Quirk test_ meddling fails.json](<Quirk test_ meddling fails.json>) |
+| Quirk test: meddling works | `Quirk test: meddling works` | [Quirk test_ meddling works.json](<Quirk test_ meddling works.json>) |
+| Quirk test: what nobody saw | `Quirk test: what nobody saw` | [Quirk test_ what nobody saw.json](<Quirk test_ what nobody saw.json>) |
 | Quirk: Custom Drawback shown | `Quirk: Custom Drawback shown` | [Quirk_ Custom Drawback shown.json](<Quirk_ Custom Drawback shown.json>) |
 | Quirk: gives out at 100 | `Quirk: gives out at 100` | [Quirk_ gives out at 100.json](<Quirk_ gives out at 100.json>) |
 | Quirk: transformation card off | `Quirk: transformation card off` | [Quirk_ transformation card off.json](<Quirk_ transformation card off.json>) |
@@ -1144,9 +1179,15 @@ Each file holds one entry as `{"key": value}`. Copy the value into the entry wit
 | Side Resume: Yaoyorozu's Study Group | `Side Resume: Yaoyorozu's Study Group` | [Side Resume_ Yaoyorozu's Study Group.json](<Side Resume_ Yaoyorozu's Study Group.json>) |
 | Side Resume: Year-End Cleaning | `Side Resume: Year-End Cleaning` | [Side Resume_ Year-End Cleaning.json](<Side Resume_ Year-End Cleaning.json>) |
 | Side Resume: Year-End Staff Party | `Side Resume: Year-End Staff Party` | [Side Resume_ Year-End Staff Party.json](<Side Resume_ Year-End Staff Party.json>) |
+| Social: a bluff that works | `Social: a bluff that works` | [Social_ a bluff that works.json](<Social_ a bluff that works.json>) |
+| Social: a success is a yes | `Social: a success is a yes` | [Social_ a success is a yes.json](<Social_ a success is a yes.json>) |
+| Social: a won request gets a yes | `Social: a won request gets a yes` | [Social_ a won request gets a yes.json](<Social_ a won request gets a yes.json>) |
 | Social: no food offers | `Social: no food offers` | [Social_ no food offers.json](<Social_ no food offers.json>) |
 | Social: player accepts food again | `Social: player accepts food again` | [Social_ player accepts food again.json](<Social_ player accepts food again.json>) |
 | Social: player turns down food | `Social: player turns down food` | [Social_ player turns down food.json](<Social_ player turns down food.json>) |
+| Spar: the blow counts (after the story) | `Spar: the blow counts (after the story)` | [Spar_ the blow counts (after the story).json](<Spar_ the blow counts (after the story).json>) |
+| Spar: the blow counts (before the story) | `Spar: the blow counts (before the story)` | [Spar_ the blow counts (before the story).json](<Spar_ the blow counts (before the story).json>) |
+| Special Moves: the move as typed | `Special Moves: the move as typed` | [Special Moves_ the move as typed.json](<Special Moves_ the move as typed.json>) |
 | Special Moves: the player's name | `Special Moves: the player's name` | [Special Moves_ the player's name.json](<Special Moves_ the player's name.json>) |
 | Sports Festival: result note | `Sports Festival: result note` | [Sports Festival_ result note.json](<Sports Festival_ result note.json>) |
 | Sports Festival: results | `Sports Festival: results` | [Sports Festival_ results.json](<Sports Festival_ results.json>) |
@@ -1196,6 +1237,8 @@ Each file holds one entry as `{"key": value}`. Copy the value into the entry wit
 | Voice: player speech (quoted) | `Voice: player speech (quoted)` | [Voice_ player speech (quoted).json](<Voice_ player speech (quoted).json>) |
 | Voice: player speech (unquoted) | `Voice: player speech (unquoted)` | [Voice_ player speech (unquoted).json](<Voice_ player speech (unquoted).json>) |
 | Voice: tic guard | `Voice: tic guard` | [Voice_ tic guard.json](<Voice_ tic guard.json>) |
+| Wardrobe: earlier records match | `Wardrobe: earlier records match` | [Wardrobe_ earlier records match.json](<Wardrobe_ earlier records match.json>) |
+| Wardrobe: earlier records match (after the story) | `Wardrobe: earlier records match (after the story)` | [Wardrobe_ earlier records match (after the story).json](<Wardrobe_ earlier records match (after the story).json>) |
 | Wardrobe: group 1 | `Wardrobe: group 1` | [Wardrobe_ group 1.json](<Wardrobe_ group 1.json>) |
 | Wardrobe: group 1 (after the story) | `Wardrobe: group 1 (after the story)` | [Wardrobe_ group 1 (after the story).json](<Wardrobe_ group 1 (after the story).json>) |
 | Wardrobe: group 2 | `Wardrobe: group 2` | [Wardrobe_ group 2.json](<Wardrobe_ group 2.json>) |
@@ -1208,6 +1251,8 @@ Each file holds one entry as `{"key": value}`. Copy the value into the entry wit
 | Wardrobe: group 5 (after the story) | `Wardrobe: group 5 (after the story)` | [Wardrobe_ group 5 (after the story).json](<Wardrobe_ group 5 (after the story).json>) |
 | Wardrobe: group 6 | `Wardrobe: group 6` | [Wardrobe_ group 6.json](<Wardrobe_ group 6.json>) |
 | Wardrobe: group 6 (after the story) | `Wardrobe: group 6 (after the story)` | [Wardrobe_ group 6 (after the story).json](<Wardrobe_ group 6 (after the story).json>) |
+| Work-Study: an offer is on the table | `Work-Study: an offer is on the table` | [Work-Study_ an offer is on the table.json](<Work-Study_ an offer is on the table.json>) |
+| Work-Study: only what you agreed to | `Work-Study: only what you agreed to` | [Work-Study_ only what you agreed to.json](<Work-Study_ only what you agreed to.json>) |
 | World Move: League Regroups After Kamino | `World Move: League Regroups After Kamino` | [World Move_ League Regroups After Kamino.json](<World Move_ League Regroups After Kamino.json>) |
 | World Note: paranormal_liberation_war | `World Note: paranormal_liberation_war` | [World Note_ paranormal_liberation_war.json](<World Note_ paranormal_liberation_war.json>) |
 | World Note: shie_hassaikai_raid | `World Note: shie_hassaikai_raid` | [World Note_ shie_hassaikai_raid.json](<World Note_ shie_hassaikai_raid.json>) |

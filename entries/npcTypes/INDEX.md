@@ -1,4 +1,4 @@
-# npcTypes: 15 entries (12.25)
+# npcTypes: 16 entries (12.30)
 
 Each file holds one entry as `{"key": value}`. Copy the value into the entry with the same key.
 
@@ -16,6 +16,7 @@ Each file holds one entry as `{"key": value}`. Copy the value into the entry wit
 | Pro Hero | `Pro Hero` | [Pro Hero.json](<Pro Hero.json>) |
 | Rival Academy Student | `Rival Academy Student` | [Rival Academy Student.json](<Rival Academy Student.json>) |
 | Support Course Student | `Support Course Student` | [Support Course Student.json](<Support Course Student.json>) |
+| Training Machine | `Training Machine` | [Training Machine.json](<Training Machine.json>) |
 | U.A. Faculty | `U.A. Faculty` | [U.A. Faculty.json](<U.A. Faculty.json>) |
 | Villain | `Villain` | [Villain.json](<Villain.json>) |
 | Yakuza | `Yakuza` | [Yakuza.json](<Yakuza.json>) |

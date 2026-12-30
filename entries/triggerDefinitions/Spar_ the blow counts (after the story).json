@@ -1,0 +1,17 @@
+{
+  "Spar: the blow counts (after the story)": {
+    "recurring": true,
+    "phase": "state",
+    "conditions": [
+      {
+        "type": "read-number",
+        "key": "currentDay",
+        "operator": "greaterThanOrEqual",
+        "value": 1
+      }
+    ],
+    "effects": [],
+    "script": "(function(){const c=storage.sparHit;if(!c){skip=true;return;}storage.sparHit=null;if(c.t!==(check({type:'game-tick'})||0)){skip=true;return;}const h=check({type:'npc-health',npc:c.r}),f=c.r===c.b?null:check({type:'npc-health',npc:c.b});if(typeof h!=='number'||h<=1||h<c.h||(typeof f==='number'&&c.f!==null&&f<c.f)){skip=true;return;}const d=Math.max(5,Math.round(c.m*0.05)),n=Math.max(1,h-d);effects.push({type:'npc-health',npc:c.r,operator:'set',value:n});log('spar blow counts: '+c.r+' '+h+'>'+n);})();",
+    "name": "Spar: the blow counts (after the story)"
+  }
+}

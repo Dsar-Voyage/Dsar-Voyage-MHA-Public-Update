@@ -1,0 +1,26 @@
+{
+  "Health: care for the current student (before the story)": {
+    "recurring": true,
+    "conditions": [
+      {
+        "type": "read-number",
+        "key": "studentStage",
+        "operator": "greaterThanOrEqual",
+        "value": 1
+      },
+      {
+        "type": "action-text",
+        "operator": "regex",
+        "value": "irst aid|[Hh]eal|[Tt]reat|andag|[Pp]atch|plint|[Mm]end|[Tt]end"
+      },
+      {
+        "type": "action-success-level",
+        "operator": "greaterThanOrEqual",
+        "value": "Pushed Through"
+      }
+    ],
+    "effects": [],
+    "script": "(function(){const G=[\"\",\" (Sports Festival)\",\" (Summer Training)\",\" (Provisional License)\"],o=x=>x&&typeof x==='object'?x:{},sg=Math.max(0,Math.min(3,check({type:'read-number',key:'studentStage'})||0));const S=[\"Izuku Midoriya\", \"Ochaco Uraraka\", \"Katsuki Bakugo\", \"Eijiro Kirishima\", \"Shoto Todoroki\", \"Tenya Iida\", \"Momo Yaoyorozu\", \"Kyoka Jiro\", \"Tsuyu Asui\", \"Fumikage Tokoyami\", \"Denki Kaminari\", \"Hanta Sero\", \"Mina Ashido\", \"Toru Hagakure\", \"Mezo Shoji\", \"Koji Koda\", \"Mashirao Ojiro\", \"Rikido Sato\", \"Yuga Aoyama\", \"Minoru Mineta\", \"Itsuka Kendo\", \"Neito Monoma\", \"Tetsutetsu Tetsutetsu\", \"Ibara Shiozaki\", \"Juzo Honenuki\", \"Setsuna Tokage\", \"Togaru Kamakiri\", \"Hiryu Rin\", \"Pony Tsunotori\", \"Jurota Shishida\", \"Yosetsu Awase\", \"Sen Kaibara\", \"Shihai Kuroiro\", \"Kojiro Bondo\", \"Kinoko Komori\", \"Kosei Tsuburaba\", \"Nirengeki Shoda\", \"Yui Kodai\", \"Reiko Yanagi\", \"Manga Fukidashi\"],A=check({type:'action-text'}),t=String(Array.isArray(A)?(A[A.length-1]||''):(A||''));storage.care=null;if(!sg||!/\\b(first aid|heals?|healing|treat(s|ing)?|bandag\\w*|patch\\w*|splint\\w*|mend(s|ing)?|tend(s|ing)? to)\\b/i.test(t)||/\\b(my|myself)\\b[^.!?]{0,20}(wound|injur|arm|leg|hand|cut|bruise)|\\bmyself\\b/i.test(t)){skip=true;return;}const H=Object.assign({},o(check({type:'npc-health',npc:'anySceneNPC'})),o(check({type:'npc-health',npc:'anyPartyNPC'}))),L=[];for(const b of S){const R=b+G[sg],named=b.split(' ').some(w=>new RegExp('\\\\b'+w+'\\\\b').test(t));let h=H[R];if(typeof h!=='number'&&named)h=check({type:'npc-health',npc:R});if(typeof h!=='number')continue;const p=check({type:'npc-health-percent',npc:R});if(typeof p!=='number'||p<=0||p>=100||h<=0)continue;L.push([R,h,Math.round(h*100/p),named,b,check({type:'npc-health',npc:b})]);}const N=L.filter(x=>x[3]),P=N.length?N.slice(0,2):(L.length===1?L:[]);if(P.length)storage.care={t:check({type:'game-tick'})||0,p:P};skip=true;})();",
+    "name": "Health: care for the current student (before the story)"
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "Agency: talk stays talk": {
+    "recurring": true,
+    "phase": "planning",
+    "conditions": [
+      {
+        "type": "action-text",
+        "operator": "regex",
+        "value": "^\\s*I (ask|tell|say|thank|praise|talk|look|wait|watch|listen|think|greet|invite|apolog)"
+      }
+    ],
+    "effects": [],
+    "script": "(function(){const X=check({type:'action-text'}),a=String(Array.isArray(X)?(X[X.length-1]||''):(X||'')).replace(/[\"“][^\"”]*[\"”]/g,' ');if(!/^\\s*I (ask|tell|say|thank|praise|talk|look|wait|watch|listen|think|greet|invite|apolog)/i.test(a)||/\\b(and|then|while|before|after|,)\\s+(I\\s+)?(attack|hit|punch|kick|blast|fire|burn|shoot|throw|strike|charge|tackle|use|grab|trip|shove|slam|swing|launch|dash|run|rush|unleash|activate)\\w*\\b/i.test(a)){skip=true;return;}effects.push({type:'story',instruction:'First rule this turn, narrator only: the player character does only what the player wrote and nothing more. Their Quirk is off, with no flame or trace left from earlier. They make no attack, dodge or spar with nobody, and promise, offer, plan or agree to nothing the player did not write, not even to meet later. If a drill, spar or exercise is asked for or about to start, the others get ready and stand there, and the turn ends before the first move.'});})();",
+    "name": "Agency: talk stays talk"
+  }
+}

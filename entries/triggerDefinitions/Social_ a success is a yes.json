@@ -1,0 +1,20 @@
+{
+  "Social: a success is a yes": {
+    "recurring": true,
+    "conditions": [
+      {
+        "type": "action-text",
+        "operator": "regex",
+        "value": "([Pp]ersuad|[Cc]onvinc|egotiat|ntimidat|[Aa]sk .{2,30} (to|for|if) |alk .+ into )"
+      }
+    ],
+    "effects": [
+      {
+        "type": "story",
+        "instruction": "Narrator only, first rule. Tell the player's request in one plain narration sentence (\"Ren asks Mina for her notes.\") with no spoken line for the player, then the other person answers. If they want something in return, they ask for it and the player answers next turn. Read the player's roll in this turn's results; with no roll they answer as themselves. Pushed Through, Pulled It Off, Clean Work, Go Beyond! or PLUS ULTRA!: they do exactly what was asked, in full (a whole day is a whole day), and the page shows it done this turn: \"sorry\" is said to the right person and the item or money is in the player's hand. What can't happen yet gets a named time, and plans already made stand. On Pushed Through even the proudest person gives in: short, sour, red in the face, and done. Not Yet or Wipeout: they say no. One exception, whatever the roll: no teacher agrees to hide a serious injury, real or imagined; and nobody turns on the people they love or gives romance for it."
+      }
+    ],
+    "script": "",
+    "name": "Social: a success is a yes"
+  }
+}

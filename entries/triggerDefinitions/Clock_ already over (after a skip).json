@@ -1,0 +1,17 @@
+{
+  "Clock: already over (after a skip)": {
+    "recurring": true,
+    "phase": "planning",
+    "conditions": [
+      {
+        "type": "read-number",
+        "key": "currentDay",
+        "operator": "greaterThanOrEqual",
+        "value": 4
+      }
+    ],
+    "effects": [],
+    "script": "(function(){const tk=check({type:'game-tick'})||0,a=tk-(typeof storage.skipTick==='number'?storage.skipTick:-99);if(a<1||a>8){skip=true;return;}const d=check({type:'read-number',key:'currentDay'})||1,L=[];for(const k of ['EVY1','EVY2','EVY3'])for(const x of (storage[k]||[]))if(x[1]<d&&x[1]>=d-45&&x[4])L.push([x[1],String(x[4]).replace(/\\s*\\([^)]*\\)/g,'')]);const N=[...new Set(L.sort((p,q)=>p[0]-q[0]).map(x=>x[1]))].slice(-5);const IW=d>=29&&(d<=34||d===35&&(check({type:'read-number',key:'currentBandIndex'})||0)<3)&&/Hero Course/.test(JSON.stringify(check({type:'player-traits'})||''))?' Internship Week is NOT over: it runs through May 4 and they come back that afternoon, so until then every other first-year Hero Course student is away at an agency, and none of them is at school or in the dorm in person (a call or message is fine).':'';if(!N.length&&!IW){skip=true;return;}effects.push({type:'story',instruction:'Narrator only, not to be recited: these are already over and done: '+N.join('; ')+'. Nobody speaks of them as upcoming, postponed or still running.'+IW});log('already over: '+N.join('; '));})();",
+    "name": "Clock: already over (after a skip)"
+  }
+}

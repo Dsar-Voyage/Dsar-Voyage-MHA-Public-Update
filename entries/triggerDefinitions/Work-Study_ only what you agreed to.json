@@ -1,0 +1,28 @@
+{
+  "Work-Study: only what you agreed to": {
+    "recurring": true,
+    "phase": "planning",
+    "conditions": [
+      {
+        "type": "read-number",
+        "key": "currentDay",
+        "operator": "greaterThanOrEqual",
+        "value": 169
+      },
+      {
+        "type": "read-number",
+        "key": "currentDay",
+        "operator": "lessThanOrEqual",
+        "value": 262
+      },
+      {
+        "type": "player-traits",
+        "operator": "contains",
+        "value": "U.A. Hero Course (Class 1-A)"
+      }
+    ],
+    "effects": [],
+    "script": "(function(){const PLC=/\\b(work-?stud(y|ies)|placement|agenc(y|ies)|intern(ship)?s?|sidekicks?)\\b/i;if(storage.wsYes){skip=true;return;}const X=check({type:'action-text'}),t=String(Array.isArray(X)?(X[X.length-1]||''):(X||'')),b=t.replace(/[\\u2019]/g,\"'\");const no=/\\b(don't|do not|won't|not|never|decline|refuse|turn (it|her|him|them|down)|no thanks|think about it|later)\\b/i.test(b),yes=/\\b(accept|agree|sign|join|say yes|yes|count me in|i'm in|i'd love|i would love|i'll (do|take|join|come)|i will (do|take|join|come))\\b/i.test(b);if(yes&&!no&&!/\\?\\s*$/.test(b)&&(PLC.test(b)||(storage.wsTalk&&(check({type:'game-tick'})||0)-storage.wsTalk<=1))){storage.wsYes=check({type:'game-tick'})||1;log('work-study: the player agreed');skip=true;return;}const Q=check({type:'quests-completed'});if(Array.isArray(Q)&&Q.indexOf('Hero Work-Study')>=0){storage.wsYes=1;skip=true;return;}effects.push({type:'story',instruction:'Narrator only: the player character has agreed to no Hero Work-Study so far, so they have no placement at any agency. An invitation, a pro\\'s interest or an evaluation is an offer at most, open until the player answers it. Nobody says or implies that the player was placed, taken on or signed up, or was at a scene the player did not go to; good news about work-studies belongs to the classmates it happened to.'});})();",
+    "name": "Work-Study: only what you agreed to"
+  }
+}

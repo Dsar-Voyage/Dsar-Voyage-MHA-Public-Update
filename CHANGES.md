@@ -6,6 +6,28 @@ save or remix (see the [README](README.md) for how). The machine-generated list 
 
 ---
 
+## 12.30 — Portrait Vote Update (published 2026-12-30)
+
+The community's winning portraits, plus player-report fixes on top of 12.25. Full list:
+[`releases/12.30.changes.md`](releases/12.30.changes.md).
+
+- **Portraits (`npcs`, `triggerDefinitions`):** the winner of the [portrait vote](https://dsar-voyage.github.io/MHA-portrait-vote/)
+  for every look, on every version of a character; 259 looks changed. The picture links are in the NPC records and in the
+  wardrobe, story and event triggers, so copy both.
+- **Classmates after the Sports Festival, Summer Training and the Provisional License:** `Wardrobe: group 1`-`6`,
+  `Bonds: stage version follows the relationship`, `Health: care ...` and the `Record Guard:` triggers reach the current
+  version of a student: clothes, friendship, first aid and joining the party.
+- **Preparing first:** the `Prepared hit:` triggers (new: `Prepared hit: it worked`) make the next hit land harder after
+  a preparation that worked.
+- **Fights:** `Spar: the blow counts ...` and `Combat: turning points`: a sparring partner is knocked out, never dead;
+  training dummies and robots take their own hits.
+- **Skips:** the `Clock:` triggers land on a weekday or a named date.
+- **Internships and work-study:** a player who competed always has offers. New `Work-Study: only what you agreed to` and
+  `Work-Study: an offer is on the table`: nobody is signed up for a place they never agreed to.
+- **Items (`aiInstructions` > `ItemGenerationAndUsage`):** armor and gear made for the player is its own new item.
+- **Quests:** `Class Representative` and `Choosing a Hero Name` never complete because days were skipped.
+- **Side events:** the `Side Resume:` triggers invite the player instead of moving them.
+
 ## 12.25 — Holiday Update (published 2026-12-26 UTC, main draft 1164m)
 
 Three new Quirks and a large round of player-report fixes on top of 12.22. Full list:

@@ -1,0 +1,21 @@
+{
+  "Bonds: carry over check": {
+    "recurring": true,
+    "effects": [],
+    "script": "(function(){const NAMES=[\"Izuku Midoriya\", \"Ochaco Uraraka\", \"Katsuki Bakugo\", \"Eijiro Kirishima\", \"Shoto Todoroki\", \"Tenya Iida\", \"Momo Yaoyorozu\", \"Kyoka Jiro\", \"Tsuyu Asui\", \"Fumikage Tokoyami\", \"Denki Kaminari\", \"Hanta Sero\", \"Mina Ashido\", \"Toru Hagakure\", \"Mezo Shoji\", \"Koji Koda\", \"Mashirao Ojiro\", \"Rikido Sato\", \"Yuga Aoyama\", \"Minoru Mineta\", \"Itsuka Kendo\", \"Neito Monoma\", \"Tetsutetsu Tetsutetsu\", \"Ibara Shiozaki\", \"Juzo Honenuki\", \"Setsuna Tokage\", \"Togaru Kamakiri\", \"Hiryu Rin\", \"Pony Tsunotori\", \"Jurota Shishida\", \"Yosetsu Awase\", \"Sen Kaibara\", \"Shihai Kuroiro\", \"Kojiro Bondo\", \"Kinoko Komori\", \"Kosei Tsuburaba\", \"Nirengeki Shoda\", \"Yui Kodai\", \"Reiko Yanagi\", \"Manga Fukidashi\"];const sg=Math.max(0,Math.min(3,check({type:'read-number',key:'studentStage'})||0));const G=['',' (Sports Festival)',' (Summer Training)',' (Provisional License)'],SC=check({type:'npc-in-scene',npc:'anySceneNPC'}),IN=(SC&&typeof SC==='object')?SC:{},B=storage.bondCk||(storage.bondCk={});if(sg&&storage.bondSg!==sg){storage.bondSg=sg;storage.bondQ=NAMES.slice();}const Q=storage.bondQ||[];if(Q.length){const vis=Q.filter(b=>IN[b+G[sg]]===true||IN[b]===true);if(vis.length)storage.bondQ=vis.concat(Q.filter(b=>vis.indexOf(b)<0));}const QQ=storage.bondQ||[];let seen=0;while(QQ.length&&effects.length<8&&seen++<20){const b=QQ.shift(),N=b+G[sg];let o=0;for(let j=sg-1;j>=0;j--){const v=check({type:'npc-relationship',npc:b+G[j]});if(typeof v==='number'&&Math.abs(v)>Math.abs(o))o=v;}if(!o)continue;const w=check({type:'npc-relationship',npc:N});B[N]=1;if(Math.abs(o)>Math.abs(typeof w==='number'?w:0)){effects.push({type:'npc-relationship',npc:N,operator:'set',value:o});log('bond moved '+N+' '+(w||0)+' -> '+o);}}if(sg)for(const N in IN){if(effects.length>=8)break;if(IN[N]!==true||!N.endsWith(G[sg])||B[N])continue;const b=N.slice(0,-G[sg].length);let o=0;for(let j=sg-1;j>=0;j--){const v=check({type:'npc-relationship',npc:b+G[j]});if(typeof v==='number'&&Math.abs(v)>Math.abs(o))o=v;}const w=check({type:'npc-relationship',npc:N});B[N]=1;if(o&&Math.abs(o)>Math.abs(typeof w==='number'?w:0)){effects.push({type:'npc-relationship',npc:N,operator:'set',value:o});log('bond check '+N+' '+(w||0)+' -> '+o);}}if(sg<3&&!QQ.length&&!effects.length){const A=NAMES,k=storage.bondPi||0,nx=G[sg+1];for(let i=0;i<5;i++){const b=A[(k+i)%A.length],N=b+nx;if(IN[N]===true)continue;let o=check({type:'npc-relationship',npc:b+G[sg]});o=typeof o==='number'?o:0;if(!o)for(let j=sg-1;j>=0;j--){const v=check({type:'npc-relationship',npc:b+G[j]});if(typeof v==='number'&&Math.abs(v)>Math.abs(o))o=v;}const w=check({type:'npc-relationship',npc:N});if(o&&o!==w){effects.push({type:'npc-relationship',npc:N,operator:'set',value:o});log('bond ready '+N+' '+(w||0)+' -> '+o);}}storage.bondPi=(k+5)%A.length;}if(!effects.length)skip=true;})();",
+    "conditions": [
+      {
+        "type": "read-number",
+        "key": "studentStage",
+        "operator": "greaterThanOrEqual",
+        "value": 0
+      },
+      {
+        "type": "game-tick",
+        "operator": "greaterThanOrEqual",
+        "value": 1
+      }
+    ],
+    "name": "Bonds: carry over check"
+  }
+}

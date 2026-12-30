@@ -1,0 +1,16 @@
+{
+  "Agency: a dummy is the target": {
+    "recurring": true,
+    "phase": "planning",
+    "conditions": [
+      {
+        "type": "action-text",
+        "operator": "regex",
+        "value": "[Dd]umm(y|ies)|[Tt]arget|[Pp]unching bag|[Pp]ractice post"
+      }
+    ],
+    "effects": [],
+    "script": "(function(){const X=check({type:'action-text'}),t=String(Array.isArray(X)?(X[X.length-1]||''):(X||'')).replace(/[\"“][^\"”]*[\"”]/g,' ');storage.dummyT=null;if(!/\\b(blast|burn|scorch|punch|kick|strike|hit|attack|slam|smash|tackle|throw|hurl|fire|shoot|launch|unleash|swing|stab|slash|practice|use|aim)\\w*\\b[^.!?]*\\b(dumm(y|ies)|targets? (dumm|board|post)\\w*|punching bags?|practice posts?)\\b/i.test(t)||/\\bskip/i.test(t)){skip=true;return;}const H=check({type:'npc-health',npc:'anySceneNPC'})||{},B={},l=t.toLowerCase();for(const k of Object.keys(H)){if(typeof H[k]!=='number'||/^(?=.*(\\d|[a-z][A-Z]|[A-Z]{2}|[_-]))[\\w-]{8}$/.test(k)||/\\b(dumm|robot|bot|machine|pointer)/i.test(k))continue;if(k.replace(/ \\([^)]*\\)$/,'').toLowerCase().split(' ').some(w=>w.length>2&&new RegExp('\\\\b(at|and|hit|blast|punch|kick|attack) '+w.replace(/[^a-z0-9-]/g,'')+'\\\\b').test(l)))continue;B[k]=H[k];}storage.dummyT={t:check({type:'game-tick'})||0,B:B};effects.push({type:'story',instruction:'First rule this turn, narrator only: the player character aims at the practice dummy, an object. Only the dummy is hit. Every person stays clear of the attack, is not hurt and does not strike back.'});log('dummy is the target');})();",
+    "name": "Agency: a dummy is the target"
+  }
+}

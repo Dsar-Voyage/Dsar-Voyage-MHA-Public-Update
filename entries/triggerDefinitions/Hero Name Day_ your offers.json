@@ -1,0 +1,16 @@
+{
+  "Hero Name Day: your offers": {
+    "recurring": true,
+    "conditions": [
+      {
+        "type": "read-number",
+        "key": "currentDay",
+        "operator": "greaterThanOrEqual",
+        "value": 1
+      }
+    ],
+    "effects": [],
+    "script": "(function(){const d=check({type:'read-number',key:'currentDay'})||0;if(d<24||d>36){skip=true;return;}const done=check({type:'read-boolean',key:'done_sports_festival'})===true;if(!done&&d<25){skip=true;return;}const A=check({type:'action-text'}),t=String(Array.isArray(A)?(A[A.length-1]||''):(A||''))+' '+String(check({type:'story-text'})||'').slice(-900);const day=d===27&&check({type:'read-boolean',key:'done_hero_names'})!==true;if(!day&&!/\\b(offers?|internships?|agenc(y|ies)|scouts?|scouted|skip)\\b/i.test(t)){skip=true;return;}const TR=check({type:'player-traits'})||{},N=storage.offN||(storage.offN={}),r=(a,b)=>a+Math.floor(Math.random()*(b-a+1)),f=n=>String(n).replace(/\\B(?=(\\d{3})+$)/g,',');const W=['won the Festival','came second','reached the last four','won a tournament match','reached the tournament and lost the first match','went out in the cavalry battle','went out in the obstacle race','the story never showed them compete, so name no placement and describe nothing they did there'];const ps=Object.keys(TR).filter(p=>JSON.stringify(TR[p]).indexOf('U.A. Hero Course')>=0);if(!ps.length){skip=true;return;}const x=typeof storage.offT==='number'?storage.offT:7;const L=[];for(const p of ps){const n=N[p]||(N[p]=[r(3200,4600),r(2400,3100),r(310,690),r(95,280),r(41,90),r(12,38),r(3,11),r(18,40)]);L.push(ps.length===1?'The player character has exactly '+f(n[x])+' offers ('+W[x]+')':p+' has offers by how far they got in the Festival this story showed: '+n.map((v,i)=>W[i].split(',')[0]+' '+f(v)).join('; '));}effects.push({type:'story',instruction:'Narrator only, internship offers: '+L.join('. ')+'. That is the full number of offers on the board and in the pile: use it, written out, whenever the count comes up, and never another number. It is never zero, and nobody says this student was overlooked. When they read their offers, name three to five agencies from the pile that suit their Quirk; those are only the ones on top, never the count. Endeavor, Best Jeanist or Hawks write only to the last four. The player chooses.'});log('offers: tier '+x+' '+L.join(' / ').slice(0,160));})();",
+    "name": "Hero Name Day: your offers"
+  }
+}

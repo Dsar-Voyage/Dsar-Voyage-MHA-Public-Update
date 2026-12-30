@@ -1,0 +1,15 @@
+{
+  "Party: moving together": {
+    "recurring": true,
+    "conditions": [
+      {
+        "type": "action-text",
+        "operator": "regex",
+        "value": "[Ww]alk|[Gg]o|[Hh]ead|[Rr]un|[Hh]urr|[Tt]rav|[Ll]eav|[Rr]et|[Mm]ov|[Rr]ide|[Ss]tep|[Ss]et|ake"
+      }
+    ],
+    "effects": [],
+    "script": "(function(){const P=check({type:'npc-health',npc:'anyPartyNPC'})||{};const names=[...new Set(Object.keys(P).map(n=>n.replace(/ \\([^)]*\\)$/,'')))];if(!names.length){skip=true;return;}const A=check({type:'action-text'});const a=String(Array.isArray(A)?(A[A.length-1]||''):(A||'')).toLowerCase();const off=/\\b(without me|leave (?:my|our|the) party|(?:you|they|he|she) (?:can|should|may) (?:head|go|leave)|go on ahead)\\b/.test(a)?names.filter(n=>n.toLowerCase().split(/\\s+/).some(x=>x.length>=3&&new RegExp('\\\\b'+x+'\\\\b').test(a))):[];if(off.length){const o=off.join(' and '),k=off.length>1;effects.push({type:'story',instruction:'Narrator only: the player sends only '+o+' off this turn, and '+(k?'they go':o+' goes')+' now: a short goodbye, then '+(k?'they leave':o+' leaves')+' the scene before the turn ends. Everyone else in the party stays with the player.'});log('party sent off: '+o);return;}if(!/\\b(walk|go|head|run|jog|hurry|travel|leave|return|move|ride|step|set off|make (?:our|my) way|take (?:the|a) (?:train|bus))\\b/.test(a)||/\\b(alone|on my own|by myself|without|goodbye|good night|split up|part(?:ing)? ways|you can|they can|to (?:sleep|bed)|skip)\\b/.test(a)){skip=true;return;}const w=names.slice(0,6).join(', '),m=names.length>1;effects.push({type:'story',instruction:'Narrator only: '+w+(m?' are':' is')+' in the player\\u2019s party and '+(m?'come':'comes')+' along. When the player goes somewhere this turn, they set out together and arrive together; show '+(m?'them':w)+' beside the player on the way and in the new place, with a line or a small action each.'});log('party moves together: '+w);})();",
+    "name": "Party: moving together"
+  }
+}

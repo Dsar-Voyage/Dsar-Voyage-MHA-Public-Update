@@ -1,0 +1,26 @@
+{
+  "Festival: you reached the last four": {
+    "recurring": true,
+    "conditions": [
+      {
+        "type": "read-number",
+        "key": "currentDay",
+        "operator": "greaterThanOrEqual",
+        "value": 24
+      },
+      {
+        "type": "read-number",
+        "key": "currentDay",
+        "operator": "lessThanOrEqual",
+        "value": 26
+      },
+      {
+        "type": "story",
+        "query": "The player character has reached the semifinals of the U.A. Sports Festival tournament, the last four"
+      }
+    ],
+    "effects": [],
+    "script": "(function(){const o=typeof storage.offT==='number'?storage.offT:7;if(o<=2||storage.offN){skip=true;return;}storage.offT=2;log('festival tier 2');})();",
+    "name": "Festival: you reached the last four"
+  }
+}

@@ -19,6 +19,11 @@
         "key": "done_sports_festival",
         "operator": "equals",
         "value": false
+      },
+      {
+        "type": "action-text",
+        "operator": "notContains",
+        "value": "kip"
       }
     ],
     "effects": [
@@ -34,6 +39,10 @@
       {
         "type": "story",
         "instruction": "Narrator only: the festival's chief referee on the field is Nemuri Kayama (hero name Miss Midnight), an existing person who is here in the scene: whenever the referee or \"Midnight\" acts or speaks, it is Nemuri Kayama; never introduce another Midnight or a new referee."
+      },
+      {
+        "type": "story",
+        "instruction": "Narrator only: in the tournament the player character makes only the moves the player states. Stepping onto the stage, facing the opponent or getting ready for the signal is no attack: Nemuri Kayama gives the signal, the opponent may open, and the turn ends there for the player's own first move."
       }
     ]
   }

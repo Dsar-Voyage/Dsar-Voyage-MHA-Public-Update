@@ -1,0 +1,16 @@
+{
+  "Agency: a drill is only set up": {
+    "recurring": true,
+    "phase": "planning",
+    "conditions": [
+      {
+        "type": "action-text",
+        "operator": "regex",
+        "value": "[Ee]xercise|[Dd]rill|[Ss]par|[Bb]out|[Mm]atch|[Rr]ound|[Bb]ots?|[Mm]achine"
+      }
+    ],
+    "effects": [],
+    "script": "(function(){const X=check({type:'action-text'}),t=String(Array.isArray(X)?(X[X.length-1]||''):(X||'')).replace(/[\"“][^\"”]*[\"”]/g,' ');if(!/\\b(starts?|begins?|sets? up|opens?|faces?|another|fresh|new|next|more|lines? up|gets? ready)\\b/i.test(t)||!/\\b(exercise|drill|spar|sparring|bout|match|round|bots?|machines?)\\b/i.test(t)||/\\b(attack|hit|punch|kick|blast|fire|burn|shoot|throw|strike|charge|tackle|use|grab|trip|shove|slam|swing|launch|dash|run|rush|unleash|activate)\\w*\\b/i.test(t)||/\\bskip/i.test(t)){skip=true;return;}effects.push({type:'story',instruction:'First rule this turn, narrator only: the exercise is only being set up. Show who and what the player character faces, standing ready, and end the turn there. The player character has not moved: no attack, no Quirk, no capture, no Strain, and no classmate beats their foes for them.'});log('drill set up only');})();",
+    "name": "Agency: a drill is only set up"
+  }
+}

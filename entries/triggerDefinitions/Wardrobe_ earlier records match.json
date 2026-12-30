@@ -1,0 +1,16 @@
+{
+  "Wardrobe: earlier records match": {
+    "recurring": true,
+    "conditions": [
+      {
+        "type": "read-number",
+        "key": "studentStage",
+        "operator": "greaterThanOrEqual",
+        "value": 1
+      }
+    ],
+    "effects": [],
+    "script": "(function(){const sg=Math.max(0,Math.min(3,check({type:'read-number',key:'studentStage'})||0));if(!sg||storage.sideOutfit){skip=true;return;}const V=['',' (Sports Festival)',' (Summer Training)',' (Provisional License)'],X=V[sg],UP=\"https://images.aidungeon.com/user_content/65802571/images/uploads/\";const W=storage.wardrobeSet||{};const o=t=>{const r=check(t);return r&&typeof r==='object'?r:{};},IN=o({type:'npc-in-scene',npc:'anySceneNPC'}),PY=o({type:'npc-health',npc:'anyPartyNPC'}),on=n=>!!IN[n]||n in PY;const re=((check({type:'game-tick'})||0)%5)===0,Q=[];let ch=false;for(const n of Object.keys(W)){if(!n.endsWith(X))continue;const b=n.slice(0,-X.length),w=W[n],me=on(n);for(const s of V){const v=b+s;if(v===n||(s&&!on(v)))continue;if(!me&&on(v))continue;if(!w){if(W[v]){W[v]='';ch=true;}continue;}if(W[v]!==w)Q.push([me?0:2,v,w]);else if(re&&me)Q.push([1,v,w]);}}Q.sort((x,y)=>x[0]-y[0]);for(const [,v,w] of Q.slice(0,10)){W[v]=w;ch=true;effects.push({type:'npc-portrait',npc:v,operator:'set',value:/\\.png$/.test(w)?(w.indexOf('https:')===0?w:UP+w):w});}if(ch)storage.wardrobeSet=W;if(!effects.length)skip=true;else log('earlier records match: '+effects.map(e=>e.npc+' '+String(e.value).slice(-24)).join(', '));})();",
+    "name": "Wardrobe: earlier records match"
+  }
+}

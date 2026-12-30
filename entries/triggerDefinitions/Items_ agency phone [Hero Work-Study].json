@@ -13,6 +13,10 @@
         "item": "Agency phone",
         "operator": "lessThan",
         "value": 1
+      },
+      {
+        "type": "story",
+        "query": "The player character, by their own choice, has been taken on by a pro hero agency for a Hero Work-Study and is starting work there. An invitation, a trial or a classmate's placement does not count."
       }
     ],
     "effects": [

@@ -1,0 +1,26 @@
+{
+  "Festival: you reached the race": {
+    "recurring": true,
+    "conditions": [
+      {
+        "type": "read-number",
+        "key": "currentDay",
+        "operator": "greaterThanOrEqual",
+        "value": 24
+      },
+      {
+        "type": "read-number",
+        "key": "currentDay",
+        "operator": "lessThanOrEqual",
+        "value": 26
+      },
+      {
+        "type": "story",
+        "query": "The player character runs in the obstacle race at the U.A. Sports Festival, the first event, right now in the scene"
+      }
+    ],
+    "effects": [],
+    "script": "(function(){const o=typeof storage.offT==='number'?storage.offT:7;if(o<=6||storage.offN){skip=true;return;}storage.offT=6;log('festival tier 6');})();",
+    "name": "Festival: you reached the race"
+  }
+}

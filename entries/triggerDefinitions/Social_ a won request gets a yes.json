@@ -1,0 +1,20 @@
+{
+  "Social: a won request gets a yes": {
+    "recurring": true,
+    "conditions": [
+      {
+        "type": "action-text",
+        "operator": "regex",
+        "value": "ersua|onvinc|\\b[Aa]sk|\\b[Bb]eg|[Tt]alk|equest|nvit|argain|egotiat|luff|[Pp]lead|\\b[Gg]et "
+      },
+      {
+        "type": "action-success-level",
+        "operator": "greaterThanOrEqual",
+        "value": "Pushed Through"
+      }
+    ],
+    "effects": [],
+    "script": "(function(){const A=check({type:'action-text'}),t=String(Array.isArray(A)?(A[A.length-1]||''):(A||''));if(!/\\b(persuade|convince|talk .{2,40} into|get .{2,40} to|ask .{2,40} (to|if|for|whether)|beg|request|invite|bargain|negotiate|bluff|plead)\\b/i.test(t)||/\\b(attack|punch|kick|blast|strike|spar)\\b/i.test(t)){skip=true;return;}effects.push({type:'story',instruction:\"First rule this turn, narrator only: the roll for this request was won. If the player character asks someone for something, that person says yes in this turn's dialogue and does it now or sets a time (a thing asked for, like notes, changes hands on the page now), in their own voice, even if they said no before (they changed their mind; do not repeat the old no). A narrow win may bring a condition or a grumble, never a flat no. If the player character bluffs or lies, the listener believes it and acts on it, without asking for proof. Only these stay a no, with something smaller offered: hiding a serious injury, handing over all their money, a public humiliation, romance, breaking the law or their core loyalty, or someone who is not there to hear it. Nobody agrees for a person who is absent.\"});log('won request: yes');})();",
+    "name": "Social: a won request gets a yes"
+  }
+}
