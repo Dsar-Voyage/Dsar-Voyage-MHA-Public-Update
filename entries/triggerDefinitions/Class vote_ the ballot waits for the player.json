@@ -1,0 +1,23 @@
+{
+  "Class vote: the ballot waits for the player": {
+    "name": "Class vote: the ballot waits for the player",
+    "recurring": true,
+    "phase": "planning",
+    "conditions": [
+      {
+        "type": "read-number",
+        "key": "currentDay",
+        "operator": "greaterThanOrEqual",
+        "value": 4
+      },
+      {
+        "type": "read-number",
+        "key": "currentDay",
+        "operator": "lessThanOrEqual",
+        "value": 14
+      }
+    ],
+    "effects": [],
+    "script": "(function(){if(!/U\\.A\\. Hero Course/.test(JSON.stringify(check({type:'player-traits'})||''))){skip=true;return;}const S=storage,A=check({type:'action-text'}),at=String(Array.isArray(A)?(A[A.length-1]||''):(A||'')),tk=check({type:'game-tick'})||0;let c=S.cvote;if(c&&c.done){if(tk-c.done>3||tk===c.done){skip=true;return;}effects.push({type:'story',instruction:'Narrator only: the class vote is over. The count that was read out stands; every later mention repeats the same numbers and the same winner'+(c.ask.length?', and besides '+c.ask.join(', ')+' and the player nobody new claims to have voted for the player':'')+'.'});return;}\nif(!c&&/\\bclass (vote|election|rep\\w*|president)\\b/i.test(at))c=S.cvote={t:tk,ask:[]};if(!c){skip=true;return;}if(tk-c.t>8){delete S.cvote;skip=true;return;}\nconst own=/\\b(vote|voting|ballot)\\b/i.test(at),asks=/\\b(ask|convince|persuade|beg|tell|campaign|promise)\\w*\\b/i.test(at)&&!/\\bI (cast|vote)\\b/i.test(at);if(own&&asks){const m=at.match(/\\b[A-Z][a-z]+(?: [A-Z][a-z]+)?\\b/g)||[];for(const n of m)if(n!=='I'&&!/^(Ask|Tell|Class|Aizawa|Shota Aizawa|Vlad King)$/.test(n)&&c.ask.length<8&&c.ask.indexOf(n)<0)c.ask.push(n);}\nconst cast=/\\bI (?:\\w+ )?(?:vote|cast)\\b/i.test(at)||/\\b(write|put|drop|hand in|submit)\\w*\\b[^.!?]{0,40}\\b(ballot|vote|name|slip)\\b/i.test(at),pass=/\\b(abstain|(don't|do not|won't|refuse to) vote|no vote|leave|walk out|listen to the (count|result)|(wait|watch) for the (count|result)|count the votes|read (out )?the (votes|results?|count))\\b/i.test(at);\nif(cast||pass){c.done=tk;effects.push({type:'story',instruction:'First rule this turn, narrator only: '+(cast?\"the player character's vote is in, on time and valid\":'the player character is done and casts no further vote')+'. The ballot closes now and the count is read out this turn, once, as plain numbers: one vote per student who voted, together never more than the class.'+(cast?\" The player's own vote is in it, for whoever the player named.\":'')+(c.ask.length?' The player asked '+c.ask.join(', ')+' for a vote: each one who said yes in this story votes for the player and is in the count, and Aizawa reads the count without saying who voted for whom.':'')+' No vote is blank, spoiled, unreadable, late or thrown out. The most votes is representative, the second most is deputy.'});log('class vote counted '+(cast?'cast':'pass')+' asked '+c.ask.length);return;}\neffects.push({type:'story',instruction:'First rule this turn, narrator only: if the class vote is being held, the ballot is still open. The player character has not voted yet. Nobody counts, no numbers are read, no winner is named and nobody has voted yet; classmates answer in the future tense about whom they will vote for. The turn ends with the class still talking and the player free to speak, ask for votes or vote.'});log('class vote open');})();"
+  }
+}

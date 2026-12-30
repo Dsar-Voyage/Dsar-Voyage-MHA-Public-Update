@@ -1,4 +1,4 @@
-# triggerDefinitions: 1254 entries (12.30)
+# triggerDefinitions: 1260 entries (12.30.1)
 
 Each file holds one entry as `{"key": value}`. Copy the value into the entry with the same key.
 
@@ -169,6 +169,8 @@ Each file holds one entry as `{"key": value}`. Copy the value into the entry wit
 | Class Roll: classmates in the scene | `Class Roll: classmates in the scene` | [Class Roll_ classmates in the scene.json](<Class Roll_ classmates in the scene.json>) |
 | Class Roll: more classmates 1 | `Class Roll: more classmates 1` | [Class Roll_ more classmates 1.json](<Class Roll_ more classmates 1.json>) |
 | Class Roll: more classmates 2 | `Class Roll: more classmates 2` | [Class Roll_ more classmates 2.json](<Class Roll_ more classmates 2.json>) |
+| Class vote: the ballot waits for the player | `Class vote: the ballot waits for the player` | [Class vote_ the ballot waits for the player.json](<Class vote_ the ballot waits for the player.json>) |
+| Class vote: the story opens the ballot | `Class vote: the story opens the ballot` | [Class vote_ the story opens the ballot.json](<Class vote_ the story opens the ballot.json>) |
 | Clock: Advance Band | `Clock: Advance Band` | [Clock_ Advance Band.json](<Clock_ Advance Band.json>) |
 | Clock: already over (after a skip) | `Clock: already over (after a skip)` | [Clock_ already over (after a skip).json](<Clock_ already over (after a skip).json>) |
 | Clock: Battle Trial release | `Clock: Battle Trial release` | [Clock_ Battle Trial release.json](<Clock_ Battle Trial release.json>) |
@@ -205,12 +207,14 @@ Each file holds one entry as `{"key": value}`. Copy the value into the entry wit
 | Club: leave | `Club: leave` | [Club_ leave.json](<Club_ leave.json>) |
 | Club: practice | `Club: practice` | [Club_ practice.json](<Club_ practice.json>) |
 | Club: practice day | `Club: practice day` | [Club_ practice day.json](<Club_ practice day.json>) |
+| Combat: a killing blow (any path) | `Combat: a killing blow (any path)` | [Combat_ a killing blow (any path).json](<Combat_ a killing blow (any path).json>) |
 | Combat: animals stay dead | `Combat: animals stay dead` | [Combat_ animals stay dead.json](<Combat_ animals stay dead.json>) |
 | Combat: bout referee | `Combat: bout referee` | [Combat_ bout referee.json](<Combat_ bout referee.json>) |
 | Combat: challenge in fights | `Combat: challenge in fights` | [Combat_ challenge in fights.json](<Combat_ challenge in fights.json>) |
 | Combat: fight director | `Combat: fight director` | [Combat_ fight director.json](<Combat_ fight director.json>) |
 | Combat: Full Cowl on | `Combat: Full Cowl on` | [Combat_ Full Cowl on.json](<Combat_ Full Cowl on.json>) |
 | Combat: healing scales | `Combat: healing scales` | [Combat_ healing scales.json](<Combat_ healing scales.json>) |
+| Combat: knocked out, not dead | `Combat: knocked out, not dead` | [Combat_ knocked out, not dead.json](<Combat_ knocked out, not dead.json>) |
 | Combat: knocked-out foes taken away | `Combat: knocked-out foes taken away` | [Combat_ knocked-out foes taken away.json](<Combat_ knocked-out foes taken away.json>) |
 | Combat: machines stay broken | `Combat: machines stay broken` | [Combat_ machines stay broken.json](<Combat_ machines stay broken.json>) |
 | Combat: player badly hurt | `Combat: player badly hurt` | [Combat_ player badly hurt.json](<Combat_ player badly hurt.json>) |
@@ -225,6 +229,7 @@ Each file holds one entry as `{"key": value}`. Copy the value into the entry wit
 | Combat: the downed stay down | `Combat: the downed stay down` | [Combat_ the downed stay down.json](<Combat_ the downed stay down.json>) |
 | Combat: turning point lines | `Combat: turning point lines` | [Combat_ turning point lines.json](<Combat_ turning point lines.json>) |
 | Combat: turning points | `Combat: turning points` | [Combat_ turning points.json](<Combat_ turning points.json>) |
+| Combat: what a killing brings | `Combat: what a killing brings` | [Combat_ what a killing brings.json](<Combat_ what a killing brings.json>) |
 | Companion: Dark Shadow | `Companion: Dark Shadow` | [Companion_ Dark Shadow.json](<Companion_ Dark Shadow.json>) |
 | Companions: downed companion lives | `Companions: downed companion lives` | [Companions_ downed companion lives.json](<Companions_ downed companion lives.json>) |
 | Companions: nobody dies at Hosu | `Companions: nobody dies at Hosu` | [Companions_ nobody dies at Hosu.json](<Companions_ nobody dies at Hosu.json>) |
@@ -1007,6 +1012,7 @@ Each file holds one entry as `{"key": value}`. Copy the value into the entry wit
 | Scene: changing rooms keep sides | `Scene: changing rooms keep sides` | [Scene_ changing rooms keep sides.json](<Scene_ changing rooms keep sides.json>) |
 | Scene: dorms keep their class | `Scene: dorms keep their class` | [Scene_ dorms keep their class.json](<Scene_ dorms keep their class.json>) |
 | Scene: Living Cast | `Scene: Living Cast` | [Scene_ Living Cast.json](<Scene_ Living Cast.json>) |
+| Scene: strangers keep out | `Scene: strangers keep out` | [Scene_ strangers keep out.json](<Scene_ strangers keep out.json>) |
 | Scene: who left | `Scene: who left` | [Scene_ who left.json](<Scene_ who left.json>) |
 | School Day: class at the player's spot part 1 | `School Day: class at the player's spot part 1` | [School Day_ class at the player's spot part 1.json](<School Day_ class at the player's spot part 1.json>) |
 | School Day: class at the player's spot part 2 | `School Day: class at the player's spot part 2` | [School Day_ class at the player's spot part 2.json](<School Day_ class at the player's spot part 2.json>) |

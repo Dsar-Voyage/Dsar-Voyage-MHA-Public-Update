@@ -6,6 +6,23 @@ save or remix (see the [README](README.md) for how). The machine-generated list 
 
 ---
 
+## 12.30.1 — Three Fixes (published 2026-12-30)
+
+The first of a series of small updates: three player-report fixes on top of 12.30. Full list:
+[`releases/12.30.1.changes.md`](releases/12.30.1.changes.md).
+
+- **Killing a named villain (`triggerDefinitions`):** new `Combat: a killing blow (any path)`, `Combat: knocked out, not
+  dead` and `Combat: what a killing brings`; changed `Combat: turning points`, `Combat: knocked-out foes taken away`,
+  `Combat: the dead stay dead` and `Combat: the dead are known dead`. Copy all seven together. A beaten villain can be
+  killed on every path, stays dead, and the police, the school or the Commission respond step by step.
+- **Class president votes:** new `Class vote: the ballot waits for the player` and `Class vote: the story opens the
+  ballot`, with the quest `Class Representative` and two story starts. Promised votes are counted, and nothing is counted
+  before the player has voted or passed.
+- **Training:** new `Scene: strangers keep out`; the `U.A. Academy`, `U.A. Stadium`, `Ground Beta` and `Training Ground
+  Gamma` locations, the `U.A. Campus` region, the `U.A. Faculty` NPC type and the `U.A. Weekly Timetable` lore: training
+  grounds are open to students after classes and on free days, with no booking.
+- **`aiInstructions`:** the matching rules for all three fixes.
+
 ## 12.30 — Portrait Vote Update (published 2026-12-30)
 
 The community's winning portraits, plus player-report fixes on top of 12.25. Full list:

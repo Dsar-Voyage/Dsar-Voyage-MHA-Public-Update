@@ -1,0 +1,23 @@
+{
+  "Class vote: the story opens the ballot": {
+    "name": "Class vote: the story opens the ballot",
+    "recurring": true,
+    "phase": "state",
+    "conditions": [
+      {
+        "type": "read-number",
+        "key": "currentDay",
+        "operator": "greaterThanOrEqual",
+        "value": 4
+      },
+      {
+        "type": "read-number",
+        "key": "currentDay",
+        "operator": "lessThanOrEqual",
+        "value": 14
+      }
+    ],
+    "effects": [],
+    "script": "(function(){if(!/U\\.A\\. Hero Course/.test(JSON.stringify(check({type:'player-traits'})||''))){skip=true;return;}const S=storage;if(S.cvote){skip=true;return;}const X=check({type:'story-text'}),x=(typeof X==='string'?X:JSON.stringify(X||'')).slice(-3500);if(!/\\bclass (representative|rep|president)\\b/i.test(x)||!/\\b(nominat\\w+|ballots?|votes?|voting)\\b/i.test(x)){skip=true;return;}S.cvote={t:check({type:'game-tick'})||0,ask:[]};log('class vote opens');})();"
+  }
+}

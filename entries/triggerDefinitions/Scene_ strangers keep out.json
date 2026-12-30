@@ -1,0 +1,16 @@
+{
+  "Scene: strangers keep out": {
+    "name": "Scene: strangers keep out",
+    "recurring": true,
+    "phase": "planning",
+    "conditions": [
+      {
+        "type": "game-tick",
+        "operator": "greaterThanOrEqual",
+        "value": 1
+      }
+    ],
+    "effects": [],
+    "script": "(function(){const tk=check({type:'game-tick'})||0,A=check({type:'action-text'}),a=String(Array.isArray(A)?(A[A.length-1]||''):(A||''));if(/\\b(ask|tell|talk|speak|greet|wave|call|order|buy|pay|question|answer|reply|say|shout)\\w*\\b/i.test(a)&&!/\\bdate\\b/i.test(a)){storage.trT=-9;skip=true;return;}let tr=/\\b(train\\w*|practic\\w*|run (?:laps|sprints)|laps|sprints?|push-?ups?|sit-?ups?|pull-?ups?|squats|stretch\\w*|jog\\w*|work ?out|drills?|footwork|meditat\\w*|spar\\w*|lift weights|shadow ?box\\w*)\\b/i.test(a),dt=/\\b(on (?:a|our|the|this) date|our date|hold (?:his|her|their) hand|kiss\\w*|cuddl\\w*|share (?:a|the|our) (?:dessert|drink|meal|table))\\b/i.test(a);if(tr)storage.trT=tk;else if(!dt&&typeof storage.trT==='number'&&tk-storage.trT>=1&&tk-storage.trT<=3&&!/\\b(skip|leave|go|walk|head|return|enter|travel|sleep|class|home)\\w*\\b/i.test(a))tr=true;if(!tr&&!dt){skip=true;return;}effects.push({type:'story',instruction:tr?'Narrator only, training scene: the turn belongs to the player character, their body, their Quirk and the people they train with. Strangers and staff (workers, groundskeepers, guards, clerks, passersby) stay far in the background at their own work: no lines from them, not even a greeting or a word about the track, no counting, tips, praise or jokes about the exercise, and nobody new walks up. Nobody closes or clears the place or asks for a booking before curfew. A strange voice from an earlier turn has gone back to work.':'Narrator only, a private moment: the turn belongs to the player character and the person they are with. Shopkeepers, waiters and passersby do their job in half a sentence and step away: no comments, no teasing, no hurrying them out, no joining in.'});log('bystanders '+(tr?'training':'date'));})();"
+  }
+}

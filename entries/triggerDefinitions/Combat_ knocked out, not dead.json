@@ -1,0 +1,17 @@
+{
+  "Combat: knocked out, not dead": {
+    "name": "Combat: knocked out, not dead",
+    "recurring": true,
+    "phase": "state",
+    "conditions": [
+      {
+        "type": "read-number",
+        "key": "currentDay",
+        "operator": "greaterThanOrEqual",
+        "value": 1
+      }
+    ],
+    "effects": [],
+    "script": "(function(){const U=storage.koUp;if(!U||!Object.keys(U).length){skip=true;return;}storage.koUp={};const H=check({type:'npc-health',npc:'anySceneNPC'})||{},KD=storage.killed||{};for(const n of Object.keys(U)){if(effects.length>7)break;if(!(H[n]>0)&&!KD[n.replace(/ \\([^)]*\\)$/,'')])effects.push({type:'npc-health',npc:n,operator:'set',value:1});}if(!effects.length)skip=true;else log('knocked out, alive '+effects.length);})();"
+  }
+}

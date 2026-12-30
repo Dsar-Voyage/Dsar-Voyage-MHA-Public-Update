@@ -1,0 +1,17 @@
+{
+  "Combat: what a killing brings": {
+    "name": "Combat: what a killing brings",
+    "recurring": true,
+    "phase": "planning",
+    "conditions": [
+      {
+        "type": "read-number",
+        "key": "currentDay",
+        "operator": "greaterThanOrEqual",
+        "value": 1
+      }
+    ],
+    "effects": [],
+    "script": "(function(){const c=storage.hkCase;if(!c){skip=true;return;}const KD=storage.killed||{},tk=check({type:'game-tick'})||0,d=check({type:'read-number',key:'currentDay'})||1;if(!Object.keys(KD).some(b=>KD[b].t===c.t)||d-c.d>10){delete storage.hkCase;skip=true;return;}if(tk<=c.t){skip=true;return;}const X=check({type:'action-text'}),at=String(Array.isArray(X)?(X[X.length-1]||''):(X||''));if(d-c.d>2&&tk%6&&!/\\b(kill|killed|dead|death|police|inquiry|license|news|court|Aizawa|Nezu|Tsukauchi)\\b/i.test(at)){skip=true;return;}const tr=JSON.stringify(check({type:'player-traits'})||''),stu=/U\\.A\\. Hero Course/.test(tr),pro=/Licensed (Pro Hero|Sidekick)|U\\.A\\. Faculty/.test(tr);effects.push({type:'story',instruction:('Narrator only: on day '+c.d+' the player character killed '+c.n+'. It has weight and follows one step at a time, never all at once: police secure the scene, take statements and ask whether it was the only way to save a life. '+(stu?'Aizawa and Nezu hear about it, call the player in and keep them off field work until the inquiry ends; a license is on hold; classmates are shaken and divided, and some stand by them.':pro?'The Hero Public Safety Commission reviews it and holds the license until it rules; colleagues and the press are divided.':'With no license it is a crime unless it saved a life: police look for the player, and an arrest is possible.')+' Saving a life with no other way left clears them by law, though not in their own head; a killing in cold blood costs the license or the school place and can mean arrest. People know only what witnesses or evidence show. Play one consequence when it fits, and never end the story over it.').slice(0,990)});log('kill case day '+c.d);})();"
+  }
+}
