@@ -1,0 +1,25 @@
+{
+  "Camp: through the gate to the bar": {
+    "recurring": true,
+    "conditions": [
+      {
+        "type": "read-boolean",
+        "key": "live_forest_camp_raid",
+        "operator": "equals",
+        "value": true
+      },
+      {
+        "type": "party-location",
+        "operator": "notEquals",
+        "value": "League Hideout Bar"
+      },
+      {
+        "type": "story",
+        "query": "The player character has gone or been taken through Kurogiri's warp gate and is now at the League's hideout bar"
+      }
+    ],
+    "effects": [],
+    "script": "(function(){const l=check({type:'party-location'})||'';if([\"Wild Wild Pussycats Lodge\",\"Beast's Forest\",\"Kota's Secret Hideout\"].indexOf(l)<0||storage.gateOut){skip=true;return;}storage.gateOut=check({type:'game-tick'})||1;effects.push({type:'location-hidden',location:'League Hideout Bar',operator:'set',value:false},{type:'party-location',operator:'set',value:'League Hideout Bar'},{type:'party-area',operator:'set',value:'Bar Counter'});for(const n of ['Tomura Shigaraki','Kurogiri'])effects.push({type:'npc-placement',npc:n,operation:'moveTo',location:'League Hideout Bar',area:'Bar Counter'});log('raid gate: party moved to the bar from '+l);})();",
+    "name": "Camp: through the gate to the bar"
+  }
+}

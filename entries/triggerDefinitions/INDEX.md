@@ -1,4 +1,4 @@
-# triggerDefinitions: 1260 entries (12.30.1)
+# triggerDefinitions: 1265 entries (12.31)
 
 Each file holds one entry as `{"key": value}`. Copy the value into the entry with the same key.
 
@@ -133,6 +133,7 @@ Each file holds one entry as `{"key": value}`. Copy the value into the entry wit
 | Camp: raid cast for outsiders | `Camp: raid cast for outsiders` | [Camp_ raid cast for outsiders.json](<Camp_ raid cast for outsiders.json>) |
 | Camp: Test of Courage first | `Camp: Test of Courage first` | [Camp_ Test of Courage first.json](<Camp_ Test of Courage first.json>) |
 | Camp: the raid waits for the night | `Camp: the raid waits for the night` | [Camp_ the raid waits for the night.json](<Camp_ the raid waits for the night.json>) |
+| Camp: through the gate to the bar | `Camp: through the gate to the bar` | [Camp_ through the gate to the bar.json](<Camp_ through the gate to the bar.json>) |
 | Campus Schedule: 1A-1 | `Campus Schedule: 1A-1` | [Campus Schedule_ 1A-1.json](<Campus Schedule_ 1A-1.json>) |
 | Campus Schedule: 1A-1 (after a skip) | `Campus Schedule: 1A-1 (after a skip)` | [Campus Schedule_ 1A-1 (after a skip).json](<Campus Schedule_ 1A-1 (after a skip).json>) |
 | Campus Schedule: 1A-2 | `Campus Schedule: 1A-2` | [Campus Schedule_ 1A-2.json](<Campus Schedule_ 1A-2.json>) |
@@ -215,6 +216,7 @@ Each file holds one entry as `{"key": value}`. Copy the value into the entry wit
 | Combat: Full Cowl on | `Combat: Full Cowl on` | [Combat_ Full Cowl on.json](<Combat_ Full Cowl on.json>) |
 | Combat: healing scales | `Combat: healing scales` | [Combat_ healing scales.json](<Combat_ healing scales.json>) |
 | Combat: knocked out, not dead | `Combat: knocked out, not dead` | [Combat_ knocked out, not dead.json](<Combat_ knocked out, not dead.json>) |
+| Combat: knocked out, the breathing goes on | `Combat: knocked out, the breathing goes on` | [Combat_ knocked out, the breathing goes on.json](<Combat_ knocked out, the breathing goes on.json>) |
 | Combat: knocked-out foes taken away | `Combat: knocked-out foes taken away` | [Combat_ knocked-out foes taken away.json](<Combat_ knocked-out foes taken away.json>) |
 | Combat: machines stay broken | `Combat: machines stay broken` | [Combat_ machines stay broken.json](<Combat_ machines stay broken.json>) |
 | Combat: player badly hurt | `Combat: player badly hurt` | [Combat_ player badly hurt.json](<Combat_ player badly hurt.json>) |
@@ -1004,12 +1006,15 @@ Each file holds one entry as `{"key": value}`. Copy the value into the entry wit
 | Roll Call: Quirk test part 1 | `Roll Call: Quirk test part 1` | [Roll Call_ Quirk test part 1.json](<Roll Call_ Quirk test part 1.json>) |
 | Roll Call: Quirk test part 2 | `Roll Call: Quirk test part 2` | [Roll Call_ Quirk test part 2.json](<Roll Call_ Quirk test part 2.json>) |
 | Roll Call: Quirk test part 3 | `Roll Call: Quirk test part 3` | [Roll Call_ Quirk test part 3.json](<Roll Call_ Quirk test part 3.json>) |
+| Room King: the tour keeps its pace | `Room King: the tour keeps its pace` | [Room King_ the tour keeps its pace.json](<Room King_ the tour keeps its pace.json>) |
 | Room King: tour count | `Room King: tour count` | [Room King_ tour count.json](<Room King_ tour count.json>) |
 | Room King: your door | `Room King: your door` | [Room King_ your door.json](<Room King_ your door.json>) |
+| Room King: your effort | `Room King: your effort` | [Room King_ your effort.json](<Room King_ your effort.json>) |
 | Scene: changing rooms (action) | `Scene: changing rooms (action)` | [Scene_ changing rooms (action).json](<Scene_ changing rooms (action).json>) |
 | Scene: changing rooms (men's) | `Scene: changing rooms (men's)` | [Scene_ changing rooms (men's).json](<Scene_ changing rooms (men's).json>) |
 | Scene: changing rooms (women's) | `Scene: changing rooms (women's)` | [Scene_ changing rooms (women's).json](<Scene_ changing rooms (women's).json>) |
 | Scene: changing rooms keep sides | `Scene: changing rooms keep sides` | [Scene_ changing rooms keep sides.json](<Scene_ changing rooms keep sides.json>) |
+| Scene: Denki picks up the tail | `Scene: Denki picks up the tail` | [Scene_ Denki picks up the tail.json](<Scene_ Denki picks up the tail.json>) |
 | Scene: dorms keep their class | `Scene: dorms keep their class` | [Scene_ dorms keep their class.json](<Scene_ dorms keep their class.json>) |
 | Scene: Living Cast | `Scene: Living Cast` | [Scene_ Living Cast.json](<Scene_ Living Cast.json>) |
 | Scene: strangers keep out | `Scene: strangers keep out` | [Scene_ strangers keep out.json](<Scene_ strangers keep out.json>) |

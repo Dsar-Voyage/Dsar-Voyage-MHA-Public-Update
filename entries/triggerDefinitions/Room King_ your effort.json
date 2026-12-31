@@ -1,0 +1,23 @@
+{
+  "Room King: your effort": {
+    "recurring": true,
+    "phase": "state",
+    "conditions": [
+      {
+        "type": "read-number",
+        "key": "currentDay",
+        "operator": "greaterThanOrEqual",
+        "value": 2
+      },
+      {
+        "type": "read-number",
+        "key": "currentDay",
+        "operator": "lessThanOrEqual",
+        "value": 9
+      }
+    ],
+    "effects": [],
+    "script": "(function(){const S=storage,K=S.rk||(S.rk={}),A=check({type:'action-text'}),a=String(Array.isArray(A)?(A[A.length-1]||''):(A||''));if(K.e===2||!/\\b(decorat\\w*|redecorat\\w*|paint\\w*|mural|lanterns?|bak(?:e|ing)|cook\\w*|furnish\\w*|hang up|theme|(?:clean|tidy|arrange|set up|style)\\w* (?:up )?my (?:dorm )?room)\\b/i.test(a)){skip=true;return;}const t=String(check({type:'story-text'})||'').slice(-2500);K.e=/\\b(wipeout|ruined|inedible|burnt|scorched|raw dough|underbaked|falls apart|a disaster|failed)\\b/i.test(t)?1:2;log('room king effort '+K.e);})();",
+    "name": "Room King: your effort"
+  }
+}

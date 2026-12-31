@@ -1,0 +1,17 @@
+{
+  "Room King: the tour keeps its pace": {
+    "recurring": true,
+    "phase": "planning",
+    "conditions": [
+      {
+        "type": "narrative-event-status",
+        "eventId": "side_room_king",
+        "operator": "equals",
+        "value": "active"
+      }
+    ],
+    "effects": [],
+    "script": "(function(){const S=storage,A=check({type:'action-text'}),a=String(Array.isArray(A)?(A[A.length-1]||''):(A||'')),n=check({type:'read-number',key:'rkTurns'})||0;const K=S.rk||(S.rk={});if(n>=2&&/\\b(open|show|let (?:them|the judges|everyone) in|invite|offer|welcome|hide|block|my (?:door|room))\\b/i.test(a)){K.d=1;if(!K.e&&/\\b(charm|convince|argue|persuade|joke|speech|sing|perform|serve)\\w*/i.test(a))K.e=2;}const ready=K.d||n>=7,p=K.e===2?10:K.e===1?7:6,s=p===10?9:10;effects.push({type:'story',instruction:\"First rule this turn, narrator only, Room King contest: the judges whisper together and only Mina Ashido reads out one number per room, once; the other judges comment without numbers and never suggest, guess or argue for another one. The numbers are settled: Mineta 1, Kaminari 5, Shoji 5, Ojiro 5, Midoriya 6, Iida 6, Kirishima 7, Koda 7, Aoyama 7, Sero 7, Tokoyami 8, Todoroki 8, Rikido Sato \"+s+\"; Bakugo's door stays shut and gets none. At most three rooms this turn, and no room twice. \"+(ready?\"The player character's room gets \"+p+(K.e===1?\" (a brave try that went wrong)\":'')+\", read out now if it was not yet. Sato's room is the last stop. Right after it \"+(p===10?'the player character is crowned Room King with the highest number':'Sato is crowned Room King with the highest number')+'; no vote, average, tiebreak or new rule changes it.':\"The player's own room has not been shown yet: nobody opens that door for them, Sato's room waits until after it, nobody is crowned, and the turn ends with rooms still to see.\")+\" If the women's rooms are toured afterward, they get comments only, no numbers and no crown.\"});log('room king turn '+n+' effort '+(K.e||0)+(ready?' player '+p+' Sato '+s:' no crown yet'));})();",
+    "name": "Room King: the tour keeps its pace"
+  }
+}

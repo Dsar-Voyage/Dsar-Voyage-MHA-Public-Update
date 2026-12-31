@@ -1,0 +1,16 @@
+{
+  "Scene: Denki picks up the tail": {
+    "recurring": true,
+    "phase": "planning",
+    "conditions": [
+      {
+        "type": "game-tick",
+        "operator": "greaterThanOrEqual",
+        "value": 1
+      }
+    ],
+    "effects": [],
+    "script": "(function(){const SC=check({type:'npc-in-scene',npc:'anySceneNPC'})||{},BN=n=>n.replace(/ \\([^)]*\\)$/,''),on=Object.keys(SC).filter(k=>SC[k]===true).map(BN),D='Denki Kaminari',O='Mashirao Ojiro',X=Object.assign({},storage.killed||{},storage.deadStu||{});if(on.indexOf(D)<0||on.indexOf(O)<0||X[D]||X[O]){skip=true;return;}const tk=check({type:'game-tick'})||0,L=storage.dtT,A=check({type:'action-text'}),a=String(Array.isArray(A)?(A[A.length-1]||''):(A||'')),P=check({type:'npc-health-percent',npc:'anySceneNPC'})||{};if(/\\b(attack|punch|kick|fight|strike|shoot|blast|spar|skip)\\w*\\b/i.test(a)||Object.keys(P).some(k=>typeof P[k]==='number'&&P[k]<=60)||(typeof L==='number'&&tk-L<8)||(typeof L==='number'&&Math.random()>=0.4)){skip=true;return;}storage.dtT=tk;effects.push({type:'story',instruction:\"Narrator only, a small running joke for one short beat in passing: while he is busy talking or listening, Denki Kaminari absently picks up the end of Mashirao Ojiro's tail and holds it or fiddles with the tuft, as he often does without noticing. Ojiro is used to it: a resigned look, or he quietly takes it back. Nobody explains it and the scene moves on. Leave it out in a fight, danger, an exam, grief, or when the two are not close to each other.\"});log('denki tail');})();",
+    "name": "Scene: Denki picks up the tail"
+  }
+}

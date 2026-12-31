@@ -6,6 +6,23 @@ save or remix (see the [README](README.md) for how). The machine-generated list 
 
 ---
 
+## 12.31 — Three More Fixes (published 2026-12-31)
+
+The second small update: three more player-report fixes on top of 12.30.1. Full list:
+[`releases/12.31.changes.md`](releases/12.31.changes.md).
+
+- **Room King (`triggerDefinitions` and `parties.narrativeEvents`):** new `Room King: your effort` and `Room King: the tour
+  keeps its pace`; changed `Room King: your door` and the event `The Dorm Room King Contest`. Copy all four together.
+  Work you put into your room or your food counts, every room gets one score, and the highest score wins. The tour stops at
+  your door and you open it.
+- **Ordinary criminals (`triggerDefinitions`):** new `Combat: knocked out, the breathing goes on`; changed `Combat: a
+  killing blow (any path)`, `Combat: the dead stay dead`, `Combat: the dead are known dead` and `Combat: fight director`.
+  They need the 12.30.1 killing entries. A normal hit knocks an unnamed criminal out; a clear choice to finish the fight
+  is respected.
+- **The Forest Camp gate (`triggerDefinitions`):** new `Camp: through the gate to the bar`; changed `Place Sync: camp`.
+  Going through Kurogiri's gate during the raid moves you to the League's bar on the map, and you stay there.
+- **`aiInstructions`:** the matching rules for these fixes.
+
 ## 12.30.1 — Three Fixes (published 2026-12-30)
 
 The first of a series of small updates: three player-report fixes on top of 12.30. Full list:

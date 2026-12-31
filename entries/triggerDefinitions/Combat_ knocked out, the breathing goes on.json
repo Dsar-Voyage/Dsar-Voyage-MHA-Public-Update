@@ -1,0 +1,17 @@
+{
+  "Combat: knocked out, the breathing goes on": {
+    "recurring": true,
+    "phase": "planning",
+    "conditions": [
+      {
+        "type": "npc-health",
+        "npc": "anySceneNPC",
+        "operator": "lessThanOrEqual",
+        "value": 0
+      }
+    ],
+    "effects": [],
+    "script": "(function(){const U=storage.koUp||{},tk=check({type:'game-tick'})||0,KD=storage.killed||{},ID=/^(?=.*(\\d|[a-z][A-Z]|[A-Z]{2}|[_-]))[\\w-]{8}$/,BN=n=>n.replace(/ \\([^)]*\\)$/,'');const L=Object.keys(U).filter(n=>U[n]===tk&&!KD[BN(n)]);if(!L.length){skip=true;return;}const w=[...new Set(L.map(n=>ID.test(n)?'the criminal the player fought':BN(n)))].join(' and '),m=w.indexOf(' and ')>0;effects.push({type:'story',instruction:'First rule this turn, narrator only. COMBAT RESULT: '+w+(m?' are':' is')+' knocked out, not dead, whatever a health number or a label such as Dead, Dying or Near Death says. The narration shows in plain words that '+w+(m?' lie':' lies')+' flat, out cold and breathing steadily. The breath never stops, the pulse never fades, nobody gives CPR, and nobody calls it a death or says the player killed anyone. No sentences from someone out cold.'});log('knocked out, told alive '+L.join(', '));})();",
+    "name": "Combat: knocked out, the breathing goes on"
+  }
+}
