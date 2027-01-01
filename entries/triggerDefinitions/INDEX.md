@@ -1,4 +1,4 @@
-# triggerDefinitions: 1265 entries (12.31)
+# triggerDefinitions: 1267 entries (01.01)
 
 Each file holds one entry as `{"key": value}`. Copy the value into the entry with the same key.
 
@@ -159,6 +159,7 @@ Each file holds one entry as `{"key": value}`. Copy the value into the entry wit
 | Canon Beat: The First-Day Quirk Assessment (One For All) | `Canon Beat: The First-Day Quirk Assessment (One For All)` | [Canon Beat_ The First-Day Quirk Assessment (One For All).json](<Canon Beat_ The First-Day Quirk Assessment (One For All).json>) |
 | Canon Beat: USJ climax clock | `Canon Beat: USJ climax clock` | [Canon Beat_ USJ climax clock.json](<Canon Beat_ USJ climax clock.json>) |
 | Canon: League attack before the USJ | `Canon: League attack before the USJ` | [Canon_ League attack before the USJ.json](<Canon_ League attack before the USJ.json>) |
+| Canon: the League hires for the USJ [Independent Villain] | `Canon: the League hires for the USJ [Independent Villain]` | [Canon_ the League hires for the USJ [Independent Villain].json](<Canon_ the League hires for the USJ [Independent Villain].json>) |
 | Care Note: Hosu General Hospital | `Care Note: Hosu General Hospital` | [Care Note_ Hosu General Hospital.json](<Care Note_ Hosu General Hospital.json>) |
 | Care Note: Jaku General Hospital | `Care Note: Jaku General Hospital` | [Care Note_ Jaku General Hospital.json](<Care Note_ Jaku General Hospital.json>) |
 | Care Note: Musutafu General Hospital | `Care Note: Musutafu General Hospital` | [Care Note_ Musutafu General Hospital.json](<Care Note_ Musutafu General Hospital.json>) |
@@ -440,6 +441,7 @@ Each file holds one entry as `{"key": value}`. Copy the value into the entry wit
 | Event Wrap: side dispatcher 8 | `Event Wrap: side dispatcher 8` | [Event Wrap_ side dispatcher 8.json](<Event Wrap_ side dispatcher 8.json>) |
 | Event Wrap: side dispatcher 9 | `Event Wrap: side dispatcher 9` | [Event Wrap_ side dispatcher 9.json](<Event Wrap_ side dispatcher 9.json>) |
 | Faculty: colleagues know All Might's secret | `Faculty: colleagues know All Might's secret` | [Faculty_ colleagues know All Might's secret.json](<Faculty_ colleagues know All Might's secret.json>) |
+| Festival: the calendar follows this story | `Festival: the calendar follows this story` | [Festival_ the calendar follows this story.json](<Festival_ the calendar follows this story.json>) |
 | Festival: the day's schedule | `Festival: the day's schedule` | [Festival_ the day's schedule.json](<Festival_ the day's schedule.json>) |
 | Festival: you reached the cavalry | `Festival: you reached the cavalry` | [Festival_ you reached the cavalry.json](<Festival_ you reached the cavalry.json>) |
 | Festival: you reached the final | `Festival: you reached the final` | [Festival_ you reached the final.json](<Festival_ you reached the final.json>) |

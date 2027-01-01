@@ -6,6 +6,21 @@ save or remix (see the [README](README.md) for how). The machine-generated list 
 
 ---
 
+## 01.01 — New Year Update (published 2027-01-01)
+
+Three more player-report fixes on top of 12.31. Full list: [`releases/01.01.changes.md`](releases/01.01.changes.md).
+
+- **The League hires you for the USJ (`triggerDefinitions`):** new `Canon: the League hires for the USJ [Independent
+  Villain]`; changed `Event Fold: dispatcher 2`. In the days before April 9 an independent villain gets a paid offer from
+  the League and can accept, haggle or refuse. Kurogiri's gate takes the hired crew to the USJ.
+- **Time skips land on the day you asked for (`triggerDefinitions`):** changed `Clock: Date Sync` and `Clock: Skip sets the
+  engine clock`. Copy both together. The calendar follows the date in the story after a skip; only talking about another
+  day doesn't move it.
+- **A skipped Sports Festival has one result (`triggerDefinitions` and `parties.narrativeEvents`):** new `Festival: the
+  calendar follows this story`; changed `Sports Festival: results`, `Hero Name Day: your offers` and the events `Hero Name
+  Day` and `The Offer Board`. Copy all five together. The medals are set once, you can name the winner in your skip, and
+  the internship offer board matches.
+
 ## 12.31 — Three More Fixes (published 2026-12-31)
 
 The second small update: three more player-report fixes on top of 12.30.1. Full list:

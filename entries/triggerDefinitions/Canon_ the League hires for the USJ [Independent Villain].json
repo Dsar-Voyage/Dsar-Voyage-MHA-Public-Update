@@ -1,0 +1,39 @@
+{
+  "Canon: the League hires for the USJ [Independent Villain]": {
+    "recurring": true,
+    "conditions": [
+      {
+        "type": "player-traits",
+        "operator": "contains",
+        "value": "Independent Villain"
+      },
+      {
+        "type": "read-number",
+        "key": "currentDay",
+        "operator": "greaterThanOrEqual",
+        "value": 7
+      },
+      {
+        "type": "read-number",
+        "key": "currentDay",
+        "operator": "lessThanOrEqual",
+        "value": 10
+      },
+      {
+        "type": "read-boolean",
+        "key": "done_usj_attack",
+        "operator": "equals",
+        "value": false
+      },
+      {
+        "type": "read-boolean",
+        "key": "live_usj_attack",
+        "operator": "equals",
+        "value": false
+      }
+    ],
+    "effects": [],
+    "script": "(function(){const S=storage,d=check({type:'read-number',key:'currentDay'})||0,A=check({type:'action-text'}),at=[].concat(A||'').map(String).join(' ');if(d<7||d>10){skip=true;return;}if(d<10){const pv=String(check({type:'story-text'})||''),n=S.vUn||0;if((/\\bskip/i.test(at)&&d<9)||(S.vUh&&(n>2||!pv||/\\bLeague\\b|All Might|U\\.A\\. (?:training|facility|site)|black mist/i.test(pv)))){if(S.vUh)S.vUn=9;skip=true;return;}S.vUh=d;S.vUn=n+1;effects.push({type:'story',instruction:\"Narrator only, one short beat this turn, by a message or a visit, that the player character can answer: the nameless broker of the Back Alleys has paid work. His client is the League of Villains, and he knows the name well. It hires fighters for one afternoon, Tuesday, April 9, after lunch: a strike at All Might at a U.A. training site away from the main campus. Cash in hand; a man made of black mist takes the crew in and out. Whoever wants in says yes to the broker or comes to the League Hideout Bar that morning. It is an offer: the player character may accept, haggle, refuse or walk away, and is nobody's member yet. The attack is still ahead.\"});log('usj job: offered day '+d);return;}if(/\\bskip/i.test(at)&&S.vUd){skip=true;return;}S.vUd=1;effects.push({type:'story',instruction:\"Narrator only, today is the day of the League's attack on U.A.; it has NOT happened yet and no news, rumor or police call mentions it. After lunch Kurogiri's gate takes the hired crew from the League Hideout Bar to the Unforeseen Simulation Joint (USJ). If the player character took the job or asks for it now, the crew has a place for them: Kurogiri collects them and they arrive in the Central Plaza with the crew. If they said yes to any paid job this week, this is that job, whatever address or errand was named before: the meeting point was only where Kurogiri's gate opens, and it leads to the USJ, nowhere else. If they never answered, the broker asks one last time this morning. If they refused, leave them out of it.\"});log('usj job: today');})();",
+    "name": "Canon: the League hires for the USJ [Independent Villain]"
+  }
+}

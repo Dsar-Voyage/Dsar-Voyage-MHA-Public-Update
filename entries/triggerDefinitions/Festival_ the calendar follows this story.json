@@ -1,0 +1,21 @@
+{
+  "Festival: the calendar follows this story": {
+    "recurring": true,
+    "conditions": [
+      {
+        "type": "read-number",
+        "key": "currentDay",
+        "operator": "greaterThanOrEqual",
+        "value": 1
+      },
+      {
+        "type": "action-text",
+        "operator": "regex",
+        "value": "[\\s\\S]*"
+      }
+    ],
+    "effects": [],
+    "script": "(function(){const S=storage;let F=S.fsF,s2=S.fsS,t3=S.fsT;if(!F&&!S.fb&&!S.fsLock){const at=String([].concat(check({type:'action-text'})||[]).pop()||'');if(/\\b(skip|jump|fast[- ]?forward|later|pass)/i.test(at)&&/\\b(won|wins?|winner|champion|first place)\\b/i.test(at)&&!/\\b(I|me|my)\\b[^.]{0,20}\\b(won|win)\\b|\\b(did ?n.t|never|not)\\b/i.test(at)){const R=['Katsuki Bakugo','Shoto Todoroki','Fumikage Tokoyami','Tenya Iida','Izuku Midoriya','Eijiro Kirishima','Mina Ashido','Ibara Shiozaki','Ochaco Uraraka','Momo Yaoyorozu','Denki Kaminari','Hanta Sero'],H=R.filter(n=>n.split(' ').some(w=>new RegExp('\\\\b'+w+'\\\\b','i').test(at)));if(H.length===1){F=H[0];const Q=R.filter(n=>n!==F);s2=Q[0];t3=Q[1]+' and '+Q[2];}}}if(!F){skip=true;return;}const t=F+' won the first-year Sports Festival'+(s2?', '+s2+' came second':'')+(t3?' and '+t3+' shared third':'')+'; the same day Stain left Ingenium badly hurt in Hosu.';let k=0;for(let i=1;S['EVY'+i];i++)for(const x of S['EVY'+i])if(x[0]==='sports_festival'&&x[2]!==t){x[2]=t;k++;}if(!k){skip=true;return;}log('calendar: the Festival of this story, '+F);})();",
+    "name": "Festival: the calendar follows this story"
+  }
+}

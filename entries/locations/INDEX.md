@@ -1,4 +1,4 @@
-# locations: 63 entries (12.31)
+# locations: 63 entries (01.01)
 
 Each file holds one entry as `{"key": value}`. Copy the value into the entry with the same key.
 
