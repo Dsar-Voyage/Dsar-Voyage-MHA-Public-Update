@@ -1,0 +1,27 @@
+{
+  "Hero Name Day: the board (before the story)": {
+    "recurring": true,
+    "conditions": [
+      {
+        "type": "read-number",
+        "key": "currentDay",
+        "operator": "greaterThanOrEqual",
+        "value": 25
+      },
+      {
+        "type": "read-number",
+        "key": "currentDay",
+        "operator": "lessThanOrEqual",
+        "value": 36
+      },
+      {
+        "type": "action-text",
+        "operator": "regex",
+        "value": "([Oo]ffer|[Bb]oard|[Ii]nternship|[Aa]genc|[Ss]cout|[Tt]ally)"
+      }
+    ],
+    "effects": [],
+    "script": "(function(){const S=storage,H=S.offH,N=S.offN,ps=Object.keys(check({type:'player-traits'})||{});if(!H||!N||ps.length!==1||!N[ps[0]]||typeof S.offT!=='number'){skip=true;return;}const f=n=>String(n).replace(/\\B(?=(\\d{3})+$)/g,','),Z=Object.keys(H).map(n=>[n,H[n]]).concat([['the player character',N[ps[0]][S.offT]]]);if(S.fsF&&S.offB&&!S.fb){if(S.fsF!=='the player character'&&!H[S.fsF])Z.push([S.fsF,S.offB[0]]);if(S.fsS&&S.fsS!=='the player character'&&!H[S.fsS])Z.push([S.fsS,S.offB[1]]);}Z.sort((a,b)=>b[1]-a[1]);effects.push({type:'story',instruction:'Narrator only, first rule: the internship offers of this class are fixed. Any board, sheet or talk this turn uses exactly these numbers, in this order, and no others: '+Z.map(z=>z[0]+' '+f(z[1])).join(', ')+'.'});log('offer board before the story');})();",
+    "name": "Hero Name Day: the board (before the story)"
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "Internships: who goes where": {
+    "recurring": true,
+    "conditions": [
+      {
+        "type": "read-number",
+        "key": "currentDay",
+        "operator": "greaterThanOrEqual",
+        "value": 25
+      },
+      {
+        "type": "read-number",
+        "key": "currentDay",
+        "operator": "lessThanOrEqual",
+        "value": 35
+      }
+    ],
+    "effects": [],
+    "script": "(function(){const t=String([].concat(check({type:'action-text'})||[]).pop()||'')+' '+String(check({type:'story-text'})||'').slice(-1500);if(!/\\b(offers?|intern\\w*|agenc(y|ies)|Gunhead|Gran Torino)\\b/i.test(t)){skip=true;return;}const o=JSON.stringify(check({type:'player-traits'})||'').indexOf('One For All Quirk')>=0;effects.push({type:'story',instruction:'Narrator only, where classmates intern, unless this story has already settled it differently: '+(o?'':(check({type:'read-number',key:'currentDay'})||0)>=28?'Izuku Midoriya has accepted: Gran Torino, an old hero who once taught All Might, wrote to ask for him, and he spends the week there; asked where he goes, he says exactly that. ':'Izuku Midoriya has no offer on the board; he goes to Gran Torino, an old hero whose late invitation reaches him through All Might, and until it arrives he is undecided and joins nobody else. ')+'Ochaco Uraraka chose Gunhead, to learn close combat. Tenya Iida chose Manual in Hosu. Shoto Todoroki goes to Endeavor, Katsuki Bakugo to Best Jeanist, Eijiro Kirishima to Fourth Kind, Fumikage Tokoyami to Hawks, Momo Yaoyorozu to Uwabami, Tsuyu Asui to Selkie, Kyoka Jiro to Death Arms, Minoru Mineta to Mount Lady. Each speaks only of their own choice, when it comes up. The player character picks freely.'});log('internships: canon choices noted');})();",
+    "name": "Internships: who goes where"
+  }
+}

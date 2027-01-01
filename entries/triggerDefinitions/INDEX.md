@@ -1,4 +1,4 @@
-# triggerDefinitions: 1274 entries (01.01.1)
+# triggerDefinitions: 1276 entries (01.01.2)
 
 Each file holds one entry as `{"key": value}`. Copy the value into the entry with the same key.
 
@@ -490,6 +490,7 @@ Each file holds one entry as `{"key": value}`. Copy the value into the entry wit
 | Heat: violent crime | `Heat: violent crime` | [Heat_ violent crime.json](<Heat_ violent crime.json>) |
 | Heat: Wanted | `Heat: Wanted` | [Heat_ Wanted.json](<Heat_ Wanted.json>) |
 | Heat: Watched | `Heat: Watched` | [Heat_ Watched.json](<Heat_ Watched.json>) |
+| Hero Name Day: the board (before the story) | `Hero Name Day: the board (before the story)` | [Hero Name Day_ the board (before the story).json](<Hero Name Day_ the board (before the story).json>) |
 | Hero Name Day: your offers | `Hero Name Day: your offers` | [Hero Name Day_ your offers.json](<Hero Name Day_ your offers.json>) |
 | Hero Name: note | `Hero Name: note` | [Hero Name_ note.json](<Hero Name_ note.json>) |
 | Hero Name: record [1-A] | `Hero Name: record [1-A]` | [Hero Name_ record [1-A].json](<Hero Name_ record [1-A].json>) |
@@ -515,6 +516,7 @@ Each file holds one entry as `{"key": value}`. Copy the value into the entry wit
 | Internship Week: empty desks (after a skip) | `Internship Week: empty desks (after a skip)` | [Internship Week_ empty desks (after a skip).json](<Internship Week_ empty desks (after a skip).json>) |
 | Internship Week: everyone is back | `Internship Week: everyone is back` | [Internship Week_ everyone is back.json](<Internship Week_ everyone is back.json>) |
 | Internship Week: the agency you picked | `Internship Week: the agency you picked` | [Internship Week_ the agency you picked.json](<Internship Week_ the agency you picked.json>) |
+| Internships: who goes where | `Internships: who goes where` | [Internships_ who goes where.json](<Internships_ who goes where.json>) |
 | Items: agency phone [Hero Work-Study] | `Items: agency phone [Hero Work-Study]` | [Items_ agency phone [Hero Work-Study].json](<Items_ agency phone [Hero Work-Study].json>) |
 | Items: agency phone [Internship Week] | `Items: agency phone [Internship Week]` | [Items_ agency phone [Internship Week].json](<Items_ agency phone [Internship Week].json>) |
 | Items: arrest confiscation | `Items: arrest confiscation` | [Items_ arrest confiscation.json](<Items_ arrest confiscation.json>) |

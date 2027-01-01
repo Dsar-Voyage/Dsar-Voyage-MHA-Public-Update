@@ -6,6 +6,23 @@ save or remix (see the [README](README.md) for how). The machine-generated list 
 
 ---
 
+## 01.01.2 — Internship and Kamino Update (published 2027-01-01)
+
+Four more player-report fixes on top of 01.01.1. Full list: [`releases/01.01.2.changes.md`](releases/01.01.2.changes.md).
+
+- **Your first school day always starts in the morning (`triggerDefinitions`):** changed `Clock: Start`. A school start no
+  longer opens at night, and skips its first day, when the opening only mentions a night. A late hour written into your own
+  opening, like 10:40 p.m., still counts. This one matters for new games only.
+- **No more lost day at bedtime (`triggerDefinitions`):** changed `Clock: Sleep` and `Clock: Waking gives the next date`. Copy
+  both together. Resting until the afternoon or evening keeps the day; going to bed after that brings exactly the next
+  morning.
+- **Classmates intern where they should (`triggerDefinitions`):** new `Internships: who goes where` and `Hero Name Day: the
+  board (before the story)`. Copy both together. From the end of April on, the story knows each classmate's choice, and
+  Midoriya waits for Gran Torino's late invitation. A story that has settled it differently stays as it is.
+- **You play the Kamino evening yourself (`triggerDefinitions`):** changed `Clock: Skip Band` and `Kamino: All For One on
+  screen`. Copy both together. Skipping to a time on the day of an event leaves that event to be played, and the televised
+  fight waits until you've had time to join in.
+
 ## 01.01.1 — Festival and Promises Update (published 2027-01-01)
 
 Happy New Year, and thank you for all your support! Three more player-report fixes on top of 01.01. Full list:
