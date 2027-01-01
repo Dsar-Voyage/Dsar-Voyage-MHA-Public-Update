@@ -1,0 +1,35 @@
+{
+  "Festival: open until you leave": {
+    "recurring": true,
+    "phase": "state",
+    "conditions": [
+      {
+        "type": "read-number",
+        "key": "currentDay",
+        "operator": "greaterThanOrEqual",
+        "value": 24
+      },
+      {
+        "type": "read-number",
+        "key": "currentDay",
+        "operator": "lessThanOrEqual",
+        "value": 60
+      },
+      {
+        "type": "narrative-event-status",
+        "eventId": "sports_festival",
+        "operator": "equals",
+        "value": "stopped"
+      },
+      {
+        "type": "read-boolean",
+        "key": "done_sports_festival",
+        "operator": "equals",
+        "value": false
+      }
+    ],
+    "effects": [],
+    "script": "(function(){const S=storage,tk=check({type:'game-tick'})||0,d=check({type:'read-number',key:'currentDay'})||0,l=check({type:'party-location'})||'',at=String([].concat(check({type:'action-text'})||[]).pop()||'');if(S.left_sports_festival===true){skip=true;return;}const K=S.sfK&&S.sfK.d===d?S.sfK:(S.sfK={d:d,n:0,t:-9,o:0}),go=/\\b(leave|leaving|walk (away|out)|get out|go (home|back to (the )?(dorms?|campus))|head home|skip)\\b/i.test(at);const over=!!S.fmF||(S.fb&&S.fb.r&&S.fb.r[14]);const end=w=>{effects.push({type:'write-boolean',key:'left_sports_festival',operator:'set',value:true});log('festival over: '+w);};if(over)return end('champion known');if(d>24)return end('day '+d);if(l==='U.A. Stadium'&&!go){K.o=0;if(tk-K.t>4)K.n=0;if(K.n>=2){skip=true;return;}K.n++;K.t=tk;effects.push({type:'narrative-event-start',eventId:'sports_festival'});log('festival goes on, back '+K.n);return;}if(l==='U.A. Stadium'){skip=true;return;}K.o++;if(K.o>=4&&(check({type:'read-number',key:'currentBandIndex'})||0)>=6)return end('left the stadium');log('festival waits, away '+K.o);})();",
+    "name": "Festival: open until you leave"
+  }
+}

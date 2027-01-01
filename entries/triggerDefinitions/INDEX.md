@@ -1,4 +1,4 @@
-# triggerDefinitions: 1267 entries (01.01)
+# triggerDefinitions: 1274 entries (01.01.1)
 
 Each file holds one entry as `{"key": value}`. Copy the value into the entry with the same key.
 
@@ -8,6 +8,9 @@ Each file holds one entry as `{"key": value}`. Copy the value into the entry wit
 | Agency: a dummy is the target | `Agency: a dummy is the target` | [Agency_ a dummy is the target.json](<Agency_ a dummy is the target.json>) |
 | Agency: a dummy is the target (after the story) | `Agency: a dummy is the target (after the story)` | [Agency_ a dummy is the target (after the story).json](<Agency_ a dummy is the target (after the story).json>) |
 | Agency: talk stays talk | `Agency: talk stays talk` | [Agency_ talk stays talk.json](<Agency_ talk stays talk.json>) |
+| Agreements: remembered | `Agreements: remembered` | [Agreements_ remembered.json](<Agreements_ remembered.json>) |
+| Agreements: second try | `Agreements: second try` | [Agreements_ second try.json](<Agreements_ second try.json>) |
+| Agreements: written down | `Agreements: written down` | [Agreements_ written down.json](<Agreements_ written down.json>) |
 | Battle Trial: done (Class 1-A) | `Battle Trial: done (Class 1-A)` | [Battle Trial_ done (Class 1-A).json](<Battle Trial_ done (Class 1-A).json>) |
 | Battle Trial: done (Class 1-B) | `Battle Trial: done (Class 1-B)` | [Battle Trial_ done (Class 1-B).json](<Battle Trial_ done (Class 1-B).json>) |
 | Battle Trial: lottery | `Battle Trial: lottery` | [Battle Trial_ lottery.json](<Battle Trial_ lottery.json>) |
@@ -441,8 +444,11 @@ Each file holds one entry as `{"key": value}`. Copy the value into the entry wit
 | Event Wrap: side dispatcher 8 | `Event Wrap: side dispatcher 8` | [Event Wrap_ side dispatcher 8.json](<Event Wrap_ side dispatcher 8.json>) |
 | Event Wrap: side dispatcher 9 | `Event Wrap: side dispatcher 9` | [Event Wrap_ side dispatcher 9.json](<Event Wrap_ side dispatcher 9.json>) |
 | Faculty: colleagues know All Might's secret | `Faculty: colleagues know All Might's secret` | [Faculty_ colleagues know All Might's secret.json](<Faculty_ colleagues know All Might's secret.json>) |
+| Festival: match tracker | `Festival: match tracker` | [Festival_ match tracker.json](<Festival_ match tracker.json>) |
+| Festival: open until you leave | `Festival: open until you leave` | [Festival_ open until you leave.json](<Festival_ open until you leave.json>) |
 | Festival: the calendar follows this story | `Festival: the calendar follows this story` | [Festival_ the calendar follows this story.json](<Festival_ the calendar follows this story.json>) |
 | Festival: the day's schedule | `Festival: the day's schedule` | [Festival_ the day's schedule.json](<Festival_ the day's schedule.json>) |
+| Festival: the results so far | `Festival: the results so far` | [Festival_ the results so far.json](<Festival_ the results so far.json>) |
 | Festival: you reached the cavalry | `Festival: you reached the cavalry` | [Festival_ you reached the cavalry.json](<Festival_ you reached the cavalry.json>) |
 | Festival: you reached the final | `Festival: you reached the final` | [Festival_ you reached the final.json](<Festival_ you reached the final.json>) |
 | Festival: you reached the last four | `Festival: you reached the last four` | [Festival_ you reached the last four.json](<Festival_ you reached the last four.json>) |
@@ -784,6 +790,7 @@ Each file holds one entry as `{"key": value}`. Copy the value into the entry wit
 | Place Guard: after the story | `Place Guard: after the story` | [Place Guard_ after the story.json](<Place Guard_ after the story.json>) |
 | Place Guard: agency (after the story) | `Place Guard: agency (after the story)` | [Place Guard_ agency (after the story).json](<Place Guard_ agency (after the story).json>) |
 | Place Guard: before the story | `Place Guard: before the story` | [Place Guard_ before the story.json](<Place Guard_ before the story.json>) |
+| Place Guard: wilderness (after the story) | `Place Guard: wilderness (after the story)` | [Place Guard_ wilderness (after the story).json](<Place Guard_ wilderness (after the story).json>) |
 | Place Light: away 3 | `Place Light: away 3` | [Place Light_ away 3.json](<Place Light_ away 3.json>) |
 | Place Light: away 4 | `Place Light: away 4` | [Place Light_ away 4.json](<Place Light_ away 4.json>) |
 | Place Light: away 5 | `Place Light: away 5` | [Place Light_ away 5.json](<Place Light_ away 5.json>) |

@@ -1,0 +1,17 @@
+{
+  "Agreements: second try": {
+    "recurring": true,
+    "phase": "planning",
+    "conditions": [
+      {
+        "type": "read-number",
+        "key": "currentDay",
+        "operator": "greaterThanOrEqual",
+        "value": 1
+      }
+    ],
+    "effects": [],
+    "script": "(function(){const S=storage,tk=check({type:'game-tick'})||0,X=check({type:'action-text'}),now=String(Array.isArray(X)?(X[X.length-1]||''):(X||'')).replace(/\\s+/g,' ').trim(),O=S.pA;S.pA={a:now.slice(0,300),t:tk};if(!O||!O.a||O.t>=tk||tk-O.t>2||S.pW===O.t){skip=true;return;}const a=O.a;S.pW=O.t;\nif(a.length<15||!/\\b(ask|tell|offer|propose|suggest|promise|agree|swear|deal|lend|borrow)\\b/i.test(a)||/\\b(what|when|where|why) (we|you|I|they|he|she) (agreed|promised|said|decided)|\\bremember\\b/i.test(a)){skip=true;return;}\nconst LAST=/\\b(every (day|evening|morning|night|week|time)|each (day|evening|morning|night|week)|from now on|always|never|partners?|promise|swear|deal|secret|half|halves|split|share|keep|carry|hold on to|lend|borrow|return|give back|pay|owe|call me|be my|deputy|in exchange|in return|as long as|until|teach me|train(ing)? with|bet|wager)\\b/i;if(!LAST.test(a)){skip=true;return;}\nconst tx=String(check({type:'story-text'})||'').slice(-2600),N=Object.keys(check({type:'npc-in-scene',npc:'anySceneNPC'})||{}).filter(n=>/ /.test(n)&&n.split(' ').some(w=>w.length>2&&new RegExp('\\\\b'+w.replace(/[^\\w]/g,'.')+'\\\\b','i').test(a)));let k=0;\nfor(const n of N.slice(0,3)){const L=[];const w=n.split(' ').filter(z=>z.length>2).map(z=>z.replace(/[^\\w]/g,'.')),LL=tx.split(/\\n+/),nm=new RegExp('^\\\\W*(?:'+n.replace(/[^\\w ]/g,'.')+'|'+w.join('|')+')\\\\b[^\"\\u201c]{0,60}$','i'),st=new RegExp('^\\\\W*(?:'+n.replace(/[^\\w ]/g,'.')+'|'+w.join('|')+')\\\\b[^\"\\u201c:]{0,60}:\\\\s*(.+)$','i');for(let q=0;q<LL.length;q++){let m=LL[q].match(st);if(m)L.push(m[1].replace(/[\"\\u201c\\u201d]/g,'').trim());else if(nm.test(LL[q])&&/^\\s*[\"\\u201c]/.test(LL[q+1]||''))L.push(LL[++q].replace(/[\"\\u201c\\u201d]/g,'').trim());}if(!L.length){const m=tx.match(new RegExp('\\\\b(?:'+w.join('|')+')\\\\b[^\"\\u201c\\n]{0,140}[\"\\u201c]([^\"\\u201d]{4,400})[\"\\u201d]','i'))||tx.match(new RegExp('[\"\\u201c]([^\"\\u201d]{4,400})[\"\\u201d][^\"\\u201c\\n]{0,60}\\\\b(?:'+w.join('|')+')\\\\b','i'));if(m)L.push(m[1].trim());}\nif(!L.length)continue;const P=S.pact||(S.pact=[]),o=P.filter(p=>p.n===n);if(o.length>1)P.splice(P.indexOf(o[0]),1);P.push({n:n,d:check({type:'read-number',key:'currentDay'})||0,a:a.slice(0,200),w:L.join(' ').slice(0,320)});if(P.length>10)P.shift();k++;}\nif(!k){log('agreement not read, in scene '+N.join(', ')+' | text '+tx.length+' | '+tx.slice(0,120).replace(/\\n/g,' / '));return;}const z=S.pact[S.pact.length-1];log('agreement written down, second try: '+z.n+' | '+z.w.slice(0,90));})();",
+    "name": "Agreements: second try"
+  }
+}

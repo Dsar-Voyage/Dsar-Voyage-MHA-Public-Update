@@ -6,6 +6,22 @@ save or remix (see the [README](README.md) for how). The machine-generated list 
 
 ---
 
+## 01.01.1 — Festival and Promises Update (published 2027-01-01)
+
+Happy New Year, and thank you for all your support! Three more player-report fixes on top of 01.01. Full list:
+[`releases/01.01.1.changes.md`](releases/01.01.1.changes.md).
+
+- **The Sports Festival plays to its end (`triggerDefinitions` and `parties.narrativeEvents`):** new `Festival: open until
+  you leave`, `Festival: match tracker` and `Festival: the results so far`; changed `Event Lazy: load 1` and the event `The
+  U.A. Sports Festival`. Copy all five together. Lunch no longer ends the festival. Single player has one fixed bracket,
+  every result is written down, and the medals and internship offers follow those results.
+- **Classmates remember deals and promises (`triggerDefinitions`):** new `Agreements: written down`, `Agreements: second
+  try` and `Agreements: remembered`. Copy all three together. The game keeps what you asked for and what they answered, and
+  the story gets those words back when you bring that person up again. Agreements from before the update aren't stored.
+- **No more surprise trips to the Wilderness (`triggerDefinitions`):** new `Place Guard: wilderness (after the story)`;
+  changed `Place Guard: after the story`. Copy both together. A walk on campus or through Musutafu keeps you where the
+  story says you are.
+
 ## 01.01 — New Year Update (published 2027-01-01)
 
 Three more player-report fixes on top of 12.31. Full list: [`releases/01.01.changes.md`](releases/01.01.changes.md).

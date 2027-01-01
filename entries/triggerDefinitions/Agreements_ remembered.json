@@ -1,0 +1,17 @@
+{
+  "Agreements: remembered": {
+    "recurring": true,
+    "phase": "planning",
+    "conditions": [
+      {
+        "type": "read-number",
+        "key": "currentDay",
+        "operator": "greaterThanOrEqual",
+        "value": 1
+      }
+    ],
+    "effects": [],
+    "script": "(function(){const P=storage.pact;if(!P||!P.length){skip=true;return;}const X=check({type:'action-text'}),a=String(Array.isArray(X)?(X[X.length-1]||''):(X||''));\nconst Q=P.filter(p=>p.n.split(' ').some(w=>w.length>2&&new RegExp('\\\\b'+w.replace(/[^\\w]/g,'.')+'\\\\b','i').test(a)));if(!Q.length){skip=true;return;}\nconst ask=/\\b(agree\\w*|agreement|promise\\w*|deal|arrange\\w*|remember|remind|terms|still on|said)\\b/i.test(a),d=check({type:'read-number',key:'currentDay'})||0,ago=n=>n<=0?'earlier today':n===1?'yesterday':n+' days ago';\neffects.push({type:'story',instruction:'Narrator only, what really passed between them, word for word: '+Q.slice(-2).map(p=>ago(d-p.d)+' the player did this: \"'+p.a+'\" and '+p.n+' answered: \"'+p.w+'\"').join('; then ')+'. That answer, yes or no, with its conditions, still stands unless the story has changed it since. '+(ask?'Asked about it now, that person says plainly what was asked, how often or how much, what they answered and on what condition, in their own voice, and adds no term that was never agreed.':'They act by it, and mention it only if this moment touches it.')});log('agreement remembered: '+Q.map(p=>p.n).join(', '));})();",
+    "name": "Agreements: remembered"
+  }
+}

@@ -1,4 +1,4 @@
-# itemTypes: 87 entries (01.01)
+# itemTypes: 87 entries (01.01.1)
 
 Each file holds one entry as `{"key": value}`. Copy the value into the entry with the same key.
 
