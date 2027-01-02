@@ -1,0 +1,17 @@
+{
+  "Prune: days before 251": {
+    "recurring": true,
+    "phase": "state",
+    "conditions": [
+      {
+        "type": "read-number",
+        "key": "currentDay",
+        "operator": "greaterThanOrEqual",
+        "value": 251
+      }
+    ],
+    "effects": [],
+    "script": "for(const k of [\"Placement: ws_fall 1\", \"Side Event: starts 5\", \"Side Cast: dispatcher 4\", \"Side Cast: dispatcher 5\", \"Event Cast: dispatcher 4\", \"Event Return: dispatcher 2\", \"Event Return: dispatcher 3\", \"Event Return: dispatcher 4\", \"Quest Offer: dispatcher 3\", \"Day Plan: day 169 [1-A]\", \"Day Plan: day 169 [1-B]\", \"Day Plan: day 169 [Faculty]\", \"Day Plan: day 224 [1-A]\", \"Day Plan: day 224 [1-B]\", \"Day Plan: day 224 [Faculty]\", \"Day Plan: day 224 [General Studies]\", \"Day Plan: day 224 [Support]\", \"Day Plan: day 224 [Management]\", \"Event Wrap: side dispatcher 4\", \"Event Wrap: side dispatcher 5\", \"Event Ahead: The Provisional License Exam\", \"Event Ahead: The U.A. School Festival\", \"One For All: the raid\", \"Event Cast: the League meets Overhaul here\"])delete triggers[k];delete triggers[\"Prune: days before 251\"];log('finished triggers removed: 24');",
+    "name": "Prune: days before 251"
+  }
+}

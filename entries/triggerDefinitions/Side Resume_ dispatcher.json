@@ -1,0 +1,16 @@
+{
+  "Side Resume: dispatcher": {
+    "recurring": true,
+    "conditions": [
+      {
+        "type": "read-boolean",
+        "key": "srA",
+        "operator": "equals",
+        "value": true
+      }
+    ],
+    "effects": [],
+    "script": "(function(){const S=storage;let L;try{L=JSON.parse(S.srX||'[]')}catch(e){L=[]}const V='v_vanguard_briefing';if(S['live_'+V]===true&&!L.some(e=>e[0]===V))L.push([V,\"The Vanguard Action Squad\",\"A late-July night at the League Hideout Bar, days before U.A.\"]);const d=check({type:'read-number',key:'currentDay'})||1,K=[];for(const e of L){const id=e[0];if(S['done_'+id]===true||S['rs_'+id]===true||(id==='b1_monoma_provocation'&&d>28))continue;const st=check({type:'narrative-event-status',eventId:id});if(st==='completed')continue;if(st!=='stopped'||effects.length>7){K.push(e);continue;}let t=\"Narrator only: the side event \\\"\"+e[1]+\"\\\" can go on now, at the time the Current time note gives: if the party is at its setting, it does; if not, someone present asks them along and nobody moves them until the player says so. Its setting: \"+e[2];if(S.ofaMode)t=t.replace(/Izuku Midoriya|Izuku|\\bDeku\\b/g,'the player character');effects.push({type:'narrative-event-start',eventId:id},{type:'write-boolean',key:'rs_'+id,operator:'set',value:true},{type:'story',instruction:t});log('side event goes on: '+e[1]);}S.srX=JSON.stringify(K);S.srA=K.length>0;if(!effects.length)skip=true;})();",
+    "name": "Side Resume: dispatcher"
+  }
+}

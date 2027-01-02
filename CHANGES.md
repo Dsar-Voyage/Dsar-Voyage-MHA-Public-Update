@@ -6,6 +6,39 @@ save or remix (see the [README](README.md) for how). The machine-generated list 
 
 ---
 
+## 01.02 — Canon Events Update (published 2027-01-02)
+
+Eleven player-report fixes on top of 01.01.2, the biggest set in a while. Full list:
+[`releases/01.02.changes.md`](releases/01.02.changes.md).
+
+**Copying tip:** this release also reorganizes background scripts. 133 `Side Resume: …` triggers are now one
+(`Side Resume: dispatcher`), and the twelve `Wardrobe: group …` triggers share three engines. Take the whole `triggerDefinitions`
+section rather than single entries, and remove the old `Side Resume: …` triggers.
+
+- **Events stay open until you leave (`triggerDefinitions` and `parties.narrativeEvents`):** new `Events: open until you
+  leave`; changed the endings of the canon events. Stepping out for a moment no longer ends an event. It ends when its story
+  is finished, after about four turns away, after a night's sleep, or when you skip ahead.
+- **Events always get their start (`triggerDefinitions`):** new `Events: a lost start comes back (before the story)`; changed
+  the `Event Fold: dispatcher` triggers. An earlier event that is still open no longer swallows the next one.
+- **Kamino opens on time and stays open (`triggerDefinitions`):** the same triggers. After a skip or a night's sleep, a canon
+  event opens on the next turn and can't finish on the turn it begins.
+- **"Skip to" an event goes straight there (`triggerDefinitions`):** changed `Clock: Skip Days`, `Clock: Skip waits for class
+  exercises` and `Clock: Skip unclear`. Naming an event works like naming its date, up to 75 days per skip.
+- **Internship skips land at an agency (`triggerDefinitions`):** new `Internship Week: the agency the story gave you`; changed
+  `Clock: Skip unclear` and `Place Guard: agency (after the story)`. Copy all three together.
+- **The festival winner you name stays the winner (`triggerDefinitions`):** changed `Festival: the calendar follows this
+  story` and `Sports Festival: result note`. Everyone goes by the result of your story.
+- **Waking up in the dorm (`triggerDefinitions`):** new `Place Guard: woke up in the dorm`. The map follows when the story
+  brings you home overnight.
+- **The Musutafu shopping street (`triggerDefinitions`):** changed `Travel: named shop`. It leads to the shops around Musutafu
+  station, not to Kamino.
+- **Similar moves are learned (`aiInstructions` and `triggerDefinitions`):** changed the learned-ability instructions and
+  `Special Moves: the player's name`. A move trained under a new name is a new move, even if it's close to one you have.
+- **One For All in the war (`triggerDefinitions`):** new `One For All: he wakes` and `One For All: before the raids`; changed
+  `One For All: Jaku`. Copy all three together. Shigaraki wakes up when you go for him and keeps after you.
+- **Japan after the war (`triggerDefinitions`):** new `World: Japan after the war` and `World: the Academy is in the air`. Until
+  the Final War is over, streets are empty, shops are closed and U.A. is full of evacuees.
+
 ## 01.01.2 — Internship and Kamino Update (published 2027-01-01)
 
 Four more player-report fixes on top of 01.01.1. Full list: [`releases/01.01.2.changes.md`](releases/01.01.2.changes.md).

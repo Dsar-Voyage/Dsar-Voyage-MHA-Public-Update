@@ -1,0 +1,33 @@
+{
+  "World: Japan after the war": {
+    "recurring": true,
+    "conditions": [
+      {
+        "type": "read-number",
+        "key": "currentDay",
+        "operator": "greaterThanOrEqual",
+        "value": 366
+      },
+      {
+        "type": "read-boolean",
+        "key": "done_paranormal_liberation_war",
+        "operator": "equals",
+        "value": true
+      },
+      {
+        "type": "read-boolean",
+        "key": "done_everyone_clears_the_way",
+        "operator": "equals",
+        "value": false
+      }
+    ],
+    "effects": [
+      {
+        "type": "story",
+        "instruction": "Narrator only: this is Japan after the Paranormal Liberation War, and every scene outside a shelter shows it, whatever a place's own description says. Escaped prisoners roam, many heroes have quit, and people no longer trust those who stayed. Streets are near empty by day and dark at night; most shops, offices and malls are shuttered or looted, trains run rarely, and some blocks lie in ruins. The few civilians outside hurry, in groups, some with illegal support gear, and are wary of strangers. Nobody shops, commutes or strolls as if nothing had happened. Schools are crowded shelters with guards at the gates. At U.A. evacuee families fill the courtyard, halls and cafeteria: cots, luggage, queues, children. No hero just happens by, not even in passing: help comes late or not at all, unless the running event names who comes. Ordinary life returns only after the Final War."
+      }
+    ],
+    "script": "",
+    "name": "World: Japan after the war"
+  }
+}

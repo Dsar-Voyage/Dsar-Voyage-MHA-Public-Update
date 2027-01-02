@@ -1,0 +1,17 @@
+{
+  "Events: a lost start comes back (before the story)": {
+    "recurring": true,
+    "phase": "planning",
+    "conditions": [
+      {
+        "type": "read-number",
+        "key": "currentDay",
+        "operator": "greaterThanOrEqual",
+        "value": 1
+      }
+    ],
+    "effects": [],
+    "script": "(function(){const S=storage,d=check({type:'read-number',key:'currentDay'})||0;if(!S.evS){const n={};for(const k of Object.keys(S))if(k.slice(0,5)==='live_'&&S[k]===true)n[k.slice(5)]=[0,0];S.evS=n;}if(/\\b(skip|fast[- ]?forward|sleep)/i.test(String([].concat(check({type:'action-text'})||[]).pop()||''))){skip=true;return;}let hit=false;const W=S.evS,N={};for(const k of Object.keys(S)){if(k.slice(0,5)!=='live_'||S[k]!==true)continue;const e=k.slice(5);if(S['done_'+e]===true||S['left_'+e]===true)continue;const w=N[e]=!W?[0,0]:W[e]||[d,0];if(w[0]!==d)continue;const st=check({type:'narrative-event-status',eventId:e});if(st!=='inactive')continue;const B=Object.keys(S).filter(k=>k.slice(0,5)==='live_'&&S[k]===true&&k!=='live_'+e).map(k=>k.slice(5)).find(x=>(S['done_'+x]===true||S['left_'+x]===true)&&check({type:'narrative-event-status',eventId:x})==='active');if(B){if(!hit)effects.push({type:'story',instruction:'Narrator only, first rule: the earlier event \"'+B.replace(/_/g,' ')+'\" lies days back. Early in this turn say in one plain sentence that it is over, settled and behind everyone; nothing of it is still open. Then go on with today.'});log('still blocked by '+B);}else if(w[1]>=3)continue;else w[1]++;hit=true;effects.push({type:'narrative-event-start',eventId:e});log('event start was lost, '+e+' again '+w[1]);}S.evS=N;if(!hit)skip=true;})();",
+    "name": "Events: a lost start comes back (before the story)"
+  }
+}

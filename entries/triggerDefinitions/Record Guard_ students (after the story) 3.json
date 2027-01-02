@@ -4,9 +4,10 @@
     "phase": "state",
     "conditions": [
       {
-        "type": "game-tick",
-        "operator": "greaterThanOrEqual",
-        "value": 0
+        "type": "read-boolean",
+        "operator": "equals",
+        "value": true,
+        "key": "rgM"
       }
     ],
     "effects": [],

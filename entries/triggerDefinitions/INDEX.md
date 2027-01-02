@@ -1,4 +1,4 @@
-# triggerDefinitions: 1276 entries (01.01.2)
+# triggerDefinitions: 1162 entries (01.02)
 
 Each file holds one entry as `{"key": value}`. Copy the value into the entry with the same key.
 
@@ -411,6 +411,7 @@ Each file holds one entry as `{"key": value}`. Copy the value into the entry wit
 | Event Lazy: load 8 | `Event Lazy: load 8` | [Event Lazy_ load 8.json](<Event Lazy_ load 8.json>) |
 | Event Lazy: load 9 | `Event Lazy: load 9` | [Event Lazy_ load 9.json](<Event Lazy_ load 9.json>) |
 | Event Lazy: materialize | `Event Lazy: materialize` | [Event Lazy_ materialize.json](<Event Lazy_ materialize.json>) |
+| Event Lazy: tidy | `Event Lazy: tidy` | [Event Lazy_ tidy.json](<Event Lazy_ tidy.json>) |
 | Event News: Deku vs. Kacchan, Part 2 | `Event News: Deku vs. Kacchan, Part 2` | [Event News_ Deku vs. Kacchan, Part 2.json](<Event News_ Deku vs. Kacchan, Part 2.json>) |
 | Event News: Hold Without Deku | `Event News: Hold Without Deku` | [Event News_ Hold Without Deku.json](<Event News_ Hold Without Deku.json>) |
 | Event Outfit: all_might_usj_shirt | `Event Outfit: all_might_usj_shirt` | [Event Outfit_ all_might_usj_shirt.json](<Event Outfit_ all_might_usj_shirt.json>) |
@@ -443,6 +444,8 @@ Each file holds one entry as `{"key": value}`. Copy the value into the entry wit
 | Event Wrap: side dispatcher 7 | `Event Wrap: side dispatcher 7` | [Event Wrap_ side dispatcher 7.json](<Event Wrap_ side dispatcher 7.json>) |
 | Event Wrap: side dispatcher 8 | `Event Wrap: side dispatcher 8` | [Event Wrap_ side dispatcher 8.json](<Event Wrap_ side dispatcher 8.json>) |
 | Event Wrap: side dispatcher 9 | `Event Wrap: side dispatcher 9` | [Event Wrap_ side dispatcher 9.json](<Event Wrap_ side dispatcher 9.json>) |
+| Events: a lost start comes back (before the story) | `Events: a lost start comes back (before the story)` | [Events_ a lost start comes back (before the story).json](<Events_ a lost start comes back (before the story).json>) |
+| Events: open until you leave | `Events: open until you leave` | [Events_ open until you leave.json](<Events_ open until you leave.json>) |
 | Faculty: colleagues know All Might's secret | `Faculty: colleagues know All Might's secret` | [Faculty_ colleagues know All Might's secret.json](<Faculty_ colleagues know All Might's secret.json>) |
 | Festival: match tracker | `Festival: match tracker` | [Festival_ match tracker.json](<Festival_ match tracker.json>) |
 | Festival: open until you leave | `Festival: open until you leave` | [Festival_ open until you leave.json](<Festival_ open until you leave.json>) |
@@ -501,6 +504,7 @@ Each file holds one entry as `{"key": value}`. Copy the value into the entry wit
 | Housing: General Studies player's places | `Housing: General Studies player's places` | [Housing_ General Studies player's places.json](<Housing_ General Studies player's places.json>) |
 | Housing: Management Course player's places | `Housing: Management Course player's places` | [Housing_ Management Course player's places.json](<Housing_ Management Course player's places.json>) |
 | Housing: Support Course player's places | `Housing: Support Course player's places` | [Housing_ Support Course player's places.json](<Housing_ Support Course player's places.json>) |
+| Iida: his brother on his mind | `Iida: his brother on his mind` | [Iida_ his brother on his mind.json](<Iida_ his brother on his mind.json>) |
 | Internship Week: Bakugo goes his own way | `Internship Week: Bakugo goes his own way` | [Internship Week_ Bakugo goes his own way.json](<Internship Week_ Bakugo goes his own way.json>) |
 | Internship Week: classmates away | `Internship Week: classmates away` | [Internship Week_ classmates away.json](<Internship Week_ classmates away.json>) |
 | Internship Week: classmates away (2) | `Internship Week: classmates away (2)` | [Internship Week_ classmates away (2).json](<Internship Week_ classmates away (2).json>) |
@@ -515,6 +519,7 @@ Each file holds one entry as `{"key": value}`. Copy the value into the entry wit
 | Internship Week: classmates away (note) (who is where) | `Internship Week: classmates away (note) (who is where)` | [Internship Week_ classmates away (note) (who is where).json](<Internship Week_ classmates away (note) (who is where).json>) |
 | Internship Week: empty desks (after a skip) | `Internship Week: empty desks (after a skip)` | [Internship Week_ empty desks (after a skip).json](<Internship Week_ empty desks (after a skip).json>) |
 | Internship Week: everyone is back | `Internship Week: everyone is back` | [Internship Week_ everyone is back.json](<Internship Week_ everyone is back.json>) |
+| Internship Week: the agency the story gave you | `Internship Week: the agency the story gave you` | [Internship Week_ the agency the story gave you.json](<Internship Week_ the agency the story gave you.json>) |
 | Internship Week: the agency you picked | `Internship Week: the agency you picked` | [Internship Week_ the agency you picked.json](<Internship Week_ the agency you picked.json>) |
 | Internships: who goes where | `Internships: who goes where` | [Internships_ who goes where.json](<Internships_ who goes where.json>) |
 | Items: agency phone [Hero Work-Study] | `Items: agency phone [Hero Work-Study]` | [Items_ agency phone [Hero Work-Study].json](<Items_ agency phone [Hero Work-Study].json>) |
@@ -649,9 +654,11 @@ Each file holds one entry as `{"key": value}`. Copy the value into the entry wit
 | Note Dispatch: 1 | `Note Dispatch: 1` | [Note Dispatch_ 1.json](<Note Dispatch_ 1.json>) |
 | Note Dispatch: 2 | `Note Dispatch: 2` | [Note Dispatch_ 2.json](<Note Dispatch_ 2.json>) |
 | Note Dispatch: 3 | `Note Dispatch: 3` | [Note Dispatch_ 3.json](<Note Dispatch_ 3.json>) |
+| One For All: before the raids | `One For All: before the raids` | [One For All_ before the raids.json](<One For All_ before the raids.json>) |
 | One For All: calendar text | `One For All: calendar text` | [One For All_ calendar text.json](<One For All_ calendar text.json>) |
 | One For All: events written for Izuku 1 | `One For All: events written for Izuku 1` | [One For All_ events written for Izuku 1.json](<One For All_ events written for Izuku 1.json>) |
 | One For All: events written for Izuku 2 | `One For All: events written for Izuku 2` | [One For All_ events written for Izuku 2.json](<One For All_ events written for Izuku 2.json>) |
+| One For All: he wakes | `One For All: he wakes` | [One For All_ he wakes.json](<One For All_ he wakes.json>) |
 | One For All: his teacher knows him | `One For All: his teacher knows him` | [One For All_ his teacher knows him.json](<One For All_ his teacher knows him.json>) |
 | One For All: in the hospital | `One For All: in the hospital` | [One For All_ in the hospital.json](<One For All_ in the hospital.json>) |
 | One For All: Izuku elsewhere | `One For All: Izuku elsewhere` | [One For All_ Izuku elsewhere.json](<One For All_ Izuku elsewhere.json>) |
@@ -779,6 +786,7 @@ Each file holds one entry as `{"key": value}`. Copy the value into the entry wit
 | Pack: load 86 | `Pack: load 86` | [Pack_ load 86.json](<Pack_ load 86.json>) |
 | Pack: load 87 | `Pack: load 87` | [Pack_ load 87.json](<Pack_ load 87.json>) |
 | Pack: load 9 | `Pack: load 9` | [Pack_ load 9.json](<Pack_ load 9.json>) |
+| Pack: tidy | `Pack: tidy` | [Pack_ tidy.json](<Pack_ tidy.json>) |
 | Party: moving together | `Party: moving together` | [Party_ moving together.json](<Party_ moving together.json>) |
 | Party: parting and quiet companions | `Party: parting and quiet companions` | [Party_ parting and quiet companions.json](<Party_ parting and quiet companions.json>) |
 | Path: off campus [Civilian Life] | `Path: off campus [Civilian Life]` | [Path_ off campus [Civilian Life].json](<Path_ off campus [Civilian Life].json>) |
@@ -793,6 +801,7 @@ Each file holds one entry as `{"key": value}`. Copy the value into the entry wit
 | Place Guard: agency (after the story) | `Place Guard: agency (after the story)` | [Place Guard_ agency (after the story).json](<Place Guard_ agency (after the story).json>) |
 | Place Guard: before the story | `Place Guard: before the story` | [Place Guard_ before the story.json](<Place Guard_ before the story.json>) |
 | Place Guard: wilderness (after the story) | `Place Guard: wilderness (after the story)` | [Place Guard_ wilderness (after the story).json](<Place Guard_ wilderness (after the story).json>) |
+| Place Guard: woke up in the dorm | `Place Guard: woke up in the dorm` | [Place Guard_ woke up in the dorm.json](<Place Guard_ woke up in the dorm.json>) |
 | Place Light: away 3 | `Place Light: away 3` | [Place Light_ away 3.json](<Place Light_ away 3.json>) |
 | Place Light: away 4 | `Place Light: away 4` | [Place Light_ away 4.json](<Place Light_ away 4.json>) |
 | Place Light: away 5 | `Place Light: away 5` | [Place Light_ away 5.json](<Place Light_ away 5.json>) |
@@ -936,6 +945,13 @@ Each file holds one entry as `{"key": value}`. Copy the value into the entry wit
 | Prepared hit: set up failed | `Prepared hit: set up failed` | [Prepared hit_ set up failed.json](<Prepared hit_ set up failed.json>) |
 | Prepared hit: the strike (after the story) | `Prepared hit: the strike (after the story)` | [Prepared hit_ the strike (after the story).json](<Prepared hit_ the strike (after the story).json>) |
 | Prepared hit: the strike (before the story) | `Prepared hit: the strike (before the story)` | [Prepared hit_ the strike (before the story).json](<Prepared hit_ the strike (before the story).json>) |
+| Prune: days before 10 | `Prune: days before 10` | [Prune_ days before 10.json](<Prune_ days before 10.json>) |
+| Prune: days before 131 | `Prune: days before 131` | [Prune_ days before 131.json](<Prune_ days before 131.json>) |
+| Prune: days before 171 | `Prune: days before 171` | [Prune_ days before 171.json](<Prune_ days before 171.json>) |
+| Prune: days before 251 | `Prune: days before 251` | [Prune_ days before 251.json](<Prune_ days before 251.json>) |
+| Prune: days before 330 | `Prune: days before 330` | [Prune_ days before 330.json](<Prune_ days before 330.json>) |
+| Prune: days before 36 | `Prune: days before 36` | [Prune_ days before 36.json](<Prune_ days before 36.json>) |
+| Prune: days before 76 | `Prune: days before 76` | [Prune_ days before 76.json](<Prune_ days before 76.json>) |
 | Prune: done dispatcher 1 | `Prune: done dispatcher 1` | [Prune_ done dispatcher 1.json](<Prune_ done dispatcher 1.json>) |
 | Prune: done dispatcher 2 | `Prune: done dispatcher 2` | [Prune_ done dispatcher 2.json](<Prune_ done dispatcher 2.json>) |
 | Prune: path dispatcher 1 | `Prune: path dispatcher 1` | [Prune_ path dispatcher 1.json](<Prune_ path dispatcher 1.json>) |
@@ -1068,139 +1084,7 @@ Each file holds one entry as `{"key": value}`. Copy the value into the entry wit
 | Side Outfit: dispatcher 2 | `Side Outfit: dispatcher 2` | [Side Outfit_ dispatcher 2.json](<Side Outfit_ dispatcher 2.json>) |
 | Side Outfit: dispatcher 3 | `Side Outfit: dispatcher 3` | [Side Outfit_ dispatcher 3.json](<Side Outfit_ dispatcher 3.json>) |
 | Side Outfit: dispatcher 4 | `Side Outfit: dispatcher 4` | [Side Outfit_ dispatcher 4.json](<Side Outfit_ dispatcher 4.json>) |
-| Side Resume: 1-B Hot Pot Night | `Side Resume: 1-B Hot Pot Night` | [Side Resume_ 1-B Hot Pot Night.json](<Side Resume_ 1-B Hot Pot Night.json>) |
-| Side Resume: 1-B Movie Night | `Side Resume: 1-B Movie Night` | [Side Resume_ 1-B Movie Night.json](<Side Resume_ 1-B Movie Night.json>) |
-| Side Resume: A Detective's Questions | `Side Resume: A Detective's Questions` | [Side Resume_ A Detective's Questions.json](<Side Resume_ A Detective's Questions.json>) |
-| Side Resume: A Smile for Eri | `Side Resume: A Smile for Eri` | [Side Resume_ A Smile for Eri.json](<Side Resume_ A Smile for Eri.json>) |
-| Side Resume: After Kamino | `Side Resume: After Kamino` | [Side Resume_ After Kamino.json](<Side Resume_ After Kamino.json>) |
-| Side Resume: After the Joint Training | `Side Resume: After the Joint Training` | [Side Resume_ After the Joint Training.json](<Side Resume_ After the Joint Training.json>) |
-| Side Resume: After the War | `Side Resume: After the War` | [Side Resume_ After the War.json](<Side Resume_ After the War.json>) |
-| Side Resume: Agency Office Placement | `Side Resume: Agency Office Placement` | [Side Resume_ Agency Office Placement.json](<Side Resume_ Agency Office Placement.json>) |
-| Side Resume: Aizawa Returns in Bandages | `Side Resume: Aizawa Returns in Bandages` | [Side Resume_ Aizawa Returns in Bandages.json](<Side Resume_ Aizawa Returns in Bandages.json>) |
-| Side Resume: All Might's Story | `Side Resume: All Might's Story` | [Side Resume_ All Might's Story.json](<Side Resume_ All Might's Story.json>) |
-| Side Resume: At Tensei's Bedside | `Side Resume: At Tensei's Bedside` | [Side Resume_ At Tensei's Bedside.json](<Side Resume_ At Tensei's Bedside.json>) |
-| Side Resume: Back from Internships | `Side Resume: Back from Internships` | [Side Resume_ Back from Internships.json](<Side Resume_ Back from Internships.json>) |
-| Side Resume: Bakugo at the Gate | `Side Resume: Bakugo at the Gate` | [Side Resume_ Bakugo at the Gate.json](<Side Resume_ Bakugo at the Gate.json>) |
-| Side Resume: Bakugo Joins the Talks | `Side Resume: Bakugo Joins the Talks` | [Side Resume_ Bakugo Joins the Talks.json](<Side Resume_ Bakugo Joins the Talks.json>) |
-| Side Resume: Basketball: The Away Game | `Side Resume: Basketball: The Away Game` | [Side Resume_ Basketball_ The Away Game.json](<Side Resume_ Basketball_ The Away Game.json>) |
-| Side Resume: Broke and Hunted | `Side Resume: Broke and Hunted` | [Side Resume_ Broke and Hunted.json](<Side Resume_ Broke and Hunted.json>) |
-| Side Resume: Careers Day | `Side Resume: Careers Day` | [Side Resume_ Careers Day.json](<Side Resume_ Careers Day.json>) |
-| Side Resume: Cheese at the Door | `Side Resume: Cheese at the Door` | [Side Resume_ Cheese at the Door.json](<Side Resume_ Cheese at the Door.json>) |
-| Side Resume: Choir: The Festival Chorus | `Side Resume: Choir: The Festival Chorus` | [Side Resume_ Choir_ The Festival Chorus.json](<Side Resume_ Choir_ The Festival Chorus.json>) |
-| Side Resume: Club Recruitment Week | `Side Resume: Club Recruitment Week` | [Side Resume_ Club Recruitment Week.json](<Side Resume_ Club Recruitment Week.json>) |
-| Side Resume: Cooking: The Bento Contest | `Side Resume: Cooking: The Bento Contest` | [Side Resume_ Cooking_ The Bento Contest.json](<Side Resume_ Cooking_ The Bento Contest.json>) |
-| Side Resume: Copycats | `Side Resume: Copycats` | [Side Resume_ Copycats.json](<Side Resume_ Copycats.json>) |
-| Side Resume: Costume Upgrade Rush | `Side Resume: Costume Upgrade Rush` | [Side Resume_ Costume Upgrade Rush.json](<Side Resume_ Costume Upgrade Rush.json>) |
-| Side Resume: Crisis PR After Kamino | `Side Resume: Crisis PR After Kamino` | [Side Resume_ Crisis PR After Kamino.json](<Side Resume_ Crisis PR After Kamino.json>) |
-| Side Resume: Curry Night | `Side Resume: Curry Night` | [Side Resume_ Curry Night.json](<Side Resume_ Curry Night.json>) |
-| Side Resume: Destro's Book | `Side Resume: Destro's Book` | [Side Resume_ Destro's Book.json](<Side Resume_ Destro's Book.json>) |
-| Side Resume: Do-or-Die Survival Training | `Side Resume: Do-or-Die Survival Training` | [Side Resume_ Do-or-Die Survival Training.json](<Side Resume_ Do-or-Die Survival Training.json>) |
-| Side Resume: Eri Visits U.A. | `Side Resume: Eri Visits U.A.` | [Side Resume_ Eri Visits U.A.json](<Side Resume_ Eri Visits U.A.json>) |
-| Side Resume: Festival Fever | `Side Resume: Festival Fever` | [Side Resume_ Festival Fever.json](<Side Resume_ Festival Fever.json>) |
-| Side Resume: Festival Marketing | `Side Resume: Festival Marketing` | [Side Resume_ Festival Marketing.json](<Side Resume_ Festival Marketing.json>) |
-| Side Resume: Festival Showcase Prep | `Side Resume: Festival Showcase Prep` | [Side Resume_ Festival Showcase Prep.json](<Side Resume_ Festival Showcase Prep.json>) |
-| Side Resume: First Snow | `Side Resume: First Snow` | [Side Resume_ First Snow.json](<Side Resume_ First Snow.json>) |
-| Side Resume: Full Cowl | `Side Resume: Full Cowl` | [Side Resume_ Full Cowl.json](<Side Resume_ Full Cowl.json>) |
-| Side Resume: Gentle's Next Video | `Side Resume: Gentle's Next Video` | [Side Resume_ Gentle's Next Video.json](<Side Resume_ Gentle's Next Video.json>) |
-| Side Resume: Grading Night | `Side Resume: Grading Night` | [Side Resume_ Grading Night.json](<Side Resume_ Grading Night.json>) |
-| Side Resume: Hatsume's Babies | `Side Resume: Hatsume's Babies` | [Side Resume_ Hatsume's Babies.json](<Side Resume_ Hatsume's Babies.json>) |
-| Side Resume: Hero Fan Convention | `Side Resume: Hero Fan Convention` | [Side Resume_ Hero Fan Convention.json](<Side Resume_ Hero Fan Convention.json>) |
-| Side Resume: Hero Killer Alert | `Side Resume: Hero Killer Alert` | [Side Resume_ Hero Killer Alert.json](<Side Resume_ Hero Killer Alert.json>) |
-| Side Resume: Hero League Baseball | `Side Resume: Hero League Baseball` | [Side Resume_ Hero League Baseball.json](<Side Resume_ Hero League Baseball.json>) |
-| Side Resume: Hero PR 101 | `Side Resume: Hero PR 101` | [Side Resume_ Hero PR 101.json](<Side Resume_ Hero PR 101.json>) |
-| Side Resume: Hired Muscle | `Side Resume: Hired Muscle` | [Side Resume_ Hired Muscle.json](<Side Resume_ Hired Muscle.json>) |
-| Side Resume: Holiday Rush | `Side Resume: Holiday Rush` | [Side Resume_ Holiday Rush.json](<Side Resume_ Holiday Rush.json>) |
-| Side Resume: Hosting an Intern | `Side Resume: Hosting an Intern` | [Side Resume_ Hosting an Intern.json](<Side Resume_ Hosting an Intern.json>) |
-| Side Resume: Internship Week: Day One | `Side Resume: Internship Week: Day One` | [Side Resume_ Internship Week_ Day One.json](<Side Resume_ Internship Week_ Day One.json>) |
-| Side Resume: Internship Week: Night Patrol | `Side Resume: Internship Week: Night Patrol` | [Side Resume_ Internship Week_ Night Patrol.json](<Side Resume_ Internship Week_ Night Patrol.json>) |
-| Side Resume: Internship Week: The Evaluation | `Side Resume: Internship Week: The Evaluation` | [Side Resume_ Internship Week_ The Evaluation.json](<Side Resume_ Internship Week_ The Evaluation.json>) |
-| Side Resume: Is There a Traitor? | `Side Resume: Is There a Traitor?` | [Side Resume_ Is There a Traitor_.json](<Side Resume_ Is There a Traitor_.json>) |
-| Side Resume: Joint Sparring Day | `Side Resume: Joint Sparring Day` | [Side Resume_ Joint Sparring Day.json](<Side Resume_ Joint Sparring Day.json>) |
-| Side Resume: Kendo's Study Session | `Side Resume: Kendo's Study Session` | [Side Resume_ Kendo's Study Session.json](<Side Resume_ Kendo's Study Session.json>) |
-| Side Resume: Kendo: The Prefectural Tournament | `Side Resume: Kendo: The Prefectural Tournament` | [Side Resume_ Kendo_ The Prefectural Tournament.json](<Side Resume_ Kendo_ The Prefectural Tournament.json>) |
-| Side Resume: Kota's Secret Cliff | `Side Resume: Kota's Secret Cliff` | [Side Resume_ Kota's Secret Cliff.json](<Side Resume_ Kota's Secret Cliff.json>) |
-| Side Resume: License Exam Lesson Plans | `Side Resume: License Exam Lesson Plans` | [Side Resume_ License Exam Lesson Plans.json](<Side Resume_ License Exam Lesson Plans.json>) |
-| Side Resume: License Exam Prep | `Side Resume: License Exam Prep` | [Side Resume_ License Exam Prep.json](<Side Resume_ License Exam Prep.json>) |
-| Side Resume: Light Music: The Club Stage | `Side Resume: Light Music: The Club Stage` | [Side Resume_ Light Music_ The Club Stage.json](<Side Resume_ Light Music_ The Club Stage.json>) |
-| Side Resume: Lunch with All Might | `Side Resume: Lunch with All Might` | [Side Resume_ Lunch with All Might.json](<Side Resume_ Lunch with All Might.json>) |
-| Side Resume: Manga: The Festival Booklet | `Side Resume: Manga: The Festival Booklet` | [Side Resume_ Manga_ The Festival Booklet.json](<Side Resume_ Manga_ The Festival Booklet.json>) |
-| Side Resume: Manhunt | `Side Resume: Manhunt` | [Side Resume_ Manhunt.json](<Side Resume_ Manhunt.json>) |
-| Side Resume: Midoriya or Iida? | `Side Resume: Midoriya or Iida?` | [Side Resume_ Midoriya or Iida_.json](<Side Resume_ Midoriya or Iida_.json>) |
-| Side Resume: Monoma's Provocation | `Side Resume: Monoma's Provocation` | [Side Resume_ Monoma's Provocation.json](<Side Resume_ Monoma's Provocation.json>) |
-| Side Resume: Moving Day | `Side Resume: Moving Day` | [Side Resume_ Moving Day.json](<Side Resume_ Moving Day.json>) |
-| Side Resume: New Faces at the Bar | `Side Resume: New Faces at the Bar` | [Side Resume_ New Faces at the Bar.json](<Side Resume_ New Faces at the Bar.json>) |
-| Side Resume: New Year's Shrine Visit | `Side Resume: New Year's Shrine Visit` | [Side Resume_ New Year's Shrine Visit.json](<Side Resume_ New Year's Shrine Visit.json>) |
-| Side Resume: Night Rounds | `Side Resume: Night Rounds` | [Side Resume_ Night Rounds.json](<Side Resume_ Night Rounds.json>) |
-| Side Resume: Nighteye's Stamp Test | `Side Resume: Nighteye's Stamp Test` | [Side Resume_ Nighteye's Stamp Test.json](<Side Resume_ Nighteye's Stamp Test.json>) |
-| Side Resume: Poached | `Side Resume: Poached` | [Side Resume_ Poached.json](<Side Resume_ Poached.json>) |
-| Side Resume: Pool Day | `Side Resume: Pool Day` | [Side Resume_ Pool Day.json](<Side Resume_ Pool Day.json>) |
-| Side Resume: Quirk Boot Camp | `Side Resume: Quirk Boot Camp` | [Side Resume_ Quirk Boot Camp.json](<Side Resume_ Quirk Boot Camp.json>) |
-| Side Resume: Rent Day | `Side Resume: Rent Day` | [Side Resume_ Rent Day.json](<Side Resume_ Rent Day.json>) |
-| Side Resume: Rescue Training Day | `Side Resume: Rescue Training Day` | [Side Resume_ Rescue Training Day.json](<Side Resume_ Rescue Training Day.json>) |
-| Side Resume: Robotics: Build Night | `Side Resume: Robotics: Build Night` | [Side Resume_ Robotics_ Build Night.json](<Side Resume_ Robotics_ Build Night.json>) |
-| Side Resume: Rooftop Rounds | `Side Resume: Rooftop Rounds` | [Side Resume_ Rooftop Rounds.json](<Side Resume_ Rooftop Rounds.json>) |
-| Side Resume: Ryukyu Says Yes | `Side Resume: Ryukyu Says Yes` | [Side Resume_ Ryukyu Says Yes.json](<Side Resume_ Ryukyu Says Yes.json>) |
-| Side Resume: Scouting the Sports Festival | `Side Resume: Scouting the Sports Festival` | [Side Resume_ Scouting the Sports Festival.json](<Side Resume_ Scouting the Sports Festival.json>) |
-| Side Resume: Shinso's Night Training | `Side Resume: Shinso's Night Training` | [Side Resume_ Shinso's Night Training.json](<Side Resume_ Shinso's Night Training.json>) |
-| Side Resume: Shoto Visits His Mother | `Side Resume: Shoto Visits His Mother` | [Side Resume_ Shoto Visits His Mother.json](<Side Resume_ Shoto Visits His Mother.json>) |
-| Side Resume: Swimming: The Summer Relay | `Side Resume: Swimming: The Summer Relay` | [Side Resume_ Swimming_ The Summer Relay.json](<Side Resume_ Swimming_ The Summer Relay.json>) |
-| Side Resume: Talk Show Appearance | `Side Resume: Talk Show Appearance` | [Side Resume_ Talk Show Appearance.json](<Side Resume_ Talk Show Appearance.json>) |
-| Side Resume: Tea Ceremony: The Autumn Gathering | `Side Resume: Tea Ceremony: The Autumn Gathering` | [Side Resume_ Tea Ceremony_ The Autumn Gathering.json](<Side Resume_ Tea Ceremony_ The Autumn Gathering.json>) |
-| Side Resume: The 1-B Shopping Trip | `Side Resume: The 1-B Shopping Trip` | [Side Resume_ The 1-B Shopping Trip.json](<Side Resume_ The 1-B Shopping Trip.json>) |
-| Side Resume: The Armored Car Job | `Side Resume: The Armored Car Job` | [Side Resume_ The Armored Car Job.json](<Side Resume_ The Armored Car Job.json>) |
-| Side Resume: The Band | `Side Resume: The Band` | [Side Resume_ The Band.json](<Side Resume_ The Band.json>) |
-| Side Resume: The Bar After the USJ | `Side Resume: The Bar After the USJ` | [Side Resume_ The Bar After the USJ.json](<Side Resume_ The Bar After the USJ.json>) |
-| Side Resume: The Big Three | `Side Resume: The Big Three` | [Side Resume_ The Big Three.json](<Side Resume_ The Big Three.json>) |
-| Side Resume: The Charity Gala | `Side Resume: The Charity Gala` | [Side Resume_ The Charity Gala.json](<Side Resume_ The Charity Gala.json>) |
-| Side Resume: The Crowd at Class 1-A's Door | `Side Resume: The Crowd at Class 1-A's Door` | [Side Resume_ The Crowd at Class 1-A's Door.json](<Side Resume_ The Crowd at Class 1-A's Door.json>) |
-| Side Resume: The Cultural Festival Booth | `Side Resume: The Cultural Festival Booth` | [Side Resume_ The Cultural Festival Booth.json](<Side Resume_ The Cultural Festival Booth.json>) |
-| Side Resume: The Cultural Festival Rivalry | `Side Resume: The Cultural Festival Rivalry` | [Side Resume_ The Cultural Festival Rivalry.json](<Side Resume_ The Cultural Festival Rivalry.json>) |
-| Side Resume: The Day After the USJ | `Side Resume: The Day After the USJ` | [Side Resume_ The Day After the USJ.json](<Side Resume_ The Day After the USJ.json>) |
-| Side Resume: The Dorm Room King Contest | `Side Resume: The Dorm Room King Contest` | [Side Resume_ The Dorm Room King Contest.json](<Side Resume_ The Dorm Room King Contest.json>) |
-| Side Resume: The First Ordinary Lessons | `Side Resume: The First Ordinary Lessons` | [Side Resume_ The First Ordinary Lessons.json](<Side Resume_ The First Ordinary Lessons.json>) |
-| Side Resume: The First Staff Meeting | `Side Resume: The First Staff Meeting` | [Side Resume_ The First Staff Meeting.json](<Side Resume_ The First Staff Meeting.json>) |
-| Side Resume: The Giant | `Side Resume: The Giant` | [Side Resume_ The Giant.json](<Side Resume_ The Giant.json>) |
-| Side Resume: The Heights Alliance Christmas Party | `Side Resume: The Heights Alliance Christmas Party` | [Side Resume_ The Heights Alliance Christmas Party.json](<Side Resume_ The Heights Alliance Christmas Party.json>) |
-| Side Resume: The Hero Killer at the Bar | `Side Resume: The Hero Killer at the Bar` | [Side Resume_ The Hero Killer at the Bar.json](<Side Resume_ The Hero Killer at the Bar.json>) |
-| Side Resume: The Hot Spring Wall | `Side Resume: The Hot Spring Wall` | [Side Resume_ The Hot Spring Wall.json](<Side Resume_ The Hot Spring Wall.json>) |
-| Side Resume: The Interns Come Home | `Side Resume: The Interns Come Home` | [Side Resume_ The Interns Come Home.json](<Side Resume_ The Interns Come Home.json>) |
-| Side Resume: The Kiyashi Mall Trip | `Side Resume: The Kiyashi Mall Trip` | [Side Resume_ The Kiyashi Mall Trip.json](<Side Resume_ The Kiyashi Mall Trip.json>) |
-| Side Resume: The License Audit | `Side Resume: The License Audit` | [Side Resume_ The License Audit.json](<Side Resume_ The License Audit.json>) |
-| Side Resume: The Number Two | `Side Resume: The Number Two` | [Side Resume_ The Number Two.json](<Side Resume_ The Number Two.json>) |
-| Side Resume: The Offer Board | `Side Resume: The Offer Board` | [Side Resume_ The Offer Board.json](<Side Resume_ The Offer Board.json>) |
-| Side Resume: The Paranormal Liberation Front | `Side Resume: The Paranormal Liberation Front` | [Side Resume_ The Paranormal Liberation Front.json](<Side Resume_ The Paranormal Liberation Front.json>) |
-| Side Resume: The Peephole | `Side Resume: The Peephole` | [Side Resume_ The Peephole.json](<Side Resume_ The Peephole.json>) |
-| Side Resume: The Quiet Week | `Side Resume: The Quiet Week` | [Side Resume_ The Quiet Week.json](<Side Resume_ The Quiet Week.json>) |
-| Side Resume: The Rebuke | `Side Resume: The Rebuke` | [Side Resume_ The Rebuke.json](<Side Resume_ The Rebuke.json>) |
-| Side Resume: The Regional Disaster Drill | `Side Resume: The Regional Disaster Drill` | [Side Resume_ The Regional Disaster Drill.json](<Side Resume_ The Regional Disaster Drill.json>) |
-| Side Resume: The Rescue Plan | `Side Resume: The Rescue Plan` | [Side Resume_ The Rescue Plan.json](<Side Resume_ The Rescue Plan.json>) |
-| Side Resume: The Second-Term Opening Ceremony | `Side Resume: The Second-Term Opening Ceremony` | [Side Resume_ The Second-Term Opening Ceremony.json](<Side Resume_ The Second-Term Opening Ceremony.json>) |
-| Side Resume: The Spring Billboard Release | `Side Resume: The Spring Billboard Release` | [Side Resume_ The Spring Billboard Release.json](<Side Resume_ The Spring Billboard Release.json>) |
-| Side Resume: The Support Expo | `Side Resume: The Support Expo` | [Side Resume_ The Support Expo.json](<Side Resume_ The Support Expo.json>) |
-| Side Resume: The Tartarus Transfer Escort | `Side Resume: The Tartarus Transfer Escort` | [Side Resume_ The Tartarus Transfer Escort.json](<Side Resume_ The Tartarus Transfer Escort.json>) |
-| Side Resume: The Team-Up Raid | `Side Resume: The Team-Up Raid` | [Side Resume_ The Team-Up Raid.json](<Side Resume_ The Team-Up Raid.json>) |
-| Side Resume: The Test of Courage Night | `Side Resume: The Test of Courage Night` | [Side Resume_ The Test of Courage Night.json](<Side Resume_ The Test of Courage Night.json>) |
-| Side Resume: The Todoroki Family Dinner | `Side Resume: The Todoroki Family Dinner` | [Side Resume_ The Todoroki Family Dinner.json](<Side Resume_ The Todoroki Family Dinner.json>) |
-| Side Resume: The Transfer Path | `Side Resume: The Transfer Path` | [Side Resume_ The Transfer Path.json](<Side Resume_ The Transfer Path.json>) |
-| Side Resume: The Transfer Trial Eve | `Side Resume: The Transfer Trial Eve` | [Side Resume_ The Transfer Trial Eve.json](<Side Resume_ The Transfer Trial Eve.json>) |
-| Side Resume: The Vanguard Action Squad | `Side Resume: The Vanguard Action Squad` | [Side Resume_ The Vanguard Action Squad.json](<Side Resume_ The Vanguard Action Squad.json>) |
-| Side Resume: Toga's Dress Rehearsal | `Side Resume: Toga's Dress Rehearsal` | [Side Resume_ Toga's Dress Rehearsal.json](<Side Resume_ Toga's Dress Rehearsal.json>) |
-| Side Resume: Tokoyami at Hawks's Agency | `Side Resume: Tokoyami at Hawks's Agency` | [Side Resume_ Tokoyami at Hawks's Agency.json](<Side Resume_ Tokoyami at Hawks's Agency.json>) |
-| Side Resume: Tokoyami's Winter Work-Study | `Side Resume: Tokoyami's Winter Work-Study` | [Side Resume_ Tokoyami's Winter Work-Study.json](<Side Resume_ Tokoyami's Winter Work-Study.json>) |
-| Side Resume: Track and Field: The Spring Meet | `Side Resume: Track and Field: The Spring Meet` | [Side Resume_ Track and Field_ The Spring Meet.json](<Side Resume_ Track and Field_ The Spring Meet.json>) |
-| Side Resume: Training of the Dead | `Side Resume: Training of the Dead` | [Side Resume_ Training of the Dead.json](<Side Resume_ Training of the Dead.json>) |
-| Side Resume: Unbreakable | `Side Resume: Unbreakable` | [Side Resume_ Unbreakable.json](<Side Resume_ Unbreakable.json>) |
-| Side Resume: Valentine's Day | `Side Resume: Valentine's Day` | [Side Resume_ Valentine's Day.json](<Side Resume_ Valentine's Day.json>) |
-| Side Resume: Volleyball: The Rally | `Side Resume: Volleyball: The Rally` | [Side Resume_ Volleyball_ The Rally.json](<Side Resume_ Volleyball_ The Rally.json>) |
-| Side Resume: Walking Back with Iida and Uraraka | `Side Resume: Walking Back with Iida and Uraraka` | [Side Resume_ Walking Back with Iida and Uraraka.json](<Side Resume_ Walking Back with Iida and Uraraka.json>) |
-| Side Resume: White Day | `Side Resume: White Day` | [Side Resume_ White Day.json](<Side Resume_ White Day.json>) |
-| Side Resume: Why Uraraka Wants to Be a Hero | `Side Resume: Why Uraraka Wants to Be a Hero` | [Side Resume_ Why Uraraka Wants to Be a Hero.json](<Side Resume_ Why Uraraka Wants to Be a Hero.json>) |
-| Side Resume: Winter Work-Study | `Side Resume: Winter Work-Study` | [Side Resume_ Winter Work-Study.json](<Side Resume_ Winter Work-Study.json>) |
-| Side Resume: Work-Study: First Shift | `Side Resume: Work-Study: First Shift` | [Side Resume_ Work-Study_ First Shift.json](<Side Resume_ Work-Study_ First Shift.json>) |
-| Side Resume: Workshop Overnight | `Side Resume: Workshop Overnight` | [Side Resume_ Workshop Overnight.json](<Side Resume_ Workshop Overnight.json>) |
-| Side Resume: Yaoyorozu's Study Group | `Side Resume: Yaoyorozu's Study Group` | [Side Resume_ Yaoyorozu's Study Group.json](<Side Resume_ Yaoyorozu's Study Group.json>) |
-| Side Resume: Year-End Cleaning | `Side Resume: Year-End Cleaning` | [Side Resume_ Year-End Cleaning.json](<Side Resume_ Year-End Cleaning.json>) |
-| Side Resume: Year-End Staff Party | `Side Resume: Year-End Staff Party` | [Side Resume_ Year-End Staff Party.json](<Side Resume_ Year-End Staff Party.json>) |
+| Side Resume: dispatcher | `Side Resume: dispatcher` | [Side Resume_ dispatcher.json](<Side Resume_ dispatcher.json>) |
 | Social: a bluff that works | `Social: a bluff that works` | [Social_ a bluff that works.json](<Social_ a bluff that works.json>) |
 | Social: a success is a yes | `Social: a success is a yes` | [Social_ a success is a yes.json](<Social_ a success is a yes.json>) |
 | Social: a won request gets a yes | `Social: a won request gets a yes` | [Social_ a won request gets a yes.json](<Social_ a won request gets a yes.json>) |
@@ -1267,16 +1151,18 @@ Each file holds one entry as `{"key": value}`. Copy the value into the entry wit
 | Wardrobe: group 2 (after the story) | `Wardrobe: group 2 (after the story)` | [Wardrobe_ group 2 (after the story).json](<Wardrobe_ group 2 (after the story).json>) |
 | Wardrobe: group 3 | `Wardrobe: group 3` | [Wardrobe_ group 3.json](<Wardrobe_ group 3.json>) |
 | Wardrobe: group 3 (after the story) | `Wardrobe: group 3 (after the story)` | [Wardrobe_ group 3 (after the story).json](<Wardrobe_ group 3 (after the story).json>) |
-| Wardrobe: group 4 | `Wardrobe: group 4` | [Wardrobe_ group 4.json](<Wardrobe_ group 4.json>) |
-| Wardrobe: group 4 (after the story) | `Wardrobe: group 4 (after the story)` | [Wardrobe_ group 4 (after the story).json](<Wardrobe_ group 4 (after the story).json>) |
-| Wardrobe: group 5 | `Wardrobe: group 5` | [Wardrobe_ group 5.json](<Wardrobe_ group 5.json>) |
-| Wardrobe: group 5 (after the story) | `Wardrobe: group 5 (after the story)` | [Wardrobe_ group 5 (after the story).json](<Wardrobe_ group 5 (after the story).json>) |
-| Wardrobe: group 6 | `Wardrobe: group 6` | [Wardrobe_ group 6.json](<Wardrobe_ group 6.json>) |
-| Wardrobe: group 6 (after the story) | `Wardrobe: group 6 (after the story)` | [Wardrobe_ group 6 (after the story).json](<Wardrobe_ group 6 (after the story).json>) |
+| Wardrobe: lists 1 | `Wardrobe: lists 1` | [Wardrobe_ lists 1.json](<Wardrobe_ lists 1.json>) |
+| Wardrobe: lists 2 | `Wardrobe: lists 2` | [Wardrobe_ lists 2.json](<Wardrobe_ lists 2.json>) |
+| Wardrobe: lists 3 | `Wardrobe: lists 3` | [Wardrobe_ lists 3.json](<Wardrobe_ lists 3.json>) |
+| Wardrobe: lists 4 | `Wardrobe: lists 4` | [Wardrobe_ lists 4.json](<Wardrobe_ lists 4.json>) |
+| Wardrobe: lists 5 | `Wardrobe: lists 5` | [Wardrobe_ lists 5.json](<Wardrobe_ lists 5.json>) |
+| Wardrobe: lists 6 | `Wardrobe: lists 6` | [Wardrobe_ lists 6.json](<Wardrobe_ lists 6.json>) |
 | Work-Study: an offer is on the table | `Work-Study: an offer is on the table` | [Work-Study_ an offer is on the table.json](<Work-Study_ an offer is on the table.json>) |
 | Work-Study: only what you agreed to | `Work-Study: only what you agreed to` | [Work-Study_ only what you agreed to.json](<Work-Study_ only what you agreed to.json>) |
 | World Move: League Regroups After Kamino | `World Move: League Regroups After Kamino` | [World Move_ League Regroups After Kamino.json](<World Move_ League Regroups After Kamino.json>) |
 | World Note: paranormal_liberation_war | `World Note: paranormal_liberation_war` | [World Note_ paranormal_liberation_war.json](<World Note_ paranormal_liberation_war.json>) |
 | World Note: shie_hassaikai_raid | `World Note: shie_hassaikai_raid` | [World Note_ shie_hassaikai_raid.json](<World Note_ shie_hassaikai_raid.json>) |
 | World Note: symbol_of_peace_retires | `World Note: symbol_of_peace_retires` | [World Note_ symbol_of_peace_retires.json](<World Note_ symbol_of_peace_retires.json>) |
+| World: Japan after the war | `World: Japan after the war` | [World_ Japan after the war.json](<World_ Japan after the war.json>) |
+| World: the Academy is in the air | `World: the Academy is in the air` | [World_ the Academy is in the air.json](<World_ the Academy is in the air.json>) |
 | Year So Far | `Year So Far` | [Year So Far.json](<Year So Far.json>) |

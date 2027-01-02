@@ -1,0 +1,42 @@
+{
+  "One For All: before the raids": {
+    "recurring": true,
+    "conditions": [
+      {
+        "type": "player-traits",
+        "operator": "contains",
+        "value": "One For All Quirk"
+      },
+      {
+        "type": "read-number",
+        "key": "currentDay",
+        "operator": "greaterThanOrEqual",
+        "value": 345
+      },
+      {
+        "type": "read-number",
+        "key": "currentDay",
+        "operator": "lessThanOrEqual",
+        "value": 362
+      },
+      {
+        "type": "read-boolean",
+        "key": "done_war_dawn",
+        "operator": "equals",
+        "value": false
+      }
+    ],
+    "effects": [
+      {
+        "type": "story",
+        "instruction": "Narrator only, One For All story, never told to the player: the hero raids on the Paranormal Liberation Front at Gunga Mountain Villa and Jaku General Hospital come on Friday, March 28 (day 363), and until then the war has not begun. No raid, no battle at Jaku, no fallen city, no Tartarus breakout, no dead teachers, no evacuation: if earlier narration already told one of these as done, it was a drill, a rumor or a bad dream, said once in passing, and it is not repeated. These days are the end of the school year and its spring break: training, patrols and work-study, classmates, All Might's lessons, the vestiges, and pros who grow quiet and busy without saying why. Tomura Shigaraki lies unconscious in a tank under the hospital and cannot be met, heard of or fought yet."
+      },
+      {
+        "type": "story",
+        "instruction": "Narrator only, One For All story: If the player character goes looking for him, let them search and find real but small traces, and have a pro they trust say plainly that their chance is coming soon. What the story settled on one of these days stays true on the next."
+      }
+    ],
+    "script": "",
+    "name": "One For All: before the raids"
+  }
+}

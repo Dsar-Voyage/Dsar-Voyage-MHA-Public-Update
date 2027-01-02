@@ -1,0 +1,39 @@
+{
+  "World: the Academy is in the air": {
+    "recurring": true,
+    "conditions": [
+      {
+        "type": "read-number",
+        "key": "currentDay",
+        "operator": "equals",
+        "value": 405
+      },
+      {
+        "type": "read-boolean",
+        "key": "done_operation_troy_division",
+        "operator": "equals",
+        "value": true
+      },
+      {
+        "type": "read-boolean",
+        "key": "done_save_the_falling_academy",
+        "operator": "equals",
+        "value": false
+      },
+      {
+        "type": "read-boolean",
+        "key": "done_everyone_clears_the_way",
+        "operator": "equals",
+        "value": false
+      }
+    ],
+    "effects": [
+      {
+        "type": "story",
+        "instruction": "Narrator only: today U.A. Academy is in the air. The battlefield part of its grounds floats high above the land as the Sky Coffin, held up by its own machinery and the people running it. Nobody walks in or out by a gate or road, the wind is hard, and the ground is far below. Ignore any description of the campus standing on its hill until the event in which it comes down."
+      }
+    ],
+    "script": "",
+    "name": "World: the Academy is in the air"
+  }
+}

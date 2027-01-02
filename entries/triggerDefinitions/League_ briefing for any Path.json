@@ -47,6 +47,12 @@
       {
         "type": "story",
         "instruction": "Narrator only: this turn's first lines: Kurogiri's gate opens beside the Bar Counter and Mustard, Muscular and Moonfish step through, each called by name, and Tomura starts the briefing at once (no waiting for a set hour). The side event \"The Vanguard Action Squad\" begins now and this turn's scene is that event, at the League Hideout Bar with the party present, on a late-July night a week before U.A. Academy's Hero Course leaves for summer camp. The raid is the evening of Saturday, August 3."
+      },
+      {
+        "type": "write-boolean",
+        "key": "srA",
+        "operator": "set",
+        "value": true
       }
     ]
   }

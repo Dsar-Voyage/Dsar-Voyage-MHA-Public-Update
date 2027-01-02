@@ -1,0 +1,21 @@
+{
+  "One For All: he wakes": {
+    "recurring": true,
+    "conditions": [
+      {
+        "type": "player-traits",
+        "operator": "contains",
+        "value": "One For All Quirk"
+      },
+      {
+        "type": "read-number",
+        "key": "currentDay",
+        "operator": "equals",
+        "value": 363
+      }
+    ],
+    "effects": [],
+    "script": "(function(){const S=storage,tk=check({type:'game-tick'})||0;if(!/Jaku/.test(String(check({type:'party-location'})||''))||check({type:'read-boolean',key:'done_war_jaku'})===true){skip=true;return;}const J=S.ofJ||(S.ofJ={n:0,w:0});J.n++;const a=String([].concat(check({type:'action-text'})||[]).pop()||''),st=String(check({type:'story-text'})||'').slice(-2500);if(!J.w&&/(?:^|\\n)\\W*Tomura Shigaraki\\b[^\\n\"“]{0,40}[\"“:]/i.test(st)){J.w=1;J.k=1;}const go=/\\b(Shigaraki|pod|tank|capsule)\\b/i.test(a);if(!J.w&&!(go&&J.n>=3)&&J.n<7){skip=true;return;}if(!J.w||tk-J.w===1&&!J.k){const f=!J.w;if(f)J.w=tk;effects.push({type:'story',instruction:f?'Narrator only, first rule, One For All story: THIS turn Tomura Shigaraki wakes. There is one pod, here, in front of the player character, whatever was said about others: its glass bursts, he is out of it and standing before the turn ends, white-haired and bare-handed, and the first thing his eyes find is the player character. He speaks one line to them. Nobody holds the player character back, pushes them away or strikes them, and a blow they aim at him lands.':'Narrator only, first rule, One For All story: Shigaraki is awake, out of the broken pod and on his feet. He goes straight for the player character this turn. No hero holds the player character back or hits them.'});log('one for all: he wakes'+(f?'':', he attacks'));return;}skip=true;})();",
+    "name": "One For All: he wakes"
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "Internship Week: the agency the story gave you": {
+    "phase": "state",
+    "recurring": true,
+    "effects": [],
+    "conditions": [
+      {
+        "type": "read-number",
+        "key": "currentDay",
+        "operator": "greaterThanOrEqual",
+        "value": 24
+      },
+      {
+        "type": "read-number",
+        "key": "currentDay",
+        "operator": "lessThan",
+        "value": 30
+      },
+      {
+        "type": "action-text",
+        "operator": "regex",
+        "value": "\\b([Cc]ho|[Pp]ick|[Aa]ccept|[Ss]ign|[Tt]ake|[Gg]o with).{0,80}(agenc|offer|list|internship)"
+      }
+    ],
+    "script": "(function(){skip=true;if(storage.agPick)return;const t=String([].concat(check({type:'action-text'})||[]).pop()||'').toLowerCase().replace(/\\u2019/g,\"'\");if(/\\?\\s*$/.test(t)||/\\b(don't|do not|not|never|decline|refuse|turn down)\\b/.test(t)||!/\\b(i|i'll|i'd|my|let me)\\b/.test(t))return;const L={\"best jeanist\": [\"Best Jeanist\", \"Best Jeanist Hero Agency\", \"Agency Lobby\"], \"endeavor\": [\"Endeavor\", \"Endeavor Hero Agency\", \"Lobby\"], \"manual\": [\"Manual\", \"Manual Hero Agency\", \"Manual Agency Front Office\"], \"fat ?gum\": [\"Fat Gum\", \"Fat Gum Hero Agency\", \"Fat Gum Agency Front Office\"], \"night ?eye\": [\"Sir Nighteye\", \"Sir Nighteye Hero Agency\", \"Agency Office\"], \"hawks\": [\"Hawks\", \"Hawks Hero Agency\", \"Hawks Agency Lobby\"], \"gran torino\": [\"Gran Torino\", \"Gran Torino's Apartment\", \"Gran Torino's Main Room\"]};const s=String(check({type:'story-text'})||'').slice(-4000).replace(/\\u2019/g,\"'\");const H=Object.keys(L).filter(k=>new RegExp('\\\\b'+(k==='manual'?'Manual(?: Hero|\\'s)? (?:Agency|agency|office)':L[k][0].replace('Sir ','(?:Sir )?'))+'\\\\b').test(s));if(H.length!==1){if(H.length)log('internship pick in the story unclear: '+H.join(', '));return;}storage.agPick=L[H[0]];log('internship pick from the story: '+L[H[0]][0]);})();",
+    "name": "Internship Week: the agency the story gave you"
+  }
+}

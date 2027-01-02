@@ -1,0 +1,17 @@
+{
+  "Place Guard: woke up in the dorm": {
+    "recurring": true,
+    "phase": "state",
+    "conditions": [
+      {
+        "type": "read-number",
+        "key": "currentDay",
+        "operator": "greaterThanOrEqual",
+        "value": 1
+      }
+    ],
+    "effects": [],
+    "script": "(function(){const S=storage,d=check({type:'read-number',key:'currentDay'})||0,p=S.dgD;S.dgD=d;const tk=check({type:'game-tick'})||0,ac=check({type:'action-text'})||[],at=String(Array.isArray(ac)?(ac[ac.length-1]||''):ac),ap=check({type:'party-area'})==='Your Apartment';if(/\\b(sleep|go to bed|rest|nap|turn in)\\b/i.test(at))S.dgS=tk;const sl=typeof S.dgS==='number'&&tk-S.dgS<=1;if((!ap&&(typeof p!=='number'||(d!==p+1&&!sl)))||S.skipTick===tk||check({type:'read-boolean',key:'offCampus'})===true||check({type:'read-boolean',key:'campusOff'})===true){skip=true;return;}const l=check({type:'party-location'})||'';const AR=String(check({type:'party-area'})||'');if(!l||(l==='U.A. Academy'&&(!sl||/Dorm|^Your |'s Room$/.test(AR)))||!/U\\.A\\. |qFdkn6Jx/.test(JSON.stringify(check({type:'player-traits'})||''))){skip=true;return;}const Q=String(check({type:'story-text'})||'').split('\\n').filter(x=>!/^\\s*(?!narrator:)[a-z][\\w .'-]{0,40}:\\s/i.test(x)).map(x=>x.replace(/[\"\\u201c][^\"\\u201d]{0,600}[\"\\u201d]/g,' ').toLowerCase()),t=Q.join(' ');let w=Q.length-1;while(w>0&&!/\\b(wak(e|es|ing)|woke|alarm)\\b/.test(Q[w]))w--;const u=Q.slice(w).join(' ');if(!/\\b(dorm\\w*|heights alliance|room \\d{3})\\b/.test(t)||(!ap&&!/\\b(wak\\w*|woke|alarm|bed|pillow|blankets?|mattress|ceiling)\\b/.test(t))||/\\b(infirmary|hospital|hotel|lodge|ward|medics?|stretcher|cot|waiting hall|agency|police|cell)\\b/.test(u)){skip=true;return;}if(/Wing/.test(AR)&&!/\\b(his|her|their|my|your|own) (own )?(dorm )?(bed|room)\\b/.test(u)){skip=true;return;}effects.push({type:'party-location',operator:'set',value:'U.A. Academy'},{type:'party-area',operator:'set',value:'Your Dorm Room'});log('woke up in the dorm, header from '+l);})();",
+    "name": "Place Guard: woke up in the dorm"
+  }
+}

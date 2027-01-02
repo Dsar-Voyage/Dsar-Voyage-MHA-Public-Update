@@ -1,0 +1,15 @@
+{
+  "Wardrobe: lists 6": {
+    "recurring": true,
+    "conditions": [
+      {
+        "type": "game-tick",
+        "operator": "greaterThanOrEqual",
+        "value": 0
+      }
+    ],
+    "effects": [],
+    "script": "(function(){const V=\"0{\\\"T\\\":{\\\"Yuga Aoyama\\\":{\\\"c\\\":\\\"costume\\\",\\\"k\\\":\\\"casual\\\",\\\"u\\\":{\\\"Yuga Aoyama\\\":\\\"uniform\\\",\\\"Yuga Aoyama (Sports Festival)\\\":\\\"uniform\\\",\\\"Yuga Aoyama (Summer Training)\\\":\\\"uniform\\\",\\\"Yuga Aoyama (Provisional License)\\\":\\\"uniform\\\"},\\\"g\\\":\\\"gym\\\",\\\"w\\\":\\\"winter\\\"},\\\"Yui Kodai\\\":{\\\"c\\\":\\\"costume\\\",\\\"k\\\":\\\"casual\\\",\\\"u\\\":{\\\"Yui Kodai\\\":\\\"uniform\\\",\\\"Yui Kodai (Sports Festival)\\\":\\\"uniform\\\",\\\"Yui Kodai (Summer Training)\\\":\\\"uniform\\\",\\\"Yui Kodai (Provisional License)\\\":\\\"uniform\\\"},\\\"g\\\":\\\"gym\\\",\\\"w\\\":\\\"winter\\\"}},\\\"H\\\":{\\\"Yuga Aoyama\\\":[[\\\"aoyama_second_chance\\\",\\\"everyone_clears_the_way\\\",0],[\\\"embers_through_graduation\\\",null,0]]}}\";if(storage.wdL6!==V)storage.wdL6=V;storage.ldP=true;})();",
+    "name": "Wardrobe: lists 6"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "Events: open until you leave": {
+    "recurring": true,
+    "phase": "state",
+    "conditions": [
+      {
+        "type": "read-number",
+        "key": "currentDay",
+        "operator": "greaterThanOrEqual",
+        "value": 5
+      }
+    ],
+    "effects": [],
+    "script": "(function(){const D='5 media_break_in,10 usj_attack,27 hero_names,33 hosu_incident,100 final_exams,124 forest_camp_arrival,126 forest_camp_raid,128 camp_aftermath,130 kamino_incident,131 symbol_of_peace_retires,169 provisional_license_exam,170 deku_vs_kacchan_2,178 league_meets_overhaul,186 eri_first_encounter,203 case_conference,205 shie_hassaikai_raid,206 nighteye_farewell,209 kurogiri_captured,212 license_remedial_course,224 school_festival,240 billboard_chart,242 high_end_attack,245 deika_liberation,248 joint_training,253 licenses_cider_house,258 garaki_procedure,265 ending_natsuo,300 kurogiri_is_oboro,365 todoroki_hospital_reckoning,367 hero_society_fractures,372 last_bearer_leaves_home,375 muscular_returns,380 rain_patrols,389 lady_nagant_contract,390 nagant_and_the_mansion_trap,399 star_and_stripe_last_order,401 final_war_workshop,402 league_before_the_end,404 leave_for_troy,406 hospital_after_victory,428 delayed_graduation_new_class,435 todoroki_final_visit,440 pardons_and_accountability,441 spinner_hears_the_message,445 ochaco_after_toga,450 someone_takes_the_childs_hand,1090 embers_through_graduation,3350 more_quirk_counseling',S=storage,tk=check({type:'game-tick'})||0,d=check({type:'read-number',key:'currentDay'})||0;let l=null,hit=false;for(const q of D.split(',')){const y=+q.split(' ')[0],id=q.split(' ')[1];if(y>d+1)break;if(S['done_'+id]===true||S['left_'+id]===true)continue;const st=check({type:'narrative-event-status',eventId:id});if(st!=='active'&&st!=='stopped')continue;hit=true;if(l===null)l=(check({type:'party-location'})||'')+'|'+(check({type:'party-area'})||'');let K=S.evK;if(st==='active'){if(!K||K.i!==id||K.d!==d)K=S.evK={i:id,d:d,n:0,t:-9,o:0,L:{}};K.L[l]=(K.L[l]||0)+1;K.o=0;continue;}const end=w=>{effects.push({type:'write-boolean',key:'left_'+id,operator:'set',value:true});log('event over, '+id+': '+w);};if(!K||K.i!==id||K.d!==d||S.skipTick===tk){end('day or skip');continue;}const at=String([].concat(check({type:'action-text'})||[]).pop()||''),go=/\\b(leave|leaving|(walk|run) (away|out)|get out|go (home|back to (the )?(dorms?|campus))|head home|skip)\\b/i.test(at),M={};for(const x in K.L){const p=x.split('|')[0];M[p]=(M[p]||0)+K.L[x];}const H=Object.keys(M).sort((a,b)=>M[b]-M[a])[0],top=Math.max(...Object.values(K.L));if(l.split('|')[0]===H&&(H!=='U.A. Academy'||K.L[l]&&(K.L[l]>1||K.L[l]===top))&&!go&&(!K.o||/\\b(go|goes|going|run|walk|head|hurry|rush|race|return|enter|get|come|sneak|fly|ride|drive|bus|travel|follow|charge|dash|sprint|jump|climb|join|step|slip|back)\\b/i.test(at))){K.o=0;if(tk-K.t>4)K.n=0;if(K.n>=2){end('ended twice here');continue;}K.n++;K.t=tk;effects.push({type:'narrative-event-start',eventId:id});log('event goes on, '+id+' back '+K.n);}else{const hb=l.split('|');if(hb[0]!==H)K.p=hb;else if(K.o&&!go&&K.p&&H!=='U.A. Academy'){effects.push({type:'party-location',operator:'set',value:K.p[0]},{type:'party-area',operator:'set',value:K.p[1]});log('header slipped to '+l+', back to '+K.p.join(' / '));}K.o++;if(K.o>=4)end('left');else log('event waits, '+id+' away '+K.o);}}if(!hit)skip=true;})();",
+    "name": "Events: open until you leave"
+  }
+}

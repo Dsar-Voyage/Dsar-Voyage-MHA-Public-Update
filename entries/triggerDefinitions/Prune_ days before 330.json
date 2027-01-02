@@ -1,0 +1,17 @@
+{
+  "Prune: days before 330": {
+    "recurring": true,
+    "phase": "state",
+    "conditions": [
+      {
+        "type": "read-number",
+        "key": "currentDay",
+        "operator": "greaterThanOrEqual",
+        "value": 330
+      }
+    ],
+    "effects": [],
+    "script": "for(const k of [\"Work-Study: only what you agreed to\", \"Work-Study: an offer is on the table\", \"Placement: ws_winter 1\", \"Placement: ws_winter 2\", \"Side Event: starts 6\", \"Side Cast: dispatcher 6\", \"Side Cast: dispatcher 7\", \"Side Outfit: dispatcher 1\", \"Side Outfit: dispatcher 2\", \"Side Outfit: dispatcher 3\", \"Side Outfit: dispatcher 4\", \"Event Cast: dispatcher 5\", \"Event Return: dispatcher 5\", \"Day Plan: day 248 [1-A]\", \"Day Plan: day 248 [1-B]\", \"Day Plan: day 248 [Faculty]\", \"Event Wrap: side dispatcher 6\", \"Event Wrap: side dispatcher 7\", \"Event Wrap: side dispatcher 8\", \"Event Ahead: The Joint Training Battle\"])delete triggers[k];delete triggers[\"Prune: days before 330\"];log('finished triggers removed: 20');",
+    "name": "Prune: days before 330"
+  }
+}

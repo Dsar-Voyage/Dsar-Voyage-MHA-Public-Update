@@ -1,0 +1,23 @@
+{
+  "Iida: his brother on his mind": {
+    "phase": "planning",
+    "recurring": true,
+    "effects": [],
+    "conditions": [
+      {
+        "type": "read-number",
+        "key": "currentDay",
+        "operator": "greaterThanOrEqual",
+        "value": 24
+      },
+      {
+        "type": "read-number",
+        "key": "currentDay",
+        "operator": "lessThanOrEqual",
+        "value": 35
+      }
+    ],
+    "script": "(function(){skip=true;if(storage.done_hosu_incident===true)return;const d=check({type:'read-number',key:'currentDay'})||1;if(d===24&&storage.done_sports_festival!==true)return;const a=String([].concat(check({type:'action-text'})||[]).pop()||''),ask=/\\b([Bb]rother|Tensei|Ingenium)\\b/.test(a);const N=['Tenya Iida','Tenya Iida (Sports Festival)'];const SC=check({type:'npc-in-scene',npc:'anySceneNPC'})||{},PY=check({type:'npc-in-party',npc:'anyPartyNPC'})||{};const nm=/\\b(Iida|Tenya)\\b/.test(a);if(!nm&&!ask&&!N.some(n=>SC[n]||PY[n]))return;const t=check({type:'game-tick'})||0;if(!ask&&!nm&&typeof storage.iiT==='number'&&t-storage.iiT<3)return;storage.iiT=t;skip=false;effects.push({type:'story',instruction:\"Narrator only, and only as far as this story hasn't settled it differently: on the day of the Sports Festival the Hero Killer Stain struck down Tenya Iida's older brother Tensei, the hero Ingenium, in Hosu. Tensei is alive but badly hurt, in the hospital, and it is in doubt whether he can ever work as a hero again. Iida went to see him and is back in class. It shows without words: he answers a beat late, his gestures are smaller, his rules come out flat, and his eyes stay on any news about Hosu. Show one such sign when he is in focus, never all of them.\"+(ask?' The player asks about it now: he tells the truth in one or two stiff sentences (his brother was attacked, he is alive, his hero career is in doubt), thanks them for their concern and closes the subject. He does not claim that all is well with Tensei.':' Nobody asked about his brother: this turn neither he nor anyone else mentions the brother, the hospital or the attack. Asked how he is or about the week, he says only that he is keeping up with his duties, and turns to class matters.')+' He interns with Manual in Hosu; asked why Hosu, he gives a formal reason and looks away. That he means to find Stain he tells nobody; nobody asks him or warns him about the Hero Killer.'});log('iida: brother note'+(ask?' (asked)':''));})();",
+    "name": "Iida: his brother on his mind"
+  }
+}

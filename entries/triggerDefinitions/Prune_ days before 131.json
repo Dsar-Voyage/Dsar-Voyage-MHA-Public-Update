@@ -1,0 +1,17 @@
+{
+  "Prune: days before 131": {
+    "recurring": true,
+    "phase": "state",
+    "conditions": [
+      {
+        "type": "read-number",
+        "key": "currentDay",
+        "operator": "greaterThanOrEqual",
+        "value": 131
+      }
+    ],
+    "effects": [],
+    "script": "for(const k of [\"Side Event: starts 3\", \"Event Return: dispatcher 1\", \"Day Plan: day 124 [1-A]\", \"Day Plan: day 124 [1-B]\", \"Day Plan: day 124 [Faculty]\", \"Event Wrap: side dispatcher 1\", \"Event Ahead: The Final Exams\", \"Event Ahead: Arrival at the Forest Camp\", \"League: briefing for any Path\", \"League: raid countdown 118\", \"League: raid countdown 119\", \"League: raid countdown 120\", \"League: raid countdown 121\", \"League: raid countdown 122\", \"League: raid countdown 123\", \"League: raid countdown 124\", \"League: raid countdown 125\"])delete triggers[k];delete triggers[\"Prune: days before 131\"];log('finished triggers removed: 17');",
+    "name": "Prune: days before 131"
+  }
+}

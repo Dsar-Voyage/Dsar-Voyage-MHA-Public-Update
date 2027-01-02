@@ -1,4 +1,4 @@
-# parties.quests: 54 entries (01.01.2)
+# parties.quests: 54 entries (01.02)
 
 Each file holds one entry as `{"key": value}`. Copy the value into the entry with the same key.
 

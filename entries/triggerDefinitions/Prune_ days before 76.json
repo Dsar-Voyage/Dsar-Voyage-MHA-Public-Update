@@ -1,0 +1,17 @@
+{
+  "Prune: days before 76": {
+    "recurring": true,
+    "phase": "state",
+    "conditions": [
+      {
+        "type": "read-number",
+        "key": "currentDay",
+        "operator": "greaterThanOrEqual",
+        "value": 76
+      }
+    ],
+    "effects": [],
+    "script": "for(const k of [\"Festival: match tracker\", \"Iida: his brother on his mind\", \"Festival: open until you leave\", \"Place Guard: agency (after the story)\", \"Internship Week: everyone is back\", \"Internship Week: Bakugo goes his own way\", \"Placement: intern 1\", \"Placement: intern 2\", \"Placement: intern 3\", \"Placement: intern 4\", \"Placement: intern 5\", \"Placement: intern 6\", \"Placement: intern 7\", \"Placement: intern 8\", \"Side Event: starts 2\", \"Side Cast: dispatcher 1\", \"Event Cast: dispatcher 1\", \"Quest Offer: dispatcher 1\", \"Quest Offer: dispatcher 2\", \"Internships: who goes where\", \"Day Plan: day 37 [1-A]\", \"Day Plan: day 37 [1-B]\", \"Companions: nobody dies at Hosu\", \"Hero Name Day: the board (before the story)\", \"Internship Week: classmates away\", \"Internship Week: classmates away (2)\", \"Internship Week: classmates away (3)\", \"Internship Week: classmates away (4)\", \"Internship Week: classmates away (note)\", \"Internship Week: classmates away (note) (Hosu)\", \"Internship Week: classmates away (note) (who is where)\"])delete triggers[k];delete triggers[\"Prune: days before 76\"];log('finished triggers removed: 31');",
+    "name": "Prune: days before 76"
+  }
+}

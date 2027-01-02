@@ -1,0 +1,17 @@
+{
+  "Prune: days before 36": {
+    "recurring": true,
+    "phase": "state",
+    "conditions": [
+      {
+        "type": "read-number",
+        "key": "currentDay",
+        "operator": "greaterThanOrEqual",
+        "value": 36
+      }
+    ],
+    "effects": [],
+    "script": "for(const k of [\"Festival: the results so far\", \"Internship Week: the agency the story gave you\", \"Room King: your effort\", \"Class vote: the story opens the ballot\", \"Festival: the day's schedule\", \"Internship Week: the agency you picked\", \"Side Event: starts 1\", \"Media Break-In: who the intruder is\", \"Media Break-In: the intruders leave\", \"Festival: you reached the race\", \"Festival: you reached the cavalry\", \"Festival: you reached the tournament\", \"Festival: you reached the won a match\", \"Festival: you reached the last four\", \"Festival: you reached the final\", \"Festival: you won\", \"Day Plan: day 11 [1-A]\", \"Day Plan: day 11 [1-B]\", \"Day Plan: day 11 [General Studies]\", \"Day Plan: day 11 [Support]\", \"Day Plan: day 11 [Management]\", \"Day Plan: day 25 [1-A]\", \"Day Plan: day 25 [1-B]\", \"Day Plan: day 25 [General Studies]\", \"Day Plan: day 25 [Support]\", \"Day Plan: day 25 [Management]\", \"Day Plan: day 26 [1-A]\", \"Day Plan: day 26 [1-B]\", \"Day Plan: day 26 [General Studies]\", \"Day Plan: day 26 [Support]\", \"Day Plan: day 26 [Management]\", \"Day Plan: day 5 [1-A]\", \"Day Plan: day 5 [1-B]\", \"Day Plan: day 5 [Faculty]\", \"Day Plan: day 5 [General Studies]\", \"Day Plan: day 5 [Support]\", \"Day Plan: day 5 [Management]\", \"Day Plan: day 10 [1-A]\", \"Day Plan: day 10 [Faculty]\", \"Day Plan: day 10 [League]\", \"Canon: the League hires for the USJ [Independent Villain]\", \"Day Plan: day 24 [1-A]\", \"Day Plan: day 24 [1-B]\", \"Day Plan: day 24 [Faculty]\", \"Day Plan: day 27 [1-A]\", \"Day Plan: day 27 [Faculty]\", \"Day Plan: day 27 [1-B]\", \"Event Arrival: The League's USJ briefing @ League Hideout Bar\", \"Event Ahead: The U.A. Sports Festival\", \"Sports Festival: results\", \"Class vote: the ballot waits for the player\"])delete triggers[k];delete triggers[\"Prune: days before 36\"];log('finished triggers removed: 51');",
+    "name": "Prune: days before 36"
+  }
+}

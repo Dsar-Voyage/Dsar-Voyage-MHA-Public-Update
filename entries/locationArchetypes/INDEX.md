@@ -1,4 +1,4 @@
-# locationArchetypes: 11 entries (01.01.2)
+# locationArchetypes: 11 entries (01.02)
 
 Each file holds one entry as `{"key": value}`. Copy the value into the entry with the same key.
 

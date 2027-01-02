@@ -1,7 +1,7 @@
 {
   "Special Move Training": {
     "name": "Special Move Training",
-    "description": "The user tries to create a new Special Move: a use of their Quirk (or, with no Quirk, of their body, gear or fighting style) that they have drilled, had a teacher correct, or improvised under real pressure, aimed at one clear result. +10 on the attempt. On any successful roll (\"Pushed Through\" or better) they learn it as a new Special Move, under the name the player gives it in their action; a failed attempt teaches nothing yet. If a success brings no new move, keep practicing: the next one teaches it. Cost: as the move attempted.",
+    "description": "The user tries to create a new Special Move: a use of their Quirk (or, with no Quirk, of their body, gear or fighting style) that they have drilled, had a teacher correct, or improvised under real pressure, aimed at one clear result. +10 on the attempt. On any successful roll (\"Pushed Through\" or better) it becomes a new Special Move under the name the player gives it in their action. It appears in the Character menu under Learn Abilities, where a free ability point unlocks it; a failed attempt teaches nothing yet. If a success brings no new move, keep practicing: the next one teaches it. Cost: as the move attempted.",
     "requirements": [],
     "bonus": 10,
     "cooldown": 3

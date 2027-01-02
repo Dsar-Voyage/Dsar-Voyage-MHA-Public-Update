@@ -1,0 +1,17 @@
+{
+  "Prune: days before 171": {
+    "recurring": true,
+    "phase": "state",
+    "conditions": [
+      {
+        "type": "read-number",
+        "key": "currentDay",
+        "operator": "greaterThanOrEqual",
+        "value": 171
+      }
+    ],
+    "effects": [],
+    "script": "for(const k of [\"Place Sync: camp\", \"Side Event: starts 4\", \"Side Cast: dispatcher 2\", \"Side Cast: dispatcher 3\", \"Event Cast: dispatcher 2\", \"Event Cast: dispatcher 3\", \"Event Wrap: side dispatcher 3\", \"Camp: the raid waits for the night\", \"Camp: raid cast for outsiders\"])delete triggers[k];delete triggers[\"Prune: days before 171\"];log('finished triggers removed: 9');",
+    "name": "Prune: days before 171"
+  }
+}
